@@ -1349,3 +1349,28 @@ Automatically prepare **SaturdayNovember28 W5 assessment OptionB — preview**, 
 Whole-week budget: confirmedWednesday3.48 + prescribedSaturday = **7.74265389876881mi**, upper **8.350588235294117mi**, below15. Upper includes7:05work fast-edge and5 extra warmup minutes; easy budget8:30/mi. Optional exact5K branch remains unselected. Future mileage is not logged or added to EvoSL. Build and decode-check [Saturday Watch workout](../runs/2026-11-28.workout), with work-only7:05–7:15 pace alerts and one recovery between reps; preserve all older files.
 
 W5 totals: **five sessions reported,65known lifting sets,eight run work minutes,3.48confirmed miles,15bike minutes**; third Friday pushdown set remains unknown. Saturday/Sunday are unperformed, current manageability unreviewed, and the original Wednesday lift/bike stays omitted. Refresh all affected state, lifting history, current-load references and dashboard caches together; verify and publish.
+
+## 2026-11-28 — swap weekend legs and run
+
+516. Athlete: **“Swap tomorrow and today bro I can’t run today I’m not in the mood.”** Resolve today as SaturdayNovember28 in America/New_York. Amend this week's existing override for these two days only: **Saturday legs; SundayNovember29 the moved assessment run**. Preserve the superseded weekend entries, prior run prescription and original Watch files as rescheduled/unperformed history. This request reports preference, not fatigue, illness, injury, or completed/skipped training. Ordinary readiness remains assumed good; existing local limits stay active. The standing Friday-lift/Saturday-run schedule resumes with the normal week on November30.
+
+Generate today's `hybrid-2026-10-26-sat-legs-516`, using the independent L-slot actuals from MondayNovember23, five days ago. **17 effective Stage D sets; no cardio:**
+
+| Slot | Exercise | Load | Sets × reps | RIR | Rest |
+|---|---|---|---|---|---|
+| L1 | Decline crunch — bodyweight | BW | 2×10–15 | ≥3 | 2 min |
+| L2 | Leg-press calf raise | 380 lb | 4×10–15 | 1–2 | 2 min |
+| L3 | Hack squat | 135 lb starting | 3×6–10 | 2 | 2–3 min |
+| L4 | Seated leg curl | 110 lb | 3×8–12 | 2 | 2 min |
+| L5 | Leg extension | Calibrate — smallest available increment above125 lb | 3×10–15 | 1–2 | 2 min |
+| L6 | 45-degree back extension | Calibrate — smallest available increment above25 lb | 2×8–12 | 2 | 2 min |
+
+**Apply the two earned increases once:** November23 L5 125×15/15/15 atRIR2 and L6 25×12/12 atRIR2/5 reached every ceiling with intended reserve or more. Their independent sources are now applied to #516 and qualification resets1→0 before changed loading. Numeric increments/implements remain unreported, so keep load selection as calibration. If the smallest increment prevents the floor at intended reserve, use a smaller increment if available or hold125/25 respectively and review. Preserve actual loads125/25 and existing anchors until new performance is logged; no heavier actual or extra exposure is invented.
+
+Hold calves380 after12/13/13/13 atRIR2/2/2/1; continue only if Achilles comfortable. Hold hack135 starting after6/6/6 atRIR2/2/1, restoring about2RIR on every set and reducing later load if six reps cannot fit that reserve. Hold seatedcurl110 after9/10/8 atRIR2. None reached all ceilings. L1 remainsBW/two-set/≥3RIR despite15/15 atRIR4; no ab-loading clearance. Keep triceps30lb rebuild and all unrelated slot records unchanged.
+
+[Move the assessment run to Sunday](cardio-log.md#2026-11-28--move-assessment-run-to-sunday), prescription `hybrid-2026-10-26-sun-intervals-516`: **10min easy +6min at7:10/mi +2min easy recovery +6min at7:10/mi +10min easy cooldown**, finalRPE≤7. Twelve work minutes,34minutes total; optional extra warmup remains at most5minutes. Tomorrow follows legs: use the effort cap and slow if needed, with no added work or forced pace. No5K selected. Preserve normal430s/mi/18min/3×6, counters, prior actuals and all carried awards; this is rescheduling, not progression or a no-count result. Old `runs/2026-11-28.*` stay verbatim; build/decode the date-correct [Sunday Watch workout](../runs/2026-11-29.workout).
+
+The same-week mileage budget is unchanged: Wednesday3.48 actual + Sunday planned =7.74265389876881mi, upper8.350588235294117mi, below15. Do not add planned miles to shoe totals. Friday bike follow-up dates become Saturday lifting/Sunday running, both unperformed; its actuals and validated normal25-minute tolerance remain.
+
+Update current-day and week dashboards from this amended schedule. W5 totals stay **five reported sessions,65known lifting sets,eight run work minutes,3.48confirmed miles,15bike minutes**, with Friday's third pushdown set still unreported. Today's legs and Sunday's run are not completed. After logging today's legs, generate the moved Sunday run next rather than a duplicate leg workout. Verify and publish.

@@ -1,58 +1,151 @@
 {
-  "generatedAt": "2026-11-27T19:46:11-05:00",
+  "generatedAt": "2026-11-28T13:30:59-05:00",
   "blockId": "hybrid-2026-10-26",
-  "prescriptionId": "hybrid-2026-10-26-sat-intervals-515",
-  "preview": true,
+  "prescriptionId": "hybrid-2026-10-26-sat-legs-516",
+  "preview": false,
   "week": "W5",
   "day": "Sat",
   "date": "2026-11-28",
   "phase": "Hybrid v11 — Stage D / W5 assessment",
-  "sessionName": "W5 assessment intervals — no test — preview",
+  "sessionName": "Legs, bodyweight abs + calves — moved from Sunday",
   "why": [
-    "Saturday, November 28 is the next scheduled workout: W5 assessment Option B, 2×6 minutes at 7:10/mi. No 5K test selected.",
-    "Ordinary recovery is assumed good. The pushdown rebuild is a local lifting change; running retains its current pace with reduced assessment volume."
+    "Today is Saturday, November 28: Sunday’s 17-set leg session moves here at your request. The assessment run moves to Sunday, November 29; normal schedule resumes Monday.",
+    "Five days since Monday’s leg session. Ordinary recovery is assumed good; not wanting to run today does not imply fatigue. Existing ab and Achilles limits remain."
   ],
-  "intro": [],
-  "lift": null,
-  "cardio": {
-    "workout": "2×6 minutes at 7:10/mi, with one 2-minute easy jog/walk recovery between reps.",
-    "warmup": "10 minutes easy; up to 5 extra minutes if needed.",
-    "cooldown": "10 minutes easy jog/walk.",
-    "targets": {
-      "pace": "7:10/mi",
-      "rpe": "Final rep ≤7; slow if needed to stay within the cap."
-    },
-    "flags": [
-      "W5 assessment Option B: 12 work minutes, 34 minutes total before optional extra warmup.",
-      "Work pace alerts 7:05–7:15/mi are pacing guidance, not a fast-side failure cutoff.",
-      "Ordinary recovery assumed good. No test selected; this reduced assessment run earns no ordinary progression credit."
+  "intro": [
+    "Leg extensions and back extensions: use the smallest available increase above 125 lb and 25 lb respectively. Record the actual load.",
+    "Hack squat: keep 2 RIR on every set; lower the load if needed to reach six reps with that reserve."
+  ],
+  "lift": {
+    "table": [
+      {
+        "slotId": "L1",
+        "exercise": "Decline crunch — bodyweight",
+        "load": "BW",
+        "setsReps": "2×10–15",
+        "rir": "≥3",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "L2",
+        "exercise": "Leg-press calf raise",
+        "load": "380 lb",
+        "setsReps": "4×10–15",
+        "rir": "1–2",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "L3",
+        "exercise": "Hack squat",
+        "load": "135 lb starting",
+        "setsReps": "3×6–10",
+        "rir": "2",
+        "rest": "2–3 min"
+      },
+      {
+        "slotId": "L4",
+        "exercise": "Seated leg curl",
+        "load": "110 lb",
+        "setsReps": "3×8–12",
+        "rir": "2",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "L5",
+        "exercise": "Leg extension",
+        "load": "Calibrate — smallest increment above 125 lb",
+        "setsReps": "3×10–15",
+        "rir": "1–2",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "L6",
+        "exercise": "45-degree back extension",
+        "load": "Calibrate — smallest increment above 25 lb",
+        "setsReps": "2×8–12",
+        "rir": "2",
+        "rest": "2 min"
+      }
     ],
-    "workoutFile": "runs/2026-11-28.workout"
+    "lastWeek": {
+      "label": "Last matching leg session — Monday November 23",
+      "table": [
+        {
+          "slotId": "L1",
+          "exercise": "Decline crunch — bodyweight",
+          "load": "BW",
+          "reps": "15 / 15",
+          "rir": "4 / 4"
+        },
+        {
+          "slotId": "L2",
+          "exercise": "Leg-press calf raise",
+          "load": "380 lb",
+          "reps": "12 / 13 / 13 / 13",
+          "rir": "2 / 2 / 2 / 1"
+        },
+        {
+          "slotId": "L3",
+          "exercise": "Hack squat",
+          "load": "135 lb",
+          "reps": "6 / 6 / 6",
+          "rir": "2 / 2 / 1"
+        },
+        {
+          "slotId": "L4",
+          "exercise": "Seated leg curl",
+          "load": "110 lb",
+          "reps": "9 / 10 / 8",
+          "rir": "2 / 2 / 2"
+        },
+        {
+          "slotId": "L5",
+          "exercise": "Leg extension",
+          "load": "125 lb",
+          "reps": "15 / 15 / 15",
+          "rir": "2 / 2 / 2"
+        },
+        {
+          "slotId": "L6",
+          "exercise": "45-degree back extension",
+          "load": "25 lb",
+          "reps": "12 / 12",
+          "rir": "2 / 5"
+        }
+      ]
+    }
   },
+  "cardio": null,
   "adaptation": [
     {
-      "exercise": "Saturday assessment dose",
-      "previous": "November 21: normal 3×6 at 7:10 prescribed; actual reps 7:09/6:54/6:43, RPE 7/7/7. Pace and effort passed.",
-      "decision": "2×6 minutes at the same 7:10/mi target, one 2-minute recovery; final RPE ≤7.",
-      "reason": "W5 Option B reduces work to 12 minutes. The normal 18-minute dose and hit count remain saved. No new ordinary progression credit or counter reset before week end; faster past reps are retained in the successful result."
+      "exercise": "Weekend schedule",
+      "previous": "Saturday assessment run; Sunday legs. User requests swapping the two days.",
+      "decision": "Saturday legs; Sunday the same short run.",
+      "reason": "A one-time schedule change, with five days since the previous leg session. The regular Friday-lift/Saturday-run preference resumes next week. Tomorrow’s RPE cap controls pace if today’s lifting leaves the legs heavy."
     },
     {
-      "exercise": "Weekly running mileage",
-      "previous": "Wednesday November 25: 3.48 confirmed miles.",
-      "decision": "Saturday plan projects about 7.74 miles for the full week; upper estimate 8.35, below 15.",
-      "reason": "Includes the prescribed warmup, recovery and cooldown, with fast-edge pacing and five optional warmup minutes in the upper budget. Future distance is an estimate, not shoe mileage."
+      "exercise": "Leg extension increase",
+      "previous": "November 23: 125×15/15/15 at RIR 2.",
+      "decision": "Smallest available increment above 125 lb; 3×10–15 at 1–2 RIR.",
+      "reason": "All normal-D sets reached the ceiling and earned one increase. Exact machine increment is unreported, so calibrate rather than invent a numeric load. If the smallest increment prevents ten reps at intended reserve, use a smaller increment or hold 125 and review."
     },
     {
-      "exercise": "Pushdown rebuild — every lifting day",
-      "previous": "Friday November 27: two 30×10 sets at RIR 5/3, comfortable during and afterward. Athlete requests all pushdown instances start at 30 lb.",
-      "decision": "M4, T5 and S3 start at 30 lb; normal three sets of 10–15, at least 3 RIR on every set, 2-minute rests.",
-      "reason": "Build from fresh same-slot results and comfortable response before the smallest load increase. No inherited 50-lb credit or automatic return to failure. Third Friday set is unreported; other slots have not performed the new dose."
+      "exercise": "Back extension increase",
+      "previous": "November 23: 25×12/12 at RIR 2/5.",
+      "decision": "Smallest available increment above 25 lb; 2×8–12 at 2 RIR.",
+      "reason": "Both sets reached the ceiling with intended reserve or more. Apply that award once. If the available increment prevents eight reps at 2 RIR, use a smaller increment or hold 25 and review."
     },
     {
-      "exercise": "Friday actuals",
-      "previous": "Lateral 35×15/12/13/13; incline curl 30×8/9; pushdown 30×10/10; reverse pec deck 145×14/14, final RIR 1 confirmed. Forearm work skipped. Bike 15 minutes, 115 W, Z2.",
-      "decision": "Record ten known lifting sets; hold lateral 35, curl 30 and rear-delt 145. Preserve skipped forearm actuals and unknown bike RPE.",
-      "reason": "No all-set rep ceilings or loading awards. Two reported pushdown sets do not establish completion of the third. Bike Z2 does not supply a numeric RPE; normal validated 25-minute tolerance remains saved."
+      "exercise": "Calves, hack squat and leg curl",
+      "previous": "November 23: calves 380×12/13/13/13 RIR 2/2/2/1; hack 135×6/6/6 RIR 2/2/1; curl 110×9/10/8 RIR 2.",
+      "decision": "Hold 380 / 135 starting / 110 lb and the prescribed set counts.",
+      "reason": "No all-set rep ceilings. Hack final-set effort was too close; retain 2 RIR and reduce load if needed. Calf work remains conditional on Achilles comfort."
+    },
+    {
+      "exercise": "Bodyweight abs",
+      "previous": "November 23: BW×15/15 at RIR 4/4.",
+      "decision": "BW decline crunch, two sets of 10–15 at ≥3 RIR.",
+      "reason": "The persistent bodyweight-only/two-set limit remains. Other comfortable work does not clear ab loading."
     }
   ],
   "currentLoads": [
@@ -250,42 +343,42 @@
       "exercise": "L1 — Decline crunch (temporary)",
       "load": "BW (temporary substitute)",
       "lastVerified": "2026-11-23",
-      "note": "BW×15/15 at RIR 4/4. Keep bodyweight only, maximum two sets and ≥3 RIR. No new original strain-site response or loading clearance."
+      "note": "November 23 BW×15/15 at RIR 4/4. Keep bodyweight only, maximum two sets and ≥3 RIR; no new ab-loading clearance."
     },
     {
       "slotId": "L2",
       "exercise": "L2 — Leg-press calf raise",
       "load": "380 lb",
       "lastVerified": "2026-11-23",
-      "note": "380×12/13/13/13 at RIR 2/2/2/1. All sets meet the rep range and prescribed reserve. Hold 380 lb; not every set reached 15. Achilles comfort condition remains."
+      "note": "November 23: 380×12/13/13/13 at RIR 2/2/2/1. Hold 380 lb for four sets; not all sets reached 15. Preserve the Achilles comfort condition."
     },
     {
       "slotId": "L3",
       "exercise": "L3 — Hack squat",
       "load": "135 lb",
       "lastVerified": "2026-11-23",
-      "note": "135×6/6/6 at RIR 2/2/1. Three sets at this load are now reported, but the final set was one rep closer to failure than prescribed. Hold 135 lb; target about 2 RIR and reduce later-set load if needed to meet six reps. No loading award."
+      "note": "November 23: 135×6/6/6 at RIR 2/2/1. Hold 135 lb starting and target 2 RIR on every set; reduce later-set load if six reps cannot fit that reserve. No earned increase."
     },
     {
       "slotId": "L4",
       "exercise": "L4 — Seated leg curl",
       "load": "110 lb",
       "lastVerified": "2026-11-23",
-      "note": "110×9/10/8 at RIR 2/2/2. Hold 110 lb and build toward 12 on all three sets."
+      "note": "November 23: 110×9/10/8 at RIR 2/2/2. Hold 110 lb; build toward 12 on all three sets."
     },
     {
       "slotId": "L5",
       "exercise": "L5 — Leg extension",
       "load": "125 lb",
       "lastVerified": "2026-11-23",
-      "note": "125×15/15/15 at RIR 2. All three normal-D sets reached the ceiling with intended reserve: earn the smallest available increment for the next matching leg session. Exact increment unselected; performed load remains 125 lb."
+      "note": "November 23: 125×15/15/15 at RIR 2. Apply the earned smallest available increment above 125 lb once; calibrate 3×10–15 at 1–2 RIR. Exact increment is unreported. If it prevents the rep floor, use a smaller increment if available or hold 125 and review. Actual load remains 125 until performed."
     },
     {
       "slotId": "L6",
       "exercise": "L6 — Loaded 45-degree back extension",
       "load": "25 lb",
       "lastVerified": "2026-11-23",
-      "note": "25×12/12 at RIR 2/5. Both normal-D sets reached 12 with intended reserve or more; the RIR-5 set qualifies. Earn the smallest available increment next time, with exact amount unselected. Performed load remains 25 lb."
+      "note": "November 23: 25×12/12 at RIR 2/5. Both sets qualify with intended reserve or more. Apply the smallest available increment above 25 lb once; calibrate 2×8–12 at 2 RIR. Exact increment is unreported. If it prevents the floor, use a smaller increment if available or hold 25 and review. Actual load remains 25 until performed."
     }
   ]
 }

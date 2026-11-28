@@ -2536,17 +2536,17 @@
     "normal_format": "3x6",
     "rpe_cap": 7,
     "temporary_prescription": {
-      "decision_id": 515,
+      "decision_id": 516,
       "kind": "assessment-week-reduction",
       "assessment_week": 5,
       "assessment_option": "B",
       "status": "prescribed-not-performed",
       "preview": true,
-      "for_date": "2026-11-28",
-      "scheduled_day": "Saturday",
+      "for_date": "2026-11-29",
+      "scheduled_day": "Sunday",
       "template_day": "Friday",
       "schedule_override_id": "2026-11-23-week-five-reschedule",
-      "prescription_id": "hybrid-2026-10-26-sat-intervals-515",
+      "prescription_id": "hybrid-2026-10-26-sun-intervals-516",
       "pace_seconds_per_mile": 430,
       "work_minutes": 12,
       "format": "2x6",
@@ -2557,7 +2557,7 @@
       "optional_extra_warmup_seconds": 300,
       "cooldown_seconds": 600,
       "total_planned_seconds": 2040,
-      "workout_file": "runs/2026-11-28.workout",
+      "workout_file": "runs/2026-11-29.workout",
       "work_pace_alert_seconds_per_mile": [
         425,
         435
@@ -2572,14 +2572,14 @@
       "recovery_basis": {
         "status": "assumed-good",
         "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-        "decision_id": 515,
-        "recorded_at": "2026-11-27T19:44:01-05:00",
+        "decision_id": 516,
+        "recorded_at": "2026-11-28T13:30:13-05:00",
+        "for_date": "2026-11-29",
         "observed": false,
-        "reason": "Standing athlete default supplies ordinary recovery and next-workout readiness. Friday logs no adverse lower-body or general recovery report; triceps pushdowns were comfortable during/after. No observed next-day recovery, bike-specific symptoms or numeric bike RPE is supplied.",
-        "for_date": "2026-11-28"
+        "reason": "Standing athlete default supplies ordinary Sunday readiness. Athlete requests moving the run because not in the mood today; this is not a report of poor recovery, injury or illness. Saturday legs and Sunday run remain unperformed; adjust the run if actual leg/Achilles response or readiness changes."
       },
       "mileage_check": {
-        "decision_id": 515,
+        "decision_id": 516,
         "week": "W5",
         "range_start": "2026-11-23",
         "range_end": "2026-11-29",
@@ -2590,12 +2590,16 @@
         "optional_test_branch_upper_miles": 9.528032431774905,
         "limit_miles": 15,
         "status": "prescribed-no-test-branch-below-limit",
-        "source": "../history/cardio-log.md#2026-11-27--preview-saturday-w5-assessment-run",
-        "assumptions": "Completed Wednesday uses confirmed 3.48 miles. Prescribed unperformed Saturday Option B is 2×6 at 7:10 with one 2-minute recovery and ten-minute warmup/cooldown; easy budget 8:30/mi. Upper uses 7:05 work and five extra warmup minutes. Optional unselected exact-5K branch is retained only as a budget, not a selected workout. No future distance is logged."
+        "source": "../history/cardio-log.md#2026-11-28--move-assessment-run-to-sunday",
+        "assumptions": "Completed Wednesday uses confirmed 3.48 miles. Unperformed Option B moves from Saturday to Sunday November 29 unchanged: 2×6 at 7:10, one 2-minute recovery and ten-minute warmup/cooldown; easy budget 8:30/mi. Upper uses 7:05 work and five extra warmup minutes. Optional unselected exact-5K branch remains budget only. Same W5 totals; no future distance is logged.",
+        "schedule_amendment_id": "2026-11-28-swap-legs-and-run"
       },
-      "source": "../history/cardio-log.md#2026-11-27--preview-saturday-w5-assessment-run",
+      "source": "../history/cardio-log.md#2026-11-28--move-assessment-run-to-sunday",
       "source_session_id": "hybrid-2026-10-26-w4-sat-2026-11-21",
-      "reason": "W5 recovered no-test Option B: prescribe 2×6 at the current 7:10 target with normal recovery/easy sections. November 21 completed 3×6 at 7:09/6:54/6:43, RPE 7/7/7, supported this normal target; the planned assessment reduction supplies no pace/minute award. No test selected, fatigue/return or lower-body restriction requiring Option C. Local triceps rebuild does not freeze this run. Keep normal 7:10/3×6/18 minutes, latest actual and counters intact; no ordinary assessment credit or early W5 reset."
+      "reason": "Athlete-requested one-off swap: Sunday legs move to Saturday November 28; the existing W5 Option B run moves to Sunday November 29 unchanged. Preserve 2×6 at 7:10, final RPE ≤7, one 2-minute recovery and ten-minute easy sections. Legs now precede this run: slow as needed for the effort cap and revise for adverse lower-body response. Mood is not a poor-recovery classification. No ordinary assessment credit, new pace/minute award, early reset or test selection; normal dose/counters and carried credit remain unchanged.",
+      "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
+      "rescheduled_from": "2026-11-28",
+      "rescheduled_from_prescription_id": "hybrid-2026-10-26-sat-intervals-515"
     },
     "last_successful_normal": {
       "date": "2026-11-21",
@@ -2862,17 +2866,17 @@
       "recovery_review_decision_id": 506
     },
     "next_action": {
-      "decision_id": 515,
+      "decision_id": 516,
       "kind": "assessment-week-reduction",
       "assessment_week": 5,
       "assessment_option": "B",
       "status": "prescribed-not-performed",
       "preview": true,
-      "for_date": "2026-11-28",
-      "scheduled_day": "Saturday",
+      "for_date": "2026-11-29",
+      "scheduled_day": "Sunday",
       "template_day": "Friday",
       "schedule_override_id": "2026-11-23-week-five-reschedule",
-      "prescription_id": "hybrid-2026-10-26-sat-intervals-515",
+      "prescription_id": "hybrid-2026-10-26-sun-intervals-516",
       "pace_seconds_per_mile": 430,
       "work_minutes": 12,
       "format": "2x6",
@@ -2883,7 +2887,7 @@
       "optional_extra_warmup_seconds": 300,
       "cooldown_seconds": 600,
       "total_planned_seconds": 2040,
-      "workout_file": "runs/2026-11-28.workout",
+      "workout_file": "runs/2026-11-29.workout",
       "work_pace_alert_seconds_per_mile": [
         425,
         435
@@ -2898,14 +2902,14 @@
       "recovery_basis": {
         "status": "assumed-good",
         "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-        "decision_id": 515,
-        "recorded_at": "2026-11-27T19:44:01-05:00",
+        "decision_id": 516,
+        "recorded_at": "2026-11-28T13:30:13-05:00",
+        "for_date": "2026-11-29",
         "observed": false,
-        "reason": "Standing athlete default supplies ordinary recovery and next-workout readiness. Friday logs no adverse lower-body or general recovery report; triceps pushdowns were comfortable during/after. No observed next-day recovery, bike-specific symptoms or numeric bike RPE is supplied.",
-        "for_date": "2026-11-28"
+        "reason": "Standing athlete default supplies ordinary Sunday readiness. Athlete requests moving the run because not in the mood today; this is not a report of poor recovery, injury or illness. Saturday legs and Sunday run remain unperformed; adjust the run if actual leg/Achilles response or readiness changes."
       },
       "mileage_check": {
-        "decision_id": 515,
+        "decision_id": 516,
         "week": "W5",
         "range_start": "2026-11-23",
         "range_end": "2026-11-29",
@@ -2916,13 +2920,17 @@
         "optional_test_branch_upper_miles": 9.528032431774905,
         "limit_miles": 15,
         "status": "prescribed-no-test-branch-below-limit",
-        "source": "../history/cardio-log.md#2026-11-27--preview-saturday-w5-assessment-run",
-        "assumptions": "Completed Wednesday uses confirmed 3.48 miles. Prescribed unperformed Saturday Option B is 2×6 at 7:10 with one 2-minute recovery and ten-minute warmup/cooldown; easy budget 8:30/mi. Upper uses 7:05 work and five extra warmup minutes. Optional unselected exact-5K branch is retained only as a budget, not a selected workout. No future distance is logged."
+        "source": "../history/cardio-log.md#2026-11-28--move-assessment-run-to-sunday",
+        "assumptions": "Completed Wednesday uses confirmed 3.48 miles. Unperformed Option B moves from Saturday to Sunday November 29 unchanged: 2×6 at 7:10, one 2-minute recovery and ten-minute warmup/cooldown; easy budget 8:30/mi. Upper uses 7:05 work and five extra warmup minutes. Optional unselected exact-5K branch remains budget only. Same W5 totals; no future distance is logged.",
+        "schedule_amendment_id": "2026-11-28-swap-legs-and-run"
       },
-      "source": "../history/cardio-log.md#2026-11-27--preview-saturday-w5-assessment-run",
+      "source": "../history/cardio-log.md#2026-11-28--move-assessment-run-to-sunday",
       "source_session_id": "hybrid-2026-10-26-w4-sat-2026-11-21",
-      "reason": "W5 recovered no-test Option B: prescribe 2×6 at the current 7:10 target with normal recovery/easy sections. November 21 completed 3×6 at 7:09/6:54/6:43, RPE 7/7/7, supported this normal target; the planned assessment reduction supplies no pace/minute award. No test selected, fatigue/return or lower-body restriction requiring Option C. Local triceps rebuild does not freeze this run. Keep normal 7:10/3×6/18 minutes, latest actual and counters intact; no ordinary assessment credit or early W5 reset.",
-      "action": "prescribe-assessment-no-test-option-b",
+      "reason": "Athlete-requested one-off swap: Sunday legs move to Saturday November 28; the existing W5 Option B run moves to Sunday November 29 unchanged. Preserve 2×6 at 7:10, final RPE ≤7, one 2-minute recovery and ten-minute easy sections. Legs now precede this run: slow as needed for the effort cap and revise for adverse lower-body response. Mood is not a poor-recovery classification. No ordinary assessment credit, new pace/minute award, early reset or test selection; normal dose/counters and carried credit remain unchanged.",
+      "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
+      "rescheduled_from": "2026-11-28",
+      "rescheduled_from_prescription_id": "hybrid-2026-10-26-sat-intervals-515",
+      "action": "reschedule-assessment-no-test-option-b",
       "saved_normal_pace_seconds_per_mile": 430,
       "saved_normal_work_minutes": 18,
       "saved_normal_format": "3x6",
@@ -3217,6 +3225,74 @@
           "assumptions": "Tuesday confirmed4.38mi plus Saturday18workmin at7:10/mi and24easymin budgeted at8:30/mi. Upper uses7:05work pace and five extra warmup minutes. No future completed run or shoe mileage."
         },
         "reason": "Hold normal7:10/mi and3×6 after the November14 no-count for explicit sleep deprivation/under-recovery. Current acute hold is resolved for planning; use ordinary recovery assumption without changing the historical classification. No new hit, miss, pace/minute award, reused November7 source or early test. Calendar ceiling does not force progression."
+      },
+      {
+        "decision_id": 515,
+        "kind": "assessment-week-reduction",
+        "assessment_week": 5,
+        "assessment_option": "B",
+        "status": "rescheduled-not-performed",
+        "preview": true,
+        "for_date": "2026-11-28",
+        "scheduled_day": "Saturday",
+        "template_day": "Friday",
+        "schedule_override_id": "2026-11-23-week-five-reschedule",
+        "prescription_id": "hybrid-2026-10-26-sat-intervals-515",
+        "pace_seconds_per_mile": 430,
+        "work_minutes": 12,
+        "format": "2x6",
+        "rpe_cap": 7,
+        "recovery_seconds": 120,
+        "recovery_count": 1,
+        "warmup_seconds": 600,
+        "optional_extra_warmup_seconds": 300,
+        "cooldown_seconds": 600,
+        "total_planned_seconds": 2040,
+        "workout_file": "runs/2026-11-28.workout",
+        "work_pace_alert_seconds_per_mile": [
+          425,
+          435
+        ],
+        "normal_prescription_preserved": {
+          "pace_seconds_per_mile": 430,
+          "work_minutes": 18,
+          "format": "3x6"
+        },
+        "ordinary_progression_eligible": false,
+        "test_selected": false,
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 515,
+          "recorded_at": "2026-11-27T19:44:01-05:00",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary recovery and next-workout readiness. Friday logs no adverse lower-body or general recovery report; triceps pushdowns were comfortable during/after. No observed next-day recovery, bike-specific symptoms or numeric bike RPE is supplied.",
+          "for_date": "2026-11-28"
+        },
+        "mileage_check": {
+          "decision_id": 515,
+          "week": "W5",
+          "range_start": "2026-11-23",
+          "range_end": "2026-11-29",
+          "confirmed_running_miles": 3.48,
+          "estimated_complete_week_miles": 7.74265389876881,
+          "upper_complete_week_miles": 8.350588235294117,
+          "optional_test_branch_estimated_miles": 8.939797137657258,
+          "optional_test_branch_upper_miles": 9.528032431774905,
+          "limit_miles": 15,
+          "status": "prescribed-no-test-branch-below-limit",
+          "source": "../history/cardio-log.md#2026-11-27--preview-saturday-w5-assessment-run",
+          "assumptions": "Completed Wednesday uses confirmed 3.48 miles. Prescribed unperformed Saturday Option B is 2×6 at 7:10 with one 2-minute recovery and ten-minute warmup/cooldown; easy budget 8:30/mi. Upper uses 7:05 work and five extra warmup minutes. Optional unselected exact-5K branch is retained only as a budget, not a selected workout. No future distance is logged."
+        },
+        "source": "../history/cardio-log.md#2026-11-27--preview-saturday-w5-assessment-run",
+        "source_session_id": "hybrid-2026-10-26-w4-sat-2026-11-21",
+        "reason": "W5 recovered no-test Option B: prescribe 2×6 at the current 7:10 target with normal recovery/easy sections. November 21 completed 3×6 at 7:09/6:54/6:43, RPE 7/7/7, supported this normal target; the planned assessment reduction supplies no pace/minute award. No test selected, fatigue/return or lower-body restriction requiring Option C. Local triceps rebuild does not freeze this run. Keep normal 7:10/3×6/18 minutes, latest actual and counters intact; no ordinary assessment credit or early W5 reset.",
+        "rescheduled_on": "2026-11-28",
+        "reschedule_decision_id": 516,
+        "rescheduled_to": "2026-11-29",
+        "replacement_prescription_id": "hybrid-2026-10-26-sun-intervals-516",
+        "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
+        "original_status": "prescribed-not-performed"
       }
     ],
     "actual_history": [
@@ -4161,6 +4237,74 @@
         "warmup_seconds": 600,
         "cooldown_seconds": 600,
         "total_planned_seconds": 2040
+      },
+      {
+        "decision_id": 515,
+        "kind": "assessment-week-reduction",
+        "assessment_week": 5,
+        "assessment_option": "B",
+        "status": "prescribed-not-performed",
+        "preview": true,
+        "for_date": "2026-11-28",
+        "scheduled_day": "Saturday",
+        "template_day": "Friday",
+        "schedule_override_id": "2026-11-23-week-five-reschedule",
+        "prescription_id": "hybrid-2026-10-26-sat-intervals-515",
+        "pace_seconds_per_mile": 430,
+        "work_minutes": 12,
+        "format": "2x6",
+        "rpe_cap": 7,
+        "recovery_seconds": 120,
+        "recovery_count": 1,
+        "warmup_seconds": 600,
+        "optional_extra_warmup_seconds": 300,
+        "cooldown_seconds": 600,
+        "total_planned_seconds": 2040,
+        "workout_file": "runs/2026-11-28.workout",
+        "work_pace_alert_seconds_per_mile": [
+          425,
+          435
+        ],
+        "normal_prescription_preserved": {
+          "pace_seconds_per_mile": 430,
+          "work_minutes": 18,
+          "format": "3x6"
+        },
+        "ordinary_progression_eligible": false,
+        "test_selected": false,
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 515,
+          "recorded_at": "2026-11-27T19:44:01-05:00",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary recovery and next-workout readiness. Friday logs no adverse lower-body or general recovery report; triceps pushdowns were comfortable during/after. No observed next-day recovery, bike-specific symptoms or numeric bike RPE is supplied.",
+          "for_date": "2026-11-28"
+        },
+        "mileage_check": {
+          "decision_id": 515,
+          "week": "W5",
+          "range_start": "2026-11-23",
+          "range_end": "2026-11-29",
+          "confirmed_running_miles": 3.48,
+          "estimated_complete_week_miles": 7.74265389876881,
+          "upper_complete_week_miles": 8.350588235294117,
+          "optional_test_branch_estimated_miles": 8.939797137657258,
+          "optional_test_branch_upper_miles": 9.528032431774905,
+          "limit_miles": 15,
+          "status": "prescribed-no-test-branch-below-limit",
+          "source": "../history/cardio-log.md#2026-11-27--preview-saturday-w5-assessment-run",
+          "assumptions": "Completed Wednesday uses confirmed 3.48 miles. Prescribed unperformed Saturday Option B is 2×6 at 7:10 with one 2-minute recovery and ten-minute warmup/cooldown; easy budget 8:30/mi. Upper uses 7:05 work and five extra warmup minutes. Optional unselected exact-5K branch is retained only as a budget, not a selected workout. No future distance is logged."
+        },
+        "source": "../history/cardio-log.md#2026-11-27--preview-saturday-w5-assessment-run",
+        "source_session_id": "hybrid-2026-10-26-w4-sat-2026-11-21",
+        "reason": "W5 recovered no-test Option B: prescribe 2×6 at the current 7:10 target with normal recovery/easy sections. November 21 completed 3×6 at 7:09/6:54/6:43, RPE 7/7/7, supported this normal target; the planned assessment reduction supplies no pace/minute award. No test selected, fatigue/return or lower-body restriction requiring Option C. Local triceps rebuild does not freeze this run. Keep normal 7:10/3×6/18 minutes, latest actual and counters intact; no ordinary assessment credit or early W5 reset.",
+        "action": "prescribe-assessment-no-test-option-b",
+        "saved_normal_pace_seconds_per_mile": 430,
+        "saved_normal_work_minutes": 18,
+        "saved_normal_format": "3x6",
+        "new_pace_award": false,
+        "new_minutes_award": false
       }
     ],
     "counter_reset": {
@@ -5784,12 +5928,12 @@
           "prescribed_minutes": 15,
           "completed_seconds": 900,
           "lifting": {
-            "date": "2026-11-29",
+            "date": "2026-11-28",
             "status": "unperformed",
             "performance": null
           },
           "running": {
-            "date": "2026-11-28",
+            "date": "2026-11-29",
             "status": "unperformed",
             "performance": null
           },
@@ -5801,7 +5945,9 @@
             "recorded_at": "2026-11-27T19:44:01-05:00",
             "observed": false,
             "reason": "Standing athlete default supplies ordinary recovery and next-workout readiness. Friday logs no adverse lower-body or general recovery report; triceps pushdowns were comfortable during/after. No observed next-day recovery, bike-specific symptoms or numeric bike RPE is supplied."
-          }
+          },
+          "schedule_review_decision_id": 516,
+          "schedule_amendment_id": "2026-11-28-swap-legs-and-run"
         },
         "note": "Assessment bike duration completed: 15 minutes at 115 W average, reported Z2. Numeric RPE and new subsequent performance remain unknown. Preserve already-validated normal 25-minute tolerance; no running or shoe mileage."
       },
@@ -5825,9 +5971,11 @@
         },
         "pending_evidence": [
           "Numeric bike RPE if recalled; Z2 alone does not establish it.",
-          "Subsequent Saturday running and Sunday lifting actuals."
+          "Subsequent Saturday November 28 lifting and Sunday November 29 running actuals."
         ],
-        "note": "This lighter assessment ride does not erase normal 25-minute tolerance validated in #509 or establish a further increase."
+        "note": "This lighter assessment ride does not erase normal 25-minute tolerance validated in #509 or establish a further increase.",
+        "schedule_review_decision_id": 516,
+        "schedule_amendment_id": "2026-11-28-swap-legs-and-run"
       },
       "next_action": {
         "decision_id": 515,
@@ -7275,6 +7423,63 @@
           "actual_session_id": "hybrid-2026-10-26-w4-fri-2026-11-20-bike",
           "actual_source": "../history/cardio-log.md#2026-11-20--hybrid-v11-w4-friday-bike"
         }
+      ],
+      "schedule_review_history": [
+        {
+          "decision_id": 516,
+          "date": "2026-11-28",
+          "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
+          "previous_pending_validation": {
+            "decision_id": 515,
+            "source_session_id": "hybrid-2026-10-26-w5-fri-2026-11-27-bike",
+            "source": "../history/cardio-log.md#2026-11-27--hybrid-v11-w5-friday-bike",
+            "kind": "assessment-dose-followup",
+            "minutes": 15,
+            "status": "effort-and-subsequent-performance-pending",
+            "last_tolerated_normal_minutes": 25,
+            "effort_rpe": null,
+            "effort_in_prescribed_range": null,
+            "standing_recovery_basis": {
+              "status": "assumed-good",
+              "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+              "decision_id": 515,
+              "recorded_at": "2026-11-27T19:44:01-05:00",
+              "observed": false,
+              "reason": "Standing athlete default supplies ordinary recovery and next-workout readiness. Friday logs no adverse lower-body or general recovery report; triceps pushdowns were comfortable during/after. No observed next-day recovery, bike-specific symptoms or numeric bike RPE is supplied."
+            },
+            "pending_evidence": [
+              "Numeric bike RPE if recalled; Z2 alone does not establish it.",
+              "Subsequent Saturday running and Sunday lifting actuals."
+            ],
+            "note": "This lighter assessment ride does not erase normal 25-minute tolerance validated in #509 or establish a further increase."
+          },
+          "previous_subsequent_lifting_running_tolerance": {
+            "status": "pending-subsequent-performance-and-effort",
+            "source_session_id": "hybrid-2026-10-26-w5-fri-2026-11-27-bike",
+            "prescribed_minutes": 15,
+            "completed_seconds": 900,
+            "lifting": {
+              "date": "2026-11-29",
+              "status": "unperformed",
+              "performance": null
+            },
+            "running": {
+              "date": "2026-11-28",
+              "status": "unperformed",
+              "performance": null
+            },
+            "next_day_recovery": null,
+            "recovery_basis": {
+              "status": "assumed-good",
+              "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+              "decision_id": 515,
+              "recorded_at": "2026-11-27T19:44:01-05:00",
+              "observed": false,
+              "reason": "Standing athlete default supplies ordinary recovery and next-workout readiness. Friday logs no adverse lower-body or general recovery report; triceps pushdowns were comfortable during/after. No observed next-day recovery, bike-specific symptoms or numeric bike RPE is supplied."
+            }
+          },
+          "reason": "Upcoming validation sessions change dates with the athlete-approved weekend swap; no new actual performance or bike validation."
+        }
       ]
     },
     "equipment_settings": {
@@ -7386,7 +7591,7 @@
     "scope": "Tuesday and Friday independently. Pace-first progression replaces calendar speed waits and automatic minutes-first priority. Normal recovery, effort caps, return/assessment, mileage and relevant symptom/tolerance checks remain."
   },
   "current_week_mileage_review": {
-    "decision_id": 515,
+    "decision_id": 516,
     "week": "W5",
     "range_start": "2026-11-23",
     "range_end": "2026-11-29",
@@ -7397,7 +7602,25 @@
     "optional_test_branch_upper_miles": 9.528032431774905,
     "limit_miles": 15,
     "status": "prescribed-no-test-branch-below-limit",
-    "source": "../history/cardio-log.md#2026-11-27--preview-saturday-w5-assessment-run",
-    "assumptions": "Completed Wednesday uses confirmed 3.48 miles. Prescribed unperformed Saturday Option B is 2×6 at 7:10 with one 2-minute recovery and ten-minute warmup/cooldown; easy budget 8:30/mi. Upper uses 7:05 work and five extra warmup minutes. Optional unselected exact-5K branch is retained only as a budget, not a selected workout. No future distance is logged."
-  }
+    "source": "../history/cardio-log.md#2026-11-28--move-assessment-run-to-sunday",
+    "assumptions": "Completed Wednesday uses confirmed 3.48 miles. Unperformed Option B moves from Saturday to Sunday November 29 unchanged: 2×6 at 7:10, one 2-minute recovery and ten-minute warmup/cooldown; easy budget 8:30/mi. Upper uses 7:05 work and five extra warmup minutes. Optional unselected exact-5K branch remains budget only. Same W5 totals; no future distance is logged.",
+    "schedule_amendment_id": "2026-11-28-swap-legs-and-run"
+  },
+  "current_week_mileage_review_history": [
+    {
+      "decision_id": 515,
+      "week": "W5",
+      "range_start": "2026-11-23",
+      "range_end": "2026-11-29",
+      "confirmed_running_miles": 3.48,
+      "estimated_complete_week_miles": 7.74265389876881,
+      "upper_complete_week_miles": 8.350588235294117,
+      "optional_test_branch_estimated_miles": 8.939797137657258,
+      "optional_test_branch_upper_miles": 9.528032431774905,
+      "limit_miles": 15,
+      "status": "prescribed-no-test-branch-below-limit",
+      "source": "../history/cardio-log.md#2026-11-27--preview-saturday-w5-assessment-run",
+      "assumptions": "Completed Wednesday uses confirmed 3.48 miles. Prescribed unperformed Saturday Option B is 2×6 at 7:10 with one 2-minute recovery and ten-minute warmup/cooldown; easy budget 8:30/mi. Upper uses 7:05 work and five extra warmup minutes. Optional unselected exact-5K branch is retained only as a budget, not a selected workout. No future distance is logged."
+    }
+  ]
 }

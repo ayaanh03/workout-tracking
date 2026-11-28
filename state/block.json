@@ -6,7 +6,7 @@
   "start_date": "2026-10-25",
   "end_date": "2027-01-03",
   "timezone": "America/New_York",
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-28",
   "activation_status": "active",
   "calendar_week": "W5",
   "calendar_phase": "Build",
@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 515,
+  "last_adjustment_id": 516,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -1260,11 +1260,11 @@
       "known_rowing_seconds": 0,
       "manageable": null,
       "status": "week-in-progress",
-      "decision_id": 515,
-      "source": "../history/adjustments.md#2026-11-27--log-friday-reset-pushdowns-and-preview-saturday",
+      "decision_id": 516,
+      "source": "../history/adjustments.md#2026-11-28--swap-weekend-legs-and-run",
       "schedule_override_id": "2026-11-23-week-five-reschedule",
       "planned_lifting_sets": 85,
-      "note": "Five sessions reported: 65 known lifting sets, eight run work minutes, 3.48 confirmed miles and 15 minutes bike. Friday third pushdown set unreported, forearms explicitly skipped. Saturday run is a future preview; full-week manageability unreviewed.",
+      "note": "Five sessions reported: 65 known lifting sets, eight run work minutes, 3.48 confirmed miles and 15 bike minutes. Third Friday pushdown set unreported; forearms skipped. Saturday legs and Sunday run are planned under the one-time swap, not performed; full-week manageability unreviewed.",
       "unresolved_lifting_sets": [
         {
           "date": "2026-11-27",
@@ -1379,13 +1379,13 @@
     "default_recovery": "assumed-good-unless-reported-otherwise",
     "source": "../program/readiness.md",
     "last_generated_date": "2026-11-28",
-    "last_generated_prescription_id": "hybrid-2026-10-26-sat-intervals-515",
+    "last_generated_prescription_id": "hybrid-2026-10-26-sat-legs-516",
     "last_generated_from_session_id": "hybrid-2026-10-26-w5-fri-2026-11-27",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
-    "last_generation_trigger": "automatic-next-workout-after-logging",
-    "last_generation_decision_id": 515,
-    "last_review_decision_id": 515,
-    "last_review_reason": "Log Friday, reset all pushdown starting loads to 30, and preview Saturday assessment run without completing future work."
+    "last_generation_trigger": "one-time-weekend-swap",
+    "last_generation_decision_id": 516,
+    "last_review_decision_id": 516,
+    "last_review_reason": "Generate moved Saturday legs; next uncompleted workout after logging is the moved Sunday assessment run. Normal weekday schedule resumes November 30."
   },
   "session_freeze_history": [
     {
@@ -1482,7 +1482,7 @@
       "requested_on": "2026-11-23",
       "recorded_at": "2026-11-23T04:43:53-05:00",
       "instruction": "Aight make those changes for this week",
-      "approved_plan": "Monday legs; Tuesday Upper A; Wednesday moved Tuesday run; Thursday Upper B; Friday delts/arms B + 15-minute bike; Saturday W5 run; Sunday normal legs. Omit original Wednesday delts/arms A and bike.",
+      "approved_plan": "Monday legs; Tuesday Upper A; Wednesday moved Tuesday run; Thursday Upper B; Friday delts/arms B + 15-minute bike; Saturday moved legs; Sunday moved W5 run. Original Wednesday lift/bike omitted. Normal recurring schedule resumes November 30.",
       "dates": [
         "2026-11-23",
         "2026-11-24",
@@ -1985,23 +1985,9 @@
         },
         {
           "scheduled_date": "2026-11-28",
-          "original_date": "2026-11-28",
-          "template_day": "Friday",
-          "session": "W5 assessment run",
-          "running_track": "friday",
-          "status": "planned-preview-not-performed",
-          "test_selected": false,
-          "note": "Recovered no-test plan: 2×6 minutes at current 7:10/mi unless an optional 5K is explicitly selected and eligible.",
-          "preview": true,
-          "prescription_id": "hybrid-2026-10-26-sat-intervals-515",
-          "decision_id": 515,
-          "assessment_option": "B"
-        },
-        {
-          "scheduled_date": "2026-11-29",
           "original_date": "2026-11-29",
           "template_day": "Sunday",
-          "session": "Legs, bodyweight abs + calves",
+          "session": "Legs, bodyweight abs + calves — moved from Sunday",
           "lifting_slots": [
             "L1",
             "L2",
@@ -2010,8 +1996,85 @@
             "L5",
             "L6"
           ],
-          "status": "upcoming",
-          "note": "Normal Sunday leg slot remains, six days after Monday. Generate from updated L-slot actuals and recovery; no doubled sets."
+          "status": "planned-today-not-performed",
+          "note": "Normal 17-set leg session moved one day earlier, five days after Monday. Apply earned L5/L6 increments once; hold other loads and local limits.",
+          "preview": false,
+          "prescription_id": "hybrid-2026-10-26-sat-legs-516",
+          "decision_id": 516,
+          "working_sets": 17,
+          "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
+          "moved_from_date": "2026-11-29",
+          "prescription_snapshot": {
+            "lift": {
+              "table": [
+                {
+                  "slotId": "L1",
+                  "exercise": "Decline crunch — bodyweight",
+                  "load": "BW",
+                  "setsReps": "2×10–15",
+                  "rir": "≥3",
+                  "rest": "2 min"
+                },
+                {
+                  "slotId": "L2",
+                  "exercise": "Leg-press calf raise",
+                  "load": "380 lb",
+                  "setsReps": "4×10–15",
+                  "rir": "1–2",
+                  "rest": "2 min"
+                },
+                {
+                  "slotId": "L3",
+                  "exercise": "Hack squat",
+                  "load": "135 lb starting",
+                  "setsReps": "3×6–10",
+                  "rir": "2",
+                  "rest": "2–3 min"
+                },
+                {
+                  "slotId": "L4",
+                  "exercise": "Seated leg curl",
+                  "load": "110 lb",
+                  "setsReps": "3×8–12",
+                  "rir": "2",
+                  "rest": "2 min"
+                },
+                {
+                  "slotId": "L5",
+                  "exercise": "Leg extension",
+                  "load": "Calibrate — smallest increment above 125 lb",
+                  "setsReps": "3×10–15",
+                  "rir": "1–2",
+                  "rest": "2 min"
+                },
+                {
+                  "slotId": "L6",
+                  "exercise": "45-degree back extension",
+                  "load": "Calibrate — smallest increment above 25 lb",
+                  "setsReps": "2×8–12",
+                  "rir": "2",
+                  "rest": "2 min"
+                }
+              ]
+            },
+            "cardio": null
+          }
+        },
+        {
+          "scheduled_date": "2026-11-29",
+          "original_date": "2026-11-28",
+          "template_day": "Friday",
+          "session": "W5 assessment intervals — moved from Saturday",
+          "running_track": "friday",
+          "status": "planned-preview-not-performed",
+          "test_selected": false,
+          "note": "Same 2×6 at 7:10/mi, one 2-minute recovery, ten-minute warmup/cooldown, final RPE ≤7. Slow if legs are heavy after Saturday; no added work. No test selected.",
+          "preview": true,
+          "prescription_id": "hybrid-2026-10-26-sun-intervals-516",
+          "decision_id": 516,
+          "assessment_option": "B",
+          "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
+          "moved_from_date": "2026-11-28"
         }
       ],
       "omitted_sessions": [
@@ -2033,8 +2096,54 @@
         }
       ],
       "selection_rule": "Select by scheduled_date during November 23–29 before recurring weekday templates. After Monday legs generate Tuesday Upper A, then Wednesday run. Preserve original slot/track identities and actual dates. Resume the recurring schedule November 30.",
-      "compatibility_review": "Monday legs → Wednesday run has an intervening day; Tuesday Upper A → Thursday Upper B has an intervening run day with no direct triceps. Runs stay separate from lifts/cycling. Friday and Saturday standing preference is preserved.",
-      "source": "../history/adjustments.md#2026-11-23--one-week-schedule-change"
+      "compatibility_review": "Saturday legs are five days after Monday legs. Sunday retains the short W5 2×6 run with final RPE ≤7; slow if needed after leg work. Monday Upper A resumes normally and Tuesday remains the next short-run slot. No extra sets/minutes or lower-body failure work.",
+      "source": "../history/adjustments.md#2026-11-23--one-week-schedule-change",
+      "amendments": [
+        {
+          "id": "2026-11-28-swap-legs-and-run",
+          "decision_id": 516,
+          "requested_on": "2026-11-28",
+          "recorded_at": "2026-11-28T13:30:59-05:00",
+          "instruction": "Swap tomorrow and today bro I can’t run today I’m not in the mood",
+          "scope": "This weekend only: Saturday legs, Sunday assessment run. No recurring-schedule change.",
+          "superseded_sessions": [
+            {
+              "scheduled_date": "2026-11-28",
+              "original_date": "2026-11-28",
+              "template_day": "Friday",
+              "session": "W5 assessment run",
+              "running_track": "friday",
+              "status": "planned-preview-not-performed",
+              "test_selected": false,
+              "note": "Recovered no-test plan: 2×6 minutes at current 7:10/mi unless an optional 5K is explicitly selected and eligible.",
+              "preview": true,
+              "prescription_id": "hybrid-2026-10-26-sat-intervals-515",
+              "decision_id": 515,
+              "assessment_option": "B"
+            },
+            {
+              "scheduled_date": "2026-11-29",
+              "original_date": "2026-11-29",
+              "template_day": "Sunday",
+              "session": "Legs, bodyweight abs + calves",
+              "lifting_slots": [
+                "L1",
+                "L2",
+                "L3",
+                "L4",
+                "L5",
+                "L6"
+              ],
+              "status": "upcoming",
+              "note": "Normal Sunday leg slot remains, six days after Monday. Generate from updated L-slot actuals and recovery; no doubled sets."
+            }
+          ],
+          "recovery_interpretation": "Preference, not an adverse recovery observation.",
+          "source": "../history/adjustments.md#2026-11-28--swap-weekend-legs-and-run"
+        }
+      ],
+      "last_amendment_id": "2026-11-28-swap-legs-and-run",
+      "last_review_decision_id": 516
     }
   ],
   "manageable_week_history": [
@@ -2207,20 +2316,18 @@
   },
   "next_session_adjustment": {
     "date": "2026-11-28",
-    "decision_id": 515,
-    "status": "planned-preview-not-performed",
+    "decision_id": 516,
+    "status": "planned-today-not-performed",
     "original_session": "W5 assessment run",
-    "effective_session": "W5 assessment intervals — no test",
-    "prescription_id": "hybrid-2026-10-26-sat-intervals-515",
-    "source": "../history/adjustments.md#2026-11-27--log-friday-reset-pushdowns-and-preview-saturday",
-    "preview": true,
-    "running_track": "friday",
+    "effective_session": "Legs, bodyweight abs + calves — moved from Sunday",
+    "prescription_id": "hybrid-2026-10-26-sat-legs-516",
+    "source": "../history/adjustments.md#2026-11-28--swap-weekend-legs-and-run",
+    "preview": false,
+    "stage": "D",
+    "working_sets": 17,
     "schedule_override_id": "2026-11-23-week-five-reschedule",
-    "work_minutes": 12,
-    "format": "2x6",
-    "pace_seconds_per_mile": 430,
-    "rpe_cap": 7,
-    "reason": "Next scheduled session after Friday log. W5 no-test Option B at saved normal pace; local pushdown rebuild does not restrict running. Ordinary recovery assumed."
+    "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
+    "reason": "Athlete swaps this weekend: legs today, run tomorrow. Normal recovery assumed; preserve completed work and standing recurring schedule."
   },
   "next_session_adjustment_history": [
     {
@@ -2518,6 +2625,23 @@
       "bike_minutes": 15,
       "schedule_override_id": "2026-11-23-week-five-reschedule",
       "reason": "Activate unchanged prepared Friday workout: 13 Stage D lifting sets and 15-minute assessment bike. Ordinary current readiness assumed; no new exposure, award or completed work."
+    },
+    {
+      "date": "2026-11-28",
+      "decision_id": 515,
+      "status": "planned-preview-not-performed",
+      "original_session": "W5 assessment run",
+      "effective_session": "W5 assessment intervals — no test",
+      "prescription_id": "hybrid-2026-10-26-sat-intervals-515",
+      "source": "../history/adjustments.md#2026-11-27--log-friday-reset-pushdowns-and-preview-saturday",
+      "preview": true,
+      "running_track": "friday",
+      "schedule_override_id": "2026-11-23-week-five-reschedule",
+      "work_minutes": 12,
+      "format": "2x6",
+      "pace_seconds_per_mile": 430,
+      "rpe_cap": 7,
+      "reason": "Next scheduled session after Friday log. W5 no-test Option B at saved normal pace; local pushdown rebuild does not restrict running. Ordinary recovery assumed."
     }
   ],
   "assessment_boundary_review": {
