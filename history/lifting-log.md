@@ -500,3 +500,26 @@ The follow-up **“Rir was 1”** resolves the second reverse-pec-deck set's ini
 Hold lateral35, incline curl30 and reverse pec145: none reached its rep ceiling on every set. S2's final set gains one rep versus November20 at matched RIR0, while its first-set RIR changed2→1; do not treat those first sets as matched-effort decline evidence. S4's first-set RIR changed3→2, so its lower reps do not establish a comparable persistent decline. No automatic plateau, extra sets or load increase. S5/S6 skips add no actual sets or exposures and do not invent symptoms or change the earlier forearm results.
 
 Bike is recorded separately: **15 minutes, 115 W average, athlete-reported Z2; effort RPE remains unreported**. Ordinary recovery uses the standing assumption. No fresh ab/Achilles or observed next-day recovery is supplied. Generate the next scheduled Saturday assessment run as a dated preview while the live America/New_York date remains November27. Decision **#515**.
+
+## 2026-11-28 — Hybrid v11 W5 Saturday legs moved from Sunday
+
+Session `hybrid-2026-10-26-w5-sat-2026-11-28`, original prescription `hybrid-2026-10-26-sat-legs-516`. **Stage D, all 17 prescribed working sets reported.** The authorized one-off swap moves Sunday's legs to Saturday and Saturday's assessment run to Sunday November 29. Preserve L-slot identities and the original calibration prescriptions. No cardio reported; actual rest/setup changes are unreported.
+
+| Slot | Exercise | Original prescription | Actual sets: load × reps, RIR |
+|---|---|---|---|
+| L1 | Decline crunch — bodyweight | BW · 2×10–15 · RIR ≥3 · rest 2 min | BW×15, RIR 3 / BW×12, RIR 3 |
+| L2 | Leg-press calf raise | 380 lb · 4×10–15 · RIR 1–2 · rest 2 min | 380×10, RIR 2 / 380×10, RIR 2 / 380×10, RIR 2 / 380×10, RIR 2 |
+| L3 | Hack squat | 135 lb starting · 3×6–10 · RIR 2 · rest 2–3 min | 135×6, RIR 2 / 135×6, RIR 2 / 135×6, RIR 2 |
+| L4 | Seated leg curl | 110 lb · 3×8–12 · RIR 2 · rest 2 min | 115×10, RIR 2 / 115×10, RIR 2 / 115×10, RIR 2 |
+| L5 | Leg extension | Calibrate — smallest increment above 125 lb · 3×10–15 · RIR 1–2 · rest 2 min | 130×15, RIR 2 / 130×15, RIR 2 / 130×13, RIR 2 |
+| L6 | 45-degree back extension | Calibrate — smallest increment above 25 lb · 2×8–12 · RIR 2 · rest 2 min | 26.2×12, RIR 5 / 30.8×12, RIR 5 |
+
+**Leg extension's earned increase is now performed at 130 lb.** The November 23 qualification was already applied once in #516. Record this completed prescription without consuming that source again. Hold demonstrated **130 lb** while building the third set from 13 toward 15; the new load earns no further increase. Actual use of 130 does not establish which increments were available.
+
+**Back extension uses two different loads: 26.2 and 30.8 lb, each for 12 at RIR 5.** Preserve both exact decimal loads in the existing lb convention; implement/setup are unreported. The extra reserve is valid evidence, but a mixed-load exposure does not establish the full two-set dose at 30.8 or earn a further step. Retain **30.8 lb as the next starting calibration**, aiming to establish both sets there within 8–12 reps at about 2 RIR. Preserve the original above-25-lb calibration and the November 23 source already applied in #516; no second award or assumed equipment increment.
+
+**Seated leg curl:** actual **115×10/10/10 at RIR 2** differs from the prescribed 110 and demonstrates the full three-set dose at the higher load. Retain 115 as this slot's working reference and build toward 12 on every set; no additional increase. The reason for the load change is unreported. **Hack squat:** 135×6/6/6 at RIR 2 throughout now validates the full dose at the intended reserve, improving on November 23's final-set RIR 1. Hold 135 while building reps; no ceiling qualification.
+
+**Calves:** all four 380×10 sets meet range and effort. Hold 380. First-set reps changed **12→10 at RIR 2** versus November 23: one two-rep drop does not satisfy persistent-decline criteria, and actual rest/setup comparability is unreported. Preserve the independent Wednesday calf record. BW crunches **15/12 at RIR 3/3** retain the bodyweight-only, maximum-two-set, minimum-3-RIR restriction; no loaded-ab clearance or baseline hanging-leg-raise exposure is inferred.
+
+Increment each L slot's reported exposure once to **6** (L1's temporary substitute only). No new qualifying exposures or loading awards. Retain old actuals and comparison windows while recording the new demonstrated/calibration loads. Ordinary post-session recovery is assumed good under the standing policy; no fresh ab/Achilles response, other symptoms or observed next-day recovery is supplied. The next scheduled work is the **moved Sunday November 29 assessment run**, shown as a preview while the live America/New_York date remains November 28. Decision **#517**.

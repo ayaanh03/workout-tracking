@@ -1374,3 +1374,31 @@ Hold calves380 after12/13/13/13 atRIR2/2/2/1; continue only if Achilles comforta
 The same-week mileage budget is unchanged: Wednesday3.48 actual + Sunday planned =7.74265389876881mi, upper8.350588235294117mi, below15. Do not add planned miles to shoe totals. Friday bike follow-up dates become Saturday lifting/Sunday running, both unperformed; its actuals and validated normal25-minute tolerance remain.
 
 Update current-day and week dashboards from this amended schedule. W5 totals stay **five reported sessions,65known lifting sets,eight run work minutes,3.48confirmed miles,15bike minutes**, with Friday's third pushdown set still unreported. Today's legs and Sunday's run are not completed. After logging today's legs, generate the moved Sunday run next rather than a duplicate leg workout. Verify and publish.
+
+## 2026-11-28 — log moved legs and preview Sunday run
+
+517. Record the [Saturday leg session](lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday) against the original `hybrid-2026-10-26-sat-legs-516` prescription: **17 working sets**, with no cardio or new symptom report. Preserve the prescribed 110 lb curl and calibration instructions separately from performed loads. Actuals:
+
+| Slot | Load × reps | RIR |
+|---|---|---|
+| L1 — Bodyweight decline crunch | BW×15 / BW×12 | 3 / 3 |
+| L2 — Leg-press calf raise | 380×10 / 380×10 / 380×10 / 380×10 | 2 / 2 / 2 / 2 |
+| L3 — Hack squat | 135×6 / 135×6 / 135×6 | 2 / 2 / 2 |
+| L4 — Seated leg curl | 115×10 / 115×10 / 115×10 | 2 / 2 / 2 |
+| L5 — Leg extension | 130×15 / 130×15 / 130×13 | 2 / 2 / 2 |
+| L6 — 45-degree back extension | 26.2×12 / 30.8×12 | 5 / 5 |
+
+Loads retain the existing pound convention, including both exact decimal back-extension loads. Increment each L-slot's raw exposure once, 5→6; L1 updates only its temporary bodyweight substitute. Preserve its baseline hanging-leg-raise record. All qualifying counts remain zero; this log earns no further load award under [ordinary progression](../program/lift-progression.md#ordinary-progression).
+
+- **Calves:** hold 380 lb for 4×10–15 at 1–2 RIR. First-set reps fell 12→10 at the same reported RIR 2 versus November 23. Preserve that fixed reference. One drop is not the [persistent decline](../program/adjustments.md#compare-performance) required for a rollback; actual rest/setup and Achilles response are unreported. Monitor without diagnosing fatigue, cutting sets, lowering the reference or attributing the change to cycling.
+- **Hack squat:** retain 135 lb for 3×6–10 at about 2 RIR. All three sets now meet the intended reserve; the previous final set was RIR 1. Build reps before another increase.
+- **Seated curl:** retain the athlete's demonstrated 115 lb for 3×8–12 at about 2 RIR. This was above the prescribed 110, but all three sets fit range and reserve. Preserve the old-load reference and establish a new 115×10, RIR 2 reference; no additional award at ten reps.
+- **Leg extension:** the increase already applied in #516 is now performed at 130 lb. Hold 3×10–15 at 1–2 RIR because the third set reached 13, not 15. Archive the 125 lb reference and establish 130×15, RIR 2. Do not consume the November 23 source again.
+- **Back extension:** the #516 increase was performed at mixed 26.2/30.8 lb loads. Use **30.8 lb as the next starting load for 2×8–12 at about 2 RIR**. One set at 30.8 with extra reserve does not establish the full two-set dose or earn another increase. Preserve the old 25 lb reference and exact mixed-load calibration; a new full-dose reference at 30.8 remains pending. Reduce if the later set cannot reach eight with the intended reserve. Do not consume the November 23 award again.
+- **Abs:** retain BW, maximum two sets of 10–15 at ≥3 RIR. No new symptom response or added-load clearance. The separate 30 lb pushdown rebuild and other slots remain unchanged.
+
+Standing ordinary recovery is **assumed good**, not an observed report. This supplies next-workout readiness without clearing local restrictions. Record Saturday's completed lifting as follow-up to Friday's 15-minute bike, including the isolated calf drop. Bike numeric effort and Sunday's run remain pending; preserve the already-validated normal 25-minute cycling tolerance.
+
+Automatically publish **Sunday November 29 — preview**, retaining the existing `hybrid-2026-10-26-sun-intervals-516` and unchanged [Watch workout](../runs/2026-11-29.workout): **10 minutes easy, 2×6 minutes at 7:10/mi with one 2-minute easy jog/walk recovery between, then 10 minutes easy cooldown**. Final-rep **RPE ≤7**; slow if needed after legs. Optional extra warmup is at most five minutes. This is the same W5 no-test assessment dose: **12 work minutes, 34 minutes total** before optional warmup. No additional ordinary progression credit or new test selection. Normal longer-run 7:10/18 minutes/3×6, counters, Tuesday's unused 6:35 award and its eligibility gates remain unchanged. No early assessment reset or W6 advancement.
+
+Live local date remains Saturday November 28; logging does not advance it. W5 now has **six reported sessions, 82 known lifting sets, eight run work minutes, 3.48 confirmed miles and 15 bike minutes**. Friday's third pushdown set remains unreported and its forearms skipped. Sunday is upcoming and unperformed; week review remains open. The same projected weekly mileage (7.74265389876881 miles, upper 8.350588235294117) stays below 15; no planned mileage enters shoe totals. Normal recurring schedule resumes Monday November 30; the next normal matching leg date is Sunday December 6, with no duplicate legs tomorrow. Refresh history, state and both caches together, verify and publish.

@@ -2572,11 +2572,11 @@
       "recovery_basis": {
         "status": "assumed-good",
         "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-        "decision_id": 516,
-        "recorded_at": "2026-11-28T13:30:13-05:00",
-        "for_date": "2026-11-29",
+        "decision_id": 517,
+        "recorded_at": "2026-11-28T19:57:25-05:00",
         "observed": false,
-        "reason": "Standing athlete default supplies ordinary Sunday readiness. Athlete requests moving the run because not in the mood today; this is not a report of poor recovery, injury or illness. Saturday legs and Sunday run remain unperformed; adjust the run if actual leg/Achilles response or readiness changes."
+        "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits.",
+        "for_date": "2026-11-29"
       },
       "mileage_check": {
         "decision_id": 516,
@@ -2599,7 +2599,20 @@
       "reason": "Athlete-requested one-off swap: Sunday legs move to Saturday November 28; the existing W5 Option B run moves to Sunday November 29 unchanged. Preserve 2×6 at 7:10, final RPE ≤7, one 2-minute recovery and ten-minute easy sections. Legs now precede this run: slow as needed for the effort cap and revise for adverse lower-body response. Mood is not a poor-recovery classification. No ordinary assessment credit, new pace/minute award, early reset or test selection; normal dose/counters and carried credit remain unchanged.",
       "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
       "rescheduled_from": "2026-11-28",
-      "rescheduled_from_prescription_id": "hybrid-2026-10-26-sat-intervals-515"
+      "rescheduled_from_prescription_id": "hybrid-2026-10-26-sat-intervals-515",
+      "recovery_basis_history": [
+        {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 516,
+          "recorded_at": "2026-11-28T13:30:13-05:00",
+          "for_date": "2026-11-29",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary Sunday readiness. Athlete requests moving the run because not in the mood today; this is not a report of poor recovery, injury or illness. Saturday legs and Sunday run remain unperformed; adjust the run if actual leg/Achilles response or readiness changes."
+        }
+      ],
+      "review_decision_id": 517,
+      "reviewed_on": "2026-11-28"
     },
     "last_successful_normal": {
       "date": "2026-11-21",
@@ -2902,11 +2915,11 @@
       "recovery_basis": {
         "status": "assumed-good",
         "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-        "decision_id": 516,
-        "recorded_at": "2026-11-28T13:30:13-05:00",
-        "for_date": "2026-11-29",
+        "decision_id": 517,
+        "recorded_at": "2026-11-28T19:57:25-05:00",
         "observed": false,
-        "reason": "Standing athlete default supplies ordinary Sunday readiness. Athlete requests moving the run because not in the mood today; this is not a report of poor recovery, injury or illness. Saturday legs and Sunday run remain unperformed; adjust the run if actual leg/Achilles response or readiness changes."
+        "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits.",
+        "for_date": "2026-11-29"
       },
       "mileage_check": {
         "decision_id": 516,
@@ -2935,7 +2948,20 @@
       "saved_normal_work_minutes": 18,
       "saved_normal_format": "3x6",
       "new_pace_award": false,
-      "new_minutes_award": false
+      "new_minutes_award": false,
+      "recovery_basis_history": [
+        {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 516,
+          "recorded_at": "2026-11-28T13:30:13-05:00",
+          "for_date": "2026-11-29",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary Sunday readiness. Athlete requests moving the run because not in the mood today; this is not a report of poor recovery, injury or illness. Saturday legs and Sunday run remain unperformed; adjust the run if actual leg/Achilles response or readiness changes."
+        }
+      ],
+      "review_decision_id": 517,
+      "reviewed_on": "2026-11-28"
     },
     "pace_adjustment_history": [
       {
@@ -5923,14 +5949,28 @@
           "note": "Do not infer a numeric 2–4 RPE from the reported zone."
         },
         "subsequent_lifting_running_tolerance": {
-          "status": "pending-subsequent-performance-and-effort",
+          "status": "lifting-recorded-effort-and-running-pending",
           "source_session_id": "hybrid-2026-10-26-w5-fri-2026-11-27-bike",
           "prescribed_minutes": 15,
           "completed_seconds": 900,
           "lifting": {
             "date": "2026-11-28",
-            "status": "unperformed",
-            "performance": null
+            "session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+            "prescription_id": "hybrid-2026-10-26-sat-legs-516",
+            "status": "completed-with-isolated-calf-drop-monitoring",
+            "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
+            "working_sets": 17,
+            "all_sets_in_range": true,
+            "all_sets_meet_effort_or_more_reserve": true,
+            "performance": "All 17 sets met rep floors and intended reserve or more: hack 135×6/6/6 at RIR 2, curl 115×10/10/10 at RIR 2, extension 130×15/15/13 at RIR 2. Calf first-set reps fell 12→10 at RIR 2: one drop, not persistent decline. No causal attribution to cycling.",
+            "recovery_basis": {
+              "status": "assumed-good",
+              "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+              "decision_id": 517,
+              "recorded_at": "2026-11-28T19:57:25-05:00",
+              "observed": false,
+              "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits."
+            }
           },
           "running": {
             "date": "2026-11-29",
@@ -5941,15 +5981,24 @@
           "recovery_basis": {
             "status": "assumed-good",
             "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-            "decision_id": 515,
-            "recorded_at": "2026-11-27T19:44:01-05:00",
+            "decision_id": 517,
+            "recorded_at": "2026-11-28T19:57:25-05:00",
             "observed": false,
-            "reason": "Standing athlete default supplies ordinary recovery and next-workout readiness. Friday logs no adverse lower-body or general recovery report; triceps pushdowns were comfortable during/after. No observed next-day recovery, bike-specific symptoms or numeric bike RPE is supplied."
+            "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits."
           },
           "schedule_review_decision_id": 516,
-          "schedule_amendment_id": "2026-11-28-swap-legs-and-run"
+          "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
+          "lifting_review_history": [
+            {
+              "date": "2026-11-28",
+              "status": "unperformed",
+              "performance": null
+            }
+          ],
+          "review_decision_id": 517,
+          "reviewed_on": "2026-11-28"
         },
-        "note": "Assessment bike duration completed: 15 minutes at 115 W average, reported Z2. Numeric RPE and new subsequent performance remain unknown. Preserve already-validated normal 25-minute tolerance; no running or shoe mileage."
+        "note": "Assessment bike completed: 15 minutes at 115 W average, reported Z2. Saturday lifting is recorded with isolated calf-drop monitoring; numeric bike RPE and Sunday running remain pending. Preserve already-validated normal 25-minute tolerance; no running or shoe mileage."
       },
       "pending_validation": {
         "decision_id": 515,
@@ -5957,7 +6006,7 @@
         "source": "../history/cardio-log.md#2026-11-27--hybrid-v11-w5-friday-bike",
         "kind": "assessment-dose-followup",
         "minutes": 15,
-        "status": "effort-and-subsequent-performance-pending",
+        "status": "effort-and-running-pending-lifting-recorded",
         "last_tolerated_normal_minutes": 25,
         "effort_rpe": null,
         "effort_in_prescribed_range": null,
@@ -5970,12 +6019,33 @@
           "reason": "Standing athlete default supplies ordinary recovery and next-workout readiness. Friday logs no adverse lower-body or general recovery report; triceps pushdowns were comfortable during/after. No observed next-day recovery, bike-specific symptoms or numeric bike RPE is supplied."
         },
         "pending_evidence": [
-          "Numeric bike RPE if recalled; Z2 alone does not establish it.",
-          "Subsequent Saturday November 28 lifting and Sunday November 29 running actuals."
+          "Numeric bike RPE if recalled; Z2 does not establish it.",
+          "Subsequent Sunday November 29 running actuals."
         ],
         "note": "This lighter assessment ride does not erase normal 25-minute tolerance validated in #509 or establish a further increase.",
         "schedule_review_decision_id": 516,
-        "schedule_amendment_id": "2026-11-28-swap-legs-and-run"
+        "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
+        "lifting_evidence": {
+          "date": "2026-11-28",
+          "session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+          "prescription_id": "hybrid-2026-10-26-sat-legs-516",
+          "status": "completed-with-isolated-calf-drop-monitoring",
+          "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
+          "working_sets": 17,
+          "all_sets_in_range": true,
+          "all_sets_meet_effort_or_more_reserve": true,
+          "performance": "All 17 sets met rep floors and intended reserve or more: hack 135×6/6/6 at RIR 2, curl 115×10/10/10 at RIR 2, extension 130×15/15/13 at RIR 2. Calf first-set reps fell 12→10 at RIR 2: one drop, not persistent decline. No causal attribution to cycling.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 517,
+            "recorded_at": "2026-11-28T19:57:25-05:00",
+            "observed": false,
+            "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits."
+          }
+        },
+        "review_decision_id": 517,
+        "reviewed_on": "2026-11-28"
       },
       "next_action": {
         "decision_id": 515,

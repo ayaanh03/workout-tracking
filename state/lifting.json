@@ -13488,56 +13488,51 @@
         "load_convention": "Bodyweight, no added weight",
         "load_status": "established",
         "last_actual": {
-          "date": "2026-11-23",
-          "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
-          "prescription_id": "hybrid-2026-10-26-mon-legs-508",
-          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+          "date": "2026-11-28",
+          "session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+          "prescription_id": "hybrid-2026-10-26-sat-legs-516",
+          "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
           "stage": "D",
-          "scheduled_day": "Monday",
+          "scheduled_day": "Saturday",
           "template_day": "Sunday",
           "schedule_override_id": "2026-11-23-week-five-reschedule",
+          "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
           "sets": [
             {
               "load": "BW",
               "reps": 15,
-              "rir": 4
+              "rir": 3
             },
             {
               "load": "BW",
-              "reps": 15,
-              "rir": 4
+              "reps": 12,
+              "rir": 3
             }
           ],
           "prescribed": {
+            "slotId": "L1",
+            "exercise": "Decline crunch — bodyweight",
             "load": "BW",
-            "units": "bodyweight",
-            "sets": 2,
-            "rep_range": [
-              10,
-              15
-            ],
-            "target_rir_range": [
-              3,
-              3
-            ],
-            "minimum_rir": 3,
-            "rest_seconds": 120
+            "setsReps": "2×10–15",
+            "rir": "≥3",
+            "rest": "2 min"
           },
           "progression_eligible": false,
           "qualifies_for_load_increase": false,
-          "reason": "November 23: BW×15/15 at RIR 4/4. Keep bodyweight only, maximum two sets and minimum 3 RIR. Extra reserve does not clear the separate ab-loading restriction; baseline hanging leg raise remains uninitialized.",
+          "reason": "November 28: BW×15/12 at RIR 3/3. Retain bodyweight only, maximum two sets and ≥3 RIR; no new ab-loading response or clearance.",
           "recovery_basis": {
             "status": "assumed-good",
             "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-            "decision_id": 509,
-            "recorded_at": "2026-11-23T21:07:34-05:00",
+            "decision_id": 517,
+            "recorded_at": "2026-11-28T19:57:25-05:00",
             "observed": false,
-            "reason": "Standing athlete default supplies ordinary post-session recovery. No new Achilles or ab symptom response, equipment change or observed next-day recovery is supplied; retain existing local restrictions."
-          }
+            "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits."
+          },
+          "symptom_response": null
         },
-        "new_exposure_count": 5,
+        "new_exposure_count": 6,
         "qualifying_exposures": 0,
-        "note": "November 23: BW×15/15 at RIR 4/4. Keep bodyweight only, maximum two sets and minimum 3 RIR. Extra reserve does not clear the separate ab-loading restriction; baseline hanging leg raise remains uninitialized.",
+        "note": "November 28: BW×15/12 at RIR 3/3. Retain bodyweight only, maximum two sets and ≥3 RIR; no new ab-loading response or clearance.",
         "next_action": {
           "stage": "D",
           "sets": 2,
@@ -13551,30 +13546,23 @@
           ],
           "minimum_rir": 3,
           "rest_seconds": 120,
-          "decision_id": 516,
-          "action": "hold-bodyweight-pending-loading-review",
-          "status": "prescribed-not-performed",
-          "for_date": "2026-11-28",
-          "scheduled_day": "Saturday",
-          "template_day": "Sunday",
-          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
-          "reason": "November 23 BW×15/15 at RIR 4/4. Keep bodyweight only, maximum two sets and ≥3 RIR; no new ab-loading clearance.",
+          "decision_id": 517,
+          "action": "hold-bodyweight-under-local-limit",
+          "status": "recommendation-for-next-matching-exposure",
+          "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
+          "reason": "November 28: BW×15/12 at RIR 3/3. Retain bodyweight only, maximum two sets and ≥3 RIR; no new ab-loading response or clearance.",
           "recovery_basis": {
             "status": "assumed-good",
             "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-            "decision_id": 516,
-            "recorded_at": "2026-11-28T13:30:59-05:00",
-            "for_date": "2026-11-28",
+            "decision_id": 517,
+            "recorded_at": "2026-11-28T19:57:25-05:00",
             "observed": false,
-            "reason": "Standing athlete default supplies ordinary readiness. Not being in the mood to run is a scheduling preference, not a report of poor recovery, fatigue, pain or illness. Existing local limits remain."
+            "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits."
           },
-          "load": "BW",
-          "units": "bodyweight",
-          "preview": false,
-          "prescription_id": "hybrid-2026-10-26-sat-legs-516",
-          "schedule_override_id": "2026-11-23-week-five-reschedule",
-          "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
-          "prescription_source": "../history/adjustments.md#2026-11-28--swap-weekend-legs-and-run"
+          "scheduled_day": "Sunday",
+          "template_day": "Sunday",
+          "for_date": "2026-12-06",
+          "load": "BW"
         },
         "actual_history": [
           {
@@ -13639,9 +13627,57 @@
             ],
             "progression_eligible": false,
             "reason": "Stage-C ramp; no ordinary loading, qualification or plateau credit. All reported sets meet the prescribed rep ranges and effort limits; actual load changes remain separate from the original prescription."
+          },
+          {
+            "date": "2026-11-23",
+            "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
+            "prescription_id": "hybrid-2026-10-26-mon-legs-508",
+            "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+            "stage": "D",
+            "scheduled_day": "Monday",
+            "template_day": "Sunday",
+            "schedule_override_id": "2026-11-23-week-five-reschedule",
+            "sets": [
+              {
+                "load": "BW",
+                "reps": 15,
+                "rir": 4
+              },
+              {
+                "load": "BW",
+                "reps": 15,
+                "rir": 4
+              }
+            ],
+            "prescribed": {
+              "load": "BW",
+              "units": "bodyweight",
+              "sets": 2,
+              "rep_range": [
+                10,
+                15
+              ],
+              "target_rir_range": [
+                3,
+                3
+              ],
+              "minimum_rir": 3,
+              "rest_seconds": 120
+            },
+            "progression_eligible": false,
+            "qualifies_for_load_increase": false,
+            "reason": "November 23: BW×15/15 at RIR 4/4. Keep bodyweight only, maximum two sets and minimum 3 RIR. Extra reserve does not clear the separate ab-loading restriction; baseline hanging leg raise remains uninitialized.",
+            "recovery_basis": {
+              "status": "assumed-good",
+              "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+              "decision_id": 509,
+              "recorded_at": "2026-11-23T21:07:34-05:00",
+              "observed": false,
+              "reason": "Standing athlete default supplies ordinary post-session recovery. No new Achilles or ab symptom response, equipment change or observed next-day recovery is supplied; retain existing local restrictions."
+            }
           }
         ],
-        "load_source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+        "load_source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
         "next_action_history": [
           {
             "decision_id": 494,
@@ -13769,6 +13805,44 @@
             },
             "load": "BW",
             "units": "bodyweight"
+          },
+          {
+            "stage": "D",
+            "sets": 2,
+            "rep_range": [
+              10,
+              15
+            ],
+            "target_rir_range": [
+              3,
+              3
+            ],
+            "minimum_rir": 3,
+            "rest_seconds": 120,
+            "decision_id": 516,
+            "action": "hold-bodyweight-pending-loading-review",
+            "status": "prescribed-not-performed",
+            "for_date": "2026-11-28",
+            "scheduled_day": "Saturday",
+            "template_day": "Sunday",
+            "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+            "reason": "November 23 BW×15/15 at RIR 4/4. Keep bodyweight only, maximum two sets and ≥3 RIR; no new ab-loading clearance.",
+            "recovery_basis": {
+              "status": "assumed-good",
+              "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+              "decision_id": 516,
+              "recorded_at": "2026-11-28T13:30:59-05:00",
+              "for_date": "2026-11-28",
+              "observed": false,
+              "reason": "Standing athlete default supplies ordinary readiness. Not being in the mood to run is a scheduling preference, not a report of poor recovery, fatigue, pain or illness. Existing local limits remain."
+            },
+            "load": "BW",
+            "units": "bodyweight",
+            "preview": false,
+            "prescription_id": "hybrid-2026-10-26-sat-legs-516",
+            "schedule_override_id": "2026-11-23-week-five-reschedule",
+            "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
+            "prescription_source": "../history/adjustments.md#2026-11-28--swap-weekend-legs-and-run"
           }
         ],
         "skipped_sessions": [
@@ -13781,20 +13855,79 @@
           }
         ],
         "progression_review": {
-          "decision_id": 509,
-          "date": "2026-11-23",
-          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
-          "source_session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
-          "first_normal_exposure_completed": true,
+          "decision_id": 517,
+          "date": "2026-11-28",
+          "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
+          "source_session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
           "all_prescribed_sets_reported": true,
-          "all_sets_at_rep_ceiling": true,
+          "all_sets_at_rep_ceiling": false,
+          "all_sets_at_same_load": true,
           "intended_rir_or_more_reserve": true,
           "qualifying_exposures": 0,
           "required_qualifying_exposures": 1,
           "load_increase_earned": false,
-          "reason": "November 23: BW×15/15 at RIR 4/4. Keep bodyweight only, maximum two sets and minimum 3 RIR. Extra reserve does not clear the separate ab-loading restriction; baseline hanging leg raise remains uninitialized.",
-          "ordinary_progression_eligible": false
-        }
+          "progression_eligible": false,
+          "reason": "November 28: BW×15/12 at RIR 3/3. Retain bodyweight only, maximum two sets and ≥3 RIR; no new ab-loading response or clearance."
+        },
+        "completed_prescription": {
+          "stage": "D",
+          "sets": 2,
+          "rep_range": [
+            10,
+            15
+          ],
+          "target_rir_range": [
+            3,
+            3
+          ],
+          "minimum_rir": 3,
+          "rest_seconds": 120,
+          "decision_id": 516,
+          "action": "hold-bodyweight-pending-loading-review",
+          "status": "completed",
+          "for_date": "2026-11-28",
+          "scheduled_day": "Saturday",
+          "template_day": "Sunday",
+          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+          "reason": "November 23 BW×15/15 at RIR 4/4. Keep bodyweight only, maximum two sets and ≥3 RIR; no new ab-loading clearance.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 516,
+            "recorded_at": "2026-11-28T13:30:59-05:00",
+            "for_date": "2026-11-28",
+            "observed": false,
+            "reason": "Standing athlete default supplies ordinary readiness. Not being in the mood to run is a scheduling preference, not a report of poor recovery, fatigue, pain or illness. Existing local limits remain."
+          },
+          "load": "BW",
+          "units": "bodyweight",
+          "preview": false,
+          "prescription_id": "hybrid-2026-10-26-sat-legs-516",
+          "schedule_override_id": "2026-11-23-week-five-reschedule",
+          "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
+          "prescription_source": "../history/adjustments.md#2026-11-28--swap-weekend-legs-and-run",
+          "completed_on": "2026-11-28",
+          "completion_decision_id": 517,
+          "actual_session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+          "actual_source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday"
+        },
+        "progression_review_history": [
+          {
+            "decision_id": 509,
+            "date": "2026-11-23",
+            "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+            "source_session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
+            "first_normal_exposure_completed": true,
+            "all_prescribed_sets_reported": true,
+            "all_sets_at_rep_ceiling": true,
+            "intended_rir_or_more_reserve": true,
+            "qualifying_exposures": 0,
+            "required_qualifying_exposures": 1,
+            "load_increase_earned": false,
+            "reason": "November 23: BW×15/15 at RIR 4/4. Keep bodyweight only, maximum two sets and minimum 3 RIR. Extra reserve does not clear the separate ab-loading restriction; baseline hanging leg raise remains uninitialized.",
+            "ordinary_progression_eligible": false
+          }
+        ]
       }
     },
     "L2": {
@@ -13805,66 +13938,61 @@
       "setup": null,
       "load_convention": "Athlete-reported lb notation; machine model/settings and stack/plate/sled convention not reported. Retain the same setup and notation.",
       "load_status": "established",
-      "load_source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+      "load_source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
       "last_actual": {
-        "date": "2026-11-23",
-        "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
-        "prescription_id": "hybrid-2026-10-26-mon-legs-508",
-        "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+        "date": "2026-11-28",
+        "session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+        "prescription_id": "hybrid-2026-10-26-sat-legs-516",
+        "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
         "stage": "D",
-        "scheduled_day": "Monday",
+        "scheduled_day": "Saturday",
         "template_day": "Sunday",
         "schedule_override_id": "2026-11-23-week-five-reschedule",
+        "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
         "sets": [
           {
             "load": 380,
-            "reps": 12,
+            "reps": 10,
             "rir": 2
           },
           {
             "load": 380,
-            "reps": 13,
+            "reps": 10,
             "rir": 2
           },
           {
             "load": 380,
-            "reps": 13,
+            "reps": 10,
             "rir": 2
           },
           {
             "load": 380,
-            "reps": 13,
-            "rir": 1
+            "reps": 10,
+            "rir": 2
           }
         ],
         "prescribed": {
-          "load": 380,
-          "units": "lb",
-          "sets": 4,
-          "rep_range": [
-            10,
-            15
-          ],
-          "target_rir_range": [
-            1,
-            2
-          ],
-          "minimum_rir": 1,
-          "rest_seconds": 120
+          "slotId": "L2",
+          "exercise": "Leg-press calf raise",
+          "load": "380 lb",
+          "setsReps": "4×10–15",
+          "rir": "1–2",
+          "rest": "2 min"
         },
         "progression_eligible": true,
         "qualifies_for_load_increase": false,
-        "reason": "November 23: 380×12/13/13/13 at RIR 2/2/2/1. The full four-set dose meets the normal-D rep and effort targets, but not every set reached 15. Hold 380 lb and build reps; Wednesday calves remain independent and the Achilles comfort condition persists.",
+        "reason": "November 28: 380×10/10/10/10 at RIR 2. Hold 380 lb. First set fell from 12 to 10 at the same reported RIR; retain the November 23 reference and monitor. This single two-rep drop does not establish persistent decline or justify a cut. Actual rest/setup and Achilles response remain unreported.",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 509,
-          "recorded_at": "2026-11-23T21:07:34-05:00",
+          "decision_id": 517,
+          "recorded_at": "2026-11-28T19:57:25-05:00",
           "observed": false,
-          "reason": "Standing athlete default supplies ordinary post-session recovery. No new Achilles or ab symptom response, equipment change or observed next-day recovery is supplied; retain existing local restrictions."
-        }
+          "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits."
+        },
+        "achilles_response": null
       },
-      "new_exposure_count": 5,
+      "new_exposure_count": 6,
       "next_action": {
         "stage": "D",
         "sets": 4,
@@ -13878,30 +14006,23 @@
         ],
         "minimum_rir": 1,
         "rest_seconds": 120,
-        "decision_id": 516,
-        "action": "hold-load",
-        "status": "prescribed-not-performed",
-        "for_date": "2026-11-28",
-        "scheduled_day": "Saturday",
-        "template_day": "Sunday",
-        "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
-        "reason": "November 23: 380×12/13/13/13 at RIR 2/2/2/1. Hold 380 lb for four sets; not all sets reached 15. Preserve the Achilles comfort condition.",
+        "decision_id": 517,
+        "action": "hold-load-and-build-reps",
+        "status": "recommendation-for-next-matching-exposure",
+        "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
+        "reason": "November 28: 380×10/10/10/10 at RIR 2. Hold 380 lb. First set fell from 12 to 10 at the same reported RIR; retain the November 23 reference and monitor. This single two-rep drop does not establish persistent decline or justify a cut. Actual rest/setup and Achilles response remain unreported.",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 516,
-          "recorded_at": "2026-11-28T13:30:59-05:00",
-          "for_date": "2026-11-28",
+          "decision_id": 517,
+          "recorded_at": "2026-11-28T19:57:25-05:00",
           "observed": false,
-          "reason": "Standing athlete default supplies ordinary readiness. Not being in the mood to run is a scheduling preference, not a report of poor recovery, fatigue, pain or illness. Existing local limits remain."
+          "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits."
         },
-        "load": 380,
-        "units": "lb",
-        "preview": false,
-        "prescription_id": "hybrid-2026-10-26-sat-legs-516",
-        "schedule_override_id": "2026-11-23-week-five-reschedule",
-        "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
-        "prescription_source": "../history/adjustments.md#2026-11-28--swap-weekend-legs-and-run"
+        "scheduled_day": "Sunday",
+        "template_day": "Sunday",
+        "for_date": "2026-12-06",
+        "load_lb": 380
       },
       "actual_history": [
         {
@@ -13992,10 +14113,68 @@
             "type": "higher-than-prescribed-load",
             "reason": "November 15: 380×12/12/10/10 at RIR 3, instead of prescribed 365 lb. The full four-set dose meets rep/effort targets at 380; retain this demonstrated working load with no further Stage-C increase. Wednesday calves remain independent."
           }
+        },
+        {
+          "date": "2026-11-23",
+          "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
+          "prescription_id": "hybrid-2026-10-26-mon-legs-508",
+          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+          "stage": "D",
+          "scheduled_day": "Monday",
+          "template_day": "Sunday",
+          "schedule_override_id": "2026-11-23-week-five-reschedule",
+          "sets": [
+            {
+              "load": 380,
+              "reps": 12,
+              "rir": 2
+            },
+            {
+              "load": 380,
+              "reps": 13,
+              "rir": 2
+            },
+            {
+              "load": 380,
+              "reps": 13,
+              "rir": 2
+            },
+            {
+              "load": 380,
+              "reps": 13,
+              "rir": 1
+            }
+          ],
+          "prescribed": {
+            "load": 380,
+            "units": "lb",
+            "sets": 4,
+            "rep_range": [
+              10,
+              15
+            ],
+            "target_rir_range": [
+              1,
+              2
+            ],
+            "minimum_rir": 1,
+            "rest_seconds": 120
+          },
+          "progression_eligible": true,
+          "qualifies_for_load_increase": false,
+          "reason": "November 23: 380×12/13/13/13 at RIR 2/2/2/1. The full four-set dose meets the normal-D rep and effort targets, but not every set reached 15. Hold 380 lb and build reps; Wednesday calves remain independent and the Achilles comfort condition persists.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 509,
+            "recorded_at": "2026-11-23T21:07:34-05:00",
+            "observed": false,
+            "reason": "Standing athlete default supplies ordinary post-session recovery. No new Achilles or ab symptom response, equipment change or observed next-day recovery is supplied; retain existing local restrictions."
+          }
         }
       ],
       "qualifying_exposures": 0,
-      "note": "November 23: 380×12/13/13/13 at RIR 2/2/2/1. The full four-set dose meets the normal-D rep and effort targets, but not every set reached 15. Hold 380 lb and build reps; Wednesday calves remain independent and the Achilles comfort condition persists.",
+      "note": "November 28: 380×10/10/10/10 at RIR 2. Hold 380 lb. First set fell from 12 to 10 at the same reported RIR; retain the November 23 reference and monitor. This single two-rep drop does not establish persistent decline or justify a cut. Actual rest/setup and Achilles response remain unreported.",
       "next_action_history": [
         {
           "decision_id": 494,
@@ -14123,6 +14302,44 @@
           },
           "load": 380,
           "units": "lb"
+        },
+        {
+          "stage": "D",
+          "sets": 4,
+          "rep_range": [
+            10,
+            15
+          ],
+          "target_rir_range": [
+            1,
+            2
+          ],
+          "minimum_rir": 1,
+          "rest_seconds": 120,
+          "decision_id": 516,
+          "action": "hold-load",
+          "status": "prescribed-not-performed",
+          "for_date": "2026-11-28",
+          "scheduled_day": "Saturday",
+          "template_day": "Sunday",
+          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+          "reason": "November 23: 380×12/13/13/13 at RIR 2/2/2/1. Hold 380 lb for four sets; not all sets reached 15. Preserve the Achilles comfort condition.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 516,
+            "recorded_at": "2026-11-28T13:30:59-05:00",
+            "for_date": "2026-11-28",
+            "observed": false,
+            "reason": "Standing athlete default supplies ordinary readiness. Not being in the mood to run is a scheduling preference, not a report of poor recovery, fatigue, pain or illness. Existing local limits remain."
+          },
+          "load": 380,
+          "units": "lb",
+          "preview": false,
+          "prescription_id": "hybrid-2026-10-26-sat-legs-516",
+          "schedule_override_id": "2026-11-23-week-five-reschedule",
+          "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
+          "prescription_source": "../history/adjustments.md#2026-11-28--swap-weekend-legs-and-run"
         }
       ],
       "skipped_sessions": [
@@ -14135,18 +14352,19 @@
         }
       ],
       "progression_review": {
-        "decision_id": 509,
-        "date": "2026-11-23",
-        "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
-        "source_session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
-        "first_normal_exposure_completed": true,
+        "decision_id": 517,
+        "date": "2026-11-28",
+        "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
+        "source_session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
         "all_prescribed_sets_reported": true,
         "all_sets_at_rep_ceiling": false,
+        "all_sets_at_same_load": true,
         "intended_rir_or_more_reserve": true,
         "qualifying_exposures": 0,
         "required_qualifying_exposures": 1,
         "load_increase_earned": false,
-        "reason": "November 23: 380×12/13/13/13 at RIR 2/2/2/1. The full four-set dose meets the normal-D rep and effort targets, but not every set reached 15. Hold 380 lb and build reps; Wednesday calves remain independent and the Achilles comfort condition persists."
+        "progression_eligible": true,
+        "reason": "November 28: 380×10/10/10/10 at RIR 2. Hold 380 lb. First set fell from 12 to 10 at the same reported RIR; retain the November 23 reference and monitor. This single two-rep drop does not establish persistent decline or justify a cut. Actual rest/setup and Achilles response remain unreported."
       },
       "first_set_anchor": {
         "date": "2026-11-23",
@@ -14222,8 +14440,127 @@
           "actual_rest_seconds": null,
           "classification": "first-normal-stage-reference",
           "comparison_count": 0
+        },
+        {
+          "date": "2026-11-28",
+          "session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+          "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
+          "stage": "D",
+          "sets": [
+            {
+              "load": 380,
+              "reps": 10,
+              "rir": 2
+            },
+            {
+              "load": 380,
+              "reps": 10,
+              "rir": 2
+            },
+            {
+              "load": 380,
+              "reps": 10,
+              "rir": 2
+            },
+            {
+              "load": 380,
+              "reps": 10,
+              "rir": 2
+            }
+          ],
+          "first_set_rir": 2,
+          "prescribed_rir_by_set": [
+            "1–2",
+            "1–2",
+            "1–2",
+            "1–2"
+          ],
+          "rep_range": [
+            10,
+            15
+          ],
+          "rest_seconds": [
+            120,
+            120
+          ],
+          "actual_rest_seconds": null,
+          "classification": "same-load-first-set-rir-reference",
+          "comparison_note": "Actual rest/setup unreported. Preserve original fixed anchor where load/first-set RIR remain matched."
         }
-      ]
+      ],
+      "completed_prescription": {
+        "stage": "D",
+        "sets": 4,
+        "rep_range": [
+          10,
+          15
+        ],
+        "target_rir_range": [
+          1,
+          2
+        ],
+        "minimum_rir": 1,
+        "rest_seconds": 120,
+        "decision_id": 516,
+        "action": "hold-load",
+        "status": "completed",
+        "for_date": "2026-11-28",
+        "scheduled_day": "Saturday",
+        "template_day": "Sunday",
+        "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+        "reason": "November 23: 380×12/13/13/13 at RIR 2/2/2/1. Hold 380 lb for four sets; not all sets reached 15. Preserve the Achilles comfort condition.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 516,
+          "recorded_at": "2026-11-28T13:30:59-05:00",
+          "for_date": "2026-11-28",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary readiness. Not being in the mood to run is a scheduling preference, not a report of poor recovery, fatigue, pain or illness. Existing local limits remain."
+        },
+        "load": 380,
+        "units": "lb",
+        "preview": false,
+        "prescription_id": "hybrid-2026-10-26-sat-legs-516",
+        "schedule_override_id": "2026-11-23-week-five-reschedule",
+        "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
+        "prescription_source": "../history/adjustments.md#2026-11-28--swap-weekend-legs-and-run",
+        "completed_on": "2026-11-28",
+        "completion_decision_id": 517,
+        "actual_session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+        "actual_source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday"
+      },
+      "progression_review_history": [
+        {
+          "decision_id": 509,
+          "date": "2026-11-23",
+          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+          "source_session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
+          "first_normal_exposure_completed": true,
+          "all_prescribed_sets_reported": true,
+          "all_sets_at_rep_ceiling": false,
+          "intended_rir_or_more_reserve": true,
+          "qualifying_exposures": 0,
+          "required_qualifying_exposures": 1,
+          "load_increase_earned": false,
+          "reason": "November 23: 380×12/13/13/13 at RIR 2/2/2/1. The full four-set dose meets the normal-D rep and effort targets, but not every set reached 15. Hold 380 lb and build reps; Wednesday calves remain independent and the Achilles comfort condition persists."
+        }
+      ],
+      "performance_review": {
+        "decision_id": 517,
+        "date": "2026-11-28",
+        "reference_date": "2026-11-23",
+        "reference_first_set_reps": 12,
+        "current_first_set_reps": 10,
+        "load_lb": 380,
+        "first_set_rir": 2,
+        "first_set_rep_delta": -2,
+        "observations_at_least_two_reps_below_reference": 1,
+        "persistent_decline_established": false,
+        "status": "single-drop-monitor-no-rollback",
+        "actual_rest_setup_confirmed": false,
+        "reason": "One qualifying-size rep drop alone does not meet persistent-decline criteria. Keep the fixed reference; no fatigue attribution or automatic reduction."
+      }
     },
     "L3": {
       "exercise": "Hack squat",
@@ -14233,16 +14570,17 @@
       "setup": null,
       "load_convention": "Athlete-reported lb notation; machine model/settings and stack/plate/sled convention not reported. Retain the same setup and notation.",
       "load_status": "established",
-      "load_source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+      "load_source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
       "last_actual": {
-        "date": "2026-11-23",
-        "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
-        "prescription_id": "hybrid-2026-10-26-mon-legs-508",
-        "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+        "date": "2026-11-28",
+        "session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+        "prescription_id": "hybrid-2026-10-26-sat-legs-516",
+        "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
         "stage": "D",
-        "scheduled_day": "Monday",
+        "scheduled_day": "Saturday",
         "template_day": "Sunday",
         "schedule_override_id": "2026-11-23-week-five-reschedule",
+        "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
         "sets": [
           {
             "load": 135,
@@ -14257,50 +14595,30 @@
           {
             "load": 135,
             "reps": 6,
-            "rir": 1
+            "rir": 2
           }
         ],
         "prescribed": {
-          "load": 135,
-          "units": "lb",
-          "sets": 3,
-          "rep_range": [
-            6,
-            10
-          ],
-          "target_rir_range": [
-            2,
-            2
-          ],
-          "minimum_rir": 2,
-          "rest_seconds": [
-            120,
-            180
-          ]
+          "slotId": "L3",
+          "exercise": "Hack squat",
+          "load": "135 lb starting",
+          "setsReps": "3×6–10",
+          "rir": "2",
+          "rest": "2–3 min"
         },
         "progression_eligible": true,
         "qualifies_for_load_increase": false,
-        "reason": "November 23: 135×6/6/6 at RIR 2/2/1. All three sets were performed at 135, but the final set went one rep closer to failure than prescribed. Hold 135 lb starting, target 2 RIR throughout and reduce a later set if six reps cannot be maintained at that reserve. No load award; the full dose at intended reserve remains unvalidated.",
+        "reason": "November 28: 135×6/6/6 at RIR 2 throughout. This validates the full three-set dose at the intended reserve, improving the previous final-set RIR 1. Hold 135 lb and build toward ten on every set.",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 509,
-          "recorded_at": "2026-11-23T21:07:34-05:00",
+          "decision_id": 517,
+          "recorded_at": "2026-11-28T19:57:25-05:00",
           "observed": false,
-          "reason": "Standing athlete default supplies ordinary post-session recovery. No new Achilles or ab symptom response, equipment change or observed next-day recovery is supplied; retain existing local restrictions."
-        },
-        "prescription_deviation": {
-          "affected_sets": [
-            3
-          ],
-          "prescribed_rir": 2,
-          "actual_rir": [
-            1
-          ],
-          "reason": "Final set is one rep closer to failure than prescribed; preserve literal RIR 1 and recalibrate later sets to the intended 2 RIR."
+          "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits."
         }
       },
-      "new_exposure_count": 5,
+      "new_exposure_count": 6,
       "next_action": {
         "stage": "D",
         "sets": 3,
@@ -14317,30 +14635,24 @@
           120,
           180
         ],
-        "decision_id": 516,
-        "action": "hold-load-and-calibrate-effort",
-        "status": "prescribed-not-performed",
-        "for_date": "2026-11-28",
-        "scheduled_day": "Saturday",
-        "template_day": "Sunday",
-        "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
-        "reason": "November 23: 135×6/6/6 at RIR 2/2/1. Hold 135 lb starting and target 2 RIR on every set; reduce later-set load if six reps cannot fit that reserve. No earned increase.",
+        "decision_id": 517,
+        "action": "hold-load-and-build-reps",
+        "status": "recommendation-for-next-matching-exposure",
+        "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
+        "reason": "November 28: 135×6/6/6 at RIR 2 throughout. This validates the full three-set dose at the intended reserve, improving the previous final-set RIR 1. Hold 135 lb and build toward ten on every set.",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 516,
-          "recorded_at": "2026-11-28T13:30:59-05:00",
-          "for_date": "2026-11-28",
+          "decision_id": 517,
+          "recorded_at": "2026-11-28T19:57:25-05:00",
           "observed": false,
-          "reason": "Standing athlete default supplies ordinary readiness. Not being in the mood to run is a scheduling preference, not a report of poor recovery, fatigue, pain or illness. Existing local limits remain."
+          "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits."
         },
-        "load": 135,
-        "units": "lb",
-        "preview": false,
-        "prescription_id": "hybrid-2026-10-26-sat-legs-516",
-        "schedule_override_id": "2026-11-23-week-five-reschedule",
-        "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
-        "prescription_source": "../history/adjustments.md#2026-11-28--swap-weekend-legs-and-run"
+        "scheduled_day": "Sunday",
+        "template_day": "Sunday",
+        "for_date": "2026-12-06",
+        "load_lb": 135,
+        "full_dose_at_reference_load_validated": true
       },
       "actual_history": [
         {
@@ -14420,10 +14732,76 @@
             "type": "within-session-load-calibration",
             "reason": "November 15: 95×6 RIR 3 / 115×6 RIR 3 / 135×6 RIR 2, instead of three prescribed sets at 95 lb. All are reported working sets. Retain 135 lb as a demonstrated single-set reference and next starting calibration; three sets at 135 are not validated. Reduce load if subsequent sets cannot meet the rep floor and effort target."
           }
+        },
+        {
+          "date": "2026-11-23",
+          "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
+          "prescription_id": "hybrid-2026-10-26-mon-legs-508",
+          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+          "stage": "D",
+          "scheduled_day": "Monday",
+          "template_day": "Sunday",
+          "schedule_override_id": "2026-11-23-week-five-reschedule",
+          "sets": [
+            {
+              "load": 135,
+              "reps": 6,
+              "rir": 2
+            },
+            {
+              "load": 135,
+              "reps": 6,
+              "rir": 2
+            },
+            {
+              "load": 135,
+              "reps": 6,
+              "rir": 1
+            }
+          ],
+          "prescribed": {
+            "load": 135,
+            "units": "lb",
+            "sets": 3,
+            "rep_range": [
+              6,
+              10
+            ],
+            "target_rir_range": [
+              2,
+              2
+            ],
+            "minimum_rir": 2,
+            "rest_seconds": [
+              120,
+              180
+            ]
+          },
+          "progression_eligible": true,
+          "qualifies_for_load_increase": false,
+          "reason": "November 23: 135×6/6/6 at RIR 2/2/1. All three sets were performed at 135, but the final set went one rep closer to failure than prescribed. Hold 135 lb starting, target 2 RIR throughout and reduce a later set if six reps cannot be maintained at that reserve. No load award; the full dose at intended reserve remains unvalidated.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 509,
+            "recorded_at": "2026-11-23T21:07:34-05:00",
+            "observed": false,
+            "reason": "Standing athlete default supplies ordinary post-session recovery. No new Achilles or ab symptom response, equipment change or observed next-day recovery is supplied; retain existing local restrictions."
+          },
+          "prescription_deviation": {
+            "affected_sets": [
+              3
+            ],
+            "prescribed_rir": 2,
+            "actual_rir": [
+              1
+            ],
+            "reason": "Final set is one rep closer to failure than prescribed; preserve literal RIR 1 and recalibrate later sets to the intended 2 RIR."
+          }
         }
       ],
       "qualifying_exposures": 0,
-      "note": "November 23: 135×6/6/6 at RIR 2/2/1. All three sets were performed at 135, but the final set went one rep closer to failure than prescribed. Hold 135 lb starting, target 2 RIR throughout and reduce a later set if six reps cannot be maintained at that reserve. No load award; the full dose at intended reserve remains unvalidated.",
+      "note": "November 28: 135×6/6/6 at RIR 2 throughout. This validates the full three-set dose at the intended reserve, improving the previous final-set RIR 1. Hold 135 lb and build toward ten on every set.",
       "next_action_history": [
         {
           "decision_id": 494,
@@ -14570,6 +14948,47 @@
           },
           "load": 135,
           "units": "lb"
+        },
+        {
+          "stage": "D",
+          "sets": 3,
+          "rep_range": [
+            6,
+            10
+          ],
+          "target_rir_range": [
+            2,
+            2
+          ],
+          "minimum_rir": 2,
+          "rest_seconds": [
+            120,
+            180
+          ],
+          "decision_id": 516,
+          "action": "hold-load-and-calibrate-effort",
+          "status": "prescribed-not-performed",
+          "for_date": "2026-11-28",
+          "scheduled_day": "Saturday",
+          "template_day": "Sunday",
+          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+          "reason": "November 23: 135×6/6/6 at RIR 2/2/1. Hold 135 lb starting and target 2 RIR on every set; reduce later-set load if six reps cannot fit that reserve. No earned increase.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 516,
+            "recorded_at": "2026-11-28T13:30:59-05:00",
+            "for_date": "2026-11-28",
+            "observed": false,
+            "reason": "Standing athlete default supplies ordinary readiness. Not being in the mood to run is a scheduling preference, not a report of poor recovery, fatigue, pain or illness. Existing local limits remain."
+          },
+          "load": 135,
+          "units": "lb",
+          "preview": false,
+          "prescription_id": "hybrid-2026-10-26-sat-legs-516",
+          "schedule_override_id": "2026-11-23-week-five-reschedule",
+          "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
+          "prescription_source": "../history/adjustments.md#2026-11-28--swap-weekend-legs-and-run"
         }
       ],
       "skipped_sessions": [
@@ -14582,18 +15001,19 @@
         }
       ],
       "progression_review": {
-        "decision_id": 509,
-        "date": "2026-11-23",
-        "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
-        "source_session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
-        "first_normal_exposure_completed": true,
+        "decision_id": 517,
+        "date": "2026-11-28",
+        "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
+        "source_session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
         "all_prescribed_sets_reported": true,
         "all_sets_at_rep_ceiling": false,
-        "intended_rir_or_more_reserve": false,
+        "all_sets_at_same_load": true,
+        "intended_rir_or_more_reserve": true,
         "qualifying_exposures": 0,
         "required_qualifying_exposures": 1,
         "load_increase_earned": false,
-        "reason": "November 23: 135×6/6/6 at RIR 2/2/1. All three sets were performed at 135, but the final set went one rep closer to failure than prescribed. Hold 135 lb starting, target 2 RIR throughout and reduce a later set if six reps cannot be maintained at that reserve. No load award; the full dose at intended reserve remains unvalidated."
+        "progression_eligible": true,
+        "reason": "November 28: 135×6/6/6 at RIR 2 throughout. This validates the full three-set dose at the intended reserve, improving the previous final-set RIR 1. Hold 135 lb and build toward ten on every set."
       },
       "first_set_anchor": {
         "date": "2026-11-23",
@@ -14662,72 +15082,173 @@
           "actual_rest_seconds": null,
           "classification": "first-normal-stage-reference",
           "comparison_count": 0
+        },
+        {
+          "date": "2026-11-28",
+          "session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+          "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
+          "stage": "D",
+          "sets": [
+            {
+              "load": 135,
+              "reps": 6,
+              "rir": 2
+            },
+            {
+              "load": 135,
+              "reps": 6,
+              "rir": 2
+            },
+            {
+              "load": 135,
+              "reps": 6,
+              "rir": 2
+            }
+          ],
+          "first_set_rir": 2,
+          "prescribed_rir_by_set": [
+            "2",
+            "2",
+            "2"
+          ],
+          "rep_range": [
+            6,
+            10
+          ],
+          "rest_seconds": [
+            120,
+            180
+          ],
+          "actual_rest_seconds": null,
+          "classification": "same-load-first-set-rir-reference",
+          "comparison_note": "Actual rest/setup unreported. Preserve original fixed anchor where load/first-set RIR remain matched."
+        }
+      ],
+      "completed_prescription": {
+        "stage": "D",
+        "sets": 3,
+        "rep_range": [
+          6,
+          10
+        ],
+        "target_rir_range": [
+          2,
+          2
+        ],
+        "minimum_rir": 2,
+        "rest_seconds": [
+          120,
+          180
+        ],
+        "decision_id": 516,
+        "action": "hold-load-and-calibrate-effort",
+        "status": "completed",
+        "for_date": "2026-11-28",
+        "scheduled_day": "Saturday",
+        "template_day": "Sunday",
+        "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+        "reason": "November 23: 135×6/6/6 at RIR 2/2/1. Hold 135 lb starting and target 2 RIR on every set; reduce later-set load if six reps cannot fit that reserve. No earned increase.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 516,
+          "recorded_at": "2026-11-28T13:30:59-05:00",
+          "for_date": "2026-11-28",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary readiness. Not being in the mood to run is a scheduling preference, not a report of poor recovery, fatigue, pain or illness. Existing local limits remain."
+        },
+        "load": 135,
+        "units": "lb",
+        "preview": false,
+        "prescription_id": "hybrid-2026-10-26-sat-legs-516",
+        "schedule_override_id": "2026-11-23-week-five-reschedule",
+        "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
+        "prescription_source": "../history/adjustments.md#2026-11-28--swap-weekend-legs-and-run",
+        "completed_on": "2026-11-28",
+        "completion_decision_id": 517,
+        "actual_session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+        "actual_source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday"
+      },
+      "progression_review_history": [
+        {
+          "decision_id": 509,
+          "date": "2026-11-23",
+          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+          "source_session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
+          "first_normal_exposure_completed": true,
+          "all_prescribed_sets_reported": true,
+          "all_sets_at_rep_ceiling": false,
+          "intended_rir_or_more_reserve": false,
+          "qualifying_exposures": 0,
+          "required_qualifying_exposures": 1,
+          "load_increase_earned": false,
+          "reason": "November 23: 135×6/6/6 at RIR 2/2/1. All three sets were performed at 135, but the final set went one rep closer to failure than prescribed. Hold 135 lb starting, target 2 RIR throughout and reduce a later set if six reps cannot be maintained at that reserve. No load award; the full dose at intended reserve remains unvalidated."
         }
       ]
     },
     "L4": {
       "exercise": "Seated leg curl",
-      "load": 110,
+      "load": 115,
       "units": "lb",
       "equipment": "Seated leg curl machine",
       "setup": null,
       "load_convention": "Athlete-reported lb notation; machine model/settings and stack/plate/sled convention not reported. Retain the same setup and notation.",
       "load_status": "established",
-      "load_source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+      "load_source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
       "last_actual": {
-        "date": "2026-11-23",
-        "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
-        "prescription_id": "hybrid-2026-10-26-mon-legs-508",
-        "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+        "date": "2026-11-28",
+        "session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+        "prescription_id": "hybrid-2026-10-26-sat-legs-516",
+        "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
         "stage": "D",
-        "scheduled_day": "Monday",
+        "scheduled_day": "Saturday",
         "template_day": "Sunday",
         "schedule_override_id": "2026-11-23-week-five-reschedule",
+        "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
         "sets": [
           {
-            "load": 110,
-            "reps": 9,
-            "rir": 2
-          },
-          {
-            "load": 110,
+            "load": 115,
             "reps": 10,
             "rir": 2
           },
           {
-            "load": 110,
-            "reps": 8,
+            "load": 115,
+            "reps": 10,
+            "rir": 2
+          },
+          {
+            "load": 115,
+            "reps": 10,
             "rir": 2
           }
         ],
         "prescribed": {
-          "load": 110,
-          "units": "lb",
-          "sets": 3,
-          "rep_range": [
-            8,
-            12
-          ],
-          "target_rir_range": [
-            2,
-            2
-          ],
-          "minimum_rir": 2,
-          "rest_seconds": 120
+          "slotId": "L4",
+          "exercise": "Seated leg curl",
+          "load": "110 lb",
+          "setsReps": "3×8–12",
+          "rir": "2",
+          "rest": "2 min"
         },
         "progression_eligible": true,
         "qualifies_for_load_increase": false,
-        "reason": "November 23: 110×9/10/8 at RIR 2/2/2. Full three-set dose meets range and effort. Hold 110 lb while building toward 12 on every set; no qualifying exposure.",
+        "reason": "November 28: 115×10/10/10 at RIR 2, above the prescribed 110. All three sets demonstrate 115 lb within range and intended reserve. Retain 115 lb as the performed load; no further award until all sets reach 12.",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 509,
-          "recorded_at": "2026-11-23T21:07:34-05:00",
+          "decision_id": 517,
+          "recorded_at": "2026-11-28T19:57:25-05:00",
           "observed": false,
-          "reason": "Standing athlete default supplies ordinary post-session recovery. No new Achilles or ab symptom response, equipment change or observed next-day recovery is supplied; retain existing local restrictions."
+          "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits."
+        },
+        "prescription_deviation": {
+          "prescribed_load_lb": 110,
+          "actual_load_lb": 115,
+          "reason_for_higher_load": null,
+          "full_dose_at_actual_load_demonstrated": true
         }
       },
-      "new_exposure_count": 5,
+      "new_exposure_count": 6,
       "next_action": {
         "stage": "D",
         "sets": 3,
@@ -14741,30 +15262,23 @@
         ],
         "minimum_rir": 2,
         "rest_seconds": 120,
-        "decision_id": 516,
-        "action": "hold-load",
-        "status": "prescribed-not-performed",
-        "for_date": "2026-11-28",
-        "scheduled_day": "Saturday",
-        "template_day": "Sunday",
-        "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
-        "reason": "November 23: 110×9/10/8 at RIR 2/2/2. Hold 110 lb; build toward 12 on all three sets.",
+        "decision_id": 517,
+        "action": "hold-load-and-build-reps",
+        "status": "recommendation-for-next-matching-exposure",
+        "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
+        "reason": "November 28: 115×10/10/10 at RIR 2, above the prescribed 110. All three sets demonstrate 115 lb within range and intended reserve. Retain 115 lb as the performed load; no further award until all sets reach 12.",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 516,
-          "recorded_at": "2026-11-28T13:30:59-05:00",
-          "for_date": "2026-11-28",
+          "decision_id": 517,
+          "recorded_at": "2026-11-28T19:57:25-05:00",
           "observed": false,
-          "reason": "Standing athlete default supplies ordinary readiness. Not being in the mood to run is a scheduling preference, not a report of poor recovery, fatigue, pain or illness. Existing local limits remain."
+          "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits."
         },
-        "load": 110,
-        "units": "lb",
-        "preview": false,
-        "prescription_id": "hybrid-2026-10-26-sat-legs-516",
-        "schedule_override_id": "2026-11-23-week-five-reschedule",
-        "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
-        "prescription_source": "../history/adjustments.md#2026-11-28--swap-weekend-legs-and-run"
+        "scheduled_day": "Sunday",
+        "template_day": "Sunday",
+        "for_date": "2026-12-06",
+        "load_lb": 115
       },
       "actual_history": [
         {
@@ -14853,10 +15367,63 @@
             "type": "higher-than-prescribed-load",
             "reason": "November 15: 110×8/8/8 at RIR 3/3/2, instead of prescribed 100 lb. The full three-set dose meets rep/effort targets at 110; retain the demonstrated working load without further Stage-C increase."
           }
+        },
+        {
+          "date": "2026-11-23",
+          "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
+          "prescription_id": "hybrid-2026-10-26-mon-legs-508",
+          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+          "stage": "D",
+          "scheduled_day": "Monday",
+          "template_day": "Sunday",
+          "schedule_override_id": "2026-11-23-week-five-reschedule",
+          "sets": [
+            {
+              "load": 110,
+              "reps": 9,
+              "rir": 2
+            },
+            {
+              "load": 110,
+              "reps": 10,
+              "rir": 2
+            },
+            {
+              "load": 110,
+              "reps": 8,
+              "rir": 2
+            }
+          ],
+          "prescribed": {
+            "load": 110,
+            "units": "lb",
+            "sets": 3,
+            "rep_range": [
+              8,
+              12
+            ],
+            "target_rir_range": [
+              2,
+              2
+            ],
+            "minimum_rir": 2,
+            "rest_seconds": 120
+          },
+          "progression_eligible": true,
+          "qualifies_for_load_increase": false,
+          "reason": "November 23: 110×9/10/8 at RIR 2/2/2. Full three-set dose meets range and effort. Hold 110 lb while building toward 12 on every set; no qualifying exposure.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 509,
+            "recorded_at": "2026-11-23T21:07:34-05:00",
+            "observed": false,
+            "reason": "Standing athlete default supplies ordinary post-session recovery. No new Achilles or ab symptom response, equipment change or observed next-day recovery is supplied; retain existing local restrictions."
+          }
         }
       ],
       "qualifying_exposures": 0,
-      "note": "November 23: 110×9/10/8 at RIR 2/2/2. Full three-set dose meets range and effort. Hold 110 lb while building toward 12 on every set; no qualifying exposure.",
+      "note": "November 28: 115×10/10/10 at RIR 2, above the prescribed 110. All three sets demonstrate 115 lb within range and intended reserve. Retain 115 lb as the performed load; no further award until all sets reach 12.",
       "next_action_history": [
         {
           "decision_id": 494,
@@ -14984,6 +15551,44 @@
           },
           "load": 110,
           "units": "lb"
+        },
+        {
+          "stage": "D",
+          "sets": 3,
+          "rep_range": [
+            8,
+            12
+          ],
+          "target_rir_range": [
+            2,
+            2
+          ],
+          "minimum_rir": 2,
+          "rest_seconds": 120,
+          "decision_id": 516,
+          "action": "hold-load",
+          "status": "prescribed-not-performed",
+          "for_date": "2026-11-28",
+          "scheduled_day": "Saturday",
+          "template_day": "Sunday",
+          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+          "reason": "November 23: 110×9/10/8 at RIR 2/2/2. Hold 110 lb; build toward 12 on all three sets.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 516,
+            "recorded_at": "2026-11-28T13:30:59-05:00",
+            "for_date": "2026-11-28",
+            "observed": false,
+            "reason": "Standing athlete default supplies ordinary readiness. Not being in the mood to run is a scheduling preference, not a report of poor recovery, fatigue, pain or illness. Existing local limits remain."
+          },
+          "load": 110,
+          "units": "lb",
+          "preview": false,
+          "prescription_id": "hybrid-2026-10-26-sat-legs-516",
+          "schedule_override_id": "2026-11-23-week-five-reschedule",
+          "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
+          "prescription_source": "../history/adjustments.md#2026-11-28--swap-weekend-legs-and-run"
         }
       ],
       "skipped_sessions": [
@@ -14996,26 +15601,27 @@
         }
       ],
       "progression_review": {
-        "decision_id": 509,
-        "date": "2026-11-23",
-        "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
-        "source_session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
-        "first_normal_exposure_completed": true,
+        "decision_id": 517,
+        "date": "2026-11-28",
+        "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
+        "source_session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
         "all_prescribed_sets_reported": true,
         "all_sets_at_rep_ceiling": false,
+        "all_sets_at_same_load": true,
         "intended_rir_or_more_reserve": true,
         "qualifying_exposures": 0,
         "required_qualifying_exposures": 1,
         "load_increase_earned": false,
-        "reason": "November 23: 110×9/10/8 at RIR 2/2/2. Full three-set dose meets range and effort. Hold 110 lb while building toward 12 on every set; no qualifying exposure."
+        "progression_eligible": true,
+        "reason": "November 28: 115×10/10/10 at RIR 2, above the prescribed 110. All three sets demonstrate 115 lb within range and intended reserve. Retain 115 lb as the performed load; no further award until all sets reach 12."
       },
       "first_set_anchor": {
-        "date": "2026-11-23",
-        "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
-        "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+        "date": "2026-11-28",
+        "session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+        "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
         "stage": "D",
-        "load": 110,
-        "reps": 9,
+        "load": 115,
+        "reps": 10,
         "rir": 2,
         "equipment": "Seated leg curl machine",
         "setup": null,
@@ -15034,28 +15640,28 @@
           120
         ],
         "actual_rest_seconds": null,
-        "note": "First normal-D reference. Compare only matched slot, actual load, setup, range, set count, rest and first-set RIR. No imported ramp credit or unmatched-effort decline comparisons; actual rest and setup remain unreported."
+        "note": "New normal-D reference at actual higher load. Compare matched setup/rest/first-set RIR only; no old-load comparison or imported credit."
       },
       "comparable_sessions": [
         {
-          "date": "2026-11-23",
-          "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
-          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+          "date": "2026-11-28",
+          "session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+          "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
           "stage": "D",
           "sets": [
             {
-              "load": 110,
-              "reps": 9,
-              "rir": 2
-            },
-            {
-              "load": 110,
+              "load": 115,
               "reps": 10,
               "rir": 2
             },
             {
-              "load": 110,
-              "reps": 8,
+              "load": 115,
+              "reps": 10,
+              "rir": 2
+            },
+            {
+              "load": 115,
+              "reps": 10,
               "rir": 2
             }
           ],
@@ -15074,74 +15680,203 @@
             120
           ],
           "actual_rest_seconds": null,
-          "classification": "first-normal-stage-reference",
-          "comparison_count": 0
+          "classification": "new-load-reference",
+          "comparison_note": "Actual rest/setup unreported. Preserve original fixed anchor where load/first-set RIR remain matched."
+        }
+      ],
+      "completed_prescription": {
+        "stage": "D",
+        "sets": 3,
+        "rep_range": [
+          8,
+          12
+        ],
+        "target_rir_range": [
+          2,
+          2
+        ],
+        "minimum_rir": 2,
+        "rest_seconds": 120,
+        "decision_id": 516,
+        "action": "hold-load",
+        "status": "completed",
+        "for_date": "2026-11-28",
+        "scheduled_day": "Saturday",
+        "template_day": "Sunday",
+        "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+        "reason": "November 23: 110×9/10/8 at RIR 2/2/2. Hold 110 lb; build toward 12 on all three sets.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 516,
+          "recorded_at": "2026-11-28T13:30:59-05:00",
+          "for_date": "2026-11-28",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary readiness. Not being in the mood to run is a scheduling preference, not a report of poor recovery, fatigue, pain or illness. Existing local limits remain."
+        },
+        "load": 110,
+        "units": "lb",
+        "preview": false,
+        "prescription_id": "hybrid-2026-10-26-sat-legs-516",
+        "schedule_override_id": "2026-11-23-week-five-reschedule",
+        "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
+        "prescription_source": "../history/adjustments.md#2026-11-28--swap-weekend-legs-and-run",
+        "completed_on": "2026-11-28",
+        "completion_decision_id": 517,
+        "actual_session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+        "actual_source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday"
+      },
+      "progression_review_history": [
+        {
+          "decision_id": 509,
+          "date": "2026-11-23",
+          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+          "source_session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
+          "first_normal_exposure_completed": true,
+          "all_prescribed_sets_reported": true,
+          "all_sets_at_rep_ceiling": false,
+          "intended_rir_or_more_reserve": true,
+          "qualifying_exposures": 0,
+          "required_qualifying_exposures": 1,
+          "load_increase_earned": false,
+          "reason": "November 23: 110×9/10/8 at RIR 2/2/2. Full three-set dose meets range and effort. Hold 110 lb while building toward 12 on every set; no qualifying exposure."
+        }
+      ],
+      "first_set_anchor_history": [
+        {
+          "date": "2026-11-23",
+          "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
+          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+          "stage": "D",
+          "load": 110,
+          "reps": 9,
+          "rir": 2,
+          "equipment": "Seated leg curl machine",
+          "setup": null,
+          "rep_range": [
+            8,
+            12
+          ],
+          "prescribed_sets": 3,
+          "prescribed_rir_by_set": [
+            "2",
+            "2",
+            "2"
+          ],
+          "rest_seconds": [
+            120,
+            120
+          ],
+          "actual_rest_seconds": null,
+          "note": "First normal-D reference. Compare only matched slot, actual load, setup, range, set count, rest and first-set RIR. No imported ramp credit or unmatched-effort decline comparisons; actual rest and setup remain unreported."
+        }
+      ],
+      "comparable_sessions_history": [
+        {
+          "decision_id": 517,
+          "reason": "Load changed; preserve former reference and observations.",
+          "sessions": [
+            {
+              "date": "2026-11-23",
+              "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
+              "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+              "stage": "D",
+              "sets": [
+                {
+                  "load": 110,
+                  "reps": 9,
+                  "rir": 2
+                },
+                {
+                  "load": 110,
+                  "reps": 10,
+                  "rir": 2
+                },
+                {
+                  "load": 110,
+                  "reps": 8,
+                  "rir": 2
+                }
+              ],
+              "first_set_rir": 2,
+              "prescribed_rir_by_set": [
+                "2",
+                "2",
+                "2"
+              ],
+              "rep_range": [
+                8,
+                12
+              ],
+              "rest_seconds": [
+                120,
+                120
+              ],
+              "actual_rest_seconds": null,
+              "classification": "first-normal-stage-reference",
+              "comparison_count": 0
+            }
+          ]
         }
       ]
     },
     "L5": {
       "exercise": "Leg extension",
-      "load": 125,
+      "load": 130,
       "units": "lb",
       "equipment": "Leg extension machine",
       "setup": null,
       "load_convention": "Athlete-reported lb notation; machine model/settings and stack/plate/sled convention not reported. Retain the same setup and notation.",
       "load_status": "established",
-      "load_source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+      "load_source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
       "last_actual": {
-        "date": "2026-11-23",
-        "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
-        "prescription_id": "hybrid-2026-10-26-mon-legs-508",
-        "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+        "date": "2026-11-28",
+        "session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+        "prescription_id": "hybrid-2026-10-26-sat-legs-516",
+        "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
         "stage": "D",
-        "scheduled_day": "Monday",
+        "scheduled_day": "Saturday",
         "template_day": "Sunday",
         "schedule_override_id": "2026-11-23-week-five-reschedule",
+        "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
         "sets": [
           {
-            "load": 125,
+            "load": 130,
             "reps": 15,
             "rir": 2
           },
           {
-            "load": 125,
+            "load": 130,
             "reps": 15,
             "rir": 2
           },
           {
-            "load": 125,
-            "reps": 15,
+            "load": 130,
+            "reps": 13,
             "rir": 2
           }
         ],
         "prescribed": {
-          "load": 125,
-          "units": "lb",
-          "sets": 3,
-          "rep_range": [
-            10,
-            15
-          ],
-          "target_rir_range": [
-            1,
-            2
-          ],
-          "minimum_rir": 1,
-          "rest_seconds": 120
+          "slotId": "L5",
+          "exercise": "Leg extension",
+          "load": "Calibrate — smallest increment above 125 lb",
+          "setsReps": "3×10–15",
+          "rir": "1–2",
+          "rest": "2 min"
         },
         "progression_eligible": true,
-        "qualifies_for_load_increase": true,
-        "reason": "November 23: 125×15/15/15 at RIR 2/2/2. All three normal-D sets reached 15 at intended reserve. Earn the smallest available increment for the next matching exposure; exact increment is unreported and unselected. Keep 125 lb as the performed load until a higher load is actually completed.",
+        "qualifies_for_load_increase": false,
+        "reason": "November 28: 130×15/15/13 at RIR 2. The earned increase applied in #516 is now performed at 130. Hold 130 lb; the third set did not reach 15, so no new award or repeated consumption of the November 23 source.",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 509,
-          "recorded_at": "2026-11-23T21:07:34-05:00",
+          "decision_id": 517,
+          "recorded_at": "2026-11-28T19:57:25-05:00",
           "observed": false,
-          "reason": "Standing athlete default supplies ordinary post-session recovery. No new Achilles or ab symptom response, equipment change or observed next-day recovery is supplied; retain existing local restrictions."
+          "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits."
         }
       },
-      "new_exposure_count": 5,
+      "new_exposure_count": 6,
       "next_action": {
         "stage": "D",
         "sets": 3,
@@ -15155,39 +15890,23 @@
         ],
         "minimum_rir": 1,
         "rest_seconds": 120,
-        "decision_id": 516,
-        "action": "apply-earned-smallest-increment",
-        "status": "prescribed-not-performed",
-        "for_date": "2026-11-28",
-        "scheduled_day": "Saturday",
-        "template_day": "Sunday",
-        "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
-        "reason": "November 23: 125×15/15/15 at RIR 2. Apply the earned smallest available increment above 125 lb once; calibrate 3×10–15 at 1–2 RIR. Exact increment is unreported. If it prevents the rep floor, use a smaller increment if available or hold 125 and review. Actual load remains 125 until performed.",
+        "decision_id": 517,
+        "action": "hold-load-and-build-reps",
+        "status": "recommendation-for-next-matching-exposure",
+        "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
+        "reason": "November 28: 130×15/15/13 at RIR 2. The earned increase applied in #516 is now performed at 130. Hold 130 lb; the third set did not reach 15, so no new award or repeated consumption of the November 23 source.",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 516,
-          "recorded_at": "2026-11-28T13:30:59-05:00",
-          "for_date": "2026-11-28",
+          "decision_id": 517,
+          "recorded_at": "2026-11-28T19:57:25-05:00",
           "observed": false,
-          "reason": "Standing athlete default supplies ordinary readiness. Not being in the mood to run is a scheduling preference, not a report of poor recovery, fatigue, pain or illness. Existing local limits remain."
+          "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits."
         },
-        "load_lb": null,
-        "application_status": "applied-to-prescription-not-performed",
-        "qualification_source_session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
-        "qualification_source_consumed": true,
-        "increment_availability": "unreported",
-        "increment_lb": null,
-        "load_selection": "Use the smallest available increment on the same equipment and load convention; numeric amount is unreported and remains unselected.",
-        "calibration": "If the smallest increment prevents 10 reps at intended reserve, use a smaller increment if available or hold 125 lb and review.",
-        "preview": false,
-        "prescription_id": "hybrid-2026-10-26-sat-legs-516",
-        "schedule_override_id": "2026-11-23-week-five-reschedule",
-        "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
-        "prescription_source": "../history/adjustments.md#2026-11-28--swap-weekend-legs-and-run",
-        "qualification_source_applied_prescription_id": "hybrid-2026-10-26-sat-legs-516",
-        "qualification_source_applied_on": "2026-11-28",
-        "qualification_source_application_decision_id": 516
+        "scheduled_day": "Sunday",
+        "template_day": "Sunday",
+        "for_date": "2026-12-06",
+        "load_lb": 130
       },
       "actual_history": [
         {
@@ -15267,10 +15986,63 @@
             "type": "higher-than-prescribed-load",
             "reason": "November 15: 125×15/15/15 at RIR 3, instead of prescribed 100 lb. Retain the demonstrated three-set load. Reaching the rep ceiling during Stage C earns no further load increase."
           }
+        },
+        {
+          "date": "2026-11-23",
+          "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
+          "prescription_id": "hybrid-2026-10-26-mon-legs-508",
+          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+          "stage": "D",
+          "scheduled_day": "Monday",
+          "template_day": "Sunday",
+          "schedule_override_id": "2026-11-23-week-five-reschedule",
+          "sets": [
+            {
+              "load": 125,
+              "reps": 15,
+              "rir": 2
+            },
+            {
+              "load": 125,
+              "reps": 15,
+              "rir": 2
+            },
+            {
+              "load": 125,
+              "reps": 15,
+              "rir": 2
+            }
+          ],
+          "prescribed": {
+            "load": 125,
+            "units": "lb",
+            "sets": 3,
+            "rep_range": [
+              10,
+              15
+            ],
+            "target_rir_range": [
+              1,
+              2
+            ],
+            "minimum_rir": 1,
+            "rest_seconds": 120
+          },
+          "progression_eligible": true,
+          "qualifies_for_load_increase": true,
+          "reason": "November 23: 125×15/15/15 at RIR 2/2/2. All three normal-D sets reached 15 at intended reserve. Earn the smallest available increment for the next matching exposure; exact increment is unreported and unselected. Keep 125 lb as the performed load until a higher load is actually completed.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 509,
+            "recorded_at": "2026-11-23T21:07:34-05:00",
+            "observed": false,
+            "reason": "Standing athlete default supplies ordinary post-session recovery. No new Achilles or ab symptom response, equipment change or observed next-day recovery is supplied; retain existing local restrictions."
+          }
         }
       ],
       "qualifying_exposures": 0,
-      "note": "November 23: 125×15/15/15 at RIR 2/2/2. All three normal-D sets reached 15 at intended reserve. Earn the smallest available increment for the next matching exposure; exact increment is unreported and unselected. Keep 125 lb as the performed load until a higher load is actually completed.",
+      "note": "November 28: 130×15/15/13 at RIR 2. The earned increase applied in #516 is now performed at 130. Hold 130 lb; the third set did not reach 15, so no new award or repeated consumption of the November 23 source.",
       "next_action_history": [
         {
           "decision_id": 494,
@@ -15404,6 +16176,53 @@
           "increment_lb": null,
           "load_selection": "Use the smallest available increment on the same equipment and load convention; numeric amount is unreported and remains unselected.",
           "calibration": "If the smallest increment prevents 10 reps at intended reserve, use a smaller increment if available or hold 125 lb and review."
+        },
+        {
+          "stage": "D",
+          "sets": 3,
+          "rep_range": [
+            10,
+            15
+          ],
+          "target_rir_range": [
+            1,
+            2
+          ],
+          "minimum_rir": 1,
+          "rest_seconds": 120,
+          "decision_id": 516,
+          "action": "apply-earned-smallest-increment",
+          "status": "prescribed-not-performed",
+          "for_date": "2026-11-28",
+          "scheduled_day": "Saturday",
+          "template_day": "Sunday",
+          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+          "reason": "November 23: 125×15/15/15 at RIR 2. Apply the earned smallest available increment above 125 lb once; calibrate 3×10–15 at 1–2 RIR. Exact increment is unreported. If it prevents the rep floor, use a smaller increment if available or hold 125 and review. Actual load remains 125 until performed.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 516,
+            "recorded_at": "2026-11-28T13:30:59-05:00",
+            "for_date": "2026-11-28",
+            "observed": false,
+            "reason": "Standing athlete default supplies ordinary readiness. Not being in the mood to run is a scheduling preference, not a report of poor recovery, fatigue, pain or illness. Existing local limits remain."
+          },
+          "load_lb": null,
+          "application_status": "applied-to-prescription-not-performed",
+          "qualification_source_session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
+          "qualification_source_consumed": true,
+          "increment_availability": "unreported",
+          "increment_lb": null,
+          "load_selection": "Use the smallest available increment on the same equipment and load convention; numeric amount is unreported and remains unselected.",
+          "calibration": "If the smallest increment prevents 10 reps at intended reserve, use a smaller increment if available or hold 125 lb and review.",
+          "preview": false,
+          "prescription_id": "hybrid-2026-10-26-sat-legs-516",
+          "schedule_override_id": "2026-11-23-week-five-reschedule",
+          "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
+          "prescription_source": "../history/adjustments.md#2026-11-28--swap-weekend-legs-and-run",
+          "qualification_source_applied_prescription_id": "hybrid-2026-10-26-sat-legs-516",
+          "qualification_source_applied_on": "2026-11-28",
+          "qualification_source_application_decision_id": 516
         }
       ],
       "skipped_sessions": [
@@ -15416,25 +16235,26 @@
         }
       ],
       "progression_review": {
-        "decision_id": 509,
-        "date": "2026-11-23",
-        "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
-        "source_session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
-        "first_normal_exposure_completed": true,
+        "decision_id": 517,
+        "date": "2026-11-28",
+        "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
+        "source_session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
         "all_prescribed_sets_reported": true,
-        "all_sets_at_rep_ceiling": true,
+        "all_sets_at_rep_ceiling": false,
+        "all_sets_at_same_load": true,
         "intended_rir_or_more_reserve": true,
-        "qualifying_exposures": 1,
+        "qualifying_exposures": 0,
         "required_qualifying_exposures": 1,
-        "load_increase_earned": true,
-        "reason": "November 23: 125×15/15/15 at RIR 2/2/2. All three normal-D sets reached 15 at intended reserve. Earn the smallest available increment for the next matching exposure; exact increment is unreported and unselected. Keep 125 lb as the performed load until a higher load is actually completed."
+        "load_increase_earned": false,
+        "progression_eligible": true,
+        "reason": "November 28: 130×15/15/13 at RIR 2. The earned increase applied in #516 is now performed at 130. Hold 130 lb; the third set did not reach 15, so no new award or repeated consumption of the November 23 source."
       },
       "first_set_anchor": {
-        "date": "2026-11-23",
-        "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
-        "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+        "date": "2026-11-28",
+        "session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+        "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
         "stage": "D",
-        "load": 125,
+        "load": 130,
         "reps": 15,
         "rir": 2,
         "equipment": "Leg extension machine",
@@ -15454,29 +16274,28 @@
           120
         ],
         "actual_rest_seconds": null,
-        "note": "First normal-D reference. Compare only matched slot, actual load, setup, range, set count, rest and first-set RIR. No imported ramp credit or unmatched-effort decline comparisons; actual rest and setup remain unreported.",
-        "pending_load_change": "Earned increment applied to prescription #516; establish new load reference only after actual performance."
+        "note": "New normal-D reference at actual higher load. Compare matched setup/rest/first-set RIR only; no old-load comparison or imported credit."
       },
       "comparable_sessions": [
         {
-          "date": "2026-11-23",
-          "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
-          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+          "date": "2026-11-28",
+          "session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+          "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
           "stage": "D",
           "sets": [
             {
-              "load": 125,
+              "load": 130,
               "reps": 15,
               "rir": 2
             },
             {
-              "load": 125,
+              "load": 130,
               "reps": 15,
               "rir": 2
             },
             {
-              "load": 125,
-              "reps": 15,
+              "load": 130,
+              "reps": 13,
               "rir": 2
             }
           ],
@@ -15495,8 +16314,8 @@
             120
           ],
           "actual_rest_seconds": null,
-          "classification": "first-normal-stage-reference",
-          "comparison_count": 0
+          "classification": "new-load-reference",
+          "comparison_note": "Actual rest/setup unreported. Preserve original fixed anchor where load/first-set RIR remain matched."
         }
       ],
       "qualification_reset_history": [
@@ -15508,66 +16327,215 @@
           "new_count": 0,
           "reason": "Earned increment applied once to this changed-load prescription; reset before the new exposure. No heavier actual inferred."
         }
+      ],
+      "completed_prescription": {
+        "stage": "D",
+        "sets": 3,
+        "rep_range": [
+          10,
+          15
+        ],
+        "target_rir_range": [
+          1,
+          2
+        ],
+        "minimum_rir": 1,
+        "rest_seconds": 120,
+        "decision_id": 516,
+        "action": "apply-earned-smallest-increment",
+        "status": "completed",
+        "for_date": "2026-11-28",
+        "scheduled_day": "Saturday",
+        "template_day": "Sunday",
+        "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+        "reason": "November 23: 125×15/15/15 at RIR 2. Apply the earned smallest available increment above 125 lb once; calibrate 3×10–15 at 1–2 RIR. Exact increment is unreported. If it prevents the rep floor, use a smaller increment if available or hold 125 and review. Actual load remains 125 until performed.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 516,
+          "recorded_at": "2026-11-28T13:30:59-05:00",
+          "for_date": "2026-11-28",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary readiness. Not being in the mood to run is a scheduling preference, not a report of poor recovery, fatigue, pain or illness. Existing local limits remain."
+        },
+        "load_lb": null,
+        "application_status": "performed",
+        "qualification_source_session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
+        "qualification_source_consumed": true,
+        "increment_availability": "unreported",
+        "increment_lb": null,
+        "load_selection": "Use the smallest available increment on the same equipment and load convention; numeric amount is unreported and remains unselected.",
+        "calibration": "If the smallest increment prevents 10 reps at intended reserve, use a smaller increment if available or hold 125 lb and review.",
+        "preview": false,
+        "prescription_id": "hybrid-2026-10-26-sat-legs-516",
+        "schedule_override_id": "2026-11-23-week-five-reschedule",
+        "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
+        "prescription_source": "../history/adjustments.md#2026-11-28--swap-weekend-legs-and-run",
+        "qualification_source_applied_prescription_id": "hybrid-2026-10-26-sat-legs-516",
+        "qualification_source_applied_on": "2026-11-28",
+        "qualification_source_application_decision_id": 516,
+        "completed_on": "2026-11-28",
+        "completion_decision_id": 517,
+        "actual_session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+        "actual_source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
+        "performed_loads_lb": [
+          130,
+          130,
+          130
+        ]
+      },
+      "progression_review_history": [
+        {
+          "decision_id": 509,
+          "date": "2026-11-23",
+          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+          "source_session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
+          "first_normal_exposure_completed": true,
+          "all_prescribed_sets_reported": true,
+          "all_sets_at_rep_ceiling": true,
+          "intended_rir_or_more_reserve": true,
+          "qualifying_exposures": 1,
+          "required_qualifying_exposures": 1,
+          "load_increase_earned": true,
+          "reason": "November 23: 125×15/15/15 at RIR 2/2/2. All three normal-D sets reached 15 at intended reserve. Earn the smallest available increment for the next matching exposure; exact increment is unreported and unselected. Keep 125 lb as the performed load until a higher load is actually completed."
+        }
+      ],
+      "first_set_anchor_history": [
+        {
+          "date": "2026-11-23",
+          "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
+          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+          "stage": "D",
+          "load": 125,
+          "reps": 15,
+          "rir": 2,
+          "equipment": "Leg extension machine",
+          "setup": null,
+          "rep_range": [
+            10,
+            15
+          ],
+          "prescribed_sets": 3,
+          "prescribed_rir_by_set": [
+            "1–2",
+            "1–2",
+            "1–2"
+          ],
+          "rest_seconds": [
+            120,
+            120
+          ],
+          "actual_rest_seconds": null,
+          "note": "First normal-D reference. Compare only matched slot, actual load, setup, range, set count, rest and first-set RIR. No imported ramp credit or unmatched-effort decline comparisons; actual rest and setup remain unreported.",
+          "pending_load_change": "Earned increment applied to prescription #516; establish new load reference only after actual performance."
+        }
+      ],
+      "comparable_sessions_history": [
+        {
+          "decision_id": 517,
+          "reason": "Load changed; preserve former reference and observations.",
+          "sessions": [
+            {
+              "date": "2026-11-23",
+              "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
+              "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+              "stage": "D",
+              "sets": [
+                {
+                  "load": 125,
+                  "reps": 15,
+                  "rir": 2
+                },
+                {
+                  "load": 125,
+                  "reps": 15,
+                  "rir": 2
+                },
+                {
+                  "load": 125,
+                  "reps": 15,
+                  "rir": 2
+                }
+              ],
+              "first_set_rir": 2,
+              "prescribed_rir_by_set": [
+                "1–2",
+                "1–2",
+                "1–2"
+              ],
+              "rep_range": [
+                10,
+                15
+              ],
+              "rest_seconds": [
+                120,
+                120
+              ],
+              "actual_rest_seconds": null,
+              "classification": "first-normal-stage-reference",
+              "comparison_count": 0
+            }
+          ]
+        }
       ]
     },
     "L6": {
       "exercise": "Loaded 45-degree back extension",
-      "load": 25,
+      "load": 30.8,
       "units": "lb",
       "equipment": "45-degree back-extension bench",
       "setup": null,
       "load_convention": "Added load as reported; implement/position not reported.",
       "load_status": "established",
-      "load_source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+      "load_source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
       "last_actual": {
-        "date": "2026-11-23",
-        "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
-        "prescription_id": "hybrid-2026-10-26-mon-legs-508",
-        "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+        "date": "2026-11-28",
+        "session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+        "prescription_id": "hybrid-2026-10-26-sat-legs-516",
+        "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
         "stage": "D",
-        "scheduled_day": "Monday",
+        "scheduled_day": "Saturday",
         "template_day": "Sunday",
         "schedule_override_id": "2026-11-23-week-five-reschedule",
+        "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
         "sets": [
           {
-            "load": 25,
+            "load": 26.2,
             "reps": 12,
-            "rir": 2
+            "rir": 5
           },
           {
-            "load": 25,
+            "load": 30.8,
             "reps": 12,
             "rir": 5
           }
         ],
         "prescribed": {
-          "load": 25,
-          "units": "lb",
-          "sets": 2,
-          "rep_range": [
-            8,
-            12
-          ],
-          "target_rir_range": [
-            2,
-            2
-          ],
-          "minimum_rir": 2,
-          "rest_seconds": 120
+          "slotId": "L6",
+          "exercise": "45-degree back extension",
+          "load": "Calibrate — smallest increment above 25 lb",
+          "setsReps": "2×8–12",
+          "rir": "2",
+          "rest": "2 min"
         },
-        "progression_eligible": true,
-        "qualifies_for_load_increase": true,
-        "reason": "November 23: 25×12/12 at RIR 2/5. Both normal-D sets reached 12 at intended reserve or more; final RIR 5 qualifies as extra reserve. Earn the smallest available increment for the next matching exposure, with amount/implement availability still unreported. Keep 25 lb as the performed load.",
+        "progression_eligible": false,
+        "qualifies_for_load_increase": false,
+        "reason": "November 28: 26.2×12 at RIR 5, then 30.8×12 at RIR 5. Preserve both exact loads in the existing lb convention. Use 30.8 lb as the next starting calibration for two sets of 8–12 at 2 RIR. One set at 30.8 does not validate both sets or earn another increase. Reduce if the later set cannot meet eight at the intended reserve.",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 509,
-          "recorded_at": "2026-11-23T21:07:34-05:00",
+          "decision_id": 517,
+          "recorded_at": "2026-11-28T19:57:25-05:00",
           "observed": false,
-          "reason": "Standing athlete default supplies ordinary post-session recovery. No new Achilles or ab symptom response, equipment change or observed next-day recovery is supplied; retain existing local restrictions."
-        }
+          "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits."
+        },
+        "mixed_loads": true,
+        "highest_single_set_load_lb": 30.8,
+        "full_two_set_dose_at_highest_load_validated": false,
+        "units": "lb",
+        "units_basis": "Existing slot load convention; preserve athlete decimals literally, no conversion or equipment change inferred."
       },
-      "new_exposure_count": 5,
+      "new_exposure_count": 6,
       "next_action": {
         "stage": "D",
         "sets": 2,
@@ -15581,39 +16549,25 @@
         ],
         "minimum_rir": 2,
         "rest_seconds": 120,
-        "decision_id": 516,
-        "action": "apply-earned-smallest-increment",
-        "status": "prescribed-not-performed",
-        "for_date": "2026-11-28",
-        "scheduled_day": "Saturday",
-        "template_day": "Sunday",
-        "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
-        "reason": "November 23: 25×12/12 at RIR 2/5. Both sets qualify with intended reserve or more. Apply the smallest available increment above 25 lb once; calibrate 2×8–12 at 2 RIR. Exact increment is unreported. If it prevents the floor, use a smaller increment if available or hold 25 and review. Actual load remains 25 until performed.",
+        "decision_id": 517,
+        "action": "retain-single-set-reference-and-calibrate-full-dose",
+        "status": "recommendation-for-next-matching-exposure",
+        "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
+        "reason": "November 28: 26.2×12 at RIR 5, then 30.8×12 at RIR 5. Preserve both exact loads in the existing lb convention. Use 30.8 lb as the next starting calibration for two sets of 8–12 at 2 RIR. One set at 30.8 does not validate both sets or earn another increase. Reduce if the later set cannot meet eight at the intended reserve.",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 516,
-          "recorded_at": "2026-11-28T13:30:59-05:00",
-          "for_date": "2026-11-28",
+          "decision_id": 517,
+          "recorded_at": "2026-11-28T19:57:25-05:00",
           "observed": false,
-          "reason": "Standing athlete default supplies ordinary readiness. Not being in the mood to run is a scheduling preference, not a report of poor recovery, fatigue, pain or illness. Existing local limits remain."
+          "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits."
         },
-        "load_lb": null,
-        "application_status": "applied-to-prescription-not-performed",
-        "qualification_source_session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
-        "qualification_source_consumed": true,
-        "increment_availability": "unreported",
-        "increment_lb": null,
-        "load_selection": "Use the smallest available increment on the same equipment and load convention; numeric amount is unreported and remains unselected.",
-        "calibration": "If the smallest increment prevents 8 reps at intended reserve, use a smaller increment if available or hold 25 lb and review.",
-        "preview": false,
-        "prescription_id": "hybrid-2026-10-26-sat-legs-516",
-        "schedule_override_id": "2026-11-23-week-five-reschedule",
-        "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
-        "prescription_source": "../history/adjustments.md#2026-11-28--swap-weekend-legs-and-run",
-        "qualification_source_applied_prescription_id": "hybrid-2026-10-26-sat-legs-516",
-        "qualification_source_applied_on": "2026-11-28",
-        "qualification_source_application_decision_id": 516
+        "scheduled_day": "Sunday",
+        "template_day": "Sunday",
+        "for_date": "2026-12-06",
+        "load_lb": 30.8,
+        "full_dose_at_reference_load_validated": false,
+        "calibration": "Start 30.8 lb for 2×8–12 at 2 RIR; reduce if the later set cannot meet eight with that reserve. No further increase before a qualifying full dose."
       },
       "actual_history": [
         {
@@ -15673,10 +16627,58 @@
           ],
           "progression_eligible": false,
           "reason": "Stage-C ramp; no ordinary loading, qualification or plateau credit. All reported sets meet the prescribed rep ranges and effort limits; actual load changes remain separate from the original prescription."
+        },
+        {
+          "date": "2026-11-23",
+          "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
+          "prescription_id": "hybrid-2026-10-26-mon-legs-508",
+          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+          "stage": "D",
+          "scheduled_day": "Monday",
+          "template_day": "Sunday",
+          "schedule_override_id": "2026-11-23-week-five-reschedule",
+          "sets": [
+            {
+              "load": 25,
+              "reps": 12,
+              "rir": 2
+            },
+            {
+              "load": 25,
+              "reps": 12,
+              "rir": 5
+            }
+          ],
+          "prescribed": {
+            "load": 25,
+            "units": "lb",
+            "sets": 2,
+            "rep_range": [
+              8,
+              12
+            ],
+            "target_rir_range": [
+              2,
+              2
+            ],
+            "minimum_rir": 2,
+            "rest_seconds": 120
+          },
+          "progression_eligible": true,
+          "qualifies_for_load_increase": true,
+          "reason": "November 23: 25×12/12 at RIR 2/5. Both normal-D sets reached 12 at intended reserve or more; final RIR 5 qualifies as extra reserve. Earn the smallest available increment for the next matching exposure, with amount/implement availability still unreported. Keep 25 lb as the performed load.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 509,
+            "recorded_at": "2026-11-23T21:07:34-05:00",
+            "observed": false,
+            "reason": "Standing athlete default supplies ordinary post-session recovery. No new Achilles or ab symptom response, equipment change or observed next-day recovery is supplied; retain existing local restrictions."
+          }
         }
       ],
       "qualifying_exposures": 0,
-      "note": "November 23: 25×12/12 at RIR 2/5. Both normal-D sets reached 12 at intended reserve or more; final RIR 5 qualifies as extra reserve. Earn the smallest available increment for the next matching exposure, with amount/implement availability still unreported. Keep 25 lb as the performed load.",
+      "note": "November 28: 26.2×12 at RIR 5, then 30.8×12 at RIR 5. Preserve both exact loads in the existing lb convention. Use 30.8 lb as the next starting calibration for two sets of 8–12 at 2 RIR. One set at 30.8 does not validate both sets or earn another increase. Reduce if the later set cannot meet eight at the intended reserve.",
       "next_action_history": [
         {
           "decision_id": 494,
@@ -15810,6 +16812,53 @@
           "increment_lb": null,
           "load_selection": "Use the smallest available increment on the same equipment and load convention; numeric amount is unreported and remains unselected.",
           "calibration": "If the smallest increment prevents 8 reps at intended reserve, use a smaller increment if available or hold 25 lb and review."
+        },
+        {
+          "stage": "D",
+          "sets": 2,
+          "rep_range": [
+            8,
+            12
+          ],
+          "target_rir_range": [
+            2,
+            2
+          ],
+          "minimum_rir": 2,
+          "rest_seconds": 120,
+          "decision_id": 516,
+          "action": "apply-earned-smallest-increment",
+          "status": "prescribed-not-performed",
+          "for_date": "2026-11-28",
+          "scheduled_day": "Saturday",
+          "template_day": "Sunday",
+          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+          "reason": "November 23: 25×12/12 at RIR 2/5. Both sets qualify with intended reserve or more. Apply the smallest available increment above 25 lb once; calibrate 2×8–12 at 2 RIR. Exact increment is unreported. If it prevents the floor, use a smaller increment if available or hold 25 and review. Actual load remains 25 until performed.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 516,
+            "recorded_at": "2026-11-28T13:30:59-05:00",
+            "for_date": "2026-11-28",
+            "observed": false,
+            "reason": "Standing athlete default supplies ordinary readiness. Not being in the mood to run is a scheduling preference, not a report of poor recovery, fatigue, pain or illness. Existing local limits remain."
+          },
+          "load_lb": null,
+          "application_status": "applied-to-prescription-not-performed",
+          "qualification_source_session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
+          "qualification_source_consumed": true,
+          "increment_availability": "unreported",
+          "increment_lb": null,
+          "load_selection": "Use the smallest available increment on the same equipment and load convention; numeric amount is unreported and remains unselected.",
+          "calibration": "If the smallest increment prevents 8 reps at intended reserve, use a smaller increment if available or hold 25 lb and review.",
+          "preview": false,
+          "prescription_id": "hybrid-2026-10-26-sat-legs-516",
+          "schedule_override_id": "2026-11-23-week-five-reschedule",
+          "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
+          "prescription_source": "../history/adjustments.md#2026-11-28--swap-weekend-legs-and-run",
+          "qualification_source_applied_prescription_id": "hybrid-2026-10-26-sat-legs-516",
+          "qualification_source_applied_on": "2026-11-28",
+          "qualification_source_application_decision_id": 516
         }
       ],
       "skipped_sessions": [
@@ -15822,82 +16871,22 @@
         }
       ],
       "progression_review": {
-        "decision_id": 509,
-        "date": "2026-11-23",
-        "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
-        "source_session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
-        "first_normal_exposure_completed": true,
+        "decision_id": 517,
+        "date": "2026-11-28",
+        "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
+        "source_session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
         "all_prescribed_sets_reported": true,
         "all_sets_at_rep_ceiling": true,
+        "all_sets_at_same_load": false,
         "intended_rir_or_more_reserve": true,
-        "qualifying_exposures": 1,
+        "qualifying_exposures": 0,
         "required_qualifying_exposures": 1,
-        "load_increase_earned": true,
-        "reason": "November 23: 25×12/12 at RIR 2/5. Both normal-D sets reached 12 at intended reserve or more; final RIR 5 qualifies as extra reserve. Earn the smallest available increment for the next matching exposure, with amount/implement availability still unreported. Keep 25 lb as the performed load."
+        "load_increase_earned": false,
+        "progression_eligible": false,
+        "reason": "November 28: 26.2×12 at RIR 5, then 30.8×12 at RIR 5. Preserve both exact loads in the existing lb convention. Use 30.8 lb as the next starting calibration for two sets of 8–12 at 2 RIR. One set at 30.8 does not validate both sets or earn another increase. Reduce if the later set cannot meet eight at the intended reserve."
       },
-      "first_set_anchor": {
-        "date": "2026-11-23",
-        "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
-        "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
-        "stage": "D",
-        "load": 25,
-        "reps": 12,
-        "rir": 2,
-        "equipment": "45-degree back-extension bench",
-        "setup": null,
-        "rep_range": [
-          8,
-          12
-        ],
-        "prescribed_sets": 2,
-        "prescribed_rir_by_set": [
-          "2",
-          "2"
-        ],
-        "rest_seconds": [
-          120,
-          120
-        ],
-        "actual_rest_seconds": null,
-        "note": "First normal-D reference. Compare only matched slot, actual load, setup, range, set count, rest and first-set RIR. No imported ramp credit or unmatched-effort decline comparisons; actual rest and setup remain unreported.",
-        "pending_load_change": "Earned increment applied to prescription #516; establish new load reference only after actual performance."
-      },
-      "comparable_sessions": [
-        {
-          "date": "2026-11-23",
-          "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
-          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
-          "stage": "D",
-          "sets": [
-            {
-              "load": 25,
-              "reps": 12,
-              "rir": 2
-            },
-            {
-              "load": 25,
-              "reps": 12,
-              "rir": 5
-            }
-          ],
-          "first_set_rir": 2,
-          "prescribed_rir_by_set": [
-            "2",
-            "2"
-          ],
-          "rep_range": [
-            8,
-            12
-          ],
-          "rest_seconds": [
-            120,
-            120
-          ],
-          "actual_rest_seconds": null,
-          "classification": "first-normal-stage-reference",
-          "comparison_count": 0
-        }
-      ],
+      "first_set_anchor": null,
+      "comparable_sessions": [],
       "qualification_reset_history": [
         {
           "decision_id": 516,
@@ -15906,6 +16895,170 @@
           "previous_count": 1,
           "new_count": 0,
           "reason": "Earned increment applied once to this changed-load prescription; reset before the new exposure. No heavier actual inferred."
+        }
+      ],
+      "completed_prescription": {
+        "stage": "D",
+        "sets": 2,
+        "rep_range": [
+          8,
+          12
+        ],
+        "target_rir_range": [
+          2,
+          2
+        ],
+        "minimum_rir": 2,
+        "rest_seconds": 120,
+        "decision_id": 516,
+        "action": "apply-earned-smallest-increment",
+        "status": "completed",
+        "for_date": "2026-11-28",
+        "scheduled_day": "Saturday",
+        "template_day": "Sunday",
+        "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+        "reason": "November 23: 25×12/12 at RIR 2/5. Both sets qualify with intended reserve or more. Apply the smallest available increment above 25 lb once; calibrate 2×8–12 at 2 RIR. Exact increment is unreported. If it prevents the floor, use a smaller increment if available or hold 25 and review. Actual load remains 25 until performed.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 516,
+          "recorded_at": "2026-11-28T13:30:59-05:00",
+          "for_date": "2026-11-28",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary readiness. Not being in the mood to run is a scheduling preference, not a report of poor recovery, fatigue, pain or illness. Existing local limits remain."
+        },
+        "load_lb": null,
+        "application_status": "performed",
+        "qualification_source_session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
+        "qualification_source_consumed": true,
+        "increment_availability": "unreported",
+        "increment_lb": null,
+        "load_selection": "Use the smallest available increment on the same equipment and load convention; numeric amount is unreported and remains unselected.",
+        "calibration": "If the smallest increment prevents 8 reps at intended reserve, use a smaller increment if available or hold 25 lb and review.",
+        "preview": false,
+        "prescription_id": "hybrid-2026-10-26-sat-legs-516",
+        "schedule_override_id": "2026-11-23-week-five-reschedule",
+        "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
+        "prescription_source": "../history/adjustments.md#2026-11-28--swap-weekend-legs-and-run",
+        "qualification_source_applied_prescription_id": "hybrid-2026-10-26-sat-legs-516",
+        "qualification_source_applied_on": "2026-11-28",
+        "qualification_source_application_decision_id": 516,
+        "completed_on": "2026-11-28",
+        "completion_decision_id": 517,
+        "actual_session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+        "actual_source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
+        "performed_loads_lb": [
+          26.2,
+          30.8
+        ]
+      },
+      "progression_review_history": [
+        {
+          "decision_id": 509,
+          "date": "2026-11-23",
+          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+          "source_session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
+          "first_normal_exposure_completed": true,
+          "all_prescribed_sets_reported": true,
+          "all_sets_at_rep_ceiling": true,
+          "intended_rir_or_more_reserve": true,
+          "qualifying_exposures": 1,
+          "required_qualifying_exposures": 1,
+          "load_increase_earned": true,
+          "reason": "November 23: 25×12/12 at RIR 2/5. Both normal-D sets reached 12 at intended reserve or more; final RIR 5 qualifies as extra reserve. Earn the smallest available increment for the next matching exposure, with amount/implement availability still unreported. Keep 25 lb as the performed load."
+        }
+      ],
+      "first_set_anchor_history": [
+        {
+          "date": "2026-11-23",
+          "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
+          "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+          "stage": "D",
+          "load": 25,
+          "reps": 12,
+          "rir": 2,
+          "equipment": "45-degree back-extension bench",
+          "setup": null,
+          "rep_range": [
+            8,
+            12
+          ],
+          "prescribed_sets": 2,
+          "prescribed_rir_by_set": [
+            "2",
+            "2"
+          ],
+          "rest_seconds": [
+            120,
+            120
+          ],
+          "actual_rest_seconds": null,
+          "note": "First normal-D reference. Compare only matched slot, actual load, setup, range, set count, rest and first-set RIR. No imported ramp credit or unmatched-effort decline comparisons; actual rest and setup remain unreported.",
+          "pending_load_change": "Earned increment applied to prescription #516; establish new load reference only after actual performance."
+        }
+      ],
+      "comparable_sessions_history": [
+        {
+          "decision_id": 517,
+          "reason": "Load changed; preserve former reference and observations.",
+          "sessions": [
+            {
+              "date": "2026-11-23",
+              "session_id": "hybrid-2026-10-26-w5-mon-2026-11-23",
+              "source": "../history/lifting-log.md#2026-11-23--hybrid-v11-w5-monday-legs-moved-from-sunday",
+              "stage": "D",
+              "sets": [
+                {
+                  "load": 25,
+                  "reps": 12,
+                  "rir": 2
+                },
+                {
+                  "load": 25,
+                  "reps": 12,
+                  "rir": 5
+                }
+              ],
+              "first_set_rir": 2,
+              "prescribed_rir_by_set": [
+                "2",
+                "2"
+              ],
+              "rep_range": [
+                8,
+                12
+              ],
+              "rest_seconds": [
+                120,
+                120
+              ],
+              "actual_rest_seconds": null,
+              "classification": "first-normal-stage-reference",
+              "comparison_count": 0
+            }
+          ]
+        }
+      ],
+      "anchor_status": "pending-first-set-full-dose-reference-at-30.8-lb",
+      "calibration_history": [
+        {
+          "date": "2026-11-28",
+          "decision_id": 517,
+          "session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+          "sets": [
+            {
+              "load": 26.2,
+              "reps": 12,
+              "rir": 5
+            },
+            {
+              "load": 30.8,
+              "reps": 12,
+              "rir": 5
+            }
+          ],
+          "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
+          "reason": "Mixed-load exposure; highest load demonstrated on the second set only, full two-set qualification pending."
         }
       ]
     }
