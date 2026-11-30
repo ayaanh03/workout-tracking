@@ -6,9 +6,9 @@
   "start_date": "2026-10-25",
   "end_date": "2027-01-03",
   "timezone": "America/New_York",
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "activation_status": "active",
-  "calendar_week": "W5",
+  "calendar_week": "W6",
   "calendar_phase": "Build",
   "lifting_stage": "D",
   "last_tolerated_stage": "C",
@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 518,
+  "last_adjustment_id": 519,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -1318,6 +1318,22 @@
       "skipped_sessions": [
         "2026-11-29"
       ]
+    },
+    "W6": {
+      "range_start": "2026-11-30",
+      "range_end": "2026-12-06",
+      "stage": "D",
+      "completion": "not-started",
+      "completed_sessions": 0,
+      "known_lifting_sets": 0,
+      "known_running_work_minutes": 0,
+      "confirmed_running_miles": 0,
+      "known_cycling_minutes": 0,
+      "manageable": null,
+      "status": "first-session-prescribed-not-performed",
+      "decision_id": 519,
+      "source": "../history/adjustments.md#2026-11-30--generate-lighter-upper-a",
+      "note": "Monday lighter Upper A prescribed, not completed. Other dates remain scheduled; no blanket weekly recovery assumption or future doses."
     }
   },
   "program_amendments": [
@@ -1424,13 +1440,13 @@
     "default_recovery": "assumed-good-unless-reported-otherwise",
     "source": "../program/readiness.md",
     "last_generated_date": "2026-11-30",
-    "last_generated_prescription_id": "hybrid-2026-10-26-mon-recovery-518",
+    "last_generated_prescription_id": "hybrid-2026-10-26-mon-upper-a-light-519",
     "last_generated_from_session_id": "hybrid-2026-10-26-w5-sun-2026-11-29",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
-    "last_generation_trigger": "skipped-run-and-acute-readiness-update",
-    "last_generation_decision_id": 518,
-    "last_review_decision_id": 518,
-    "last_review_reason": "Prepare next Monday as a readiness-review preview under acute tiredness; preserve normal schedule and defer exercise dose until readiness improves."
+    "last_generation_trigger": "explicit-generate-and-publish-today",
+    "last_generation_decision_id": 519,
+    "last_review_decision_id": 519,
+    "last_review_reason": "Replace readiness-only preview with nine-set lighter Upper A; maintain acute review and defer earned increases until recovered."
   },
   "session_freeze_history": [
     {
@@ -1522,7 +1538,7 @@
     {
       "id": "2026-11-23-week-five-reschedule",
       "type": "one-week-rearrangement",
-      "status": "active",
+      "status": "completed-window",
       "decision_id": 508,
       "requested_on": "2026-11-23",
       "recorded_at": "2026-11-23T04:43:53-05:00",
@@ -2193,7 +2209,10 @@
         }
       ],
       "last_amendment_id": "2026-11-28-swap-legs-and-run",
-      "last_review_decision_id": 518
+      "last_review_decision_id": 518,
+      "closed_on": "2026-11-30",
+      "closure_decision_id": 519,
+      "closure_note": "November 23–29 window ended; original entries and skipped November 29 run remain historical. Normal recurring placement resumes."
     }
   ],
   "manageable_week_history": [
@@ -2366,14 +2385,17 @@
   },
   "next_session_adjustment": {
     "date": "2026-11-30",
-    "decision_id": 518,
-    "status": "provisional-rest-pending-readiness-update",
+    "decision_id": 519,
+    "status": "planned-today-not-performed",
     "original_session": "Upper A",
-    "effective_session": "Recovery / Upper A readiness review",
-    "prescription_id": "hybrid-2026-10-26-mon-recovery-518",
-    "source": "../history/adjustments.md#2026-11-29--skip-run-for-tiredness",
-    "preview": true,
-    "reason": "Explicit Sunday tiredness overrides assumed readiness. Monday Upper A remains scheduled; no hard work or progression prescribed until current readiness improves. No makeup run or automatic multi-day deload."
+    "effective_session": "Upper A — lighter session",
+    "prescription_id": "hybrid-2026-10-26-mon-upper-a-light-519",
+    "source": "../history/adjustments.md#2026-11-30--generate-lighter-upper-a",
+    "preview": false,
+    "stage": "D",
+    "working_sets": 9,
+    "normal_effective_working_sets": 18,
+    "reason": "Requested training after yesterday’s tiredness; no current recovery confirmation. Temporary half-volume dose with about 4 RIR, no near-failure sets or earned increases. No makeup run."
   },
   "next_session_adjustment_history": [
     {
@@ -2721,6 +2743,17 @@
       "pace_seconds_per_mile": 430,
       "rpe_cap": 7,
       "reason": "Next uncompleted session after moved Saturday legs. Same W5 no-test assessment dose and existing Sunday Watch file; keep RPE cap if legs are heavy. Ordinary recovery assumed."
+    },
+    {
+      "date": "2026-11-30",
+      "decision_id": 518,
+      "status": "provisional-rest-pending-readiness-update",
+      "original_session": "Upper A",
+      "effective_session": "Recovery / Upper A readiness review",
+      "prescription_id": "hybrid-2026-10-26-mon-recovery-518",
+      "source": "../history/adjustments.md#2026-11-29--skip-run-for-tiredness",
+      "preview": true,
+      "reason": "Explicit Sunday tiredness overrides assumed readiness. Monday Upper A remains scheduled; no hard work or progression prescribed until current readiness improves. No makeup run or automatic multi-day deload."
     }
   ],
   "assessment_boundary_review": {

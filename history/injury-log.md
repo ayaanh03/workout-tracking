@@ -303,3 +303,9 @@ Keep the permanent overhead-extension replacement, other local restrictions, res
 Decision #518. Athlete reports **“I’m tired. Can I skip the run?”** Record current general tiredness and next-day general recovery after Saturday's leg session. Cause, duration, sleep, wearable metrics and local Achilles/ab/elbow/triceps symptoms remain unreported. This overrides the standing good-readiness assumption; it does not diagnose illness, overtraining or persistent global fatigue.
 
 Skip Sunday's assessment run and rest. Monday Upper A remains next on the schedule with a provisional readiness-review preview: rest if still tired, or revise the prescription once readiness improves. No fixed waiting period, automatic seven-day Option C, two-exposure return or lifting-stage rollback. Preserve all local restrictions and prior lifting evidence; defer upcoming increases while the acute issue remains active. No routine recovery questionnaire or unrelated symptom clearance is added.
+
+## 2026-11-30 — lighter training while readiness remains unconfirmed
+
+Decision #519. Athlete requests **“generate and publish today.”** A focused follow-up asks whether yesterday's tiredness has cleared; no answer has arrived at generation. Do not convert the request into an observed recovery report. Preserve the November 29 acute tiredness record, unresolved readiness review and all local restrictions.
+
+Prepare a one-session lighter Monday Upper A: **nine sets at about 4 RIR**, with lower starting back-off/lateral loads and earned increases deferred. Rest remains appropriate if still markedly tired. This uses reduced-lifting arithmetic without diagnosing persistent fatigue, imposing a seven-day recovery period, lowering achieved Stage D or inventing an illness/gap return. Reassess promptly when current readiness is supplied. No completed lift, new symptoms, loaded-ab clearance or triceps clearance is inferred.

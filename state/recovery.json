@@ -1011,12 +1011,353 @@
       "source": "../history/injury-log.md#2026-11-29--tiredness-and-rest",
       "gate": "Review current readiness before resuming training or applying progression.",
       "next_review_date": "2026-11-30",
-      "scope": "Acute tiredness only; no automatic persistent-fatigue or return protocol."
+      "scope": "Acute tiredness only; no automatic persistent-fatigue or return protocol.",
+      "last_review_decision_id": 519,
+      "current_prescription_id": "hybrid-2026-10-26-mon-upper-a-light-519",
+      "note": "Readiness question asked November 30; lighter dose issued without assuming recovery. No normal-dose/increase clearance."
     }
   ],
   "global_fatigue": null,
   "observation": null,
-  "reduced_snapshot": null,
+  "reduced_snapshot": {
+    "decision_id": 519,
+    "date": "2026-11-30",
+    "prescription_id": "hybrid-2026-10-26-mon-upper-a-light-519",
+    "reason": "Acute tiredness reported yesterday; today requests training but recovery has not yet been updated.",
+    "achieved_stage": "D",
+    "effective_normal_sets": {
+      "M1a": 1,
+      "M1b": 2,
+      "M2": 2,
+      "M3": 4,
+      "M4": 3,
+      "M5": 2,
+      "M6": 2,
+      "M7": 2
+    },
+    "effective_normal_total_sets": 18,
+    "reduced_sets": {
+      "M1a": 1,
+      "M1b": 1,
+      "M2": 1,
+      "M3": 2,
+      "M4": 1,
+      "M5": 1,
+      "M6": 1,
+      "M7": 1
+    },
+    "reduced_total_sets": 9,
+    "source": "../history/adjustments.md#2026-11-30--generate-lighter-upper-a",
+    "normal_actions": {
+      "M1a": {
+        "decision_id": 510,
+        "action": "increase-ordinary-top-set",
+        "status": "earned-for-next-exposure",
+        "for_date": "2026-11-30",
+        "scheduled_day": "Monday",
+        "template_day": "Monday",
+        "stage": "D",
+        "load": null,
+        "units": "lb",
+        "sets": 1,
+        "rep_range": [
+          4,
+          6
+        ],
+        "rir_by_set": [
+          "2"
+        ],
+        "rest_seconds": [
+          180,
+          240
+        ],
+        "source": "../history/lifting-log.md#2026-11-24--hybrid-v11-w5-tuesday-upper-a-moved-from-monday",
+        "reason": "November 24: 145×6 at RIR 2 is a normal-D ordinary top set at the ceiling with intended reserve. Earn 147.5 lb next matching Monday, or 150 lb if +2.5 lb total is unavailable. Keep 145 as the performed load; the November 16 heavy single stays separate.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 510,
+          "recorded_at": "2026-11-24T20:51:22-05:00",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary post-session recovery; no new observed next-day recovery or site-specific symptom response accompanies this completed log. Existing local limits remain."
+        },
+        "preferred_load_lb": 147.5,
+        "fallback_load_lb": 150,
+        "fallback_condition": "Use 150 lb if +2.5 lb total is unavailable.",
+        "increment_lb": 2.5,
+        "increment_availability": "unreported",
+        "application_status": "earned-not-yet-prescribed-or-performed",
+        "qualification_source_session_id": "hybrid-2026-10-26-w5-tue-2026-11-24",
+        "qualification_source_consumed": false,
+        "calibration": "If the smallest available increment prevents four reps at intended reserve, use a smaller increment if available or hold 145 lb and review.",
+        "next_heavy_single_week": "W9"
+      },
+      "M1b": {
+        "decision_id": 510,
+        "action": "hold-load-build-reps",
+        "status": "recommendation-for-next-exposure",
+        "for_date": "2026-11-30",
+        "scheduled_day": "Monday",
+        "template_day": "Monday",
+        "stage": "D",
+        "load": 140,
+        "units": "lb",
+        "sets": 2,
+        "rep_range": [
+          6,
+          8
+        ],
+        "rir_by_set": [
+          "2–3",
+          "2–3"
+        ],
+        "rest_seconds": [
+          180,
+          240
+        ],
+        "source": "../history/lifting-log.md#2026-11-24--hybrid-v11-w5-tuesday-upper-a-moved-from-monday",
+        "reason": "November 24: 140×6/6 at RIR 2/2 meets the prescribed back-off range/reserve and establishes 140 as the performed working load. Keep 140 and build toward eight on both sets. The prior November 16 award was already applied once in #507 and migrated in #508; no new award or second consumption/reset. Smaller-increment availability was not reported.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 510,
+          "recorded_at": "2026-11-24T20:51:22-05:00",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary post-session recovery; no new observed next-day recovery or site-specific symptom response accompanies this completed log. Existing local limits remain."
+        }
+      },
+      "M2": {
+        "decision_id": 510,
+        "action": "hold-load-build-reps",
+        "status": "recommendation-for-next-exposure",
+        "for_date": "2026-11-30",
+        "scheduled_day": "Monday",
+        "template_day": "Monday",
+        "stage": "D",
+        "load": 25,
+        "units": "lb",
+        "sets": 2,
+        "rep_range": [
+          8,
+          12
+        ],
+        "rir_by_set": [
+          "1–2",
+          "0–1"
+        ],
+        "rest_seconds": [
+          120,
+          120
+        ],
+        "source": "../history/lifting-log.md#2026-11-24--hybrid-v11-w5-tuesday-upper-a-moved-from-monday",
+        "reason": "November 24: 25×12/11 at RIR 2/0 instead of prescribed 22.5 lb. Both sets demonstrate 25 within the range and normal-D effort; retain 25 for this slot. No further award because the second set did not reach 12. Reason for choosing 25 and equipment availability are unreported; do not borrow Friday evidence.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 510,
+          "recorded_at": "2026-11-24T20:51:22-05:00",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary post-session recovery; no new observed next-day recovery or site-specific symptom response accompanies this completed log. Existing local limits remain."
+        }
+      },
+      "M3": {
+        "decision_id": 510,
+        "action": "hold-load-build-reps",
+        "status": "recommendation-for-next-exposure",
+        "for_date": "2026-11-30",
+        "scheduled_day": "Monday",
+        "template_day": "Monday",
+        "stage": "D",
+        "load": 35,
+        "units": "lb",
+        "sets": 4,
+        "rep_range": [
+          12,
+          20
+        ],
+        "rir_by_set": [
+          "1–2",
+          "1–2",
+          "1–2",
+          "0–1"
+        ],
+        "rest_seconds": [
+          120,
+          120
+        ],
+        "source": "../history/lifting-log.md#2026-11-24--hybrid-v11-w5-tuesday-upper-a-moved-from-monday",
+        "reason": "November 24: 35×15/13/12/13 at RIR 2/1/1/0. Full dose meets range and effort, but not all four sets reached 20. Hold 35 lb; zero qualifying exposures. Final RIR 0 is permitted.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 510,
+          "recorded_at": "2026-11-24T20:51:22-05:00",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary post-session recovery; no new observed next-day recovery or site-specific symptom response accompanies this completed log. Existing local limits remain."
+        }
+      },
+      "M4": {
+        "decision_id": 515,
+        "action": "start-pushdown-rebuild-at-30lb",
+        "status": "recommendation-for-next-matching-exposure",
+        "directive_id": "2026-11-27-pushdown-rebuild-30lb",
+        "stage": "D",
+        "load_lb": 30,
+        "sets": 3,
+        "rep_range": [
+          10,
+          15
+        ],
+        "target_rir_range": [
+          3,
+          3
+        ],
+        "minimum_rir": 3,
+        "nonfinal_minimum_rir": 3,
+        "final_set_rir_range": [
+          3,
+          3
+        ],
+        "rir_by_set": [
+          "≥3",
+          "≥3",
+          "≥3"
+        ],
+        "rest_seconds": 120,
+        "near_failure_suspended": true,
+        "source": "../history/lifting-log.md#2026-11-27--hybrid-v11-w5-friday-deltsarms-b",
+        "reason": "Athlete requests every pushdown slot start at 30 lb and progress from there. Keep ≥3 RIR on every set while rebuilding; preserve normal sets/rest, lower load or stop aggravating work if needed. Friday two-set comfort does not validate another slot or a full three-set dose.",
+        "progression": "Build this slot toward all three sets of 15 at ≥3 RIR with comfortable response, then use the smallest available increment. No immediate return to 50 or inherited qualification. Review response before increasing; no automatic calendar increase.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 515,
+          "recorded_at": "2026-11-27T19:44:45-05:00",
+          "observed": false,
+          "reason": "Standing default supplies ordinary post-session recovery and Saturday readiness. Athlete confirms 30 lb pushdowns comfortable during/after; no next-morning recovery or lower-body response supplied. Preserve the requested local tendon rebuild."
+        },
+        "restriction_id": "triceps-pushdown-rebuild"
+      },
+      "M5": {
+        "decision_id": 510,
+        "action": "hold-load-build-reps",
+        "status": "recommendation-for-next-exposure",
+        "for_date": "2026-11-30",
+        "scheduled_day": "Monday",
+        "template_day": "Monday",
+        "stage": "D",
+        "load": 160,
+        "units": "lb",
+        "sets": 2,
+        "rep_range": [
+          8,
+          12
+        ],
+        "rir_by_set": [
+          "2",
+          "2"
+        ],
+        "rest_seconds": [
+          120,
+          180
+        ],
+        "source": "../history/lifting-log.md#2026-11-24--hybrid-v11-w5-tuesday-upper-a-moved-from-monday",
+        "reason": "November 24: 160×10/8 at RIR 2/2. Full dose meets range/effort; not both sets reached 12. Hold 160 lb and build reps independently.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 510,
+          "recorded_at": "2026-11-24T20:51:22-05:00",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary post-session recovery; no new observed next-day recovery or site-specific symptom response accompanies this completed log. Existing local limits remain."
+        }
+      },
+      "M6": {
+        "decision_id": 510,
+        "action": "hold-bodyweight-local-limit",
+        "status": "recommendation-for-next-exposure",
+        "for_date": "2026-11-30",
+        "scheduled_day": "Monday",
+        "template_day": "Monday",
+        "stage": "D",
+        "load": "BW",
+        "units": "bodyweight",
+        "sets": 2,
+        "rep_range": [
+          10,
+          15
+        ],
+        "rir_by_set": [
+          "≥3",
+          "≥3"
+        ],
+        "rest_seconds": [
+          120,
+          120
+        ],
+        "source": "../history/lifting-log.md#2026-11-24--hybrid-v11-w5-tuesday-upper-a-moved-from-monday",
+        "reason": "November 24: BW×15/15 at RIR 5/5. Preserve the extra reserve and persistent bodyweight-only, maximum-two-set, minimum-3-RIR limit. No fresh strain-site response or loaded-ab clearance is supplied.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 510,
+          "recorded_at": "2026-11-24T20:51:22-05:00",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary post-session recovery; no new observed next-day recovery or site-specific symptom response accompanies this completed log. Existing local limits remain."
+        },
+        "maximum_sets": 2,
+        "minimum_rir": 3,
+        "external_load_lb": 0
+      },
+      "M7": {
+        "decision_id": 510,
+        "action": "increase-by-smallest-available-increment",
+        "status": "earned-for-next-exposure",
+        "for_date": "2026-11-30",
+        "scheduled_day": "Monday",
+        "template_day": "Monday",
+        "stage": "D",
+        "load": null,
+        "units": "lb",
+        "sets": 2,
+        "rep_range": [
+          8,
+          12
+        ],
+        "rir_by_set": [
+          "2",
+          "2"
+        ],
+        "rest_seconds": [
+          120,
+          180
+        ],
+        "source": "../history/lifting-log.md#2026-11-24--hybrid-v11-w5-tuesday-upper-a-moved-from-monday",
+        "reason": "November 24: 70×12/12 at RIR 2/2. Both normal-D sets reached 12 at intended reserve; earn the smallest available increment for the next matching Monday. Exact increment/implement availability remains unreported and unselected. Keep 70 as the performed load and preserve its existing notation.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 510,
+          "recorded_at": "2026-11-24T20:51:22-05:00",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary post-session recovery; no new observed next-day recovery or site-specific symptom response accompanies this completed log. Existing local limits remain."
+        },
+        "increment_lb": null,
+        "increment_availability": "unreported",
+        "application_status": "earned-not-yet-prescribed-or-performed",
+        "qualification_source_session_id": "hybrid-2026-10-26-w5-tue-2026-11-24",
+        "qualification_source_consumed": false,
+        "load_selection": "Use the smallest available increment on the same apparatus and load convention; do not invent an exact step.",
+        "calibration": "If the smallest available increment prevents eight reps at intended reserve, use a smaller increment if available or hold 70 lb and review."
+      }
+    },
+    "last_completed_lift_date": "2026-11-28",
+    "last_completed_matching_lift_date": "2026-11-24",
+    "last_tolerated_stage": "C",
+    "initial_return_stage": "D",
+    "active_return_stage_limit": "D",
+    "scope": "One-session reduced dose within achieved D; no new illness/gap or persistent-fatigue return protocol."
+  },
   "general_readiness": {
     "status": "reported-tired",
     "decision_id": 518,
@@ -2138,17 +2479,13 @@
     "source": "../program/readiness.md"
   },
   "planning_readiness": {
-    "status": "readiness-review-before-training",
-    "decision_id": 518,
-    "reported_on": "2026-11-29",
-    "recorded_at": "2026-11-29T20:18:20-05:00",
-    "observed": true,
-    "observation_type": "athlete-self-report",
-    "report": "I’m tired. Can I skip the run?",
-    "source": "../history/injury-log.md#2026-11-29--tiredness-and-rest",
-    "reason": "Monday Upper A remains scheduled, but its dose/increases are deferred pending improved readiness after Sunday tiredness. Rest if still tired; a recovery update can revise this preview without a fixed waiting period.",
+    "status": "lighter-training-requested-recovery-unconfirmed",
+    "decision_id": 519,
+    "recorded_at": "2026-11-30T15:13:59-05:00",
     "for_date": "2026-11-30",
-    "preview": true
+    "preview": false,
+    "observed": false,
+    "reason": "Athlete requests today’s workout after yesterday’s tiredness. No explicit recovery update yet; prescribe nine sets at about 4 RIR and keep earned increases deferred. Rest if still markedly tired."
   },
   "general_readiness_history": [
     {
@@ -2438,15 +2775,18 @@
     "source": "../history/injury-log.md#2026-11-29--tiredness-and-rest",
     "standing_default_overridden": true,
     "scope": "Acute reported tiredness; no established illness, local injury or persistent global fatigue.",
-    "today_action": "skip-run-and-rest",
+    "today_action": "one-session-lighter-upper-a",
     "next_scheduled_date": "2026-11-30",
     "original_next_session": "Upper A",
-    "next_prescription_id": "hybrid-2026-10-26-mon-recovery-518",
-    "next_action": "provisional-rest-pending-readiness-update",
-    "review": "Resume an appropriate Upper A prescription when readiness improves; no automatic seven-day Option C, two-exposure return or stage rollback. Reassess run readiness and per-track gaps before issuing the next run.",
+    "next_prescription_id": "hybrid-2026-10-26-mon-upper-a-light-519",
+    "next_action": "nine-sets-at-about-four-rir",
+    "review": "Current readiness question asked once. No recovery improvement inferred from silence or the training request. Use this lighter session only if comfortable to train; rest if still markedly tired. A report of recovery can revise the dose promptly.",
     "normal_stage_changed": false,
     "global_fatigue_protocol_started": false,
-    "progression": "Defer upcoming increases while the acute issue remains active; preserve lifting evidence and normal doses."
+    "progression": "Defer upcoming increases while the acute issue remains active; preserve lifting evidence and normal doses.",
+    "review_decision_id": 519,
+    "reviewed_on": "2026-11-30",
+    "current_training_request": "generate and publish today"
   },
   "planning_readiness_history": [
     {
@@ -2702,6 +3042,19 @@
       "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits.",
       "for_date": "2026-11-29",
       "preview": true
+    },
+    {
+      "status": "readiness-review-before-training",
+      "decision_id": 518,
+      "reported_on": "2026-11-29",
+      "recorded_at": "2026-11-29T20:18:20-05:00",
+      "observed": true,
+      "observation_type": "athlete-self-report",
+      "report": "I’m tired. Can I skip the run?",
+      "source": "../history/injury-log.md#2026-11-29--tiredness-and-rest",
+      "reason": "Monday Upper A remains scheduled, but its dose/increases are deferred pending improved readiness after Sunday tiredness. Rest if still tired; a recovery update can revise this preview without a fixed waiting period.",
+      "for_date": "2026-11-30",
+      "preview": true
     }
   ],
   "recovery_override_history": [
@@ -2746,6 +3099,26 @@
         "prescription_id": "hybrid-2026-10-26-sun-legs-493",
         "previous_run_classification_unchanged": true
       }
+    },
+    {
+      "id": "2026-11-29-tiredness",
+      "status": "active-acute-readiness-review",
+      "decision_id": 518,
+      "reported_on": "2026-11-29",
+      "recorded_at": "2026-11-29T20:18:20-05:00",
+      "report": "I’m tired. Can I skip the run?",
+      "source": "../history/injury-log.md#2026-11-29--tiredness-and-rest",
+      "standing_default_overridden": true,
+      "scope": "Acute reported tiredness; no established illness, local injury or persistent global fatigue.",
+      "today_action": "skip-run-and-rest",
+      "next_scheduled_date": "2026-11-30",
+      "original_next_session": "Upper A",
+      "next_prescription_id": "hybrid-2026-10-26-mon-recovery-518",
+      "next_action": "provisional-rest-pending-readiness-update",
+      "review": "Resume an appropriate Upper A prescription when readiness improves; no automatic seven-day Option C, two-exposure return or stage rollback. Reassess run readiness and per-track gaps before issuing the next run.",
+      "normal_stage_changed": false,
+      "global_fatigue_protocol_started": false,
+      "progression": "Defer upcoming increases while the acute issue remains active; preserve lifting evidence and normal doses."
     }
   ],
   "nonperformance_reports": [

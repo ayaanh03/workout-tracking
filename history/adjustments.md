@@ -1416,3 +1416,26 @@ Under [assessment credit](../program/run-credit.md#assessment-counters-and-carri
 Friday bike follow-up now records Sunday running as skipped. It supplies no running-tolerance validation; numeric bike effort remains unknown. Preserve recorded Saturday lifting, established normal 25-minute tolerance and saved equipment settings. No causal cycling attribution.
 
 Generate the next scheduled day, **Monday November 30 — W6 preview**, as `hybrid-2026-10-26-mon-recovery-518`: **provisional rest/readiness review**, with Upper A still the next scheduled lift. If still tired, rest; if readiness improves, revise promptly to an appropriate Upper A prescription using saved performance and local limits. No full lifting dose or discretionary increases are issued while current tiredness remains unresolved. This follows the prior acute-readiness handling in #491 and does not automatically skip Monday, impose a fixed waiting period or make up Sunday's run. W6 week view shows the recurring schedule as conditional/unperformed, not seven issued workouts. Update state and caches together, validate and publish.
+
+## 2026-11-30 — generate lighter Upper A
+
+519. Athlete requests **“generate and publish today”**, Monday November 30, W6 in America/New_York. Yesterday's report was tiredness and the moved run was skipped. Ask once whether tiredness has cleared; no current recovery answer has arrived at generation. The training request supports preparing an appropriate session but does not establish symptom resolution or recovered normal-dose readiness. Replace the readiness-only preview with **today's lighter Upper A**, `hybrid-2026-10-26-mon-upper-a-light-519`, unperformed and not a preview. Sunday remains skipped; no makeup run.
+
+Use the [reduced-lifting calculation](../program/ramp-and-return.md#reduced-lifting--w10-or-option-c) as a **one-session coaching adjustment** to the effective normal 18-set Monday snapshot: 1/2/2/4/3/2/2/2 → **1/1/1/2/1/1/1/1 = 9 sets**. Preserve achieved Stage D, last tolerated-stage evidence, last completed lift November 28 and matching Upper A November 24. This does not diagnose global fatigue, start seven days of Option C, impose a new gap-return sequence or permanently change the program. The acute readiness review remains active. If still markedly tired, rest; if recovery improves, the prescription can be revised promptly.
+
+| Slot | Exercise | Starting load | Sets × reps | RIR | Rest |
+|---|---|---|---|---|---|
+| M1a | Incline barbell bench — top set | 145 lb | 1×4–6 | About 4 | 3–4 min |
+| M1b | Incline barbell bench — back-off | 135 lb | 1×6–8 | About 4 | 3–4 min |
+| M2 | Incline DB curl | 25 lb | 1×8–12 | About 4 | 2 min |
+| M3 | DB lateral raise | 30 lb | 2×12–20 | About 4 | 2 min |
+| M4 | Cable pushdown | 30 lb | 1×10–15 | About 4 | 2 min |
+| M5 | Lat pulldown | 160 lb | 1×8–12 | About 4 | 2–3 min |
+| M6 | Decline crunch — bodyweight | BW | 1×10–15 | About 4 | 2 min |
+| M7 | Chest-supported row | 70 lb | 1×8–12 | About 4 | 2–3 min |
+
+No cardio, single or final 0–1 set. Starting loads are calibrated prescriptions: reduce them if the rep floor cannot fit about four reps in reserve. Back-off 135 and lateral 30 are temporary selections to increase reserve, not new performed loads or cancellations of established 140/35 references. November 24 first-set performance supports starting 145 top, 25 curl, 160 pulldown and 70 row with fewer reps/higher reserve, subject to today's response. M4 follows the athlete's 30 lb tendon rebuild, preserving the independent three-set normal dose and ≥3 RIR floor; no Friday performance is copied into Monday actuals. M6 stays bodyweight-only within its two-set/≥3 RIR ceiling.
+
+November 24 **M1a 145×6 at RIR 2** and **M7 70×12/12 at RIR 2** earned independent increases. Save their normal actions and keep their qualifying counts at one, sources **unconsumed**; neither increase is applied to today's reduced session. Other Monday normal actions remain saved, including M1b's established 140 lb with no new award. This temporary dose earns no ordinary progression or plateau credit. Keep every actual, exposure, fixed reference, prior source-use record and unrelated slot unchanged.
+
+Update the live calendar to W6/November 30 without stage advancement or completed work. W6 actual totals remain zero. The one-time W5 rearrangement has ended; retain its historical entries and six reported sessions/82 known sets/3.48 miles. W6 future days stay scheduled and unperformed, with exact doses pending their own readiness and restrictions. The cancelled Tuesday 6:35 carry stays cancelled; run normal references, Watch files, shoe totals and cycling tolerance remain unchanged. Publish the exact table, November 24 same-slot references, rest times and adaptation rationale together; verify before reporting success.
