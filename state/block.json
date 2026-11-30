@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 519,
+  "last_adjustment_id": 520,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -1301,12 +1301,12 @@
       "known_rowing_minutes": 0,
       "known_rowing_seconds": 0,
       "manageable": null,
-      "status": "outcomes-recorded-readiness-review-pending",
+      "status": "outcomes-recorded-with-skipped-work",
       "decision_id": 518,
       "source": "../history/weekly-summary.md#2026-11-29--w5-outcomes-and-readiness-review",
       "schedule_override_id": "2026-11-23-week-five-reschedule",
       "planned_lifting_sets": 85,
-      "note": "Six sessions reported: 82 known lifting sets, eight run work minutes, 3.48 miles and 15 bike minutes. Sunday run skipped for tiredness. Friday third pushdown set remains unreported; forearms skipped. Acute readiness review remains pending; no stage change or completed-normal-week tolerance inferred.",
+      "note": "Six sessions reported: 82 known lifting sets, eight run work minutes, 3.48 miles and 15 bike minutes. Sunday run skipped for tiredness; Friday third pushdown set unreported and forearms skipped. November 30 good recovery resolves the acute issue but does not complete missed work or certify a fully manageable normal week.",
       "unresolved_lifting_sets": [
         {
           "date": "2026-11-27",
@@ -1317,7 +1317,19 @@
       ],
       "skipped_sessions": [
         "2026-11-29"
-      ]
+      ],
+      "recovery_followup": {
+        "status": "observed-good",
+        "decision_id": 520,
+        "reported_on": "2026-11-30",
+        "recorded_at": "2026-11-30T18:51:58-05:00",
+        "observed": true,
+        "observation_type": "athlete-self-report",
+        "report": "Today’s recovery is good. Generate the full program",
+        "source": "../history/injury-log.md#2026-11-30--good-recovery-and-normal-training",
+        "reason": "Explicit good current recovery resolves the isolated November 29 tiredness and supports normal achieved-Stage-D Upper A. No site-specific symptom clearance or numeric metrics are supplied."
+      },
+      "readiness_review_decision_id": 520
     },
     "W6": {
       "range_start": "2026-11-30",
@@ -1331,9 +1343,9 @@
       "known_cycling_minutes": 0,
       "manageable": null,
       "status": "first-session-prescribed-not-performed",
-      "decision_id": 519,
-      "source": "../history/adjustments.md#2026-11-30--generate-lighter-upper-a",
-      "note": "Monday lighter Upper A prescribed, not completed. Other dates remain scheduled; no blanket weekly recovery assumption or future doses."
+      "decision_id": 520,
+      "source": "../history/adjustments.md#2026-11-30--good-recovery-full-upper-a",
+      "note": "Full 18-set Monday Upper A prescribed after explicit good recovery, not completed. Future sessions remain scheduled; no week completion or stage advance."
     }
   },
   "program_amendments": [
@@ -1440,13 +1452,13 @@
     "default_recovery": "assumed-good-unless-reported-otherwise",
     "source": "../program/readiness.md",
     "last_generated_date": "2026-11-30",
-    "last_generated_prescription_id": "hybrid-2026-10-26-mon-upper-a-light-519",
+    "last_generated_prescription_id": "hybrid-2026-10-26-mon-upper-a-520",
     "last_generated_from_session_id": "hybrid-2026-10-26-w5-sun-2026-11-29",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
-    "last_generation_trigger": "explicit-generate-and-publish-today",
-    "last_generation_decision_id": 519,
-    "last_review_decision_id": 519,
-    "last_review_reason": "Replace readiness-only preview with nine-set lighter Upper A; maintain acute review and defer earned increases until recovered."
+    "last_generation_trigger": "explicit-good-recovery-and-full-workout-request",
+    "last_generation_decision_id": 520,
+    "last_review_decision_id": 520,
+    "last_review_reason": "Replace unperformed nine-set lighter session with full 18-set Upper A after explicit good recovery."
   },
   "session_freeze_history": [
     {
@@ -2385,17 +2397,17 @@
   },
   "next_session_adjustment": {
     "date": "2026-11-30",
-    "decision_id": 519,
+    "decision_id": 520,
     "status": "planned-today-not-performed",
     "original_session": "Upper A",
-    "effective_session": "Upper A — lighter session",
-    "prescription_id": "hybrid-2026-10-26-mon-upper-a-light-519",
-    "source": "../history/adjustments.md#2026-11-30--generate-lighter-upper-a",
+    "effective_session": "Upper A",
+    "prescription_id": "hybrid-2026-10-26-mon-upper-a-520",
+    "source": "../history/adjustments.md#2026-11-30--good-recovery-full-upper-a",
     "preview": false,
     "stage": "D",
-    "working_sets": 9,
-    "normal_effective_working_sets": 18,
-    "reason": "Requested training after yesterday’s tiredness; no current recovery confirmation. Temporary half-volume dose with about 4 RIR, no near-failure sets or earned increases. No makeup run."
+    "working_sets": 18,
+    "supersedes_prescription_id": "hybrid-2026-10-26-mon-upper-a-light-519",
+    "reason": "Good current recovery resolves isolated tiredness. Restore normal achieved-D sets/effort with existing local limits, applying independent unused incline and row increases once."
   },
   "next_session_adjustment_history": [
     {
@@ -2754,18 +2766,44 @@
       "source": "../history/adjustments.md#2026-11-29--skip-run-for-tiredness",
       "preview": true,
       "reason": "Explicit Sunday tiredness overrides assumed readiness. Monday Upper A remains scheduled; no hard work or progression prescribed until current readiness improves. No makeup run or automatic multi-day deload."
+    },
+    {
+      "date": "2026-11-30",
+      "decision_id": 519,
+      "status": "planned-today-not-performed",
+      "original_session": "Upper A",
+      "effective_session": "Upper A — lighter session",
+      "prescription_id": "hybrid-2026-10-26-mon-upper-a-light-519",
+      "source": "../history/adjustments.md#2026-11-30--generate-lighter-upper-a",
+      "preview": false,
+      "stage": "D",
+      "working_sets": 9,
+      "normal_effective_working_sets": 18,
+      "reason": "Requested training after yesterday’s tiredness; no current recovery confirmation. Temporary half-volume dose with about 4 RIR, no near-failure sets or earned increases. No makeup run."
     }
   ],
   "assessment_boundary_review": {
     "decision_id": 518,
     "assessment_week": 5,
     "reviewed_on": "2026-11-29",
-    "status": "outcomes-closed-readiness-pending",
+    "status": "outcomes-closed-current-readiness-resolved",
     "source": "../history/adjustments.md#2026-11-29--skip-run-for-tiredness",
     "counts_cleared": true,
     "tuesday_carried_award": "cancelled",
     "test_attempted": false,
-    "note": "All scheduled W5 dispositions known. Current fatigue prevents eligible recovered Option B completion; no normal-dose or stage advancement."
+    "note": "Current recovery is good November 30. W5 skipped work and counters remain historical; the Tuesday carry remains permanently cancelled. No normal-dose validation or stage advancement follows from this update.",
+    "readiness_review_decision_id": 520,
+    "current_recovery_basis": {
+      "status": "observed-good",
+      "decision_id": 520,
+      "reported_on": "2026-11-30",
+      "recorded_at": "2026-11-30T18:51:58-05:00",
+      "observed": true,
+      "observation_type": "athlete-self-report",
+      "report": "Today’s recovery is good. Generate the full program",
+      "source": "../history/injury-log.md#2026-11-30--good-recovery-and-normal-training",
+      "reason": "Explicit good current recovery resolves the isolated November 29 tiredness and supports normal achieved-Stage-D Upper A. No site-specific symptom clearance or numeric metrics are supplied."
+    }
   },
   "assessment_boundary_review_history": [
     {

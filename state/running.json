@@ -507,17 +507,30 @@
     },
     "next_action": {
       "decision_id": 518,
-      "action": "review-readiness-before-next-run",
-      "status": "pending-readiness-not-prescribed",
+      "action": "review-dose-and-gap-before-next-run",
+      "status": "pending-dose-review-not-prescribed",
       "for_date": "2026-12-01",
       "scheduled_day": "Tuesday",
       "normal_pace_seconds_per_mile": 400,
       "normal_work_minutes": 12,
       "normal_format": "3x4",
       "source": "../history/adjustments.md#2026-11-29--skip-run-for-tiredness",
-      "reason": "Skip missed work. Reassess acute tiredness and actual per-track gap before prescribing; no makeup, faster target or fixed return protocol inferred. Retain last successful normal dose.",
+      "reason": "Good current recovery resolves the acute readiness issue. Next run still requires its own dose/gap and whole-week-mileage review; preserve skipped work, normal references and cancelled carry. No run is prescribed by this lifting update.",
       "carried_adjustment_id": "w5-tuesday-pace-carry-508",
-      "candidate_status": "cancelled-do-not-reconstruct"
+      "candidate_status": "cancelled-do-not-reconstruct",
+      "review_decision_id": 520,
+      "reviewed_on": "2026-11-30",
+      "recovery_basis": {
+        "status": "observed-good",
+        "decision_id": 520,
+        "reported_on": "2026-11-30",
+        "recorded_at": "2026-11-30T18:51:58-05:00",
+        "observed": true,
+        "observation_type": "athlete-self-report",
+        "report": "Today’s recovery is good. Generate the full program",
+        "source": "../history/injury-log.md#2026-11-30--good-recovery-and-normal-training",
+        "reason": "Explicit good current recovery resolves the isolated November 29 tiredness and supports normal achieved-Stage-D Upper A. No site-specific symptom clearance or numeric metrics are supplied."
+      }
     },
     "pace_adjustment_history": [
       {
@@ -1507,6 +1520,20 @@
         "reason": "November 25 W5 short run completed at 6:35/6:26 with confirmed RPE 8/8, meeting its assessment dose and effort cap. Keep normal 6:40/3×4 and source counters unchanged until W5 end. After eligible no-test W5 completion, review the saved five-second award at the first otherwise-normal opportunity December 1; use once at held minutes or expire it under the existing rule. No new pace/minute award from assessment work.",
         "assessment_effort_status": "validated",
         "reviewed_on": "2026-11-26"
+      },
+      {
+        "decision_id": 518,
+        "action": "review-readiness-before-next-run",
+        "status": "pending-readiness-not-prescribed",
+        "for_date": "2026-12-01",
+        "scheduled_day": "Tuesday",
+        "normal_pace_seconds_per_mile": 400,
+        "normal_work_minutes": 12,
+        "normal_format": "3x4",
+        "source": "../history/adjustments.md#2026-11-29--skip-run-for-tiredness",
+        "reason": "Skip missed work. Reassess acute tiredness and actual per-track gap before prescribing; no makeup, faster target or fixed return protocol inferred. Retain last successful normal dose.",
+        "carried_adjustment_id": "w5-tuesday-pace-carry-508",
+        "candidate_status": "cancelled-do-not-reconstruct"
       }
     ],
     "counter_reset": {
@@ -2852,17 +2879,7 @@
         }
       }
     ],
-    "current_readiness_issue": {
-      "status": "reported-tired",
-      "decision_id": 518,
-      "reported_on": "2026-11-29",
-      "recorded_at": "2026-11-29T20:18:20-05:00",
-      "observed": true,
-      "observation_type": "athlete-self-report",
-      "report": "I’m tired. Can I skip the run?",
-      "source": "../history/injury-log.md#2026-11-29--tiredness-and-rest",
-      "reason": "Current tiredness overrides assumed good readiness. Duration, cause, sleep, metrics and local symptoms are unreported. No persistent global-fatigue pattern is established."
-    },
+    "current_readiness_issue": null,
     "counter_reset_history": [
       {
         "decision_id": 483,
@@ -2877,6 +2894,32 @@
         "first_exposure_date": "2026-11-10",
         "first_exposure_result": "hit",
         "review_decision_id": 484
+      }
+    ],
+    "current_readiness_issue_history": [
+      {
+        "status": "resolved",
+        "decision_id": 518,
+        "reported_on": "2026-11-29",
+        "recorded_at": "2026-11-29T20:18:20-05:00",
+        "observed": true,
+        "observation_type": "athlete-self-report",
+        "report": "I’m tired. Can I skip the run?",
+        "source": "../history/injury-log.md#2026-11-29--tiredness-and-rest",
+        "reason": "Current tiredness overrides assumed good readiness. Duration, cause, sleep, metrics and local symptoms are unreported. No persistent global-fatigue pattern is established.",
+        "resolved_on": "2026-11-30",
+        "resolution_decision_id": 520,
+        "resolution": {
+          "status": "observed-good",
+          "decision_id": 520,
+          "reported_on": "2026-11-30",
+          "recorded_at": "2026-11-30T18:51:58-05:00",
+          "observed": true,
+          "observation_type": "athlete-self-report",
+          "report": "Today’s recovery is good. Generate the full program",
+          "source": "../history/injury-log.md#2026-11-30--good-recovery-and-normal-training",
+          "reason": "Explicit good current recovery resolves the isolated November 29 tiredness and supports normal achieved-Stage-D Upper A. No site-specific symptom clearance or numeric metrics are supplied."
+        }
       }
     ]
   },
@@ -3234,15 +3277,28 @@
     },
     "next_action": {
       "decision_id": 518,
-      "action": "review-readiness-before-next-run",
-      "status": "pending-readiness-not-prescribed",
+      "action": "review-dose-and-gap-before-next-run",
+      "status": "pending-dose-review-not-prescribed",
       "for_date": "2026-12-05",
       "scheduled_day": "Saturday",
       "normal_pace_seconds_per_mile": 430,
       "normal_work_minutes": 18,
       "normal_format": "3x6",
       "source": "../history/adjustments.md#2026-11-29--skip-run-for-tiredness",
-      "reason": "Skip missed work. Reassess acute tiredness and actual per-track gap before prescribing; no makeup, faster target or fixed return protocol inferred. Retain last successful normal dose."
+      "reason": "Good current recovery resolves the acute readiness issue. Next run still requires its own dose/gap and whole-week-mileage review; preserve skipped work, normal references and cancelled carry. No run is prescribed by this lifting update.",
+      "review_decision_id": 520,
+      "reviewed_on": "2026-11-30",
+      "recovery_basis": {
+        "status": "observed-good",
+        "decision_id": 520,
+        "reported_on": "2026-11-30",
+        "recorded_at": "2026-11-30T18:51:58-05:00",
+        "observed": true,
+        "observation_type": "athlete-self-report",
+        "report": "Today’s recovery is good. Generate the full program",
+        "source": "../history/injury-log.md#2026-11-30--good-recovery-and-normal-training",
+        "reason": "Explicit good current recovery resolves the isolated November 29 tiredness and supports normal achieved-Stage-D Upper A. No site-specific symptom clearance or numeric metrics are supplied."
+      }
     },
     "pace_adjustment_history": [
       {
@@ -4776,6 +4832,18 @@
         ],
         "review_decision_id": 517,
         "reviewed_on": "2026-11-28"
+      },
+      {
+        "decision_id": 518,
+        "action": "review-readiness-before-next-run",
+        "status": "pending-readiness-not-prescribed",
+        "for_date": "2026-12-05",
+        "scheduled_day": "Saturday",
+        "normal_pace_seconds_per_mile": 430,
+        "normal_work_minutes": 18,
+        "normal_format": "3x6",
+        "source": "../history/adjustments.md#2026-11-29--skip-run-for-tiredness",
+        "reason": "Skip missed work. Reassess acute tiredness and actual per-track gap before prescribing; no makeup, faster target or fixed return protocol inferred. Retain last successful normal dose."
       }
     ],
     "counter_reset": {
@@ -4863,17 +4931,7 @@
         "reason": "Full3×6 at433/426/426s/mi and finalRPE7 meet pace and effort limits. Explicit poor current readiness still takes precedence: no-count, no new hit/miss or progression. The confirmation does not resolve sleep deprivation or establish next-day recovery."
       }
     ],
-    "current_readiness_issue": {
-      "status": "reported-tired",
-      "decision_id": 518,
-      "reported_on": "2026-11-29",
-      "recorded_at": "2026-11-29T20:18:20-05:00",
-      "observed": true,
-      "observation_type": "athlete-self-report",
-      "report": "I’m tired. Can I skip the run?",
-      "source": "../history/injury-log.md#2026-11-29--tiredness-and-rest",
-      "reason": "Current tiredness overrides assumed good readiness. Duration, cause, sleep, metrics and local symptoms are unreported. No persistent global-fatigue pattern is established."
-    },
+    "current_readiness_issue": null,
     "current_readiness_issue_history": [
       {
         "decision_id": 491,
@@ -4897,6 +4955,30 @@
           "scope": "Prospective workout planning. Sleep duration, the specific HR metric/value, objective normalization and session-specific symptoms remain unreported. This does not certify recovery, complete Sunday or establish W3 manageability.",
           "prescription_id": "hybrid-2026-10-26-sun-legs-493",
           "previous_run_classification_unchanged": true
+        }
+      },
+      {
+        "status": "resolved",
+        "decision_id": 518,
+        "reported_on": "2026-11-29",
+        "recorded_at": "2026-11-29T20:18:20-05:00",
+        "observed": true,
+        "observation_type": "athlete-self-report",
+        "report": "I’m tired. Can I skip the run?",
+        "source": "../history/injury-log.md#2026-11-29--tiredness-and-rest",
+        "reason": "Current tiredness overrides assumed good readiness. Duration, cause, sleep, metrics and local symptoms are unreported. No persistent global-fatigue pattern is established.",
+        "resolved_on": "2026-11-30",
+        "resolution_decision_id": 520,
+        "resolution": {
+          "status": "observed-good",
+          "decision_id": 520,
+          "reported_on": "2026-11-30",
+          "recorded_at": "2026-11-30T18:51:58-05:00",
+          "observed": true,
+          "observation_type": "athlete-self-report",
+          "report": "Today’s recovery is good. Generate the full program",
+          "source": "../history/injury-log.md#2026-11-30--good-recovery-and-normal-training",
+          "reason": "Explicit good current recovery resolves the isolated November 29 tiredness and supports normal achieved-Stage-D Upper A. No site-specific symptom clearance or numeric metrics are supplied."
         }
       }
     ],
@@ -6442,7 +6524,7 @@
           "note": "Do not infer a numeric 2–4 RPE from the reported zone."
         },
         "subsequent_lifting_running_tolerance": {
-          "status": "running-skipped-readiness-review",
+          "status": "running-skipped-effort-pending",
           "source_session_id": "hybrid-2026-10-26-w5-fri-2026-11-27-bike",
           "prescribed_minutes": 15,
           "completed_seconds": 900,
@@ -6491,8 +6573,8 @@
               "performance": null
             }
           ],
-          "review_decision_id": 518,
-          "reviewed_on": "2026-11-29",
+          "review_decision_id": 520,
+          "reviewed_on": "2026-11-30",
           "running_review_history": [
             {
               "date": "2026-11-29",
@@ -6501,16 +6583,29 @@
             }
           ],
           "current_readiness": {
-            "status": "reported-tired",
-            "decision_id": 518,
-            "reported_on": "2026-11-29",
-            "recorded_at": "2026-11-29T20:18:20-05:00",
+            "status": "observed-good",
+            "decision_id": 520,
+            "reported_on": "2026-11-30",
+            "recorded_at": "2026-11-30T18:51:58-05:00",
             "observed": true,
             "observation_type": "athlete-self-report",
-            "report": "I’m tired. Can I skip the run?",
-            "source": "../history/injury-log.md#2026-11-29--tiredness-and-rest",
-            "reason": "Current tiredness overrides assumed good readiness. Duration, cause, sleep, metrics and local symptoms are unreported. No persistent global-fatigue pattern is established."
-          }
+            "report": "Today’s recovery is good. Generate the full program",
+            "source": "../history/injury-log.md#2026-11-30--good-recovery-and-normal-training",
+            "reason": "Explicit good current recovery resolves the isolated November 29 tiredness and supports normal achieved-Stage-D Upper A. No site-specific symptom clearance or numeric metrics are supplied."
+          },
+          "current_readiness_history": [
+            {
+              "status": "reported-tired",
+              "decision_id": 518,
+              "reported_on": "2026-11-29",
+              "recorded_at": "2026-11-29T20:18:20-05:00",
+              "observed": true,
+              "observation_type": "athlete-self-report",
+              "report": "I’m tired. Can I skip the run?",
+              "source": "../history/injury-log.md#2026-11-29--tiredness-and-rest",
+              "reason": "Current tiredness overrides assumed good readiness. Duration, cause, sleep, metrics and local symptoms are unreported. No persistent global-fatigue pattern is established."
+            }
+          ]
         },
         "note": "Friday assessment bike: 15 minutes, 115 W, Z2; numeric RPE unknown. Saturday lifting recorded; Sunday run skipped for tiredness. No subsequent-running validation or causal attribution. Preserve established normal 25-minute tolerance."
       },
@@ -6520,7 +6615,7 @@
         "source": "../history/cardio-log.md#2026-11-27--hybrid-v11-w5-friday-bike",
         "kind": "assessment-dose-followup",
         "minutes": 15,
-        "status": "effort-and-readiness-pending-run-skipped",
+        "status": "effort-and-running-validation-pending",
         "last_tolerated_normal_minutes": 25,
         "effort_rpe": null,
         "effort_in_prescribed_range": null,
@@ -6534,7 +6629,7 @@
         },
         "pending_evidence": [
           "Numeric bike RPE remains unknown.",
-          "Review current readiness and later appropriate performance; Sunday was skipped and cannot validate running tolerance."
+          "Sunday running was skipped and supplied no running-tolerance validation. Preserve existing normal 25-minute tolerance; no duration increase from this follow-up."
         ],
         "note": "This lighter assessment ride does not erase normal 25-minute tolerance validated in #509 or establish a further increase.",
         "schedule_review_decision_id": 516,
@@ -6558,18 +6653,18 @@
             "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits."
           }
         },
-        "review_decision_id": 518,
-        "reviewed_on": "2026-11-29",
+        "review_decision_id": 520,
+        "reviewed_on": "2026-11-30",
         "current_readiness": {
-          "status": "reported-tired",
-          "decision_id": 518,
-          "reported_on": "2026-11-29",
-          "recorded_at": "2026-11-29T20:18:20-05:00",
+          "status": "observed-good",
+          "decision_id": 520,
+          "reported_on": "2026-11-30",
+          "recorded_at": "2026-11-30T18:51:58-05:00",
           "observed": true,
           "observation_type": "athlete-self-report",
-          "report": "I’m tired. Can I skip the run?",
-          "source": "../history/injury-log.md#2026-11-29--tiredness-and-rest",
-          "reason": "Current tiredness overrides assumed good readiness. Duration, cause, sleep, metrics and local symptoms are unreported. No persistent global-fatigue pattern is established."
+          "report": "Today’s recovery is good. Generate the full program",
+          "source": "../history/injury-log.md#2026-11-30--good-recovery-and-normal-training",
+          "reason": "Explicit good current recovery resolves the isolated November 29 tiredness and supports normal achieved-Stage-D Upper A. No site-specific symptom clearance or numeric metrics are supplied."
         }
       },
       "next_action": {
@@ -7989,6 +8084,64 @@
           },
           "review_decision_id": 517,
           "reviewed_on": "2026-11-28"
+        },
+        {
+          "decision_id": 515,
+          "source_session_id": "hybrid-2026-10-26-w5-fri-2026-11-27-bike",
+          "source": "../history/cardio-log.md#2026-11-27--hybrid-v11-w5-friday-bike",
+          "kind": "assessment-dose-followup",
+          "minutes": 15,
+          "status": "effort-and-readiness-pending-run-skipped",
+          "last_tolerated_normal_minutes": 25,
+          "effort_rpe": null,
+          "effort_in_prescribed_range": null,
+          "standing_recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 515,
+            "recorded_at": "2026-11-27T19:44:01-05:00",
+            "observed": false,
+            "reason": "Standing athlete default supplies ordinary recovery and next-workout readiness. Friday logs no adverse lower-body or general recovery report; triceps pushdowns were comfortable during/after. No observed next-day recovery, bike-specific symptoms or numeric bike RPE is supplied."
+          },
+          "pending_evidence": [
+            "Numeric bike RPE remains unknown.",
+            "Review current readiness and later appropriate performance; Sunday was skipped and cannot validate running tolerance."
+          ],
+          "note": "This lighter assessment ride does not erase normal 25-minute tolerance validated in #509 or establish a further increase.",
+          "schedule_review_decision_id": 516,
+          "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
+          "lifting_evidence": {
+            "date": "2026-11-28",
+            "session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+            "prescription_id": "hybrid-2026-10-26-sat-legs-516",
+            "status": "completed-with-isolated-calf-drop-monitoring",
+            "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
+            "working_sets": 17,
+            "all_sets_in_range": true,
+            "all_sets_meet_effort_or_more_reserve": true,
+            "performance": "All 17 sets met rep floors and intended reserve or more: hack 135×6/6/6 at RIR 2, curl 115×10/10/10 at RIR 2, extension 130×15/15/13 at RIR 2. Calf first-set reps fell 12→10 at RIR 2: one drop, not persistent decline. No causal attribution to cycling.",
+            "recovery_basis": {
+              "status": "assumed-good",
+              "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+              "decision_id": 517,
+              "recorded_at": "2026-11-28T19:57:25-05:00",
+              "observed": false,
+              "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits."
+            }
+          },
+          "review_decision_id": 518,
+          "reviewed_on": "2026-11-29",
+          "current_readiness": {
+            "status": "reported-tired",
+            "decision_id": 518,
+            "reported_on": "2026-11-29",
+            "recorded_at": "2026-11-29T20:18:20-05:00",
+            "observed": true,
+            "observation_type": "athlete-self-report",
+            "report": "I’m tired. Can I skip the run?",
+            "source": "../history/injury-log.md#2026-11-29--tiredness-and-rest",
+            "reason": "Current tiredness overrides assumed good readiness. Duration, cause, sleep, metrics and local symptoms are unreported. No persistent global-fatigue pattern is established."
+          }
         }
       ],
       "prescription_history": [

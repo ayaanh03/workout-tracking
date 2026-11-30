@@ -309,3 +309,9 @@ Skip Sunday's assessment run and rest. Monday Upper A remains next on the schedu
 Decision #519. Athlete requests **“generate and publish today.”** A focused follow-up asks whether yesterday's tiredness has cleared; no answer has arrived at generation. Do not convert the request into an observed recovery report. Preserve the November 29 acute tiredness record, unresolved readiness review and all local restrictions.
 
 Prepare a one-session lighter Monday Upper A: **nine sets at about 4 RIR**, with lower starting back-off/lateral loads and earned increases deferred. Rest remains appropriate if still markedly tired. This uses reduced-lifting arithmetic without diagnosing persistent fatigue, imposing a seven-day recovery period, lowering achieved Stage D or inventing an illness/gap return. Reassess promptly when current readiness is supplied. No completed lift, new symptoms, loaded-ab clearance or triceps clearance is inferred.
+
+## 2026-11-30 — good recovery and normal training
+
+Decision #520. Athlete: **“Today’s recovery is good. Generate the full program.”** Record observed good current general recovery by self-report. This resolves the isolated November 29 tiredness and replaces the unperformed nine-set Monday plan with full achieved-Stage-D Upper A, including independently earned normal progression. Archive the acute override/reduced snapshot and resolve its readiness gate without imposing a fixed waiting period.
+
+Preserve the earlier Sunday tiredness report and skipped run, all local ab/Achilles/elbow/triceps restrictions, and historical actuals. No numeric recovery metrics or site-specific symptom clearance is supplied. Current good recovery does not make W5 complete/manageable, restore cancelled run credit, validate skipped work, or establish a newly performed session. General-readiness mirrors in run/bike state are updated separately from performance validation.

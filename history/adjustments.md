@@ -1439,3 +1439,26 @@ No cardio, single or final 0–1 set. Starting loads are calibrated prescription
 November 24 **M1a 145×6 at RIR 2** and **M7 70×12/12 at RIR 2** earned independent increases. Save their normal actions and keep their qualifying counts at one, sources **unconsumed**; neither increase is applied to today's reduced session. Other Monday normal actions remain saved, including M1b's established 140 lb with no new award. This temporary dose earns no ordinary progression or plateau credit. Keep every actual, exposure, fixed reference, prior source-use record and unrelated slot unchanged.
 
 Update the live calendar to W6/November 30 without stage advancement or completed work. W6 actual totals remain zero. The one-time W5 rearrangement has ended; retain its historical entries and six reported sessions/82 known sets/3.48 miles. W6 future days stay scheduled and unperformed, with exact doses pending their own readiness and restrictions. The cancelled Tuesday 6:35 carry stays cancelled; run normal references, Watch files, shoe totals and cycling tolerance remain unchanged. Publish the exact table, November 24 same-slot references, rest times and adaptation rationale together; verify before reporting success.
+
+## 2026-11-30 — good recovery full Upper A
+
+520. Athlete explicitly reports **“Today’s recovery is good. Generate the full program.”** Interpret this in context as today's full Monday Upper A, replacing the earlier unperformed lighter session. Resolve the isolated November 29 readiness issue using the current November 30 self-report. Archive the acute override and reduced snapshot as resolved/superseded, remove only the acute-readiness gate, and retain all local restrictions. No global-fatigue flag, illness/gap return sequence or stage rollback had been established, so no additional waiting period is needed. Current good recovery is not a retrospective claim that Sunday's recovery was good or that all W5 work was completed/manageable.
+
+Issue `hybrid-2026-10-26-mon-upper-a-520`, **Monday November 30, W6, achieved Stage D: 18 effective working sets**, not a preview. The nine-set `hybrid-2026-10-26-mon-upper-a-light-519` is superseded without a reported completion; preserve it in history. No cardio, makeup run or heavy single.
+
+| Slot | Exercise | Load | Sets × reps | RIR | Rest |
+|---|---|---|---|---|---|
+| M1a | Incline barbell bench — top set | 147.5 lb; 150 lb if +2.5 total unavailable | 1×4–6 | 2 | 3–4 min |
+| M1b | Incline barbell bench — back-offs | 140 lb | 2×6–8 | 2–3 | 3–4 min |
+| M2 | Incline DB curl | 25 lb | 2×8–12 | First 1–2; final 0–1 | 2 min |
+| M3 | DB lateral raise | 35 lb | 4×12–20 | First three 1–2; final 0–1 | 2 min |
+| M4 | Cable pushdown | 30 lb starting | 3×10–15 | ≥3 throughout | 2 min |
+| M5 | Lat pulldown | 160 lb | 2×8–12 | 2 | 2–3 min |
+| M6 | Decline crunch — bodyweight | BW | 2×10–15 | ≥3 | 2 min |
+| M7 | Chest-supported row | Calibrate — smallest available increase above 70 lb | 2×8–12 | 2 | 2–3 min |
+
+**Apply two independent earned increases once**, using [November 24 same-slot actuals](lifting-log.md#2026-11-24--hybrid-v11-w5-tuesday-upper-a-moved-from-monday) and the [lift progression rules](../program/lift-progression.md): M1a 145×6 at RIR 2 qualifies 147.5 lb, or 150 only if +2.5 total is unavailable. M7 70×12/12 at RIR 2 qualifies the smallest available equipment increment, whose exact value is unreported. Record each source consumed by #520 and reset qualification 1→0 before changed exposure. Keep actual loads 145/70 and original references until performance establishes the new loads; mark reference changes pending. If the increase prevents the rep floor at intended reserve, use a smaller increment if available or hold the previous load and review. Remove active deferred-action copies after restoring/applying them; preserve the copies in history so the sources cannot be reused.
+
+M1b remains independently at 140 after 6/6 at RIR 2; its earlier award was already used, so no second increase. Hold M2 25 after 12/11, M3 35 after 15/13/12/13, and M5 160 after 10/8; none reached every ceiling. Normal final 0–1 is allowed only for today's M2/M3. M4 follows the athlete's ongoing 30 lb rebuild with three sets and ≥3 RIR throughout; last actual remains 50 lb and no other slot's 30 lb exposure is copied. M6 remains BW/two sets/≥3 RIR; good general recovery does not clear loaded ab work.
+
+Update general/planning readiness as observed good. Resolve both run-state acute-readiness mirrors, leaving their next actions as dose/gap reviews rather than new run prescriptions. Preserve all actuals, normal targets, streak resets, Sunday nonperformance and the permanently cancelled Tuesday 6:35 carry. Friday bike's current readiness may improve, but its numeric effort stays unknown and skipped Sunday running cannot supply tolerance validation; established normal 25-minute tolerance remains unchanged. W5 totals and manageability remain unchanged, with current readiness now reviewed. W6 still has zero completed work; no stage advance, new exposure or shoe mileage. Refresh both dashboard caches, same-slot prior results and current-load notes; validate and publish.
