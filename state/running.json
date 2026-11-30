@@ -2462,7 +2462,7 @@
         "reason": "Standing athlete default supplies ordinary post-run recovery and current planning readiness. The follow-up confirms work-rep effort only; no adverse recovery or site-specific response is supplied, and observed next-day recovery remains unreported."
       },
       "carried_adjustment_id": "w5-tuesday-pace-carry-508",
-      "carry_effect": "This completed short-run assessment meets pace, work and effort requirements. Keep the existing award saved and unused while eligible W5 completion and first-normal-opportunity checks remain outstanding. No new award, use, cancellation or early counter reset.",
+      "carry_effect": "The November 25 session remains validated. Subsequent November 29 skipped work and tiredness cancel the conditional W5 pace award permanently; do not preserve or revive it.",
       "reason": "Both displayed paces pass the 6:40 target plus five-second tolerance, full planned 2×4 with the prescribed 3-minute recovery is recorded, and confirmed final RPE 8 meets the cap of 8. W5 assessment work earns no ordinary hit/miss/comfortable credit. Ordinary recovery is assumed good; no observed next-day recovery or symptom clearance is inferred.",
       "eligible_assessment_completion": true,
       "effort_followup": {
@@ -2478,6 +2478,12 @@
         "final_rep_rpe": 8,
         "source": "../history/cardio-log.md#2026-11-26--wednesday-assessment-effort-confirmed",
         "scope": "Confirms the effort of the two completed November 25 work reps. Not a new run, extra mileage, observed next-day recovery or site-specific symptom response."
+      },
+      "carry_followup": {
+        "decision_id": 518,
+        "date": "2026-11-29",
+        "status": "cancelled",
+        "source": "../history/adjustments.md#2026-11-29--skip-run-for-tiredness"
       }
     },
     "completed_prescription": {
@@ -2784,6 +2790,66 @@
         "carried_adjustment_id": "w5-tuesday-pace-carry-508",
         "carry_effect": "Keep existing award saved and unused; assessment effort validation pending. No new award, use, cancellation or early counter reset.",
         "reason": "Both displayed paces meet or exceed the target and the complete planned 2×4/3-minute recovery is reported. W5 assessment work earns no ordinary hit/miss/comfortable credit. RPE is unknown, so whether this effort supports carry survival is pending rather than assumed."
+      },
+      {
+        "decision_id": 512,
+        "reviewed_on": "2026-11-26",
+        "session_id": "hybrid-2026-10-26-w5-wed-2026-11-25",
+        "prescription_id": "hybrid-2026-10-26-wed-intervals-508",
+        "assessment_week": 5,
+        "status": "completed-effort-validated",
+        "classification": "assessment-no-ordinary-credit",
+        "ordinary_progression_eligible": false,
+        "full_prescribed_work_completed": true,
+        "prescribed_work_minutes": 8,
+        "completed_work_minutes": 8,
+        "prescribed_target_seconds_per_mile": 400,
+        "pace_pass_cutoff_seconds_per_mile": 405,
+        "rep_pace_offsets_seconds_per_mile": [
+          -5,
+          -14
+        ],
+        "rep_pace_checks_passed": [
+          true,
+          true
+        ],
+        "recorded_recovery_seconds": [
+          180
+        ],
+        "extra_rest_reported": null,
+        "rep_rpe": [
+          8,
+          8
+        ],
+        "final_rep_rpe": 8,
+        "rpe_cap": 8,
+        "effort_cap_met": true,
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 512,
+          "recorded_at": "2026-11-26T13:18:02-05:00",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary post-run recovery and current planning readiness. The follow-up confirms work-rep effort only; no adverse recovery or site-specific response is supplied, and observed next-day recovery remains unreported."
+        },
+        "carried_adjustment_id": "w5-tuesday-pace-carry-508",
+        "carry_effect": "This completed short-run assessment meets pace, work and effort requirements. Keep the existing award saved and unused while eligible W5 completion and first-normal-opportunity checks remain outstanding. No new award, use, cancellation or early counter reset.",
+        "reason": "Both displayed paces pass the 6:40 target plus five-second tolerance, full planned 2×4 with the prescribed 3-minute recovery is recorded, and confirmed final RPE 8 meets the cap of 8. W5 assessment work earns no ordinary hit/miss/comfortable credit. Ordinary recovery is assumed good; no observed next-day recovery or symptom clearance is inferred.",
+        "eligible_assessment_completion": true,
+        "effort_followup": {
+          "decision_id": 512,
+          "reported_on": "2026-11-26",
+          "recorded_at": "2026-11-26T13:18:02-05:00",
+          "session_id": "hybrid-2026-10-26-w5-wed-2026-11-25",
+          "report": "Rpe was 8,8 and then generate today if needed",
+          "rep_rpe": [
+            8,
+            8
+          ],
+          "final_rep_rpe": 8,
+          "source": "../history/cardio-log.md#2026-11-26--wednesday-assessment-effort-confirmed",
+          "scope": "Confirms the effort of the two completed November 25 work reps. Not a new run, extra mileage, observed next-day recovery or site-specific symptom response."
+        }
       }
     ],
     "current_readiness_issue": {
