@@ -6,7 +6,7 @@
   "start_date": "2026-10-25",
   "end_date": "2027-01-03",
   "timezone": "America/New_York",
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "activation_status": "active",
   "calendar_week": "W5",
   "calendar_phase": "Build",
@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 517,
+  "last_adjustment_id": 518,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -1081,6 +1081,21 @@
       "schedule_override_id": "2026-11-23-week-five-reschedule",
       "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
       "review_note": "All 17 sets reported. Retain curls115, extension130, hack135, calves380; back extension30.8 starting reference requires full two-set validation. Single calf first-set drop12→10 monitored; no persistent decline or new award. No cardio or new local response."
+    },
+    "2026-11-29": {
+      "calendar_week": "W5",
+      "session": "W5 assessment intervals — moved from Saturday",
+      "session_id": "hybrid-2026-10-26-w5-sun-2026-11-29",
+      "status": "skipped",
+      "prescription_id": "hybrid-2026-10-26-sun-intervals-516",
+      "decision_id": 518,
+      "reported_at": "2026-11-29T20:18:20-05:00",
+      "report": "I’m tired. Can I skip the run?",
+      "reason": "tiredness",
+      "work_minutes": 0,
+      "running_miles": 0,
+      "actual_ref": "../history/cardio-log.md#2026-11-29--w5-sunday-run-skipped",
+      "note": "No work, test, progression credit or makeup."
     }
   },
   "planned_start_date": "2026-10-26",
@@ -1276,7 +1291,7 @@
       "range_start": "2026-11-23",
       "range_end": "2026-11-29",
       "stage": "D",
-      "completion": "in-progress",
+      "completion": "closed-with-skipped-run-and-unreported-set",
       "completed_sessions": 6,
       "known_lifting_sets": 82,
       "known_running_work_minutes": 8,
@@ -1286,12 +1301,12 @@
       "known_rowing_minutes": 0,
       "known_rowing_seconds": 0,
       "manageable": null,
-      "status": "week-in-progress",
-      "decision_id": 517,
-      "source": "../history/adjustments.md#2026-11-28--log-moved-legs-and-preview-sunday-run",
+      "status": "outcomes-recorded-readiness-review-pending",
+      "decision_id": 518,
+      "source": "../history/weekly-summary.md#2026-11-29--w5-outcomes-and-readiness-review",
       "schedule_override_id": "2026-11-23-week-five-reschedule",
       "planned_lifting_sets": 85,
-      "note": "Six sessions reported: 82 known lifting sets, eight run work minutes, 3.48 confirmed miles and 15 bike minutes. Friday third pushdown set remains unreported; forearms skipped. Sunday assessment run remains unperformed; week-end review not yet due.",
+      "note": "Six sessions reported: 82 known lifting sets, eight run work minutes, 3.48 miles and 15 bike minutes. Sunday run skipped for tiredness. Friday third pushdown set remains unreported; forearms skipped. Acute readiness review remains pending; no stage change or completed-normal-week tolerance inferred.",
       "unresolved_lifting_sets": [
         {
           "date": "2026-11-27",
@@ -1299,6 +1314,9 @@
           "set_index": 3,
           "status": "unreported"
         }
+      ],
+      "skipped_sessions": [
+        "2026-11-29"
       ]
     }
   },
@@ -1405,14 +1423,14 @@
     "publish_next_workout": true,
     "default_recovery": "assumed-good-unless-reported-otherwise",
     "source": "../program/readiness.md",
-    "last_generated_date": "2026-11-29",
-    "last_generated_prescription_id": "hybrid-2026-10-26-sun-intervals-516",
-    "last_generated_from_session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+    "last_generated_date": "2026-11-30",
+    "last_generated_prescription_id": "hybrid-2026-10-26-mon-recovery-518",
+    "last_generated_from_session_id": "hybrid-2026-10-26-w5-sun-2026-11-29",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
-    "last_generation_trigger": "automatic-next-workout-after-logging",
-    "last_generation_decision_id": 517,
-    "last_review_decision_id": 517,
-    "last_review_reason": "Log moved Saturday legs and publish unchanged moved Sunday run preview; no duplicate legs or early assessment reset."
+    "last_generation_trigger": "skipped-run-and-acute-readiness-update",
+    "last_generation_decision_id": 518,
+    "last_review_decision_id": 518,
+    "last_review_reason": "Prepare next Monday as a readiness-review preview under acute tiredness; preserve normal schedule and defer exercise dose until readiness improves."
   },
   "session_freeze_history": [
     {
@@ -2096,16 +2114,17 @@
           "template_day": "Friday",
           "session": "W5 assessment intervals — moved from Saturday",
           "running_track": "friday",
-          "status": "planned-preview-not-performed",
+          "status": "skipped",
           "test_selected": false,
-          "note": "Same 2×6 at 7:10/mi, one 2-minute recovery, ten-minute warmup/cooldown, final RPE ≤7. Slow if legs are heavy after Saturday; no added work. No test selected.",
-          "preview": true,
+          "note": "Skipped for reported tiredness; no makeup run. Normal recurring schedule remains from November 30, subject to readiness.",
+          "preview": false,
           "prescription_id": "hybrid-2026-10-26-sun-intervals-516",
           "decision_id": 516,
           "assessment_option": "B",
           "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
           "moved_from_date": "2026-11-28",
-          "last_review_decision_id": 517
+          "last_review_decision_id": 518,
+          "skip_reason": "tiredness"
         }
       ],
       "omitted_sessions": [
@@ -2174,7 +2193,7 @@
         }
       ],
       "last_amendment_id": "2026-11-28-swap-legs-and-run",
-      "last_review_decision_id": 516
+      "last_review_decision_id": 518
     }
   ],
   "manageable_week_history": [
@@ -2346,22 +2365,15 @@
     "compatibility_review": "Friday delts/arms B has no direct leg/calf work before Saturday running, and its triceps are not the day before incline. Running remains separate from lifting/bike. Sunday legs and Monday/Thursday incline remain in place."
   },
   "next_session_adjustment": {
-    "date": "2026-11-29",
-    "decision_id": 517,
-    "status": "planned-preview-not-performed",
-    "original_session": "W5 assessment run — moved from Saturday",
-    "effective_session": "W5 assessment intervals — no test — moved from Saturday",
-    "prescription_id": "hybrid-2026-10-26-sun-intervals-516",
-    "source": "../history/adjustments.md#2026-11-28--log-moved-legs-and-preview-sunday-run",
+    "date": "2026-11-30",
+    "decision_id": 518,
+    "status": "provisional-rest-pending-readiness-update",
+    "original_session": "Upper A",
+    "effective_session": "Recovery / Upper A readiness review",
+    "prescription_id": "hybrid-2026-10-26-mon-recovery-518",
+    "source": "../history/adjustments.md#2026-11-29--skip-run-for-tiredness",
     "preview": true,
-    "running_track": "friday",
-    "schedule_override_id": "2026-11-23-week-five-reschedule",
-    "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
-    "work_minutes": 12,
-    "format": "2x6",
-    "pace_seconds_per_mile": 430,
-    "rpe_cap": 7,
-    "reason": "Next uncompleted session after moved Saturday legs. Same W5 no-test assessment dose and existing Sunday Watch file; keep RPE cap if legs are heavy. Ordinary recovery assumed."
+    "reason": "Explicit Sunday tiredness overrides assumed readiness. Monday Upper A remains scheduled; no hard work or progression prescribed until current readiness improves. No makeup run or automatic multi-day deload."
   },
   "next_session_adjustment_history": [
     {
@@ -2691,18 +2703,49 @@
       "schedule_override_id": "2026-11-23-week-five-reschedule",
       "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
       "reason": "Athlete swaps this weekend: legs today, run tomorrow. Normal recovery assumed; preserve completed work and standing recurring schedule."
+    },
+    {
+      "date": "2026-11-29",
+      "decision_id": 517,
+      "status": "planned-preview-not-performed",
+      "original_session": "W5 assessment run — moved from Saturday",
+      "effective_session": "W5 assessment intervals — no test — moved from Saturday",
+      "prescription_id": "hybrid-2026-10-26-sun-intervals-516",
+      "source": "../history/adjustments.md#2026-11-28--log-moved-legs-and-preview-sunday-run",
+      "preview": true,
+      "running_track": "friday",
+      "schedule_override_id": "2026-11-23-week-five-reschedule",
+      "schedule_amendment_id": "2026-11-28-swap-legs-and-run",
+      "work_minutes": 12,
+      "format": "2x6",
+      "pace_seconds_per_mile": 430,
+      "rpe_cap": 7,
+      "reason": "Next uncompleted session after moved Saturday legs. Same W5 no-test assessment dose and existing Sunday Watch file; keep RPE cap if legs are heavy. Ordinary recovery assumed."
     }
   ],
   "assessment_boundary_review": {
-    "status": "reviewed-at-live-w5-start",
-    "due_date": "2026-11-23",
-    "decision_id": 508,
-    "current_live_date": "2026-11-23",
-    "action": "Save Tuesday’s valid unused five-second normal-pace step as a conditional W5 carried award; Saturday has none. Neither speeds assessment work. Reset counts at W5 end, not start. Test remains unselected.",
-    "option_selected": null,
-    "test_wants_confirmation": null,
-    "note": "The optional first-test opportunity in W5 does not select a test. Current Monday legs and the moved Tuesday Upper A require no test choice.",
-    "reviewed_on": "2026-11-23",
-    "source": "../history/adjustments.md#2026-11-23--one-week-schedule-change"
-  }
+    "decision_id": 518,
+    "assessment_week": 5,
+    "reviewed_on": "2026-11-29",
+    "status": "outcomes-closed-readiness-pending",
+    "source": "../history/adjustments.md#2026-11-29--skip-run-for-tiredness",
+    "counts_cleared": true,
+    "tuesday_carried_award": "cancelled",
+    "test_attempted": false,
+    "note": "All scheduled W5 dispositions known. Current fatigue prevents eligible recovered Option B completion; no normal-dose or stage advancement."
+  },
+  "assessment_boundary_review_history": [
+    {
+      "status": "reviewed-at-live-w5-start",
+      "due_date": "2026-11-23",
+      "decision_id": 508,
+      "current_live_date": "2026-11-23",
+      "action": "Save Tuesday’s valid unused five-second normal-pace step as a conditional W5 carried award; Saturday has none. Neither speeds assessment work. Reset counts at W5 end, not start. Test remains unselected.",
+      "option_selected": null,
+      "test_wants_confirmation": null,
+      "note": "The optional first-test opportunity in W5 does not select a test. Current Monday legs and the moved Tuesday Upper A require no test choice.",
+      "reviewed_on": "2026-11-23",
+      "source": "../history/adjustments.md#2026-11-23--one-week-schedule-change"
+    }
+  ]
 }

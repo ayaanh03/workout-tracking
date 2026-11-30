@@ -451,3 +451,13 @@ Preserve the original `hybrid-2026-10-26-sat-intervals-515` in prescription hist
 Normal430s/mi/18min/3×6, latest actual, hit1, normal success and all other counters/credit remain unchanged. No ordinary assessment credit, new progression source, early W5 reset, test selection or source cancellation. Tuesday's saved unused6:35award is unchanged. Friday bike remains15min115WZ2 with RPEunknown and normal25-minute tolerance preserved; its pending subsequent-session dates now follow Saturdaylifting/Sundayrunning, both still unperformed.
 
 Same W5 mileage budget: Wednesday confirmed3.48mi plus Sunday's unchanged plan = **7.74265389876881mi**, upper **8.350588235294117mi**, below15. Easy budget8:30/mi; upper includes7:05work and5 optional warmup minutes. Optional exact5K branch remains unselected. No new actual run or shoe mileage is added.
+
+## 2026-11-29 — W5 Sunday run skipped
+
+Decision #518. Athlete: **“I’m tired. Can I skip the run?”** Skip the moved Sunday assessment run, original prescription `hybrid-2026-10-26-sun-intervals-516` (2×6 minutes at 7:10/mi). Nonperformance ID `hybrid-2026-10-26-w5-sun-2026-11-29`. **No run, mileage, exposure, test or makeup.** Preserve the issued Watch file and original prescription as history; remove the active download from the recovery preview.
+
+Current tiredness overrides assumed good recovery. This is a skipped session, not a failed pace attempt or a new performed-run classification. Preserve November 21's longer-run actual/hit and November 25's short assessment actual/validated effort. At W5 outcome close, clear prospective counts/comfortable credit for both tracks. Cancel the unused Tuesday 6:35 award permanently under the existing assessment carry rule: skipped prescribed assessment work and current poor readiness prevent survival. Preserve its sources and cancellation record; a later recovery report cannot reconstruct the award. Keep normal references Tuesday 6:40/3×4 and longer run 7:10/3×6 unchanged.
+
+No illness or persistent global fatigue is established. Review acute readiness and the actual gap per run track before prescribing the next run; do not infer an automatic seven-day Option C or fixed return-exposure requirement from this single report. Monday Upper A remains next scheduled, with a provisional recovery/readiness preview instead of an unqualified hard workout or increase. No makeup run.
+
+Friday bike's subsequent Sunday running is **skipped**, so it supplies no tolerance validation. Saturday lifting remains recorded; latest bike numeric RPE remains unknown and established normal 25-minute tolerance is preserved. Do not attribute current tiredness to cycling, running or lifting. W5 confirmed mileage stays **3.48 mi**; Evo SL mileage is unchanged.

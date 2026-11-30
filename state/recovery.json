@@ -1003,20 +1003,30 @@
       "review_requested_on": "2026-11-01",
       "decision_id": 517,
       "reviewed_on": "2026-11-28"
+    },
+    {
+      "id": "2026-11-29-acute-readiness",
+      "status": "pending",
+      "decision_id": 518,
+      "source": "../history/injury-log.md#2026-11-29--tiredness-and-rest",
+      "gate": "Review current readiness before resuming training or applying progression.",
+      "next_review_date": "2026-11-30",
+      "scope": "Acute tiredness only; no automatic persistent-fatigue or return protocol."
     }
   ],
   "global_fatigue": null,
   "observation": null,
   "reduced_snapshot": null,
   "general_readiness": {
-    "reported_on": "2026-11-22",
-    "reported_at": "2026-11-22T13:51:27-05:00",
-    "report": "Recovery is good generate today",
-    "status": "good",
-    "provenance": "athlete current-day general recovery report",
-    "decision_id": 506,
-    "source": "../history/injury-log.md#2026-11-22--good-recovery-after-saturday",
-    "scope": "Athlete reports good current Sunday general recovery, also supplying next-day general recovery after Saturday’s completed run. No numeric metrics or site-specific symptom clearance are supplied.",
+    "status": "reported-tired",
+    "decision_id": 518,
+    "reported_on": "2026-11-29",
+    "recorded_at": "2026-11-29T20:18:20-05:00",
+    "observed": true,
+    "observation_type": "athlete-self-report",
+    "report": "I’m tired. Can I skip the run?",
+    "source": "../history/injury-log.md#2026-11-29--tiredness-and-rest",
+    "reason": "Current tiredness overrides assumed good readiness. Duration, cause, sleep, metrics and local symptoms are unreported. No persistent global-fatigue pattern is established.",
     "numeric_metrics": null
   },
   "resolved_gates": [
@@ -1062,11 +1072,21 @@
     "completion": "reported",
     "decision_id": 517,
     "working_sets": 17,
-    "status": "ordinary-recovery-assumed-no-new-symptom-report",
+    "status": "next-day-tiredness-reported",
     "lower_ab_response": null,
     "achilles_response": null,
     "elbow_response": null,
-    "next_day_recovery": null,
+    "next_day_recovery": {
+      "status": "reported-tired",
+      "decision_id": 518,
+      "reported_on": "2026-11-29",
+      "recorded_at": "2026-11-29T20:18:20-05:00",
+      "observed": true,
+      "observation_type": "athlete-self-report",
+      "report": "I’m tired. Can I skip the run?",
+      "source": "../history/injury-log.md#2026-11-29--tiredness-and-rest",
+      "reason": "Current tiredness overrides assumed good readiness. Duration, cause, sleep, metrics and local symptoms are unreported. No persistent global-fatigue pattern is established."
+    },
     "recovery_decision": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
@@ -1075,7 +1095,8 @@
       "observed": false,
       "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits."
     },
-    "note": "Full leg dose completed. Calf first-set drop monitored as an isolated observation; no new symptom report, fatigue diagnosis or routine recovery block."
+    "note": "All Saturday leg actuals retained. Sunday tiredness is reported next-day general recovery; cause and local symptom responses are unknown. Do not attribute it to lifting or cycling.",
+    "readiness_followup_decision_id": 518
   },
   "prior_pending_post_sessions": [
     {
@@ -2117,13 +2138,16 @@
     "source": "../program/readiness.md"
   },
   "planning_readiness": {
-    "status": "assumed-good",
-    "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-    "decision_id": 517,
-    "recorded_at": "2026-11-28T19:57:25-05:00",
-    "observed": false,
-    "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits.",
-    "for_date": "2026-11-29",
+    "status": "readiness-review-before-training",
+    "decision_id": 518,
+    "reported_on": "2026-11-29",
+    "recorded_at": "2026-11-29T20:18:20-05:00",
+    "observed": true,
+    "observation_type": "athlete-self-report",
+    "report": "I’m tired. Can I skip the run?",
+    "source": "../history/injury-log.md#2026-11-29--tiredness-and-rest",
+    "reason": "Monday Upper A remains scheduled, but its dose/increases are deferred pending improved readiness after Sunday tiredness. Rest if still tired; a recovery update can revise this preview without a fixed waiting period.",
+    "for_date": "2026-11-30",
     "preview": true
   },
   "general_readiness_history": [
@@ -2214,6 +2238,17 @@
       "decision_id": 501,
       "source": "../history/injury-log.md#2026-11-19--good-recovery-after-wednesday",
       "scope": "Athlete reports good current Thursday general recovery, also supplying next-day general recovery after Wednesday’s completed lifting and bike. No numeric metrics or site-specific symptom clearance is supplied.",
+      "numeric_metrics": null
+    },
+    {
+      "reported_on": "2026-11-22",
+      "reported_at": "2026-11-22T13:51:27-05:00",
+      "report": "Recovery is good generate today",
+      "status": "good",
+      "provenance": "athlete current-day general recovery report",
+      "decision_id": 506,
+      "source": "../history/injury-log.md#2026-11-22--good-recovery-after-saturday",
+      "scope": "Athlete reports good current Sunday general recovery, also supplying next-day general recovery after Saturday’s completed run. No numeric metrics or site-specific symptom clearance are supplied.",
       "numeric_metrics": null
     }
   ],
@@ -2393,7 +2428,26 @@
       "response_scope": "Confirms comfort during and after the two reported 30 lb pushdown sets. Does not establish tendon diagnosis, side, resting pain status, next-morning response, full three-set tolerance, other exercise tolerance or unrestricted loading clearance."
     }
   ],
-  "active_recovery_override": null,
+  "active_recovery_override": {
+    "id": "2026-11-29-tiredness",
+    "status": "active-acute-readiness-review",
+    "decision_id": 518,
+    "reported_on": "2026-11-29",
+    "recorded_at": "2026-11-29T20:18:20-05:00",
+    "report": "I’m tired. Can I skip the run?",
+    "source": "../history/injury-log.md#2026-11-29--tiredness-and-rest",
+    "standing_default_overridden": true,
+    "scope": "Acute reported tiredness; no established illness, local injury or persistent global fatigue.",
+    "today_action": "skip-run-and-rest",
+    "next_scheduled_date": "2026-11-30",
+    "original_next_session": "Upper A",
+    "next_prescription_id": "hybrid-2026-10-26-mon-recovery-518",
+    "next_action": "provisional-rest-pending-readiness-update",
+    "review": "Resume an appropriate Upper A prescription when readiness improves; no automatic seven-day Option C, two-exposure return or stage rollback. Reassess run readiness and per-track gaps before issuing the next run.",
+    "normal_stage_changed": false,
+    "global_fatigue_protocol_started": false,
+    "progression": "Defer upcoming increases while the acute issue remains active; preserve lifting evidence and normal doses."
+  },
   "planning_readiness_history": [
     {
       "status": "hold-based-on-reported-poor-recovery",
@@ -2638,6 +2692,16 @@
       "observed": false,
       "reason": "Standing athlete default supplies ordinary readiness. Not being in the mood to run is a scheduling preference, not a report of poor recovery, fatigue, pain or illness. Existing local limits remain.",
       "preview": false
+    },
+    {
+      "status": "assumed-good",
+      "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+      "decision_id": 517,
+      "recorded_at": "2026-11-28T19:57:25-05:00",
+      "observed": false,
+      "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits.",
+      "for_date": "2026-11-29",
+      "preview": true
     }
   ],
   "recovery_override_history": [
@@ -2694,6 +2758,16 @@
       "outcome": "skipped",
       "reason": null,
       "note": "No new adverse recovery or symptom report. Earlier good Sunday recovery remains dated evidence; skipped work does not supply local tolerance."
+    },
+    {
+      "date": "2026-11-29",
+      "recorded_at": "2026-11-29T20:18:20-05:00",
+      "decision_id": 518,
+      "session_id": "hybrid-2026-10-26-w5-sun-2026-11-29",
+      "report": "I’m tired. Can I skip the run?",
+      "outcome": "skipped",
+      "reason": "tiredness",
+      "note": "No work or mileage. No makeup run."
     }
   ]
 }

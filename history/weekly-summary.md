@@ -69,3 +69,13 @@ Normal-D performance earned the Monday back-off and Thursday incline/pull-up inc
 This is **not a fully completed manageable normal-D week**. Retain achievedD and last-toleratedC; no stage rollback or promotion based solely on the skip. Wednesday25-minute bike tolerance was validated by actual Thursday lifting and Saturday running. Friday25 still lacks subsequent completed lifting because Sunday was skipped: retain last-tolerated20 and review the next performed priority lift, potentially Monday. No completed future work is inferred.
 
 W5Monday preview keeps normal achieved-stage lifting under local limits; endurance assessment limits apply duringW5. Optional5K needs athlete choice and eligibility, not calendar auto-selection. Live state remainsW4/November22: preserve current run counts/unused candidate until the scheduled W5-start carry review, and reset assessment counts atW5end. Decision #507.
+
+## 2026-11-29 — W5 outcomes and readiness review
+
+Decision #518. November 23–29, achieved Stage D, with the athlete-approved one-week rearrangement and weekend swap. **Six sessions reported; final Sunday assessment run skipped for tiredness.** Known lifting sets **82**: Monday legs 17 + Tuesday Upper A 18 + Thursday Upper B 20 + Friday delts/arms B 10 + Saturday legs 17. Friday's third pushdown set remains unreported and its wrist/reverse curls were explicitly skipped. The omitted Wednesday delts/arms A and bike remain omitted; do not redistribute work.
+
+Running **eight work minutes, 3.48 confirmed miles** from Wednesday's 2×4, RPE 8/8. Sunday's planned 2×6 was not performed. Cycling **15 minutes**, 115 W average, reported Z2; numeric RPE still unknown. No test attempted. No new shoe mileage, completed dose or makeup work.
+
+Record outcomes without certifying a fully tolerated recovered week: current Sunday tiredness contradicts the ordinary recovery default, so manageability remains unconfirmed and readiness review is pending. Achieved Stage D and all local limits stay unchanged. A single tired day does not establish persistent global fatigue or automatic multi-day reduction.
+
+Clear both prospective run counts/comfortable credit at W5 close, retaining historical classifications, normal doses and last successful work. The unused Tuesday 6:35 carry is cancelled because prescribed assessment work was skipped and current recovery is not acceptable; it cannot be revived after rest. Review readiness and per-track gaps before the next run. Normal schedule resumes November 30, starting with a conditional Upper A readiness preview; no makeup session.
