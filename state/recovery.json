@@ -1081,14 +1081,14 @@
   "reduced_snapshot": null,
   "general_readiness": {
     "status": "observed-good",
-    "decision_id": 520,
-    "reported_on": "2026-11-30",
-    "recorded_at": "2026-11-30T18:51:58-05:00",
+    "decision_id": 522,
+    "reported_on": "2026-12-01",
+    "recorded_at": "2026-12-01T16:08:59-05:00",
     "observed": true,
     "observation_type": "athlete-self-report",
-    "report": "Today’s recovery is good. Generate the full program",
-    "source": "../history/injury-log.md#2026-11-30--good-recovery-and-normal-training",
-    "reason": "Explicit good current recovery resolves the isolated November 29 tiredness and supports normal achieved-Stage-D Upper A. No site-specific symptom clearance or numeric metrics are supplied.",
+    "report": "recovery is good, generate today",
+    "source": "../history/injury-log.md#2026-12-01--good-recovery-after-monday",
+    "reason": "Good current Tuesday general recovery and next-day general recovery after November 30 Upper A. No numeric metrics or new site-specific symptom clearance supplied.",
     "numeric_metrics": null
   },
   "resolved_gates": [
@@ -1160,21 +1160,47 @@
     "completion": "reported",
     "decision_id": 521,
     "working_sets": 18,
-    "status": "ordinary-recovery-assumed-local-responses-unreported",
+    "status": "observed-good-next-day-local-responses-unreported",
     "lower_ab_response": null,
     "achilles_response": null,
     "elbow_response": null,
     "triceps_pushdown_response": null,
-    "next_day_recovery": null,
-    "recovery_decision": {
-      "status": "assumed-good",
-      "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 521,
-      "recorded_at": "2026-11-30T20:35:58-05:00",
-      "observed": false,
-      "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+    "next_day_recovery": {
+      "status": "observed-good",
+      "decision_id": 522,
+      "reported_on": "2026-12-01",
+      "recorded_at": "2026-12-01T16:08:59-05:00",
+      "observed": true,
+      "observation_type": "athlete-self-report",
+      "report": "recovery is good, generate today",
+      "source": "../history/injury-log.md#2026-12-01--good-recovery-after-monday",
+      "reason": "Good current Tuesday general recovery and next-day general recovery after November 30 Upper A. No numeric metrics or new site-specific symptom clearance supplied.",
+      "numeric_metrics": null
     },
-    "note": "All 18 sets reported. Pushdowns held at 30 by instruction; no new tendon or ab response. Earlier observed good recovery remains pre-session evidence."
+    "recovery_decision": {
+      "status": "observed-good",
+      "decision_id": 522,
+      "reported_on": "2026-12-01",
+      "recorded_at": "2026-12-01T16:08:59-05:00",
+      "observed": true,
+      "observation_type": "athlete-self-report",
+      "report": "recovery is good, generate today",
+      "source": "../history/injury-log.md#2026-12-01--good-recovery-after-monday",
+      "reason": "Good current Tuesday general recovery and next-day general recovery after November 30 Upper A. No numeric metrics or new site-specific symptom clearance supplied.",
+      "numeric_metrics": null
+    },
+    "note": "All 18 Monday sets reported. December 1 good general recovery is an observed next-day follow-up. Pushdowns remain held at 30 by instruction; no new tendon or ab response supplied.",
+    "recovery_decision_history": [
+      {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 521,
+        "recorded_at": "2026-11-30T20:35:58-05:00",
+        "observed": false,
+        "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+      }
+    ],
+    "recovery_followup_decision_id": 522
   },
   "prior_pending_post_sessions": [
     {
@@ -2259,14 +2285,18 @@
     "source": "../program/readiness.md"
   },
   "planning_readiness": {
-    "status": "assumed-good",
-    "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-    "decision_id": 521,
-    "recorded_at": "2026-11-30T20:35:58-05:00",
-    "observed": false,
-    "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported.",
+    "status": "observed-good",
+    "decision_id": 522,
+    "reported_on": "2026-12-01",
+    "recorded_at": "2026-12-01T16:08:59-05:00",
+    "observed": true,
+    "observation_type": "athlete-self-report",
+    "report": "recovery is good, generate today",
+    "source": "../history/injury-log.md#2026-12-01--good-recovery-after-monday",
+    "reason": "Good current Tuesday general recovery and next-day general recovery after November 30 Upper A. No numeric metrics or new site-specific symptom clearance supplied.",
+    "numeric_metrics": null,
     "for_date": "2026-12-01",
-    "preview": true
+    "preview": false
   },
   "general_readiness_history": [
     {
@@ -2379,6 +2409,18 @@
       "report": "I’m tired. Can I skip the run?",
       "source": "../history/injury-log.md#2026-11-29--tiredness-and-rest",
       "reason": "Current tiredness overrides assumed good readiness. Duration, cause, sleep, metrics and local symptoms are unreported. No persistent global-fatigue pattern is established.",
+      "numeric_metrics": null
+    },
+    {
+      "status": "observed-good",
+      "decision_id": 520,
+      "reported_on": "2026-11-30",
+      "recorded_at": "2026-11-30T18:51:58-05:00",
+      "observed": true,
+      "observation_type": "athlete-self-report",
+      "report": "Today’s recovery is good. Generate the full program",
+      "source": "../history/injury-log.md#2026-11-30--good-recovery-and-normal-training",
+      "reason": "Explicit good current recovery resolves the isolated November 29 tiredness and supports normal achieved-Stage-D Upper A. No site-specific symptom clearance or numeric metrics are supplied.",
       "numeric_metrics": null
     }
   ],
@@ -2848,6 +2890,16 @@
       "reason": "Explicit good current recovery resolves the isolated November 29 tiredness and supports normal achieved-Stage-D Upper A. No site-specific symptom clearance or numeric metrics are supplied.",
       "for_date": "2026-11-30",
       "preview": false
+    },
+    {
+      "status": "assumed-good",
+      "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+      "decision_id": 521,
+      "recorded_at": "2026-11-30T20:35:58-05:00",
+      "observed": false,
+      "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported.",
+      "for_date": "2026-12-01",
+      "preview": true
     }
   ],
   "recovery_override_history": [

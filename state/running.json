@@ -434,11 +434,11 @@
     "next_action": {
       "decision_id": 521,
       "action": "resume-normal-dose-after-assessment",
-      "status": "prescribed-preview-not-performed",
+      "status": "prescribed-not-performed",
       "prescription_id": "hybrid-2026-10-26-tue-intervals-521",
       "for_date": "2026-12-01",
       "scheduled_day": "Tuesday",
-      "preview": true,
+      "preview": false,
       "pace_seconds_per_mile": 400,
       "work_minutes": 12,
       "format": "3x4",
@@ -459,12 +459,16 @@
       "new_minutes_award": false,
       "source": "../history/adjustments.md#2026-11-30--log-upper-a-and-preview-tuesday",
       "recovery_basis": {
-        "status": "assumed-good",
-        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-        "decision_id": 521,
-        "recorded_at": "2026-11-30T20:35:58-05:00",
-        "observed": false,
-        "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+        "status": "observed-good",
+        "decision_id": 522,
+        "reported_on": "2026-12-01",
+        "recorded_at": "2026-12-01T16:08:59-05:00",
+        "observed": true,
+        "observation_type": "athlete-self-report",
+        "report": "recovery is good, generate today",
+        "source": "../history/injury-log.md#2026-12-01--good-recovery-after-monday",
+        "reason": "Good current Tuesday general recovery and next-day general recovery after November 30 Upper A. No numeric metrics or new site-specific symptom clearance supplied.",
+        "numeric_metrics": null
       },
       "mileage_check": {
         "decision_id": 521,
@@ -489,7 +493,20 @@
         "active_return_restriction": false,
         "acute_readiness_resolved_by_decision": 520,
         "ordinary_counting_available_after_performance": true
-      }
+      },
+      "activation_decision_id": 522,
+      "activated_at": "2026-12-01T16:08:59-05:00",
+      "activation_source": "../history/adjustments.md#2026-12-01--activate-tuesday-with-good-recovery",
+      "recovery_basis_history": [
+        {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 521,
+          "recorded_at": "2026-11-30T20:35:58-05:00",
+          "observed": false,
+          "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+        }
+      ]
     },
     "pace_adjustment_history": [
       {
@@ -1519,6 +1536,66 @@
           "report": "Today’s recovery is good. Generate the full program",
           "source": "../history/injury-log.md#2026-11-30--good-recovery-and-normal-training",
           "reason": "Explicit good current recovery resolves the isolated November 29 tiredness and supports normal achieved-Stage-D Upper A. No site-specific symptom clearance or numeric metrics are supplied."
+        }
+      },
+      {
+        "decision_id": 521,
+        "action": "resume-normal-dose-after-assessment",
+        "status": "prescribed-preview-not-performed",
+        "prescription_id": "hybrid-2026-10-26-tue-intervals-521",
+        "for_date": "2026-12-01",
+        "scheduled_day": "Tuesday",
+        "preview": true,
+        "pace_seconds_per_mile": 400,
+        "work_minutes": 12,
+        "format": "3x4",
+        "rpe_cap": 8,
+        "recovery_seconds": 180,
+        "recovery_count": 2,
+        "warmup_seconds": 600,
+        "optional_extra_warmup_seconds": 300,
+        "cooldown_seconds": 600,
+        "total_planned_seconds": 2280,
+        "workout_file": "runs/2026-12-01.workout",
+        "work_pace_alert_seconds_per_mile": [
+          395,
+          405
+        ],
+        "ordinary_progression_eligible": true,
+        "new_pace_award": false,
+        "new_minutes_award": false,
+        "source": "../history/adjustments.md#2026-11-30--log-upper-a-and-preview-tuesday",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 521,
+          "recorded_at": "2026-11-30T20:35:58-05:00",
+          "observed": false,
+          "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+        },
+        "mileage_check": {
+          "decision_id": 521,
+          "week": "W6",
+          "range_start": "2026-11-30",
+          "range_end": "2026-12-06",
+          "confirmed_running_miles": 0,
+          "estimated_complete_week_miles": 10.193980848153215,
+          "upper_complete_week_miles": 11.422784810126583,
+          "limit_miles": 15,
+          "status": "prescribed-tuesday-plus-prospective-saturday-budget",
+          "source": "../program/endurance.md#running-mileage-ceiling",
+          "assumptions": "Tuesday prescribed 3×4 at 6:40 with two 3-minute recoveries and 10-minute warmup/cooldown. Saturday allowance up to saved normal 3×6 at 7:10 with two 2-minute recoveries and 10-minute easy sections; this is a budget, not an issued Saturday workout. Easy budget 8:30/mi; upper includes five extra warmup minutes each and fast alert edges 6:35/7:05. Saturday missed-run review may reduce its dose. No planned mileage is logged."
+        },
+        "reason": "First normal Tuesday after W5 returns to last successful 6:40/3×4. Last short-track intervals November 25 give a six-day gap; planned assessment reduction alone is not a return penalty. Resolved one-day tiredness and missed longer-track run do not create a short-track interruption. Cancelled 6:35 carry remains cancelled; start fresh counts only from completed normal work. No calendar-driven fourth rep.",
+        "return_review": {
+          "decision_id": 521,
+          "last_completed_interval_date": "2026-11-25",
+          "next_prescribed_date": "2026-12-01",
+          "gap_days": 6,
+          "short_track_work_skipped": false,
+          "active_return_restriction": false,
+          "acute_readiness_resolved_by_decision": 520,
+          "ordinary_counting_available_after_performance": true
         }
       }
     ],

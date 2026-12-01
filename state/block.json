@@ -6,7 +6,7 @@
   "start_date": "2026-10-25",
   "end_date": "2027-01-03",
   "timezone": "America/New_York",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "activation_status": "active",
   "calendar_week": "W6",
   "calendar_phase": "Build",
@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 521,
+  "last_adjustment_id": 522,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -1111,16 +1111,43 @@
       "decision_id": 521,
       "reported_at": "2026-11-30T20:35:58-05:00",
       "actual_ref": "../history/lifting-log.md#2026-11-30--hybrid-v11-w6-monday-upper-a",
-      "recovery_status": "ordinary-recovery-assumed-good",
+      "recovery_status": "observed-good-next-day-local-responses-unreported",
       "recovery_decision": {
-        "status": "assumed-good",
-        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-        "decision_id": 521,
-        "recorded_at": "2026-11-30T20:35:58-05:00",
-        "observed": false,
-        "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+        "status": "observed-good",
+        "decision_id": 522,
+        "reported_on": "2026-12-01",
+        "recorded_at": "2026-12-01T16:08:59-05:00",
+        "observed": true,
+        "observation_type": "athlete-self-report",
+        "report": "recovery is good, generate today",
+        "source": "../history/injury-log.md#2026-12-01--good-recovery-after-monday",
+        "reason": "Good current Tuesday general recovery and next-day general recovery after November 30 Upper A. No numeric metrics or new site-specific symptom clearance supplied.",
+        "numeric_metrics": null
       },
-      "review_note": "New top-set qualification at 150×6 RIR 2. Hold backoff140/lateral35/pulldown160/row75; curl30 starting calibration, abs BW; pushdowns explicitly held30."
+      "review_note": "New top-set qualification at 150×6 RIR 2. Hold backoff140/lateral35/pulldown160/row75; curl30 starting calibration, abs BW; pushdowns explicitly held30.",
+      "recovery_decision_history": [
+        {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 521,
+          "recorded_at": "2026-11-30T20:35:58-05:00",
+          "observed": false,
+          "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+        }
+      ],
+      "next_day_recovery": {
+        "status": "observed-good",
+        "decision_id": 522,
+        "reported_on": "2026-12-01",
+        "recorded_at": "2026-12-01T16:08:59-05:00",
+        "observed": true,
+        "observation_type": "athlete-self-report",
+        "report": "recovery is good, generate today",
+        "source": "../history/injury-log.md#2026-12-01--good-recovery-after-monday",
+        "reason": "Good current Tuesday general recovery and next-day general recovery after November 30 Upper A. No numeric metrics or new site-specific symptom clearance supplied.",
+        "numeric_metrics": null
+      },
+      "recovery_followup_decision_id": 522
     }
   },
   "planned_start_date": "2026-10-26",
@@ -1482,8 +1509,10 @@
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
     "last_generation_trigger": "automatic-next-workout-after-logging",
     "last_generation_decision_id": 521,
-    "last_review_decision_id": 521,
-    "last_review_reason": "Log all18 Monday sets and publish Tuesday3×4 at6:40 preview; no cancelled carry reuse or extra calendar volume."
+    "last_review_decision_id": 522,
+    "last_review_reason": "Activate the existing December 1 Tuesday prescription with observed good current recovery; exact dose and prescription identity unchanged.",
+    "last_activation_date": "2026-12-01",
+    "last_activation_decision_id": 522
   },
   "session_freeze_history": [
     {
@@ -2423,17 +2452,20 @@
   "next_session_adjustment": {
     "date": "2026-12-01",
     "decision_id": 521,
-    "status": "planned-preview-not-performed",
+    "status": "planned-today-not-performed",
     "original_session": "Tuesday intervals",
     "effective_session": "Tuesday intervals — 3×4",
     "prescription_id": "hybrid-2026-10-26-tue-intervals-521",
     "source": "../history/adjustments.md#2026-11-30--log-upper-a-and-preview-tuesday",
-    "preview": true,
+    "preview": false,
     "pace_seconds_per_mile": 400,
     "work_minutes": 12,
     "format": "3x4",
     "rpe_cap": 8,
-    "reason": "Next scheduled uncompleted workout after Monday log. Restore saved normal Tuesday dose after planned W5 reduction, with ordinary recovery assumed and cancelled pace credit preserved."
+    "reason": "Activate the unchanged Tuesday normal dose with explicitly reported good current recovery. No new pace/minutes award or completed work.",
+    "activation_decision_id": 522,
+    "activated_at": "2026-12-01T16:08:59-05:00",
+    "activation_source": "../history/adjustments.md#2026-12-01--activate-tuesday-with-good-recovery"
   },
   "next_session_adjustment_history": [
     {
@@ -2820,6 +2852,21 @@
       "working_sets": 18,
       "supersedes_prescription_id": "hybrid-2026-10-26-mon-upper-a-light-519",
       "reason": "Good current recovery resolves isolated tiredness. Restore normal achieved-D sets/effort with existing local limits, applying independent unused incline and row increases once."
+    },
+    {
+      "date": "2026-12-01",
+      "decision_id": 521,
+      "status": "planned-preview-not-performed",
+      "original_session": "Tuesday intervals",
+      "effective_session": "Tuesday intervals — 3×4",
+      "prescription_id": "hybrid-2026-10-26-tue-intervals-521",
+      "source": "../history/adjustments.md#2026-11-30--log-upper-a-and-preview-tuesday",
+      "preview": true,
+      "pace_seconds_per_mile": 400,
+      "work_minutes": 12,
+      "format": "3x4",
+      "rpe_cap": 8,
+      "reason": "Next scheduled uncompleted workout after Monday log. Restore saved normal Tuesday dose after planned W5 reduction, with ordinary recovery assumed and cancelled pace credit preserved."
     }
   ],
   "assessment_boundary_review": {

@@ -323,3 +323,7 @@ Decision #521. Monday pushdowns were **30×15/15/15 at RIR 5/3/3**, followed by 
 Apply the hold to the existing across-the-board pushdown rebuild: **M4/T5/S3 remain 30 lb**, normal achieved-stage sets, 10–15 reps and **≥3 RIR on every set**. The current hold supersedes automatic increases; no banked load award despite Monday's ceiling performance. Keep each slot's actuals and evidence independent. Releasing the hold requires an explicit review, then fresh appropriate performance and symptom evidence before further loading. Other exercises and the resolved general-readiness issue are unchanged.
 
 Monday also records BW decline crunch **15/15 at RIR 5/5**, without a new strain-site response or added-load clearance. Keep the bodyweight-only/two-set limit. Ordinary post-session recovery and Tuesday readiness use the standing assumption; the explicit good Monday report remains pre-session evidence, not an observed next-day report.
+
+## 2026-12-01 — good recovery after Monday
+
+Decision #522. Athlete reports **“recovery is good, generate today.”** Record observed good current Tuesday general recovery and next-day general recovery after November 30 Upper A’s 18 sets. Replace the prospective ordinary assumption with this dated self-report while preserving the earlier assumption in history. No numeric metrics or site-specific ab, Achilles, elbow or triceps response is supplied; all local restrictions, including the 30 lb pushdown hold, remain unchanged. Activate the existing Tuesday run without adding completed work or progression credit.
