@@ -20,6 +20,8 @@ Start fresh independent qualification at 30 lb; do not reuse old 50 lb credit or
 
 Thirty pounds is a starting reset, not a permanent cap. Update only the qualifying slot’s load and recovery-state override as it earns progression; retain the local RIR floor until reviewed. If discomfort worsens or changes execution, reduce/stop aggravating work and review before progressing. No fixed waiting period, diagnosis, automatic return to 50 lb or global training freeze is implied. [Dated report](../history/injury-log.md#2026-11-27--pushdown-rebuild-at-30-lb) · [Active overrides](../state/recovery.json).
 
+**November 30 hold:** the athlete now says “Hold push down at 30.” Keep M4/T5/S3 at **30 lb** with the existing ≥3 RIR floor until this hold is explicitly reviewed/released. This supersedes automatic load increases during the hold, even when all sets reach 15. Record performance independently without banking an automatic award; review current symptoms and fresh appropriate evidence before progressing after release. [Dated update](../history/injury-log.md#2026-11-30--pushdown-hold-at-30-lb).
+
 ## Incline slots
 
 - **M1a:** ordinary 4–6 at about 2 RIR. Six clean reps at that reserve qualifies +2.5 lb next Monday, or +5 if 2.5 is unavailable. Calibrate after an increase; never force the floor at excessive effort.

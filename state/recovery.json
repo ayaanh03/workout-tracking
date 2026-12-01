@@ -44,21 +44,21 @@
       "response_status": "latest-bodyweight-exposure-response-unreported",
       "progression_limit": "No added weight, extra sets or baseline cable/hanging-raise restoration while original-site symptoms remain. Bodyweight work is permitted only if comfortable; stop or reduce aggravating work rather than continuing until the sensation fades. Reconsider a small loaded trial after a BW exposure is comfortable during/after and the next morning, with a fresh loading review.",
       "last_exposure": {
-        "date": "2026-11-28",
-        "session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
-        "slot": "L1 temporary substitute",
+        "date": "2026-11-30",
+        "session_id": "hybrid-2026-10-26-w6-mon-2026-11-30",
+        "slot": "M6",
         "exercise": "Decline crunch — bodyweight",
-        "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
-        "load": "BW",
-        "external_load_lb": 0,
-        "sets": 2,
-        "reps": [
-          15,
-          12
-        ],
-        "rir": [
-          3,
-          3
+        "sets": [
+          {
+            "load": "BW",
+            "reps": 15,
+            "rir": 5
+          },
+          {
+            "load": "BW",
+            "reps": 15,
+            "rir": 5
+          }
         ],
         "symptom_response": null,
         "next_morning_response": null
@@ -348,6 +348,28 @@
           ],
           "rir": [
             5,
+            3
+          ],
+          "symptom_response": null,
+          "next_morning_response": null
+        }
+      ],
+      "last_exposure_history": [
+        {
+          "date": "2026-11-28",
+          "session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+          "slot": "L1 temporary substitute",
+          "exercise": "Decline crunch — bodyweight",
+          "source": "../history/lifting-log.md#2026-11-28--hybrid-v11-w5-saturday-legs-moved-from-sunday",
+          "load": "BW",
+          "external_load_lb": 0,
+          "sets": 2,
+          "reps": [
+            15,
+            12
+          ],
+          "rir": [
+            3,
             3
           ],
           "symptom_response": null,
@@ -890,7 +912,7 @@
     },
     {
       "id": "triceps-pushdown-rebuild",
-      "status": "active-load-reset-with-comfortable-reported-exposure",
+      "status": "active-30lb-hold-per-athlete",
       "reported_on": "2026-11-27",
       "recorded_at": "2026-11-27T19:44:32-05:00",
       "decision_id": 515,
@@ -917,23 +939,26 @@
         "source": "../history/injury-log.md#2026-11-27--pushdown-rebuild-at-30-lb"
       },
       "last_exposure": {
-        "date": "2026-11-27",
-        "session_id": "hybrid-2026-10-26-w5-fri-2026-11-27",
-        "slot": "S3",
+        "date": "2026-11-30",
+        "session_id": "hybrid-2026-10-26-w6-mon-2026-11-30",
+        "slot": "M4",
         "load_lb": 30,
         "reported_sets": [
           {
-            "reps": 10,
+            "reps": 15,
             "rir": 5
           },
           {
-            "reps": 10,
+            "reps": 15,
+            "rir": 3
+          },
+          {
+            "reps": 15,
             "rir": 3
           }
         ],
         "prescribed_sets": 3,
-        "third_set_status": "unreported",
-        "symptom_response": "Comfortable during and after, athlete-confirmed.",
+        "symptom_response": null,
         "next_morning_response": null
       },
       "starting_load_lb": 30,
@@ -954,7 +979,9 @@
           "minimum_rir": 3,
           "near_failure_suspended": true,
           "rest_seconds": 120,
-          "load_policy": "Initial reset, not a permanent 30 lb ceiling. After fresh qualification, update this slot’s override to its independently earned load."
+          "load_policy": "Hold 30 lb per athlete November 30; no automatic increase until explicitly reviewed/released.",
+          "load_increases_allowed": false,
+          "load_hold_id": "2026-11-30-pushdown-hold-30lb"
         },
         "T5": {
           "exercise": "Cable pushdown",
@@ -969,7 +996,9 @@
           "minimum_rir": 3,
           "near_failure_suspended": true,
           "rest_seconds": 120,
-          "load_policy": "Initial reset, not a permanent 30 lb ceiling. After fresh qualification, update this slot’s override to its independently earned load."
+          "load_policy": "Hold 30 lb per athlete November 30; no automatic increase until explicitly reviewed/released.",
+          "load_increases_allowed": false,
+          "load_hold_id": "2026-11-30-pushdown-hold-30lb"
         },
         "S3": {
           "exercise": "Cable pushdown",
@@ -984,14 +1013,56 @@
           "minimum_rir": 3,
           "near_failure_suspended": true,
           "rest_seconds": 120,
-          "load_policy": "Initial reset, not a permanent 30 lb ceiling. After fresh qualification, update this slot’s override to its independently earned load."
+          "load_policy": "Hold 30 lb per athlete November 30; no automatic increase until explicitly reviewed/released.",
+          "load_increases_allowed": false,
+          "load_hold_id": "2026-11-30-pushdown-hold-30lb"
         }
       },
-      "progression_rule": "Start each slot at 30 lb with fresh qualification and reference records. Retain achieved-stage set count (three in normal D), 10–15 reps and 2-minute rests. Build reps; only a complete same-slot prescription reaching 15 on every set at ≥3 RIR with comfortable reported response can earn the smallest available increment. The two reported S3 sets do not validate three sets or earn a load increase. No old 50 lb credit, cross-slot qualification or automatic restoration to 50 lb. Update only that slot’s load override when progression is earned; keep the local RIR floor until reviewed.",
+      "progression_rule": "November 30 athlete-directed hold supersedes automatic increases: keep M4/T5/S3 at 30 lb, normal achieved-stage sets, 10–15 reps and ≥3 RIR. Record performance independently; no banked award while held. Review symptoms and fresh appropriate evidence when the hold is explicitly released.",
       "symptom_action": "Reduce or stop aggravating work if discomfort worsens or changes execution; adjust before progressing.",
       "scope": "Local pushdown reset only. Does not reinstate the resolved broad biceps hold, change other exercise loads, lower achieved stage, freeze running or clear any existing restriction.",
-      "reviewed_on": "2026-11-27",
-      "review_decision_id": 515
+      "reviewed_on": "2026-11-30",
+      "review_decision_id": 521,
+      "last_exposure_history": [
+        {
+          "date": "2026-11-27",
+          "session_id": "hybrid-2026-10-26-w5-fri-2026-11-27",
+          "slot": "S3",
+          "load_lb": 30,
+          "reported_sets": [
+            {
+              "reps": 10,
+              "rir": 5
+            },
+            {
+              "reps": 10,
+              "rir": 3
+            }
+          ],
+          "prescribed_sets": 3,
+          "third_set_status": "unreported",
+          "symptom_response": "Comfortable during and after, athlete-confirmed.",
+          "next_morning_response": null
+        }
+      ],
+      "load_hold": {
+        "id": "2026-11-30-pushdown-hold-30lb",
+        "decision_id": 521,
+        "reported_on": "2026-11-30",
+        "report": "Hold push down at 30",
+        "load_lb": 30,
+        "status": "active",
+        "affected_slots": [
+          "M4",
+          "T5",
+          "S3"
+        ],
+        "source": "../history/injury-log.md#2026-11-30--pushdown-hold-at-30-lb",
+        "release_rule": "Keep 30 lb until the athlete changes this hold or a documented review explicitly releases it. Do not bank automatic load increases while held."
+      },
+      "progression_rule_history": [
+        "Start each slot at 30 lb with fresh qualification and reference records. Retain achieved-stage set count (three in normal D), 10–15 reps and 2-minute rests. Build reps; only a complete same-slot prescription reaching 15 on every set at ≥3 RIR with comfortable reported response can earn the smallest available increment. The two reported S3 sets do not validate three sets or earn a load increase. No old 50 lb credit, cross-slot qualification or automatic restoration to 50 lb. Update only that slot’s load override when progression is earned; keep the local RIR floor until reviewed."
+      ]
     }
   ],
   "pending_gates": [
@@ -999,10 +1070,10 @@
       "id": "ab-loading-review",
       "reported_on": "2026-10-24",
       "status": "awaiting-next-morning-response-and-review",
-      "blocks": "November 28 BW decline crunch15/12 atRIR3/3 recorded. Specific during/after and next-morning response plus fresh loading review remain unreported; keepBWonly,max2sets,≥3RIR.",
+      "blocks": "November 30 M6 BW×15/15 at RIR 5 recorded. Specific strain-site response and loading review remain unreported; retain bodyweight-only/max-two-set/minimum-3-RIR limit.",
       "review_requested_on": "2026-11-01",
-      "decision_id": 517,
-      "reviewed_on": "2026-11-28"
+      "decision_id": 521,
+      "reviewed_on": "2026-11-30"
     }
   ],
   "global_fatigue": null,
@@ -1084,47 +1155,26 @@
     }
   ],
   "post_session": {
-    "date": "2026-11-28",
-    "session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+    "date": "2026-11-30",
+    "session_id": "hybrid-2026-10-26-w6-mon-2026-11-30",
     "completion": "reported",
-    "decision_id": 517,
-    "working_sets": 17,
-    "status": "next-day-tiredness-reported",
+    "decision_id": 521,
+    "working_sets": 18,
+    "status": "ordinary-recovery-assumed-local-responses-unreported",
     "lower_ab_response": null,
     "achilles_response": null,
     "elbow_response": null,
-    "next_day_recovery": {
-      "status": "reported-tired",
-      "decision_id": 518,
-      "reported_on": "2026-11-29",
-      "recorded_at": "2026-11-29T20:18:20-05:00",
-      "observed": true,
-      "observation_type": "athlete-self-report",
-      "report": "I’m tired. Can I skip the run?",
-      "source": "../history/injury-log.md#2026-11-29--tiredness-and-rest",
-      "reason": "Current tiredness overrides assumed good readiness. Duration, cause, sleep, metrics and local symptoms are unreported. No persistent global-fatigue pattern is established."
-    },
+    "triceps_pushdown_response": null,
+    "next_day_recovery": null,
     "recovery_decision": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 517,
-      "recorded_at": "2026-11-28T19:57:25-05:00",
+      "decision_id": 521,
+      "recorded_at": "2026-11-30T20:35:58-05:00",
       "observed": false,
-      "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits."
+      "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
     },
-    "note": "All Saturday leg actuals retained. Sunday tiredness is reported next-day general recovery; cause and local symptom responses are unknown. Do not attribute it to lifting or cycling.",
-    "readiness_followup_decision_id": 518,
-    "later_general_recovery_followup": {
-      "status": "observed-good",
-      "decision_id": 520,
-      "reported_on": "2026-11-30",
-      "recorded_at": "2026-11-30T18:51:58-05:00",
-      "observed": true,
-      "observation_type": "athlete-self-report",
-      "report": "Today’s recovery is good. Generate the full program",
-      "source": "../history/injury-log.md#2026-11-30--good-recovery-and-normal-training",
-      "reason": "Explicit good current recovery resolves the isolated November 29 tiredness and supports normal achieved-Stage-D Upper A. No site-specific symptom clearance or numeric metrics are supplied."
-    }
+    "note": "All 18 sets reported. Pushdowns held at 30 by instruction; no new tendon or ab response. Earlier observed good recovery remains pre-session evidence."
   },
   "prior_pending_post_sessions": [
     {
@@ -1739,6 +1789,49 @@
         "source": "../history/injury-log.md#2026-11-27--pushdown-rebuild-at-30-lb"
       },
       "note": "Ten lifting sets reported. S3 third prescribed set is unreported; wrist and reverse curls explicitly skipped. Reverse pec deck second set RIR 1 confirmed. Bike 15 minutes at 115 W average, reported Z2; effort remains unreported. Local 30 lb pushdown reset applies prospectively to M4/T5/S3."
+    },
+    {
+      "date": "2026-11-28",
+      "session_id": "hybrid-2026-10-26-w5-sat-2026-11-28",
+      "completion": "reported",
+      "decision_id": 517,
+      "working_sets": 17,
+      "status": "next-day-tiredness-reported",
+      "lower_ab_response": null,
+      "achilles_response": null,
+      "elbow_response": null,
+      "next_day_recovery": {
+        "status": "reported-tired",
+        "decision_id": 518,
+        "reported_on": "2026-11-29",
+        "recorded_at": "2026-11-29T20:18:20-05:00",
+        "observed": true,
+        "observation_type": "athlete-self-report",
+        "report": "I’m tired. Can I skip the run?",
+        "source": "../history/injury-log.md#2026-11-29--tiredness-and-rest",
+        "reason": "Current tiredness overrides assumed good readiness. Duration, cause, sleep, metrics and local symptoms are unreported. No persistent global-fatigue pattern is established."
+      },
+      "recovery_decision": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 517,
+        "recorded_at": "2026-11-28T19:57:25-05:00",
+        "observed": false,
+        "reason": "Standing athlete default supplies ordinary post-session recovery and Sunday readiness. No new observed recovery or ab/Achilles response supplied. Record the isolated calf rep drop without diagnosing fatigue or clearing local limits."
+      },
+      "note": "All Saturday leg actuals retained. Sunday tiredness is reported next-day general recovery; cause and local symptom responses are unknown. Do not attribute it to lifting or cycling.",
+      "readiness_followup_decision_id": 518,
+      "later_general_recovery_followup": {
+        "status": "observed-good",
+        "decision_id": 520,
+        "reported_on": "2026-11-30",
+        "recorded_at": "2026-11-30T18:51:58-05:00",
+        "observed": true,
+        "observation_type": "athlete-self-report",
+        "report": "Today’s recovery is good. Generate the full program",
+        "source": "../history/injury-log.md#2026-11-30--good-recovery-and-normal-training",
+        "reason": "Explicit good current recovery resolves the isolated November 29 tiredness and supports normal achieved-Stage-D Upper A. No site-specific symptom clearance or numeric metrics are supplied."
+      }
     }
   ],
   "resolved_post_sessions": [
@@ -2166,17 +2259,14 @@
     "source": "../program/readiness.md"
   },
   "planning_readiness": {
-    "status": "observed-good",
-    "decision_id": 520,
-    "reported_on": "2026-11-30",
-    "recorded_at": "2026-11-30T18:51:58-05:00",
-    "observed": true,
-    "observation_type": "athlete-self-report",
-    "report": "Today’s recovery is good. Generate the full program",
-    "source": "../history/injury-log.md#2026-11-30--good-recovery-and-normal-training",
-    "reason": "Explicit good current recovery resolves the isolated November 29 tiredness and supports normal achieved-Stage-D Upper A. No site-specific symptom clearance or numeric metrics are supplied.",
-    "for_date": "2026-11-30",
-    "preview": false
+    "status": "assumed-good",
+    "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+    "decision_id": 521,
+    "recorded_at": "2026-11-30T20:35:58-05:00",
+    "observed": false,
+    "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported.",
+    "for_date": "2026-12-01",
+    "preview": true
   },
   "general_readiness_history": [
     {
@@ -2745,6 +2835,19 @@
       "preview": false,
       "observed": false,
       "reason": "Athlete requests today’s workout after yesterday’s tiredness. No explicit recovery update yet; prescribe nine sets at about 4 RIR and keep earned increases deferred. Rest if still markedly tired."
+    },
+    {
+      "status": "observed-good",
+      "decision_id": 520,
+      "reported_on": "2026-11-30",
+      "recorded_at": "2026-11-30T18:51:58-05:00",
+      "observed": true,
+      "observation_type": "athlete-self-report",
+      "report": "Today’s recovery is good. Generate the full program",
+      "source": "../history/injury-log.md#2026-11-30--good-recovery-and-normal-training",
+      "reason": "Explicit good current recovery resolves the isolated November 29 tiredness and supports normal achieved-Stage-D Upper A. No site-specific symptom clearance or numeric metrics are supplied.",
+      "for_date": "2026-11-30",
+      "preview": false
     }
   ],
   "recovery_override_history": [

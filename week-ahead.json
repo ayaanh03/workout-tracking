@@ -1,26 +1,27 @@
 {
-  "generatedAt": "2026-11-30T18:51:58-05:00",
+  "generatedAt": "2026-11-30T20:35:58-05:00",
   "blockId": "hybrid-2026-10-26",
-  "preview": false,
+  "preview": true,
   "week": "W6",
   "phase": "Hybrid v11 — Stage D / normal build",
   "rangeStart": "2026-11-30",
   "rangeEnd": "2026-12-06",
-  "summary": "Good recovery reported November 30. Monday is the full 18-set Upper A, with earned incline and row increases and existing local limits. The earlier lighter plan is superseded, not completed. Regular weekly placement resumes; Sunday’s skipped run is not made up. Future doses remain subject to their own progression and return checks.",
+  "summary": "Monday Upper A logged: 18 sets. Tuesday’s next workout is 3×4 at 6:40/mi with 3-minute recoveries. Pushdowns remain held at 30 lb. The normal weekly schedule continues; Saturday’s dose needs a separate review after the skipped longer run. Future mileage and sessions are not actuals.",
   "days": [
     {
       "date": "2026-11-30",
       "day": "Mon",
       "session": "Upper A",
-      "status": "today",
-      "note": "18 sets. Incline top 147.5 lb (150 if smaller increment unavailable); back-offs 140. Row: smallest increase above 70. Curls 25, laterals 35, pulldown 160. Pushdowns 30 at ≥3 RIR; abs BW, two sets."
+      "status": "done",
+      "note": "Logged 18 sets. Incline 150×6 earns the next small increase; row 75 lb held; curl 30 lb is a starting calibration. Pushdowns 30×15/15/15 explicitly held at 30 lb; abs remain BW."
     },
     {
       "date": "2026-12-01",
       "day": "Tue",
-      "session": "Intervals",
+      "session": "Tuesday intervals — preview",
       "status": "upcoming",
-      "note": "Scheduled. Current recovery is good; review dose and whole-week mileage before prescribing. Cancelled 6:35 carry remains cancelled."
+      "note": "10 min easy; 3×4 min at 6:40/mi with two 3-minute easy recoveries; 10 min easy. Final RPE ≤8. 38 minutes total.",
+      "workoutFile": "runs/2026-12-01.workout"
     },
     {
       "date": "2026-12-02",
@@ -59,14 +60,15 @@
     }
   ],
   "runningMileageCheck": {
-    "decisionId": 520,
-    "kind": "not-yet-prescribed",
+    "decisionId": 521,
+    "kind": "prescribed-tuesday-plus-prospective-saturday-budget",
     "recordedMiles": 0,
-    "estimatedMiles": null,
-    "upperMiles": null,
+    "estimatedMiles": 10.193980848153215,
+    "upperMiles": 11.422784810126583,
     "limitMiles": 15,
-    "status": "pending-prescriptions",
-    "assumptions": "No W6 run prescribed yet. Current recovery is good; calculate whole-week mileage when run doses and per-track return checks are resolved."
+    "status": "projected-below-limit",
+    "assumptions": "Tuesday prescribed 3×4 at 6:40 with two 3-minute recoveries and 10-minute warmup/cooldown. Saturday allowance up to saved normal 3×6 at 7:10 with two 2-minute recoveries and 10-minute easy sections; this is a budget, not an issued Saturday workout. Easy budget 8:30/mi; upper includes five extra warmup minutes each and fast alert edges 6:35/7:05. Saturday missed-run review may reduce its dose. No planned mileage is logged.",
+    "source": "program/endurance.md#running-mileage-ceiling"
   },
   "normalScheduleResumes": "2026-11-30"
 }

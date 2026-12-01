@@ -1462,3 +1462,32 @@ Issue `hybrid-2026-10-26-mon-upper-a-520`, **Monday November 30, W6, achieved St
 M1b remains independently at 140 after 6/6 at RIR 2; its earlier award was already used, so no second increase. Hold M2 25 after 12/11, M3 35 after 15/13/12/13, and M5 160 after 10/8; none reached every ceiling. Normal final 0–1 is allowed only for today's M2/M3. M4 follows the athlete's ongoing 30 lb rebuild with three sets and ≥3 RIR throughout; last actual remains 50 lb and no other slot's 30 lb exposure is copied. M6 remains BW/two sets/≥3 RIR; good general recovery does not clear loaded ab work.
 
 Update general/planning readiness as observed good. Resolve both run-state acute-readiness mirrors, leaving their next actions as dose/gap reviews rather than new run prescriptions. Preserve all actuals, normal targets, streak resets, Sunday nonperformance and the permanently cancelled Tuesday 6:35 carry. Friday bike's current readiness may improve, but its numeric effort stays unknown and skipped Sunday running cannot supply tolerance validation; established normal 25-minute tolerance remains unchanged. W5 totals and manageability remain unchanged, with current readiness now reviewed. W6 still has zero completed work; no stage advance, new exposure or shoe mileage. Refresh both dashboard caches, same-slot prior results and current-load notes; validate and publish.
+
+## 2026-11-30 — log Upper A and preview Tuesday
+
+521. Record [Monday November 30 W6 Upper A](lifting-log.md#2026-11-30--hybrid-v11-w6-monday-upper-a), session `hybrid-2026-10-26-w6-mon-2026-11-30`, against full prescription `hybrid-2026-10-26-mon-upper-a-520`. **All 18 working sets reported.** Preserve the original prescription, literal zero RIR and the exact mixed curl loads. The earlier lighter #519 session remains superseded/unperformed.
+
+| Slot | Actual load × reps | RIR | Next matching action |
+|---|---|---|---|
+| M1a | 150×6 | 2 | Earn 152.5 lb, or 155 if +2.5 total unavailable |
+| M1b | 140×6 / 140×7 | 3 / 2 | Hold 140; build toward both sets at eight |
+| M2 | 25×12 / 30×11 | 4 / 0 | 30 lb starting calibration; full two-set dose pending |
+| M3 | 35×15 / 35×16 / 35×13 / 35×12 | 2 / 1 / 1 / 0 | Hold 35; later-set progress recorded |
+| M4 | 30×15 / 30×15 / 30×15 | 5 / 3 / 3 | Hold 30 per athlete; ≥3 RIR throughout |
+| M5 | 160×10 / 160×8 | 2 / 2 | Hold 160 |
+| M6 | BW×15 / BW×15 | 5 / 5 | BW only, maximum two sets, ≥3 RIR |
+| M7 | 75×12 / 75×8 | 2 / 2 | Hold demonstrated 75 |
+
+**M1a:** 150 is now the performed load, using an allowed #520 selection; availability of the smaller increment remains unreported. Mark that older award performed without consuming it again. The new normal top set independently reached six at RIR 2 and earns a **new unused** next-Monday increase under [incline progression](../program/lift-progression.md#incline-slots). Qualifying count becomes one; do not apply or consume this November 30 source until the changed prescription is issued. Keep the heavy-single record separate. Establish a new 150×6, RIR 2 reference, preserving the old 145 reference.
+
+**M1b:** first-set RIR changed 2→3, so archive the old reference and establish 140×6 at RIR 3 rather than infer a decline. The second set improved to seven at RIR 2; no all-set ceiling. **M2:** retain both 25 and 30 actual loads. One 30×11 at RIR 0 supports 30 as the next starting calibration, not proof of two sets or another load award. Next matching normal prescription remains two sets of 8–12, first at 1–2 RIR and final at 0–1; reduce if the rep floor cannot fit that reserve. Preserve the old comparison window; new full-dose reference at 30 remains pending.
+
+**M3:** total reps improved **53→56** at the same set count and reported effort pattern. Later-set progress counts; this is not a plateau or a load qualification because every set has not reached 20. Preserve its fixed first-set reference. **M5:** repeat 10/8 at RIR 2 is not three exposures without progress; retain its reference, load and two sets. **M7:** the #520 increase is now performed at 75. Establish that load's reference, hold 75 because the second set is eight, and preserve the already-consumed November 24 source. No further award.
+
+**Pushdown directive:** [“Hold push down at 30”](injury-log.md#2026-11-30--pushdown-hold-at-30-lb) keeps the existing M4/T5/S3 rebuild at 30 lb and ≥3 RIR. Record M4's three-set ceiling performance, but grant no load award or banked qualification during the explicit hold. Current tendon response is unreported; Friday comfort does not establish Monday tolerance. Other pushdown days retain their own actuals and exposure counts. The hold is mirrored in the shared progression rule and active overrides. M6 remains a temporary BW substitute; do not change its baseline cable-crunch record or clear added ab loading.
+
+Increment only reported Monday exposures once: M1a/M1b/M2/M3/M5/M6/M7 5→6; M4 pushdown 4→5. M1a ordinary exposures 4→5, heavy-single exposure unchanged. No new actuals for other slots. W6 becomes **one completed session, 18 lifting sets and zero cardio actuals**; live local date remains Monday November 30 despite UTC December 1. Ordinary recovery is assumed after the earlier explicit good report, without inventing observed next-day recovery or local comfort.
+
+Automatically generate [Tuesday December 1 — preview](cardio-log.md#2026-11-30--w6-tuesday-preview-after-upper-a): **10 minutes easy + 3×4 at 6:40/mi, two 3-minute easy recoveries + 10 minutes easy**, final RPE ≤8. Twelve work minutes, 38 minutes total. Restore the last successful normal short-track dose after the planned W5 reduction; no short-track interruption or active return restriction exists. Counts remain zero; new credit requires actual completed normal work. The cancelled 6:35 carry cannot be reused. Saturday's separate missed-run review remains pending, with no makeup.
+
+Whole-week prospective allowance estimates **10.193980848153215 miles**, upper **11.422784810126583**, below 15. It includes today's issued Tuesday prescription plus Saturday up to prior normal 3×6 only as a planning allowance; no Saturday workout or future miles are logged. Build/decode the date-correct Watch export, preserve all previous files, reconcile state/history/caches, validate and publish.

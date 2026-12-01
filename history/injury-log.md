@@ -315,3 +315,11 @@ Prepare a one-session lighter Monday Upper A: **nine sets at about 4 RIR**, with
 Decision #520. Athlete: **“Today’s recovery is good. Generate the full program.”** Record observed good current general recovery by self-report. This resolves the isolated November 29 tiredness and replaces the unperformed nine-set Monday plan with full achieved-Stage-D Upper A, including independently earned normal progression. Archive the acute override/reduced snapshot and resolve its readiness gate without imposing a fixed waiting period.
 
 Preserve the earlier Sunday tiredness report and skipped run, all local ab/Achilles/elbow/triceps restrictions, and historical actuals. No numeric recovery metrics or site-specific symptom clearance is supplied. Current good recovery does not make W5 complete/manageable, restore cancelled run credit, validate skipped work, or establish a newly performed session. General-readiness mirrors in run/bike state are updated separately from performance validation.
+
+## 2026-11-30 — pushdown hold at 30 lb
+
+Decision #521. Monday pushdowns were **30×15/15/15 at RIR 5/3/3**, followed by the instruction **“Hold push down at 30.”** Record the full three-set load/repetition/effort performance without inventing a during/after tendon response. Earlier Friday comfort remains a separate dated report; current side, pain, diagnosis and next-morning response remain unreported.
+
+Apply the hold to the existing across-the-board pushdown rebuild: **M4/T5/S3 remain 30 lb**, normal achieved-stage sets, 10–15 reps and **≥3 RIR on every set**. The current hold supersedes automatic increases; no banked load award despite Monday's ceiling performance. Keep each slot's actuals and evidence independent. Releasing the hold requires an explicit review, then fresh appropriate performance and symptom evidence before further loading. Other exercises and the resolved general-readiness issue are unchanged.
+
+Monday also records BW decline crunch **15/15 at RIR 5/5**, without a new strain-site response or added-load clearance. Keep the bodyweight-only/two-set limit. Ordinary post-session recovery and Tuesday readiness use the standing assumption; the explicit good Monday report remains pre-session evidence, not an observed next-day report.

@@ -523,3 +523,30 @@ Session `hybrid-2026-10-26-w5-sat-2026-11-28`, original prescription `hybrid-202
 **Calves:** all four 380×10 sets meet range and effort. Hold 380. First-set reps changed **12→10 at RIR 2** versus November 23: one two-rep drop does not satisfy persistent-decline criteria, and actual rest/setup comparability is unreported. Preserve the independent Wednesday calf record. BW crunches **15/12 at RIR 3/3** retain the bodyweight-only, maximum-two-set, minimum-3-RIR restriction; no loaded-ab clearance or baseline hanging-leg-raise exposure is inferred.
 
 Increment each L slot's reported exposure once to **6** (L1's temporary substitute only). No new qualifying exposures or loading awards. Retain old actuals and comparison windows while recording the new demonstrated/calibration loads. Ordinary post-session recovery is assumed good under the standing policy; no fresh ab/Achilles response, other symptoms or observed next-day recovery is supplied. The next scheduled work is the **moved Sunday November 29 assessment run**, shown as a preview while the live America/New_York date remains November 28. Decision **#517**.
+
+## 2026-11-30 — Hybrid v11 W6 Monday Upper A
+
+Session `hybrid-2026-10-26-w6-mon-2026-11-30`, original prescription `hybrid-2026-10-26-mon-upper-a-520`. **Stage D, all 18 prescribed working sets reported.** The full prescription replaced the unperformed lighter #519 plan after the athlete explicitly reported good current recovery. Preserve the original load choices separately from the performed values. No cardio reported; actual rest/setup changes are unreported.
+
+| Slot | Exercise | Original prescription | Actual sets: load × reps, RIR |
+|---|---|---|---|
+| M1a | Incline barbell bench — top set | 147.5 lb; 150 lb if +2.5 total unavailable · 1×4–6 · RIR 2 · rest 3–4 min | 150×6, RIR 2 |
+| M1b | Incline barbell bench — back-offs | 140 lb · 2×6–8 · RIR 2–3 · rest 3–4 min | 140×6, RIR 3 / 140×7, RIR 2 |
+| M2 | Incline DB curl | 25 lb · 2×8–12 · RIR First: 1–2; final: 0–1 · rest 2 min | 25×12, RIR 4 / 30×11, RIR 0 |
+| M3 | DB lateral raise | 35 lb · 4×12–20 · RIR First three: 1–2; final: 0–1 · rest 2 min | 35×15, RIR 2 / 35×16, RIR 1 / 35×13, RIR 1 / 35×12, RIR 0 |
+| M4 | Cable pushdown | 30 lb starting · 3×10–15 · RIR ≥3 · rest 2 min | 30×15, RIR 5 / 30×15, RIR 3 / 30×15, RIR 3 |
+| M5 | Lat pulldown | 160 lb · 2×8–12 · RIR 2 · rest 2–3 min | 160×10, RIR 2 / 160×8, RIR 2 |
+| M6 | Decline crunch — bodyweight | BW · 2×10–15 · RIR ≥3 · rest 2 min | BW×15, RIR 5 / BW×15, RIR 5 |
+| M7 | Chest-supported row | Calibrate — smallest increment above 70 lb · 2×8–12 · RIR 2 · rest 2–3 min | 75×12, RIR 2 / 75×8, RIR 2 |
+
+**Incline top:** 150×6 at RIR 2 completes the prior earned increase applied in #520 and qualifies a new ordinary top-set increase to 152.5 lb, or 155 if +2.5 lb total is unavailable. Preserve the old consumed source separately; this November 30 source is new. Actual use of 150 does not establish whether a smaller increment was unavailable. Keep the November 16 heavy single separate. The new earned increase remains prospective until prescribed; 150 is the performed working load.
+
+**Back-offs and row:** 140×6/7 at RIR 3/2. Hold 140 lb and build both sets toward eight. First-set RIR changed from 2 to 3, so preserve the prior reference rather than treat unmatched-effort reps as decline evidence. No new load award. 75×12/8 at RIR 2/2 demonstrates the full two-set dose at the performed higher load. Retain 75 lb; the second set is below 12, so no further increase. November 24’s award was already applied once in #520; do not consume or reset it again. Actual use of 75 does not establish which row increments were available.
+
+**Incline DB curl:** Mixed loads: 25×12 at RIR 4, then 30×11 at RIR 0. Preserve the extra first-set reserve and literal final zero. Use 30 lb as a next starting reference pending validation of the full two-set dose at intended effort; no full-dose 30 lb validation or new award. Reason for the load change is unreported. A next full-dose calibration at 30 should preserve the first-set 1–2 and final-set 0–1 RIR targets, lowering load if the rep floor cannot fit them. Do not import Friday curl performance or equipment explanations.
+
+**Pushdowns:** All three 30×15 sets reported at RIR 5/3/3, meeting rep and reserve targets. Athlete explicitly says “Hold push down at 30”; retain 30 lb and the local minimum 3 RIR instead of applying a load award. New during/after and next-morning tendon comfort are unreported; the full performance dose does not itself establish symptom clearance. This explicit hold supersedes automatic progression while it is active; keep the tendon-rebuild effort floor and prior 50 lb history.
+
+**Other slots:** 35×15/16/13/12 at RIR 2/1/1/0. All four sets meet range and effort, and the final zero is permitted. Hold 35 lb; not every set reached 20, so no qualification or increase. 160×10/8 at RIR 2/2. Hold 160 lb and build both sets toward 12; no rep-ceiling qualification or new increase. BW×15/15 at RIR 5/5. Preserve the bodyweight-only, maximum-two-set, minimum-3-RIR restriction. No fresh strain-site response, loaded-ab clearance or baseline cable-crunch exposure is inferred.
+
+Increment each performed active M-slot exposure once, with M6 updating only its temporary substitute and M4 retaining the former overhead-extension history. Preserve old comparison windows when load or first-set RIR changes require a new reference; no invented actual rest/setup, automatic plateau or persistent-decline finding. Monday’s good recovery report remains pre-session evidence. Ordinary post-session/next-workout recovery is assumed good under the standing policy; no new observed next-day recovery or site-specific symptoms are supplied. The next scheduled session is **Tuesday December 1**, a preview while the live America/New_York date remains Monday November 30. Decision **#521**.
