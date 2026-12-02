@@ -1501,3 +1501,25 @@ Whole-week prospective allowance estimates **10.193980848153215 miles**, upper *
 **Adaptation check:** preserve #521’s normal-dose restoration after the planned W5 assessment reduction. Last completed short-track intervals November 25 give a six-day gap, with no missed short-track workout or active return restriction. Calendar W6’s four-rep ceiling does not require a fourth rep. No new pace/minutes award: the cancelled 6:35 carry stays cancelled, counts remain 0/0, and fresh progression requires completed normal work. Good current recovery supports this prescription but does not retrospectively change November 25’s run-recovery evidence or validate Saturday’s skipped work. Saturday’s separate missed-run review remains pending.
 
 The unchanged whole-week prospective allowance remains **10.193980848153215 miles**, upper **11.422784810126583**, below 15; Saturday’s allowance is not a prescription. Actual W6 running mileage remains zero. Preserve lift actuals, exposures, shoe mileage and all local restrictions. Update activation/readiness state and daily/week views together, retain Monday as done and Tuesday as today/unperformed, validate and publish.
+
+## 2026-12-01 — log Tuesday and preview Wednesday
+
+523. Log the athlete’s **4.42 miles, RPE 7/8/8** and three Apple Fitness screenshots as [Tuesday December 1, W6 intervals](cardio-log.md#2026-12-01--hybrid-v11-w6-tuesday-intervals), performed against `hybrid-2026-10-26-tue-intervals-521`. Work reps were **4 minutes each at 6:40/6:26/6:25**, with two displayed 3-minute recoveries. Ten-minute warmup/cooldown plus 1:19 open segment total **39:19**; preserve small display differences separately from the confirmed distance. Add the confirmed 4.42 miles once to Evo SL: **31.75 → 36.17 tracked miles**.
+
+**Running adaptation:** full normal work passes the original 6:40 target plus five-second slow tolerance; both faster reps count. Final RPE8 meets the cap, with ordinary post-run recovery assumed under the standing directive and no extra interval rest reported. This is **fresh hit 1, misses 0** after the W5 reset. Hold normal **3×4 at6:40**: slowest rep400 seconds leaves zero all-rep headroom, final effort is above the comfortable ≤6 and volume-step ≤7 thresholds, and only one fresh hit exists. Do not resurrect the cancelled6:35 award or reuse November10/17 sources. No December8 run is issued yet; a further eligible hit can earn the next five-second pace step.
+
+Automatically publish **Wednesday December2 — preview**, `hybrid-2026-10-26-wed-delts-arms-a-523`. Local calendar remains December1; no Wednesday work is completed. Last completed lifting was November30, so the last matching Wednesday date of November18 is not a lifting interruption. W5 deliberately omitted this session while other lifting continued; retain achieved StageD, with no makeup or return reduction.
+
+| Slot | Exercise | Load | Sets × reps | RIR | Rest |
+|---|---|---|---|---|---|
+| WE1 | DB lateral raise | 35 lb | 4×12–20 | 2–3 | 2 min |
+| WE2 | Unilateral machine preacher curl | 75 lb | 2×8–12 per arm | 3 | 2 min |
+| WE3 | Reverse pec deck | 145 lb | 2×12–20 | 1–2 | 2 min |
+| WE4 | Rope cable hammer curl | 57.5 lb starting | 2×10–15 | 3 | 2 min |
+| WE5 | Leg-press calf raise | 380 lb | 4×10–15 | 1–2 | 2 min |
+
+**Fourteen lifting sets**, followed by **25 minutes bike at RPE3 (2–4 acceptable)**. Saved settings: **seat+4, handle+3, height10.5**. Resume the Wednesday normal25-minute dose validated under #505, matching W6’s ceiling. No makeup minutes or fresh duration award.
+
+Use [November18 same-slot actuals](lifting-log.md#2026-11-18--hybrid-v11-w4-wednesday-deltsarms-a), without borrowing later Monday/Thursday/Friday credit: lateral35×13/13/12/13, preacher75×10/9, reversepec145×18/17 and calves380×11/11/13/13 have not reached every-set ceilings. Hold those loads. Hammer50×15 then57.5×11 atRIR3 supports57.5 as a starting calibration, **not a validated two-set dose or further increase**; reduce if10reps at3RIR cannot be maintained. Retain saved3RIR curl limits and conditional calf comfort. No new local response, qualification or lift exposure is inferred.
+
+W6 now has **two completed sessions, 18 lifting sets, 12 running work minutes and4.42mi**; cycling remains zero actuals. Whole-week budget replaces Tuesday’s estimate with its confirmed distance and retains Saturday only as an unprescribed allowance up to3×6at7:10: estimate **9.75515731874145mi**, upper **10.372941176470588mi**, below15. Saturday’s missed-run review remains pending. Archive prior recommendations, update affected state/history/caches, preserve existing Watch files and verify publishing.

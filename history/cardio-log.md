@@ -471,3 +471,26 @@ The last short-track interval session was the planned November 25 W5 2×4, compl
 Resume the **saved normal 6:40/3×4**, capped by last successful normal minutes. The W6 calendar ceiling does not add a fourth rep. The **cancelled 6:35 award stays cancelled**, source history unchanged; counts remain zero until this normal session is performed. It may earn fresh ordinary credit if all requirements pass. Do not reuse old November 10/17 sources, add a run actual, or supply tolerance for the skipped Sunday run.
 
 Whole-week budget: Tuesday's issued dose plus an **unprescribed Saturday allowance** up to saved normal 3×6 at 7:10, with normal two-minute recoveries and ten-minute easy sections, estimates **10.193980848153215 miles**, upper **11.422784810126583 miles**, below 15. Easy budget 8:30/mi; upper includes each run's five optional warmup minutes and fast alert boundaries 6:35/7:05. Saturday still needs its own missed-run/gap review (November 21 to December 5 would be 14 days); this allowance does not prescribe or validate its dose. A lower return dose reduces the budget. W6 running and shoe mileage remain zero actual additions.
+
+## 2026-12-01 — Hybrid v11 W6 Tuesday intervals
+
+Decision #523. Session `hybrid-2026-10-26-w6-tue-2026-12-01`; performed prescription `hybrid-2026-10-26-tue-intervals-521`, activated by #522. Athlete confirms **4.42 mi**, work-rep **RPE 7/8/8**. Original prescription: ten-minute easy warmup, **3×4 minutes at 6:40/mi**, two three-minute easy recoveries, ten-minute easy cooldown, final RPE≤8. Three Apple Fitness screenshots provide the displayed metrics below.
+
+| Segment | Time | Displayed distance | Pace /mi | Avg HR | Power | Cadence | RPE |
+|---|---|---|---|---|---|---|---|
+| Warmup | 10:00 | 1.10 mi | 9:05 | 148 | 210 W | 173 | — |
+| Work 1 | 4:00 | 0.59 mi | 6:40 | 179 | 293 W | 183 | 7 |
+| Recovery 1 | 3:00 | 0.27 mi | 10:55 | 173 | 179 W | 166 | — |
+| Work 2 | 4:00 | 0.62 mi | 6:26 | 181 | 305 W | 183 | 8 |
+| Recovery 2 | 3:00 | 0.27 mi | 10:43 | 175 | 186 W | 166 | — |
+| Work 3 | 4:00 | 0.62 mi | 6:25 | 183 | 303 W | 185 | 8 |
+| Cooldown | 10:00 | 0.90 mi | 11:03 | 171 | 191 W | 163 | — |
+| Open | 1:19 | 199 ft | 34:52 | 148 | 90 W | 87 | — |
+
+**12 work minutes** completed. Displayed segments total **39:19**, including the extra 1:19 Open after cooldown; the prescribed segments total 38:00. Displayed mile splits total39:02 and HR-zone durations39:13, while exact summary workout/elapsed duration is unreported. Preserve these display differences without inferring pauses. Confirmed distance4.42 takes precedence over the rounded interval sum≈4.407689mi. Average HR167; the189 chart label is an axis value, not a confirmed maximum. Displayed HR zones1–5:1:19/3:44/4:48/14:34/14:48. Complete displayed split/interval metrics are retained in running state.
+
+**Classification: hit1, misses0.** Every rep passes the original6:40 target plus5seconds; faster reps count. Both displayed between-rep recoveries match3:00; no extra interval rest is reported, without asserting unobserved pauses absent. Final RPE8 meets the cap. Ordinary next-day recovery is **assumed good** under the standing directive; earlier observed good December1 recovery was pre-run, and this log supplies no observed next-day or site-specific response.
+
+**Next short-track decision: hold3×4 at6:40/mi.** Slowest rep6:40 gives zero all-rep headroom; finalRPE8 meets neither comfortable≤6 nor volume-increase≤7. This is the first fresh eligible hit after W5 counts cleared. The cancelled6:35 carry and its November10/17 sources remain cancelled; do not combine them with this result. December8 is a planning candidate only, requiring its future readiness and mileage review.
+
+Add4.42mi once to the standing sole pair **Evo SL:31.75→36.17 tracked miles**. W6 actual running is4.42mi. Actual Tuesday plus the unprescribed Saturday allowance up to3×6 at7:10 estimates **9.75515731874145mi**, upper **10.372941176470588mi**, below15. Saturday’s missed-run review remains separate; no makeup, future mileage or completed lift is inferred. Automatically prepare Wednesday December2 delts/arms A plus bike as a future preview under the standing workflow; its exact prescription is in decision#523.
