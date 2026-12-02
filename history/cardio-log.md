@@ -494,3 +494,7 @@ Decision #523. Session `hybrid-2026-10-26-w6-tue-2026-12-01`; performed prescrip
 **Next short-track decision: hold3×4 at6:40/mi.** Slowest rep6:40 gives zero all-rep headroom; finalRPE8 meets neither comfortable≤6 nor volume-increase≤7. This is the first fresh eligible hit after W5 counts cleared. The cancelled6:35 carry and its November10/17 sources remain cancelled; do not combine them with this result. December8 is a planning candidate only, requiring its future readiness and mileage review.
 
 Add4.42mi once to the standing sole pair **Evo SL:31.75→36.17 tracked miles**. W6 actual running is4.42mi. Actual Tuesday plus the unprescribed Saturday allowance up to3×6 at7:10 estimates **9.75515731874145mi**, upper **10.372941176470588mi**, below15. Saturday’s missed-run review remains separate; no makeup, future mileage or completed lift is inferred. Automatically prepare Wednesday December2 delts/arms A plus bike as a future preview under the standing workflow; its exact prescription is in decision#523.
+
+## 2026-12-02 — Tuesday recovery confirmed
+
+Decision #524. **“Recovery is good. Generate today”** confirms good next-day general recovery for the December1 run. Preserve all performed metrics and the original prescription. The result remains **hit1/misses0**, with normal **3×4 at6:40/mi** held for next review. No new run, mileage, source consumption or pace/minutes award. Cancelled6:35 credit stays cancelled. Activate Wednesday’s existing25-minute bike prescription after lifting; it is unperformed and does not establish new cycling tolerance.

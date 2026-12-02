@@ -1523,3 +1523,19 @@ Automatically publish **Wednesday December2 — preview**, `hybrid-2026-10-26-we
 Use [November18 same-slot actuals](lifting-log.md#2026-11-18--hybrid-v11-w4-wednesday-deltsarms-a), without borrowing later Monday/Thursday/Friday credit: lateral35×13/13/12/13, preacher75×10/9, reversepec145×18/17 and calves380×11/11/13/13 have not reached every-set ceilings. Hold those loads. Hammer50×15 then57.5×11 atRIR3 supports57.5 as a starting calibration, **not a validated two-set dose or further increase**; reduce if10reps at3RIR cannot be maintained. Retain saved3RIR curl limits and conditional calf comfort. No new local response, qualification or lift exposure is inferred.
 
 W6 now has **two completed sessions, 18 lifting sets, 12 running work minutes and4.42mi**; cycling remains zero actuals. Whole-week budget replaces Tuesday’s estimate with its confirmed distance and retains Saturday only as an unprescribed allowance up to3×6at7:10: estimate **9.75515731874145mi**, upper **10.372941176470588mi**, below15. Saturday’s missed-run review remains pending. Archive prior recommendations, update affected state/history/caches, preserve existing Watch files and verify publishing.
+
+## 2026-12-02 — activate Wednesday with good recovery
+
+524. Athlete reports **“Recovery is good. Generate today.”** Today is Wednesday December2, W6 in America/New_York. Activate the existing unperformed **`hybrid-2026-10-26-wed-delts-arms-a-523`** and remove its preview label, retaining the same dose and prescription identity. Record current good general recovery and observed next-day general recovery after Tuesday’s run; preserve the prior assumption and all local restrictions.
+
+| Exercise | Load | Sets × reps | RIR | Rest |
+|---|---|---|---|---|
+| DB lateral raise |35lb|4×12–20|2–3|2min|
+| Unilateral machine preacher curl |75lb|2×8–12 per arm|3|2min|
+| Reverse pec deck |145lb|2×12–20|1–2|2min|
+| Rope cable hammer curl |57.5lb starting|2×10–15|3|2min|
+| Leg-press calf raise |380lb|4×10–15|1–2|2min|
+
+**14 lifting sets**, then **25minutes bike at RPE3 (2–4 acceptable)**. Saved settings: **seat+4, handle+3, height10.5**. Retain #523’s November18 same-slot evidence and saved25-minute normal bike tolerance; W5’s planned omission causes no makeup or lifting-stage reset. Hammer57.5 remains a starting calibration for two sets, based on one demonstrated57.5×11RIR3 set; reduce if10reps with3RIR cannot be maintained. Other loads have not reached every-set ceilings, and calves remain conditional on comfort. No new exposure, qualification or stage progression is recorded.
+
+Tuesday’s confirmed good next-day recovery replaces its assumption without adding another hit: **hits1/misses0**, target400s/mi,12work minutes unchanged. Update completion, actual/review/last-normal/next-action recovery mirrors consistently. Keep all measured run values, completed prescription, cancelled carry, Saturday’s pending review, shoe mileage and weekly actual totals unchanged. Daily/week views show Wednesday today and Monday/Tuesday done. Validate and publish.

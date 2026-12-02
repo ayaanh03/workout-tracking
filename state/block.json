@@ -6,7 +6,7 @@
   "start_date": "2026-10-25",
   "end_date": "2027-01-03",
   "timezone": "America/New_York",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "activation_status": "active",
   "calendar_week": "W6",
   "calendar_phase": "Build",
@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 523,
+  "last_adjustment_id": 524,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -1174,16 +1174,43 @@
         8
       ],
       "final_rep_rpe": 8,
-      "recovery_status": "ordinary-recovery-assumed-good",
+      "recovery_status": "next-day-general-recovery-reported-good",
       "recovery_decision": {
-        "status": "assumed-good",
-        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-        "decision_id": 523,
-        "recorded_at": "2026-12-01T20:45:07-05:00",
-        "observed": false,
-        "reason": "Standing athlete default supplies ordinary post-run recovery for classification and Wednesday planning. Earlier December 1 good recovery was pre-run; no new adverse recovery or local symptom report accompanies this log. Observed next-day recovery remains unreported."
+        "status": "observed-good",
+        "decision_id": 524,
+        "reported_on": "2026-12-02",
+        "recorded_at": "2026-12-02T18:26:23-05:00",
+        "observed": true,
+        "observation_type": "athlete-self-report",
+        "report": "Recovery is good. Generate today",
+        "source": "../history/injury-log.md#2026-12-02--good-recovery-after-tuesday",
+        "reason": "Good current Wednesday general recovery also confirms next-day general recovery after the December 1 run. No numeric metrics or new site-specific symptom clearance supplied.",
+        "numeric_metrics": null
       },
-      "review_note": "Full normal 3×4 passes at the original 6:40 target. First fresh hit since W5 reset; hold pace and minutes. Observed post-run recovery remains unreported; earlier good report was pre-run."
+      "review_note": "December2 good general recovery confirms the December1 run’s next-day response. Retain first fresh hit, normal6:40/3×4 and all performed metrics; no extra credit or new local clearance.",
+      "recovery_decision_history": [
+        {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 523,
+          "recorded_at": "2026-12-01T20:45:07-05:00",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary post-run recovery for classification and Wednesday planning. Earlier December 1 good recovery was pre-run; no new adverse recovery or local symptom report accompanies this log. Observed next-day recovery remains unreported."
+        }
+      ],
+      "next_day_recovery": {
+        "status": "observed-good",
+        "decision_id": 524,
+        "reported_on": "2026-12-02",
+        "recorded_at": "2026-12-02T18:26:23-05:00",
+        "observed": true,
+        "observation_type": "athlete-self-report",
+        "report": "Recovery is good. Generate today",
+        "source": "../history/injury-log.md#2026-12-02--good-recovery-after-tuesday",
+        "reason": "Good current Wednesday general recovery also confirms next-day general recovery after the December 1 run. No numeric metrics or new site-specific symptom clearance supplied.",
+        "numeric_metrics": null
+      },
+      "recovery_followup_decision_id": 524
     }
   },
   "planned_start_date": "2026-10-26",
@@ -1545,10 +1572,10 @@
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
     "last_generation_trigger": "automatic-next-workout-after-logging",
     "last_generation_decision_id": 523,
-    "last_review_decision_id": 523,
-    "last_review_reason": "Log Tuesday hit1 and 4.42 miles; preview Wednesday14sets plus25minbike at established loads/dose, preserving local limits.",
-    "last_activation_date": "2026-12-01",
-    "last_activation_decision_id": 522
+    "last_review_decision_id": 524,
+    "last_review_reason": "Activate existing December2 Wednesday prescription with observed good current recovery; dose and prescription identity unchanged.",
+    "last_activation_date": "2026-12-02",
+    "last_activation_decision_id": 524
   },
   "session_freeze_history": [
     {
@@ -2488,16 +2515,19 @@
   "next_session_adjustment": {
     "date": "2026-12-02",
     "decision_id": 523,
-    "status": "planned-preview-not-performed",
+    "status": "planned-today-not-performed",
     "original_session": "Delts/arms A + bike",
     "effective_session": "Delts/arms A + bike",
     "prescription_id": "hybrid-2026-10-26-wed-delts-arms-a-523",
     "source": "../history/adjustments.md#2026-12-01--log-tuesday-and-preview-wednesday",
-    "preview": true,
+    "preview": false,
     "stage": "D",
     "working_sets": 14,
     "cycling_minutes": 25,
-    "reason": "Next scheduled workout after Tuesday run. Last completed lift November 30, no lifting interruption; W5 planned Wednesday omission does not reduce established stage or bike tolerance. Ordinary recovery assumed under standing directive."
+    "reason": "Activate the unchanged Wednesday14-set plus25-minute-bike prescription with observed good current recovery. No new progression or completed work.",
+    "activation_decision_id": 524,
+    "activated_at": "2026-12-02T18:26:23-05:00",
+    "activation_source": "../history/adjustments.md#2026-12-02--activate-wednesday-with-good-recovery"
   },
   "next_session_adjustment_history": [
     {
@@ -2917,6 +2947,20 @@
       "activation_decision_id": 522,
       "activated_at": "2026-12-01T16:08:59-05:00",
       "activation_source": "../history/adjustments.md#2026-12-01--activate-tuesday-with-good-recovery"
+    },
+    {
+      "date": "2026-12-02",
+      "decision_id": 523,
+      "status": "planned-preview-not-performed",
+      "original_session": "Delts/arms A + bike",
+      "effective_session": "Delts/arms A + bike",
+      "prescription_id": "hybrid-2026-10-26-wed-delts-arms-a-523",
+      "source": "../history/adjustments.md#2026-12-01--log-tuesday-and-preview-wednesday",
+      "preview": true,
+      "stage": "D",
+      "working_sets": 14,
+      "cycling_minutes": 25,
+      "reason": "Next scheduled workout after Tuesday run. Last completed lift November 30, no lifting interruption; W5 planned Wednesday omission does not reduce established stage or bike tolerance. Ordinary recovery assumed under standing directive."
     }
   ],
   "assessment_boundary_review": {

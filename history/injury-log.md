@@ -331,3 +331,7 @@ Decision #522. Athlete reports **“recovery is good, generate today.”** Recor
 ## 2026-12-01 — Tuesday run recovery basis
 
 Decision #523. Record the completed Tuesday run, 4.42 miles with work-rep RPE 7/8/8. No post-run or next-day recovery, Achilles, ab or elbow response is supplied. Earlier December 1 good general recovery was pre-run and remains a separate observation after Monday lifting. Apply the standing assumed-good recovery directive for ordinary run classification and Wednesday planning; preserve all local restrictions, including bodyweight abs, calf comfort and the 30 lb pushdown hold. No new symptom clearance or recurrence is inferred.
+
+## 2026-12-02 — good recovery after Tuesday
+
+Decision #524. Athlete reports **“Recovery is good. Generate today.”** Record observed good current Wednesday general recovery and next-day general recovery after December1’s completed run. Preserve the earlier assumed basis in history and update the current run recovery mirrors. This confirms the existing first hit; it adds no performance, second hit or new pace award. No numeric recovery metrics or new ab, Achilles, elbow or triceps response is supplied. Keep all local limits, including the30lb pushdown hold and bodyweight-only abs.
