@@ -335,3 +335,9 @@ Decision #523. Record the completed Tuesday run, 4.42 miles with work-rep RPE 7/
 ## 2026-12-02 — good recovery after Tuesday
 
 Decision #524. Athlete reports **“Recovery is good. Generate today.”** Record observed good current Wednesday general recovery and next-day general recovery after December1’s completed run. Preserve the earlier assumed basis in history and update the current run recovery mirrors. This confirms the existing first hit; it adds no performance, second hit or new pace award. No numeric recovery metrics or new ab, Achilles, elbow or triceps response is supplied. Keep all local limits, including the30lb pushdown hold and bodyweight-only abs.
+
+## 2026-12-02 — Wednesday extra set and recovery basis
+
+Decision #525. Log **15 lifting sets**, including three hammer-curl sets at57.5×12RIR3 against two prescribed, plus25 minutes bike at105W reportedZ2. The extra set is an actual deviation, not approval of a permanent third set or a deliberate additional-set trial. No new elbow, Achilles, ab or triceps response is reported; neither recurrence nor clearance is inferred.
+
+Earlier Wednesday good recovery was before this session. Use the standing assumed-good recovery directive for ordinary Thursday planning while retaining preacher≥3RIR, bodyweight-ab limits, conditional calf comfort and the explicit30lb pushdown hold. Keep the next normal Wednesday hammer dose at two sets and note subsequent response; no automatic Thursday volume cut or global fatigue diagnosis follows from this extra set.

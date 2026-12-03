@@ -498,3 +498,11 @@ Add4.42mi once to the standing sole pair **Evo SL:31.75→36.17 tracked miles**.
 ## 2026-12-02 — Tuesday recovery confirmed
 
 Decision #524. **“Recovery is good. Generate today”** confirms good next-day general recovery for the December1 run. Preserve all performed metrics and the original prescription. The result remains **hit1/misses0**, with normal **3×4 at6:40/mi** held for next review. No new run, mileage, source consumption or pace/minutes award. Cancelled6:35 credit stays cancelled. Activate Wednesday’s existing25-minute bike prescription after lifting; it is unperformed and does not establish new cycling tolerance.
+
+## 2026-12-02 — Hybrid v11 W6 Wednesday bike
+
+Decision #525. Session `hybrid-2026-10-26-w6-wed-2026-12-02-bike`, after Wednesday lifting, completed against `hybrid-2026-10-26-wed-delts-arms-a-523` activated by #524. Athlete reports **25 minutes, 105 W average, Z2**. Record 1500 seconds from text; exact device duration, numeric RPE, HR, distance and cadence remain unreported. Do not derive an effort score from the zone label.
+
+The prescribed duration is complete. Preserve **validated normal Wednesday tolerance of 25 minutes** from #505. This repeat ride does not award a further increase or revoke that earlier tolerance. Keep the latest ride’s subsequent Thursday lifting/Saturday running and effort review pending before considering more duration. Next regular Wednesday is December9 with a W7 ceiling of30 minutes; no future ride is issued here.
+
+Earlier December2 good general recovery was pre-session. Ordinary post-session recovery uses the standing assumption; no observed next-day or bike-specific symptom response is supplied. Saved **seat+4, handle+3, height10.5** remain available but were not reconfirmed as used in this ride. No running or shoe mileage is added.

@@ -550,3 +550,21 @@ Session `hybrid-2026-10-26-w6-mon-2026-11-30`, original prescription `hybrid-202
 **Other slots:** 35×15/16/13/12 at RIR 2/1/1/0. All four sets meet range and effort, and the final zero is permitted. Hold 35 lb; not every set reached 20, so no qualification or increase. 160×10/8 at RIR 2/2. Hold 160 lb and build both sets toward 12; no rep-ceiling qualification or new increase. BW×15/15 at RIR 5/5. Preserve the bodyweight-only, maximum-two-set, minimum-3-RIR restriction. No fresh strain-site response, loaded-ab clearance or baseline cable-crunch exposure is inferred.
 
 Increment each performed active M-slot exposure once, with M6 updating only its temporary substitute and M4 retaining the former overhead-extension history. Preserve old comparison windows when load or first-set RIR changes require a new reference; no invented actual rest/setup, automatic plateau or persistent-decline finding. Monday’s good recovery report remains pre-session evidence. Ordinary post-session/next-workout recovery is assumed good under the standing policy; no new observed next-day recovery or site-specific symptoms are supplied. The next scheduled session is **Tuesday December 1**, a preview while the live America/New_York date remains Monday November 30. Decision **#521**.
+
+## 2026-12-02 — Hybrid v11 W6 Wednesday delts/arms A
+
+Session `hybrid-2026-10-26-w6-wed-2026-12-02`, original prescription `hybrid-2026-10-26-wed-delts-arms-a-523`, activated by #524. **Stage D: all 14 prescribed sets reported, plus one extra hammer-curl set = 15 actual working sets.** Preserve the original two-set hammer prescription. Actual rest, setup changes and site-specific responses are unreported.
+
+| Slot | Exercise | Original prescription | Actual sets: load × reps, RIR |
+|---|---|---|---|
+| WE1 | DB lateral raise | 35 lb · 4×12–20 · RIR 2–3 · rest 2 min | 35×14, RIR 2 / 35×14, RIR 2 / 35×14, RIR 2 / 35×14, RIR 2 |
+| WE2 | Unilateral machine preacher curl | 75 lb · 2×8–12 per arm · RIR 3 · rest 2 min | 75×11, RIR 3 / 75×9, RIR 3 |
+| WE3 | Reverse pec deck | 145 lb · 2×12–20 · RIR 1–2 · rest 2 min | 145×20, RIR 1 / 145×15, RIR 1 |
+| WE4 | Rope cable hammer curl | 57.5 lb starting · 2×10–15 · RIR 3 · rest 2 min | 57.5×12, RIR 3 / 57.5×12, RIR 3 / 57.5×12, RIR 3 (extra) |
+| WE5 | Leg-press calf raise | 380 lb · 4×10–15 · RIR 1–2 · rest 2 min | 380×10, RIR 1 / 380×12, RIR 1 / 380×10, RIR 1 / 380×10, RIR 1 |
+
+**Hold all Wednesday loads.** No slot reached the ceiling on every prescribed set. Preacher first-set reps improved **10→11 at RIR3**, with the second set unchanged at nine; retain the fixed November18 reference and do not call this a plateau. Lateral first-set RIR changed4→2, reverse-pec-deck2→1 and calves2→1. Preserve their old windows and establish new matched-effort references rather than inferring comparable progress or persistent decline from changed reserve. The calf first-set drop11→10 alone does not meet a persistent-decline trigger.
+
+**Hammer curls:** the first two **57.5×12 at RIR3** sets validate performance of the prescribed two-set dose at57.5. Log the identical third set as an extra actual, without automatically adopting three sets or a deliberate set trial. Next normal matching prescription stays **2×10–15 at57.5, RIR3**. Twelve is below15, so no load award. Retain the new first-set calibration observation, but keep ordinary two-set plateau comparison pending a matching two-set exposure; the extra-set session is not silently relabelled. No symptom tolerance or elbow clearance is inferred.
+
+Increment only WE1–WE5 exposure counts once, **4→5** each; preserve unrelated slot actuals, qualifications and all local restrictions. Bike is recorded separately: **25 minutes,105 W average, athlete-reported Z2**. Numeric bike RPE, measured HR, new local symptoms and observed next-day recovery remain unreported. Earlier December2 good recovery was pre-session; ordinary post-session/Thursday planning uses the standing assumption. Decision **#525**.

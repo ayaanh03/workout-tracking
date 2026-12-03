@@ -1539,3 +1539,28 @@ W6 now has **two completed sessions, 18 lifting sets, 12 running work minutes an
 **14 lifting sets**, then **25minutes bike at RPE3 (2–4 acceptable)**. Saved settings: **seat+4, handle+3, height10.5**. Retain #523’s November18 same-slot evidence and saved25-minute normal bike tolerance; W5’s planned omission causes no makeup or lifting-stage reset. Hammer57.5 remains a starting calibration for two sets, based on one demonstrated57.5×11RIR3 set; reduce if10reps with3RIR cannot be maintained. Other loads have not reached every-set ceilings, and calves remain conditional on comfort. No new exposure, qualification or stage progression is recorded.
 
 Tuesday’s confirmed good next-day recovery replaces its assumption without adding another hit: **hits1/misses0**, target400s/mi,12work minutes unchanged. Update completion, actual/review/last-normal/next-action recovery mirrors consistently. Keep all measured run values, completed prescription, cancelled carry, Saturday’s pending review, shoe mileage and weekly actual totals unchanged. Daily/week views show Wednesday today and Monday/Tuesday done. Validate and publish.
+
+## 2026-12-02 — log Wednesday and preview Thursday
+
+525. Log [Wednesday December2, W6 delts/arms A](lifting-log.md#2026-12-02--hybrid-v11-w6-wednesday-deltsarms-a) against `hybrid-2026-10-26-wed-delts-arms-a-523`, activated by #524: **15 actual sets versus14 prescribed**, including one extra hammer-curl set. All reported weights/reps/RIR stay literal. Log [25-minute bike at105W, reportedZ2](cardio-log.md#2026-12-02--hybrid-v11-w6-wednesday-bike); numeric RPE/HR and next-day recovery remain unknown. Ordinary post-session recovery is assumed under the standing directive, separately from the earlier pre-session good report.
+
+**Wednesday adaptation:** hold all five loads. WE1 lateral35×14/14/14/14RIR2 has not reached20 across every set. WE2 preacher75×11/9RIR3 improves its first set10→11 at matched reserve; retain its fixed reference and no plateau flag. WE3 reversepec145×20/15RIR1 has not reached20 on both sets. WE5 calves380×10/12/10/10RIR1 has not reached15 throughout. First-set RIR changed for WE1 (4→2), WE3 (2→1) and WE5 (2→1), so establish new comparison windows rather than diagnose decline from unlike effort.
+
+WE4 hammer57.5×12/12/12RIR3 establishes performance of the prescribed two sets at57.5, plus a third actual set. Keep57.5 and **two normal sets of10–15 at3RIR** next time. Twelve is below15, so no load award; the added set does not create a permanent third set or approved trial. Keep the three-set exposure distinct from the normal two-set plateau window. Increment each Wednesday slot’s exposure once, not once per set, and retain other slots’ actuals/credit. No new local symptom response is inferred.
+
+Automatically issue **Thursday December3 — Upper B — preview**, `hybrid-2026-10-26-thu-upper-b-525`, **20 sets**, achievedStageD. Athlete-local date remains December2; no Thursday work is completed.
+
+| Slot | Exercise | Load | Sets × reps | RIR | Rest |
+|---|---|---|---|---|---|
+| T1 | Incline barbell bench |140 lb|3×6–8|2–3|3 min|
+| T2 | Unilateral machine preacher curl |75 lb|2×8–12 per arm|≥3|2 min|
+| T3 | DB lateral raise |35 lb|4×12–20|First three1–2; final0–1|2 min|
+| T4 | Pull-up |BW +10 lb|2×6–12|2|2–3 min|
+| T5 | Cable pushdown |30 lb|3×10–15|≥3|2 min|
+| T6 | Seated cable row |120 lb|2×8–12|2|2–3 min|
+| T7 | Decline crunch — bodyweight |BW|2×10–15|≥3|2 min|
+| T8 | Straight-arm cable pulldown |50 lb|2×10–15|1–2|2 min|
+
+**No cardio.** [November26 independent Thursday actuals](lifting-log.md#2026-11-26--hybrid-v11-w5-thursday-upper-b) do not earn any additional load increase: incline140×8/7/7, preacher75×8/8, lateral35×13/14/14/13, pull-up+10×9/9, row120×10/8, straight-arm50×12/11. Pushdown30 is Thursday’s first issued exposure under the across-the-board rebuild/hold; preserve its last performed50lb record and do not copy Monday’s30lb actuals or credit. BW15/15 does not clear loaded abs. Retain preacher≥3RIR after Wednesday curls; the extra hammer set does not independently require a Thursday cut.
+
+Bike normal25-minute tolerance stays established; latest-ride effort and subsequent lifting/running review remain pending before any future duration increase. W6 now has **three completed sessions,33 lifting sets,12 running work minutes,4.42 running miles and25 cycling minutes**. Keep running targets/counts, Watch files, shoe totals, Saturday pending review and all local restrictions unchanged. Update history/state/caches together, validate and publish.
