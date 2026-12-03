@@ -1564,3 +1564,22 @@ Automatically issue **Thursday December3 — Upper B — preview**, `hybrid-2026
 **No cardio.** [November26 independent Thursday actuals](lifting-log.md#2026-11-26--hybrid-v11-w5-thursday-upper-b) do not earn any additional load increase: incline140×8/7/7, preacher75×8/8, lateral35×13/14/14/13, pull-up+10×9/9, row120×10/8, straight-arm50×12/11. Pushdown30 is Thursday’s first issued exposure under the across-the-board rebuild/hold; preserve its last performed50lb record and do not copy Monday’s30lb actuals or credit. BW15/15 does not clear loaded abs. Retain preacher≥3RIR after Wednesday curls; the extra hammer set does not independently require a Thursday cut.
 
 Bike normal25-minute tolerance stays established; latest-ride effort and subsequent lifting/running review remain pending before any future duration increase. W6 now has **three completed sessions,33 lifting sets,12 running work minutes,4.42 running miles and25 cycling minutes**. Keep running targets/counts, Watch files, shoe totals, Saturday pending review and all local restrictions unchanged. Update history/state/caches together, validate and publish.
+
+## 2026-12-03 — activate Thursday with good recovery
+
+526. Athlete reports **“Generate today. Recovery is good.”** Today is Thursday December 3, W6 in America/New_York. Record observed current general recovery and next-day general recovery after Wednesday’s 15 actual lifting sets and 25-minute bike. Activate the existing unperformed **`hybrid-2026-10-26-thu-upper-b-525`**, retaining its exact dose and original identity. No new progression or performed work is created.
+
+| Exercise | Load | Sets × reps | RIR | Rest |
+|---|---|---|---|---|
+| Incline barbell bench | 140 lb | 3×6–8 | 2–3 | 3 min |
+| Unilateral machine preacher curl | 75 lb | 2×8–12 per arm | ≥3 | 2 min |
+| DB lateral raise | 35 lb | 4×12–20 | First three 1–2; final 0–1 | 2 min |
+| Pull-up | BW +10 lb | 2×6–12 | 2 | 2–3 min |
+| Cable pushdown | 30 lb | 3×10–15 | ≥3 | 2 min |
+| Seated cable row | 120 lb | 2×8–12 | 2 | 2–3 min |
+| Decline crunch — bodyweight | BW | 2×10–15 | ≥3 | 2 min |
+| Straight-arm cable pulldown | 50 lb | 2×10–15 | 1–2 | 2 min |
+
+**20 sets, no cardio.** Preserve #525’s independent November 26 Thursday evidence: incline 140×8/7/7 has not earned another increase, and the other unrestricted lifts have not reached all-set ceilings. T5 remains the first Thursday exposure at the athlete-directed 30 lb hold; last performed Thursday load remains 50 lb. Keep preacher effort and bodyweight-ab limits. Good general recovery supports the full planned dose without adopting Wednesday’s extra hammer set as permanent volume or creating new local clearance.
+
+Update current/planning readiness, Wednesday completion and lift/bike recovery follow-ups, Thursday slot activation and both caches together. Preserve prior assumptions in history. Wednesday bike’s numeric RPE remains unknown; subsequent Thursday lifting/Saturday running remain unperformed, with the established 25-minute tolerance retained and no duration award. Keep all actual sets, qualification/exposure counts, fixed references, running state, shoe mileage and weekly actual totals unchanged. Validate and publish.

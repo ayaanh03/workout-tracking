@@ -506,3 +506,7 @@ Decision #525. Session `hybrid-2026-10-26-w6-wed-2026-12-02-bike`, after Wednesd
 The prescribed duration is complete. Preserve **validated normal Wednesday tolerance of 25 minutes** from #505. This repeat ride does not award a further increase or revoke that earlier tolerance. Keep the latest ride’s subsequent Thursday lifting/Saturday running and effort review pending before considering more duration. Next regular Wednesday is December9 with a W7 ceiling of30 minutes; no future ride is issued here.
 
 Earlier December2 good general recovery was pre-session. Ordinary post-session recovery uses the standing assumption; no observed next-day or bike-specific symptom response is supplied. Saved **seat+4, handle+3, height10.5** remain available but were not reconfirmed as used in this ride. No running or shoe mileage is added.
+
+## 2026-12-03 — Wednesday bike recovery confirmed
+
+Decision #526. Current good general recovery confirms next-day recovery after the December 2 bike: **25 minutes at 105 W, reported Z2**, with numeric RPE still unknown. Update recovery mirrors without changing completed metrics or the established 25-minute normal tolerance. Thursday lifting and Saturday running remain unperformed and their review stays pending; the recovery report alone does not award an increase. No cardio is prescribed for Thursday Upper B and no running/shoe mileage is added.

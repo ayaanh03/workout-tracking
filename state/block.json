@@ -6,7 +6,7 @@
   "start_date": "2026-10-25",
   "end_date": "2027-01-03",
   "timezone": "America/New_York",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "activation_status": "active",
   "calendar_week": "W6",
   "calendar_phase": "Build",
@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 525,
+  "last_adjustment_id": 526,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -1241,16 +1241,43 @@
       "bike_rpe": null,
       "bike_reported_zone": "Z2",
       "bike_average_power_watts": 105,
-      "recovery_status": "ordinary-recovery-assumed-good",
+      "recovery_status": "next-day-general-recovery-reported-good",
       "recovery_decision": {
-        "status": "assumed-good",
-        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-        "decision_id": 525,
-        "recorded_at": "2026-12-02T20:32:45-05:00",
-        "observed": false,
-        "reason": "Standing athlete default supplies ordinary post-session recovery and Thursday readiness. Earlier December 2 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+        "status": "observed-good",
+        "decision_id": 526,
+        "reported_on": "2026-12-03",
+        "recorded_at": "2026-12-03T18:51:23-05:00",
+        "observed": true,
+        "observation_type": "athlete-self-report",
+        "report": "Generate today. Recovery is good",
+        "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
+        "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
+        "numeric_metrics": null
       },
-      "review_note": "All14 prescribed sets plus one extra hammer set logged. All loads held; hammer57.5 establishes prescribed2-set performance dose, nextnormal2sets. RIR changes reset relevant anchors; no decline diagnosis or new symptom clearance."
+      "review_note": "All14 prescribed sets plus one extra hammer set logged. All loads held; hammer57.5 establishes prescribed2-set performance dose, nextnormal2sets. RIR changes reset relevant anchors; no decline diagnosis or new symptom clearance. December 3 good next-day general recovery is confirmed; no new site-specific response, additional-set adoption or completed subsequent workout is inferred.",
+      "recovery_decision_history": [
+        {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 525,
+          "recorded_at": "2026-12-02T20:32:45-05:00",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary post-session recovery and Thursday readiness. Earlier December 2 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+        }
+      ],
+      "next_day_recovery": {
+        "status": "observed-good",
+        "decision_id": 526,
+        "reported_on": "2026-12-03",
+        "recorded_at": "2026-12-03T18:51:23-05:00",
+        "observed": true,
+        "observation_type": "athlete-self-report",
+        "report": "Generate today. Recovery is good",
+        "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
+        "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
+        "numeric_metrics": null
+      },
+      "recovery_followup_decision_id": 526
     }
   },
   "planned_start_date": "2026-10-26",
@@ -1612,10 +1639,10 @@
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
     "last_generation_trigger": "automatic-next-workout-after-logging",
     "last_generation_decision_id": 525,
-    "last_review_decision_id": 525,
-    "last_review_reason": "Log15actualWednesdaysets plus25-minute105WZ2bike; publishThursday20sets with independentloads andlocalrestrictions.",
-    "last_activation_date": "2026-12-02",
-    "last_activation_decision_id": 524
+    "last_review_decision_id": 526,
+    "last_review_reason": "Activate the existing December 3 Upper B with observed good recovery; same 20-set dose and prescription identity.",
+    "last_activation_date": "2026-12-03",
+    "last_activation_decision_id": 526
   },
   "session_freeze_history": [
     {
@@ -2555,15 +2582,18 @@
   "next_session_adjustment": {
     "date": "2026-12-03",
     "decision_id": 525,
-    "status": "planned-preview-not-performed",
+    "status": "planned-today-not-performed",
     "original_session": "Upper B",
     "effective_session": "Upper B",
     "prescription_id": "hybrid-2026-10-26-thu-upper-b-525",
     "source": "../history/adjustments.md#2026-12-02--log-wednesday-and-preview-thursday",
-    "preview": true,
+    "preview": false,
     "stage": "D",
     "working_sets": 20,
-    "reason": "Next scheduled workout after Wednesday log. Use independent November26 Thursday actuals, achieved StageD and standing assumed recovery; preserve preacher3RIR, pushdown30hold and BWabs limits."
+    "reason": "Activate the prepared 20-set Upper B with observed good current recovery. Preserve the exact loads, local restrictions and original prescription identity; no completed work or new progression.",
+    "activation_decision_id": 526,
+    "activated_at": "2026-12-03T18:51:23-05:00",
+    "activation_source": "../history/adjustments.md#2026-12-03--activate-thursday-with-good-recovery"
   },
   "next_session_adjustment_history": [
     {
@@ -3014,6 +3044,19 @@
       "activation_decision_id": 524,
       "activated_at": "2026-12-02T18:26:23-05:00",
       "activation_source": "../history/adjustments.md#2026-12-02--activate-wednesday-with-good-recovery"
+    },
+    {
+      "date": "2026-12-03",
+      "decision_id": 525,
+      "status": "planned-preview-not-performed",
+      "original_session": "Upper B",
+      "effective_session": "Upper B",
+      "prescription_id": "hybrid-2026-10-26-thu-upper-b-525",
+      "source": "../history/adjustments.md#2026-12-02--log-wednesday-and-preview-thursday",
+      "preview": true,
+      "stage": "D",
+      "working_sets": 20,
+      "reason": "Next scheduled workout after Wednesday log. Use independent November26 Thursday actuals, achieved StageD and standing assumed recovery; preserve preacher3RIR, pushdown30hold and BWabs limits."
     }
   ],
   "assessment_boundary_review": {
