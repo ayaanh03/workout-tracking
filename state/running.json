@@ -8159,7 +8159,7 @@
         "scheduled_day": "Friday",
         "legacy_track": "saturday",
         "preview": true,
-        "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-527",
+        "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-528",
         "minutes": 25,
         "rpe_target": 3,
         "rpe_acceptable_range": [
@@ -8201,7 +8201,9 @@
           "reason": "Standing athlete default supplies ordinary post-session recovery and Friday readiness. Earlier December 3 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
         },
         "source": "../history/adjustments.md#2026-12-03--log-upper-b-and-preview-friday",
-        "reason": "Resume validated normal Friday25-minute tolerance from #509 within W6’s25-minute ceiling. Last week’s assessment15-minute ride does not reset the saved normal dose. Current lifting/running actuals support ordinary readiness; no new duration award or completed ride."
+        "reason": "Resume validated normal Friday25-minute tolerance from #509 within W6’s25-minute ceiling. Last week’s assessment15-minute ride does not reset the saved normal dose. Current lifting/running actuals support ordinary readiness; no new duration award or completed ride.",
+        "session_revision_decision_id": 528,
+        "session_revision_source": "../history/adjustments.md#2026-12-03--forearm-review-and-two-set-prescription"
       },
       "validation_review": {
         "decision_id": 509,
@@ -9218,6 +9220,60 @@
             "reason": "Standing athlete default supplies ordinary recovery and next-workout readiness. Friday logs no adverse lower-body or general recovery report; triceps pushdowns were comfortable during/after. No observed next-day recovery, bike-specific symptoms or numeric bike RPE is supplied."
           },
           "reason": "Friday assessment ride is completed at the 15-minute cap with Z2 reported and numeric RPE unreported. Retain validated normal 25-minute tolerance and review subsequent priority sessions/current recovery before next Friday generation. Do not infer bike RPE from the pec-deck RIR follow-up or replace the omitted Wednesday ride."
+        },
+        {
+          "decision_id": 527,
+          "action": "resume-last-validated-normal-dose",
+          "status": "superseded-unperformed",
+          "for_date": "2026-12-04",
+          "scheduled_day": "Friday",
+          "legacy_track": "saturday",
+          "preview": true,
+          "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-527",
+          "minutes": 25,
+          "rpe_target": 3,
+          "rpe_acceptable_range": [
+            2,
+            4
+          ],
+          "after_lifting": true,
+          "equipment_settings": {
+            "recorded_on": "2026-11-20",
+            "recorded_at": "2026-11-20T19:33:29-05:00",
+            "decision_id": 504,
+            "source_session_id": "hybrid-2026-10-26-w4-fri-2026-11-20-bike",
+            "equipment": null,
+            "raw_report": "Readjusted handle to +3 and seat to +4",
+            "seat": {
+              "value": 4,
+              "confirmed": true,
+              "status": "reported-used"
+            },
+            "handle": {
+              "value": 3,
+              "confirmed": true,
+              "status": "reported-used"
+            },
+            "height": {
+              "value": 10.5,
+              "approximate": false,
+              "confirmed": true,
+              "status": "reported-used"
+            },
+            "note": "Seat position +4 and handle +3 reported in the completed November 20 session log. Seat position replaces the prior uncertain −2/−1 setting; it is separate from height. Preserve height 10.5 as last reported used November 18, without claiming it was reconfirmed today. No units or machine identity supplied."
+          },
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 527,
+            "recorded_at": "2026-12-03T20:18:19-05:00",
+            "observed": false,
+            "reason": "Standing athlete default supplies ordinary post-session recovery and Friday readiness. Earlier December 3 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+          },
+          "source": "../history/adjustments.md#2026-12-03--log-upper-b-and-preview-friday",
+          "reason": "Resume validated normal Friday25-minute tolerance from #509 within W6’s25-minute ceiling. Last week’s assessment15-minute ride does not reset the saved normal dose. Current lifting/running actuals support ordinary readiness; no new duration award or completed ride.",
+          "superseded_by": "hybrid-2026-10-26-fri-delts-arms-b-528",
+          "supersession_decision_id": 528
         }
       ],
       "latest_endurance_substitution": {

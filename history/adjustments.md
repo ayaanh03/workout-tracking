@@ -1610,3 +1610,24 @@ The first normal-D W6 forearm review is now **requested and pending a specific e
 Bike resumes the established normal25-minute Friday dose (validated #509), within W6’s25-minute ceiling, atRPE3 (2–4 acceptable). Saved seat+4,handle+3,height10.5. Wednesday bike review now includes acceptable completed Thursday lifting; Saturday performance remains pending and no new bike increase is earned.
 
 W6 now has **four completed sessions,53 lifting sets,12 running work minutes,4.42 running miles and25 cycling minutes**. Friday and Saturday remain unperformed; no new running/shoe mileage or source consumption. Update affected state/history/caches together, validate and publish.
+
+## 2026-12-03 — forearm review and two-set prescription
+
+528. The athlete answers the specific W6 forearm review **“No worsening from either exercise.”** Resolve the pending review using this report, under [forearm eligibility](../program/saturday.md#forearm-eligibility). Current stage is normalD inW6, with no active fatigue/return limit. This permits two sets each of cable reverse curls and wrist curls; no broader symptom clearance is inferred.
+
+Revise the **unperformed Friday December4 preview** from `hybrid-2026-10-26-fri-delts-arms-b-527` to **`hybrid-2026-10-26-fri-delts-arms-b-528`**. Preserve the old13-set prescription as superseded without performance. The new total is **15 lifting sets**: unchanged11core sets plus4forearm sets.
+
+| Slot | Exercise | Load | Sets × reps | RIR | Rest |
+|---|---|---|---|---|---|
+| S1 | DB lateral raise |35 lb|4×12–20|First three1–2; final0–1|2 min|
+| S2 | Incline DB curl |30 lb|2×8–12|First1–2; final0–1|2 min|
+| S3 | Cable pushdown |30 lb|3×10–15|≥3|2 min|
+| S4 | Reverse pec deck |145 lb|2×12–20|1–2|2 min|
+| S5 | Cable reverse curl |27.5 lb|2×15|≥4|2 min|
+| S6 | Cable wrist curl |27.5 lb|2×15|≥4|2 min|
+
+Retain the cautious27.5lb/fixed15-rep/≥4RIR overlay while adding only the second set. The standard eligible two-set rule uses2–3RIR; the athlete’s gradual-progression preference supports keeping the existing higher reserve for this change. No new load award, near-failure forearm work or unplanned additional-set trial.
+
+Reset ordinary qualification for the changed set count: **S5 0→0, S6 1→0**; archive the one-set comparison windows. This is not use of the previous single-set source to earn a load increase. **Retain the fixed first-set anchors**, since load, target reps and first-set RIR remain unchanged; later-set changes do not erase that reference under [comparison rules](../program/adjustments.md#compare-performance). Keep a separate pending two-set dose-validation record and collect new full-dose performance. All performed sets, exposure counts, verification dates and skipped-session records remain unchanged.
+
+The **25-minute bike atRPE3 (2–4 acceptable)** after lifting is unchanged; saved seat+4,handle+3,height10.5. Update all Friday prescription-ID mirrors and caches together. Live date remains December3 and the workout remains a December4 preview. W6 actuals remain four completed sessions,53 lifting sets,4.42 run miles and25 bike minutes. Preserve general recovery, unrelated injury limits, pushdown hold, running state and shoe mileage. Validate and publish.

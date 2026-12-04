@@ -353,3 +353,9 @@ Activate the unchanged Thursday Upper B. Keep preacher ≥3 RIR, the 30 lb pushd
 Decision #527. Thursday completes **30×15/15/15 pushdowns at RIR3** and **BW decline crunch15/15 at RIR3**. Record full same-slot performance without inventing during/after or next-morning tendon/strain-site response. Keep the explicit30lb pushdown hold and bodyweight-only ab limits. Earlier Thursday good general recovery was pre-session; ordinary post-session and Friday readiness use the standing assumption.
 
 At the first normal-D forearm generation in W6, ask once whether cable reverse curls or wrist curls have caused or worsened elbow discomfort since introduction. **No answer has arrived at generation.** Keep the review pending, not recorded as an adverse/uncertain response or completed lifetime/block decision. Retain **one set each at27.5×15, ≥4RIR** under the cautious progression preference. No second-set eligibility, observed new symptom report or automatic permanent change is inferred. A later answer may revise the pending review and effective prescription.
+
+## 2026-12-03 — forearm response confirmed
+
+Decision #528. Asked whether cable reverse curls or wrist curls have caused or worsened elbow discomfort since introduction, the athlete answers **“No worsening from either exercise.”** This completes the specific first normal-D W6 eligibility review. It does not report a new workout, blanket absence of elbow symptoms, general next-day recovery or clearance for unrelated tendon/ab restrictions.
+
+Permit **two sets each** in S5/S6. Retain **27.5 lb,15 reps per set, ≥4 RIR and2-minute rests** under the athlete’s gradual-progression preference: add volume without also increasing load or effort. The general program’s two-set effort is2–3RIR; the higher local floor is a deliberate cautious overlay. The former forearm gate is resolved; other gates and the30lb pushdown hold remain active. The new two-set dose is prescribed, not yet performed or validated.

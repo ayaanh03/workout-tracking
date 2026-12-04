@@ -516,3 +516,7 @@ Decision #526. Current good general recovery confirms next-day recovery after th
 Decision #527. Thursday’s completed **20-set Upper B** meets rep ranges and intended reserve or more. This supplies acceptable subsequent lifting after the December2 **25-minute/105W/Z2** bike. Preserve the observed good next-day general recovery reported before Thursday training. Saturday running remains unperformed and numeric bike RPE is still unreported; no new duration award. Established normal Wednesday25-minute tolerance remains unchanged.
 
 After Thursday logging, issue **Friday December4 — preview**, `hybrid-2026-10-26-fri-delts-arms-b-527`: **25 minutes bike after lifting**, RPE3 (2–4 acceptable), comfortable full-sentence conversation. Saved settings **seat+4, handle+3, height10.5**; no power target. Resume the normal25-minute Friday dose validated under #509, matching W6’s ceiling. The completed W5 assessment15-minute ride does not erase that normal reference. Ordinary recovery is assumed; no new ride or settings confirmation is logged. No run or shoe mileage changes.
+
+## 2026-12-03 — Friday preview identity revised after forearm review
+
+Decision #528 revises Friday’s unperformed whole-session prescription to `hybrid-2026-10-26-fri-delts-arms-b-528` after the forearm no-worsening answer. The **25-minute bike after lifting atRPE3 (2–4 acceptable)** and saved settings are unchanged. Preserve the original #527 preview as superseded without performance. No bike actual, tolerance award, running or shoe mileage is added.

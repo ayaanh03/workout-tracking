@@ -1118,30 +1118,6 @@
       "review_requested_on": "2026-11-01",
       "decision_id": 527,
       "reviewed_on": "2026-12-03"
-    },
-    {
-      "id": "forearm-two-set-review",
-      "decision_id": 527,
-      "review_requested_on": "2026-12-03",
-      "status": "awaiting-specific-elbow-response",
-      "blocks": "Expansion from one to two sets each of cable reverse/wrist curls. Keep current cautious one-set dose; no answer or blanket general recovery does not complete this specific review.",
-      "source": "../program/saturday.md#forearm-eligibility",
-      "review": {
-        "decision_id": 527,
-        "review_requested_on": "2026-12-03",
-        "for_date": "2026-12-04",
-        "calendar_week": "W6",
-        "stage": "D",
-        "status": "awaiting-specific-elbow-response",
-        "question": "Since starting cable reverse curls and wrist curls, have either caused or worsened elbow discomfort? This is the W6 check before considering two sets each.",
-        "response": null,
-        "two_set_eligible": false,
-        "applied_sets_per_slot": 1,
-        "load_lb": 27.5,
-        "reps_per_set": 15,
-        "minimum_rir": 4,
-        "reason": "First normal D forearm review on/after W6. Current specific cumulative response is unreported. Preserve cautious one-set dose while awaiting the answer; silence is not a no-worsening or adverse response and does not settle the review for the block."
-      }
     }
   ],
   "global_fatigue": null,
@@ -1219,6 +1195,71 @@
         "report": "Today’s recovery is good. Generate the full program",
         "source": "../history/injury-log.md#2026-11-30--good-recovery-and-normal-training",
         "reason": "Explicit good current recovery resolves the isolated November 29 tiredness and supports normal achieved-Stage-D Upper A. No site-specific symptom clearance or numeric metrics are supplied."
+      }
+    },
+    {
+      "id": "forearm-two-set-review",
+      "decision_id": 527,
+      "review_requested_on": "2026-12-03",
+      "status": "resolved-no-worsening-two-sets-eligible",
+      "blocks": "Expansion from one to two sets each of cable reverse/wrist curls. Keep current cautious one-set dose; no answer or blanket general recovery does not complete this specific review.",
+      "source": "../program/saturday.md#forearm-eligibility",
+      "review": {
+        "decision_id": 528,
+        "review_requested_on": "2026-12-03",
+        "for_date": "2026-12-04",
+        "calendar_week": "W6",
+        "stage": "D",
+        "status": "completed-no-worsening-two-sets-eligible",
+        "question": "Since starting cable reverse curls and wrist curls, have either caused or worsened elbow discomfort? This is the W6 check before considering two sets each.",
+        "response": "No worsening from either exercise",
+        "two_set_eligible": true,
+        "applied_sets_per_slot": 2,
+        "load_lb": 27.5,
+        "reps_per_set": 15,
+        "minimum_rir": 4,
+        "reason": "Explicit no worsening satisfies the first normal-D W6 review. Add one set each, retaining 27.5 lb, 15 reps and ≥4 RIR under the athlete’s gradual-progression preference; the new dose is unperformed.",
+        "reviewed_on": "2026-12-03",
+        "recorded_at": "2026-12-03T20:32:05-05:00",
+        "response_source": "../history/injury-log.md#2026-12-03--forearm-response-confirmed"
+      },
+      "resolved_on": "2026-12-03",
+      "resolution_decision_id": 528,
+      "response": {
+        "decision_id": 528,
+        "reported_on": "2026-12-03",
+        "recorded_at": "2026-12-03T20:32:05-05:00",
+        "report": "No worsening from either exercise",
+        "question": "Since starting cable reverse curls and wrist curls, have either caused or worsened elbow discomfort? This is the W6 check before considering two sets each.",
+        "affected_slots": [
+          "S5",
+          "S6"
+        ],
+        "status": "no-worsening-since-introduction",
+        "source": "../history/injury-log.md#2026-12-03--forearm-response-confirmed",
+        "scope": "Specific cumulative elbow response to cable reverse curls and wrist curls. Does not establish general recovery, complete symptom absence, response to other exercises, or unrelated injury clearance."
+      },
+      "effective_dose": {
+        "sets_each": 2,
+        "load_lb": 27.5,
+        "reps_per_set": 15,
+        "minimum_rir": 4
+      },
+      "prior_pending_review": {
+        "decision_id": 527,
+        "review_requested_on": "2026-12-03",
+        "for_date": "2026-12-04",
+        "calendar_week": "W6",
+        "stage": "D",
+        "status": "awaiting-specific-elbow-response",
+        "question": "Since starting cable reverse curls and wrist curls, have either caused or worsened elbow discomfort? This is the W6 check before considering two sets each.",
+        "response": null,
+        "two_set_eligible": false,
+        "applied_sets_per_slot": 1,
+        "load_lb": 27.5,
+        "reps_per_set": 15,
+        "minimum_rir": 4,
+        "reason": "First normal D forearm review on/after W6. Current specific cumulative response is unreported. Preserve cautious one-set dose while awaiting the answer; silence is not a no-worsening or adverse response and does not settle the review for the block."
       }
     }
   ],
@@ -2657,6 +2698,20 @@
         "scope": "Athlete confirms no elbow issues from the November 6 delts/arms B and bike session, including the forearm introduction. No numeric pain score, diagnosis, general-recovery observation or additional sets supplied.",
         "source": "../history/injury-log.md#2026-11-07--no-elbow-issues-from-moved-session"
       }
+    },
+    {
+      "decision_id": 528,
+      "reported_on": "2026-12-03",
+      "recorded_at": "2026-12-03T20:32:05-05:00",
+      "report": "No worsening from either exercise",
+      "question": "Since starting cable reverse curls and wrist curls, have either caused or worsened elbow discomfort? This is the W6 check before considering two sets each.",
+      "affected_slots": [
+        "S5",
+        "S6"
+      ],
+      "status": "no-worsening-since-introduction",
+      "source": "../history/injury-log.md#2026-12-03--forearm-response-confirmed",
+      "scope": "Specific cumulative elbow response to cable reverse curls and wrist curls. Does not establish general recovery, complete symptom absence, response to other exercises, or unrelated injury clearance."
     }
   ],
   "pending_log_details": [

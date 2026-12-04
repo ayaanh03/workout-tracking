@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 527,
+  "last_adjustment_id": 528,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -1659,13 +1659,13 @@
     "default_recovery": "assumed-good-unless-reported-otherwise",
     "source": "../program/readiness.md",
     "last_generated_date": "2026-12-04",
-    "last_generated_prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-527",
+    "last_generated_prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-528",
     "last_generated_from_session_id": "hybrid-2026-10-26-w6-thu-2026-12-03",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
-    "last_generation_trigger": "automatic-next-workout-after-logging",
-    "last_generation_decision_id": 527,
-    "last_review_decision_id": 527,
-    "last_review_reason": "Log all 20 Thursday sets and preview Friday 13 sets plus 25-minute bike. Preserve pushdown 30 lb hold; forearm expansion awaits the specific elbow-response review.",
+    "last_generation_trigger": "forearm-review-answer-revises-next-workout",
+    "last_generation_decision_id": 528,
+    "last_review_decision_id": 528,
+    "last_review_reason": "No worsening satisfies W6 forearm eligibility: revise Friday13→15 sets with two cautious forearm sets each; no actuals or bike-dose changes.",
     "last_activation_date": "2026-12-03",
     "last_activation_decision_id": 526
   },
@@ -2606,17 +2606,17 @@
   },
   "next_session_adjustment": {
     "date": "2026-12-04",
-    "decision_id": 527,
+    "decision_id": 528,
     "status": "planned-preview-not-performed",
     "original_session": "Delts/arms B + bike",
     "effective_session": "Delts/arms B + bike",
-    "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-527",
-    "source": "../history/adjustments.md#2026-12-03--log-upper-b-and-preview-friday",
+    "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-528",
+    "source": "../history/adjustments.md#2026-12-03--forearm-review-and-two-set-prescription",
     "preview": true,
     "stage": "D",
-    "working_sets": 13,
+    "working_sets": 15,
     "cycling_minutes": 25,
-    "reason": "Next scheduled workout after Upper B. Apply independent Friday loads, achieved Stage D, pushdown hold and cautious one-set forearms pending specific W6 review; resume established 25-minute bike dose."
+    "reason": "Revise the unperformed Friday preview after explicit no worsening from either forearm exercise. Two sets each now eligible; retain cautious27.5×15 at≥4RIR. Core and25-minute bike doses unchanged."
   },
   "next_session_adjustment_history": [
     {
@@ -3096,6 +3096,22 @@
       "activation_decision_id": 526,
       "activated_at": "2026-12-03T18:51:23-05:00",
       "activation_source": "../history/adjustments.md#2026-12-03--activate-thursday-with-good-recovery"
+    },
+    {
+      "date": "2026-12-04",
+      "decision_id": 527,
+      "status": "superseded-unperformed",
+      "original_session": "Delts/arms B + bike",
+      "effective_session": "Delts/arms B + bike",
+      "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-527",
+      "source": "../history/adjustments.md#2026-12-03--log-upper-b-and-preview-friday",
+      "preview": true,
+      "stage": "D",
+      "working_sets": 13,
+      "cycling_minutes": 25,
+      "reason": "Next scheduled workout after Upper B. Apply independent Friday loads, achieved Stage D, pushdown hold and cautious one-set forearms pending specific W6 review; resume established 25-minute bike dose.",
+      "superseded_by": "hybrid-2026-10-26-fri-delts-arms-b-528",
+      "supersession_decision_id": 528
     }
   ],
   "assessment_boundary_review": {
