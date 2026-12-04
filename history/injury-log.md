@@ -347,3 +347,9 @@ Earlier Wednesday good recovery was before this session. Use the standing assume
 Decision #526. Athlete reports **“Generate today. Recovery is good.”** Record observed good current Thursday general recovery and next-day general recovery after Wednesday’s 15 actual lifting sets (14 prescribed plus one extra hammer set) and 25-minute bike. Preserve the prior assumed basis. No numeric recovery metrics or new elbow, Achilles, ab or triceps response is supplied.
 
 Activate the unchanged Thursday Upper B. Keep preacher ≥3 RIR, the 30 lb pushdown hold and bodyweight-only abs. General good recovery does not approve a permanent third hammer set, clear a local restriction or complete Thursday lifting/Saturday running. No extra qualification, exposure or bike-duration award.
+
+## 2026-12-03 — Thursday pushdown dose and W6 forearm review
+
+Decision #527. Thursday completes **30×15/15/15 pushdowns at RIR3** and **BW decline crunch15/15 at RIR3**. Record full same-slot performance without inventing during/after or next-morning tendon/strain-site response. Keep the explicit30lb pushdown hold and bodyweight-only ab limits. Earlier Thursday good general recovery was pre-session; ordinary post-session and Friday readiness use the standing assumption.
+
+At the first normal-D forearm generation in W6, ask once whether cable reverse curls or wrist curls have caused or worsened elbow discomfort since introduction. **No answer has arrived at generation.** Keep the review pending, not recorded as an adverse/uncertain response or completed lifetime/block decision. Retain **one set each at27.5×15, ≥4RIR** under the cautious progression preference. No second-set eligibility, observed new symptom report or automatic permanent change is inferred. A later answer may revise the pending review and effective prescription.

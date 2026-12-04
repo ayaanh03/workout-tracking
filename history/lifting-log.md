@@ -568,3 +568,26 @@ Session `hybrid-2026-10-26-w6-wed-2026-12-02`, original prescription `hybrid-202
 **Hammer curls:** the first two **57.5×12 at RIR3** sets validate performance of the prescribed two-set dose at57.5. Log the identical third set as an extra actual, without automatically adopting three sets or a deliberate set trial. Next normal matching prescription stays **2×10–15 at57.5, RIR3**. Twelve is below15, so no load award. Retain the new first-set calibration observation, but keep ordinary two-set plateau comparison pending a matching two-set exposure; the extra-set session is not silently relabelled. No symptom tolerance or elbow clearance is inferred.
 
 Increment only WE1–WE5 exposure counts once, **4→5** each; preserve unrelated slot actuals, qualifications and all local restrictions. Bike is recorded separately: **25 minutes,105 W average, athlete-reported Z2**. Numeric bike RPE, measured HR, new local symptoms and observed next-day recovery remain unreported. Earlier December2 good recovery was pre-session; ordinary post-session/Thursday planning uses the standing assumption. Decision **#525**.
+
+## 2026-12-03 — Hybrid v11 W6 Thursday Upper B
+
+Session `hybrid-2026-10-26-w6-thu-2026-12-03`, original prescription `hybrid-2026-10-26-thu-upper-b-525`, activated by #526. **Stage D: all 20 prescribed working sets reported.** Original loads, reps/RIR and rest remain separate from actuals; actual rest/setup changes and site-specific responses are unreported.
+
+| Slot | Exercise | Original prescription | Actual sets: load × reps, RIR |
+|---|---|---|---|
+| T1 | Incline barbell bench | 140 lb · 3×6–8 · RIR 2–3 · rest 3 min | 140×6, RIR 2 / 140×8, RIR 2 / 140×7, RIR 2 |
+| T2 | Unilateral machine preacher curl | 75 lb · 2×8–12 per arm · RIR ≥3 · rest 2 min | 75×9, RIR 3 / 75×8, RIR 3 |
+| T3 | DB lateral raise | 35 lb · 4×12–20 · RIR Sets 1–3: 1–2; final: 0–1 · rest 2 min | 35×13, RIR 1 / 35×13, RIR 2 / 35×13, RIR 2 / 35×12, RIR 0 |
+| T4 | Pull-up | BW + 10 lb · 2×6–12 · RIR 2 · rest 2–3 min | BW +10×10, RIR 2 / BW +10×8, RIR 2 |
+| T5 | Cable pushdown | 30 lb · 3×10–15 · RIR ≥3 · rest 2 min | 30×15, RIR 3 / 30×15, RIR 3 / 30×15, RIR 3 |
+| T6 | Seated cable row | 120 lb · 2×8–12 · RIR 2 · rest 2–3 min | 120×10, RIR 2 / 120×10, RIR 2 |
+| T7 | Decline crunch — bodyweight | BW · 2×10–15 · RIR ≥3 · rest 2 min | BW×15, RIR 3 / BW×15, RIR 3 |
+| T8 | Straight-arm cable pulldown | 50 lb · 2×10–15 · RIR 1–2 · rest 2 min | 50×12, RIR 3 / 50×10, RIR 1 |
+
+**Hold all Thursday loads.** Incline140×6/8/7 has not reached eight on all three sets. Its first-set RIR changed3→2; lateral35 first-set RIR changed2→1 and straight-arm50 first-set RIR changed2→3. Archive old comparison windows and establish matched-effort anchors rather than diagnosing persistent decline from unlike effort. No load award, added set or automatic effort rollback.
+
+Preacher75×9/8RIR3 improves first-set8→9 versus November26; retain the fixed November19 reference and minimum3RIR limit. Pull-ups+10×10/8RIR2 redistribute the preceding9/9: first set improves, total18 stays unchanged, and neither set reaches12. Seated row120×10/10RIR2 improves its second set8→10 and total18→20; later-set progress counts. Neither lift qualifies a load increase.
+
+**Pushdown hold:** Thursday’s first full30lb dose is now **30×15/15/15 atRIR3**. This establishes the three-set performance reference, not new tendon tolerance. Keep30lb and≥3RIR under the athlete’s explicit hold; no automatic award or banked qualification. Preserve the prior50lb record and other pushdown slots’ independent actuals. BW decline15/15RIR3 remains a temporary substitute with two-set/bodyweight/≥3RIR limits; no added-ab-loading clearance or baseline cable-crunch exposure.
+
+Increment only performed Thursday exposures once: T1/T3/T4/T5/T6/T8 **5→6**, T2 preacher **3→4**, and T7 bodyweight substitute **4→5**. No cardio or new site-specific symptom/next-day recovery report. Earlier December3 good recovery was pre-session; use standing assumed-good ordinary recovery for post-session decisions and the next Friday preview. Decision **#527**.

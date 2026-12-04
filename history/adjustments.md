@@ -1583,3 +1583,30 @@ Bike normal25-minute tolerance stays established; latest-ride effort and subsequ
 **20 sets, no cardio.** Preserve #525’s independent November 26 Thursday evidence: incline 140×8/7/7 has not earned another increase, and the other unrestricted lifts have not reached all-set ceilings. T5 remains the first Thursday exposure at the athlete-directed 30 lb hold; last performed Thursday load remains 50 lb. Keep preacher effort and bodyweight-ab limits. Good general recovery supports the full planned dose without adopting Wednesday’s extra hammer set as permanent volume or creating new local clearance.
 
 Update current/planning readiness, Wednesday completion and lift/bike recovery follow-ups, Thursday slot activation and both caches together. Preserve prior assumptions in history. Wednesday bike’s numeric RPE remains unknown; subsequent Thursday lifting/Saturday running remain unperformed, with the established 25-minute tolerance retained and no duration award. Keep all actual sets, qualification/exposure counts, fixed references, running state, shoe mileage and weekly actual totals unchanged. Validate and publish.
+
+## 2026-12-03 — log Upper B and preview Friday
+
+527. Log [Thursday December3, W6 Upper B](lifting-log.md#2026-12-03--hybrid-v11-w6-thursday-upper-b), all **20 sets**, against `hybrid-2026-10-26-thu-upper-b-525`, activated by #526. Retain each reported load/reps/RIR. Earlier good general recovery was pre-session; ordinary post-session recovery is assumed under the standing directive. No new local symptom response is supplied.
+
+**Thursday adaptation:** T5 pushdown30×15/15/15 atRIR3 establishes that slot’s full30lb performance dose, but the explicit30lb hold overrides an automatic increase; no banked qualification or transferred Monday/Friday credit. T2 preacher75×9/8 improves from8/8 atRIR3. T6 row120×10/10 improves the later set from8 to10 atRIR2; this is progress. T4 pull-up+10×10/8 redistributes the same18 total reps with a better first set; hold until both reach12.
+
+T1 incline140×6/8/7, T3 lateral35×13/13/13/12 and T8 straight-arm50×12/10 have changed first-set RIR (3→2,2→1,2→3 respectively), requiring fresh comparison anchors rather than a decline diagnosis from unlike effort. No all-set ceiling for a new award. T7BW15/15RIR3 stays temporary bodyweight work with the baseline cable-crunch record intact. Increment each reported Thursday exposure once, preserving unrelated slots and all prior source-use records.
+
+Automatically issue **Friday December4 — preview**, `hybrid-2026-10-26-fri-delts-arms-b-527`: **13 lifting sets plus25-minute bike**, achievedStageD. Live calendar remains ThursdayDecember3.
+
+| Slot | Exercise | Load | Sets × reps | RIR | Rest |
+|---|---|---|---|---|---|
+| S1 | DB lateral raise |35 lb|4×12–20|First three1–2; final0–1|2 min|
+| S2 | Incline DB curl |30 lb|2×8–12|First1–2; final0–1|2 min|
+| S3 | Cable pushdown |30 lb|3×10–15|≥3|2 min|
+| S4 | Reverse pec deck |145 lb|2×12–20|1–2|2 min|
+| S5 | Cable reverse curl |27.5 lb|1×15|≥4|2 min|
+| S6 | Cable wrist curl |27.5 lb|1×15|≥4|2 min|
+
+Use independent November27 Friday core actuals and November20 forearm actuals; no Monday/Thursday credit transfer. Friday’s third November27 pushdown set remains unreported, and forearms were explicitly skipped that day. Hold core loads because all prescribed-set ceilings were not met, with the pushdown hold overriding future automatic awards. No calves in this session.
+
+The first normal-D W6 forearm review is now **requested and pending a specific elbow-response answer**. Retain one cautious set each under the athlete’s slow-progression preference; do not infer no worsening from general good recovery or classify silence as a completed adverse/uncertain review. Existing forearm actuals and S6’s single qualification stay unchanged. A later specific response may update eligibility and the effective prescription.
+
+Bike resumes the established normal25-minute Friday dose (validated #509), within W6’s25-minute ceiling, atRPE3 (2–4 acceptable). Saved seat+4,handle+3,height10.5. Wednesday bike review now includes acceptable completed Thursday lifting; Saturday performance remains pending and no new bike increase is earned.
+
+W6 now has **four completed sessions,53 lifting sets,12 running work minutes,4.42 running miles and25 cycling minutes**. Friday and Saturday remain unperformed; no new running/shoe mileage or source consumption. Update affected state/history/caches together, validate and publish.
