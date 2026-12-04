@@ -1125,14 +1125,14 @@
   "reduced_snapshot": null,
   "general_readiness": {
     "status": "observed-good",
-    "decision_id": 526,
-    "reported_on": "2026-12-03",
-    "recorded_at": "2026-12-03T18:51:23-05:00",
+    "decision_id": 529,
+    "reported_on": "2026-12-04",
+    "recorded_at": "2026-12-04T18:48:55-05:00",
     "observed": true,
     "observation_type": "athlete-self-report",
-    "report": "Generate today. Recovery is good",
-    "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
-    "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
+    "report": "Recovery is good publish today but I have no time to bike",
+    "source": "../history/injury-log.md#2026-12-04--good-recovery-after-thursday",
+    "reason": "Good current Friday general recovery and next-day general recovery after Thursday’s 20-set Upper B. Bike omission is explicitly due to time availability; no adverse recovery, numeric metrics or new site-specific clearance supplied.",
     "numeric_metrics": null
   },
   "resolved_gates": [
@@ -1269,21 +1269,47 @@
     "completion": "reported",
     "decision_id": 527,
     "working_sets": 20,
-    "status": "ordinary-recovery-assumed-local-responses-unreported",
+    "status": "observed-good-next-day-local-responses-unreported",
     "lower_ab_response": null,
     "achilles_response": null,
     "elbow_response": null,
     "triceps_pushdown_response": null,
-    "next_day_recovery": null,
-    "recovery_decision": {
-      "status": "assumed-good",
-      "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 527,
-      "recorded_at": "2026-12-03T20:18:19-05:00",
-      "observed": false,
-      "reason": "Standing athlete default supplies ordinary post-session recovery and Friday readiness. Earlier December 3 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+    "next_day_recovery": {
+      "status": "observed-good",
+      "decision_id": 529,
+      "reported_on": "2026-12-04",
+      "recorded_at": "2026-12-04T18:48:55-05:00",
+      "observed": true,
+      "observation_type": "athlete-self-report",
+      "report": "Recovery is good publish today but I have no time to bike",
+      "source": "../history/injury-log.md#2026-12-04--good-recovery-after-thursday",
+      "reason": "Good current Friday general recovery and next-day general recovery after Thursday’s 20-set Upper B. Bike omission is explicitly due to time availability; no adverse recovery, numeric metrics or new site-specific clearance supplied.",
+      "numeric_metrics": null
     },
-    "note": "Earlier Thursday good recovery was pre-session. Pushdowns 30×15/15/15 at RIR3 and BW crunch15/15 at RIR3 are recorded without new local symptom responses. Preserve all restrictions."
+    "recovery_decision": {
+      "status": "observed-good",
+      "decision_id": 529,
+      "reported_on": "2026-12-04",
+      "recorded_at": "2026-12-04T18:48:55-05:00",
+      "observed": true,
+      "observation_type": "athlete-self-report",
+      "report": "Recovery is good publish today but I have no time to bike",
+      "source": "../history/injury-log.md#2026-12-04--good-recovery-after-thursday",
+      "reason": "Good current Friday general recovery and next-day general recovery after Thursday’s 20-set Upper B. Bike omission is explicitly due to time availability; no adverse recovery, numeric metrics or new site-specific clearance supplied.",
+      "numeric_metrics": null
+    },
+    "note": "December 4 good general recovery confirms the next-day response after Thursday’s 20-set Upper B. No new local symptom response. Friday bike is omitted for time, without implying poor recovery or clearing existing limits.",
+    "recovery_decision_history": [
+      {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 527,
+        "recorded_at": "2026-12-03T20:18:19-05:00",
+        "observed": false,
+        "reason": "Standing athlete default supplies ordinary post-session recovery and Friday readiness. Earlier December 3 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+      }
+    ],
+    "recovery_followup_decision_id": 529
   },
   "prior_pending_post_sessions": [
     {
@@ -2515,14 +2541,18 @@
     "source": "../program/readiness.md"
   },
   "planning_readiness": {
-    "status": "assumed-good",
-    "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-    "decision_id": 527,
-    "recorded_at": "2026-12-03T20:18:19-05:00",
-    "observed": false,
-    "reason": "Standing athlete default supplies ordinary post-session recovery and Friday readiness. Earlier December 3 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance.",
+    "status": "observed-good",
+    "decision_id": 529,
+    "reported_on": "2026-12-04",
+    "recorded_at": "2026-12-04T18:48:55-05:00",
+    "observed": true,
+    "observation_type": "athlete-self-report",
+    "report": "Recovery is good publish today but I have no time to bike",
+    "source": "../history/injury-log.md#2026-12-04--good-recovery-after-thursday",
+    "reason": "Good current Friday general recovery and next-day general recovery after Thursday’s 20-set Upper B. Bike omission is explicitly due to time availability; no adverse recovery, numeric metrics or new site-specific clearance supplied.",
+    "numeric_metrics": null,
     "for_date": "2026-12-04",
-    "preview": true
+    "preview": false
   },
   "general_readiness_history": [
     {
@@ -2671,6 +2701,18 @@
       "report": "Recovery is good. Generate today",
       "source": "../history/injury-log.md#2026-12-02--good-recovery-after-tuesday",
       "reason": "Good current Wednesday general recovery also confirms next-day general recovery after the December 1 run. No numeric metrics or new site-specific symptom clearance supplied.",
+      "numeric_metrics": null
+    },
+    {
+      "status": "observed-good",
+      "decision_id": 526,
+      "reported_on": "2026-12-03",
+      "recorded_at": "2026-12-03T18:51:23-05:00",
+      "observed": true,
+      "observation_type": "athlete-self-report",
+      "report": "Generate today. Recovery is good",
+      "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
+      "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
       "numeric_metrics": null
     }
   ],
@@ -3226,6 +3268,16 @@
       "numeric_metrics": null,
       "for_date": "2026-12-03",
       "preview": false
+    },
+    {
+      "status": "assumed-good",
+      "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+      "decision_id": 527,
+      "recorded_at": "2026-12-03T20:18:19-05:00",
+      "observed": false,
+      "reason": "Standing athlete default supplies ordinary post-session recovery and Friday readiness. Earlier December 3 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance.",
+      "for_date": "2026-12-04",
+      "preview": true
     }
   ],
   "recovery_override_history": [

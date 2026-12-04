@@ -6,7 +6,7 @@
   "start_date": "2026-10-25",
   "end_date": "2027-01-03",
   "timezone": "America/New_York",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "activation_status": "active",
   "calendar_week": "W6",
   "calendar_phase": "Build",
@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 528,
+  "last_adjustment_id": 529,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -1293,16 +1293,43 @@
       "unresolved_slots": [],
       "actual_ref": "../history/lifting-log.md#2026-12-03--hybrid-v11-w6-thursday-upper-b",
       "prescription_id": "hybrid-2026-10-26-thu-upper-b-525",
-      "recovery_status": "ordinary-recovery-assumed-good",
+      "recovery_status": "next-day-general-recovery-reported-good",
       "recovery_decision": {
-        "status": "assumed-good",
-        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-        "decision_id": 527,
-        "recorded_at": "2026-12-03T20:18:19-05:00",
-        "observed": false,
-        "reason": "Standing athlete default supplies ordinary post-session recovery and Friday readiness. Earlier December 3 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+        "status": "observed-good",
+        "decision_id": 529,
+        "reported_on": "2026-12-04",
+        "recorded_at": "2026-12-04T18:48:55-05:00",
+        "observed": true,
+        "observation_type": "athlete-self-report",
+        "report": "Recovery is good publish today but I have no time to bike",
+        "source": "../history/injury-log.md#2026-12-04--good-recovery-after-thursday",
+        "reason": "Good current Friday general recovery and next-day general recovery after Thursday’s 20-set Upper B. Bike omission is explicitly due to time availability; no adverse recovery, numeric metrics or new site-specific clearance supplied.",
+        "numeric_metrics": null
       },
-      "review_note": "All 20 sets meet rep floors and intended reserve or more. T5 establishes its own full 30 lb performance dose, with explicit hold and no automatic award. Preacher/row progress; other loads held. RIR changes reset comparison anchors, not proof of decline. No new symptom response or cardio."
+      "review_note": "All 20 sets meet rep floors and intended reserve or more. T5 establishes its own full 30 lb performance dose, with explicit hold and no automatic award. Preacher/row progress; other loads held. RIR changes reset comparison anchors, not proof of decline. No new symptom response or cardio. December 4 good next-day general recovery confirmed; no new site-specific symptom clearance.",
+      "recovery_decision_history": [
+        {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 527,
+          "recorded_at": "2026-12-03T20:18:19-05:00",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary post-session recovery and Friday readiness. Earlier December 3 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+        }
+      ],
+      "next_day_recovery": {
+        "status": "observed-good",
+        "decision_id": 529,
+        "reported_on": "2026-12-04",
+        "recorded_at": "2026-12-04T18:48:55-05:00",
+        "observed": true,
+        "observation_type": "athlete-self-report",
+        "report": "Recovery is good publish today but I have no time to bike",
+        "source": "../history/injury-log.md#2026-12-04--good-recovery-after-thursday",
+        "reason": "Good current Friday general recovery and next-day general recovery after Thursday’s 20-set Upper B. Bike omission is explicitly due to time availability; no adverse recovery, numeric metrics or new site-specific clearance supplied.",
+        "numeric_metrics": null
+      },
+      "recovery_followup_decision_id": 529
     }
   },
   "planned_start_date": "2026-10-26",
@@ -1659,15 +1686,15 @@
     "default_recovery": "assumed-good-unless-reported-otherwise",
     "source": "../program/readiness.md",
     "last_generated_date": "2026-12-04",
-    "last_generated_prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-528",
+    "last_generated_prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-529",
     "last_generated_from_session_id": "hybrid-2026-10-26-w6-thu-2026-12-03",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
-    "last_generation_trigger": "forearm-review-answer-revises-next-workout",
-    "last_generation_decision_id": 528,
-    "last_review_decision_id": 528,
-    "last_review_reason": "No worsening satisfies W6 forearm eligibility: revise Friday13→15 sets with two cautious forearm sets each; no actuals or bike-dose changes.",
-    "last_activation_date": "2026-12-03",
-    "last_activation_decision_id": 526
+    "last_generation_trigger": "current-workout-time-constraint-revision",
+    "last_generation_decision_id": 529,
+    "last_review_decision_id": 529,
+    "last_review_reason": "Good recovery supports today’s15-set lift. Publish lifting only; omit bike once for time, without makeup or a recovery restriction.",
+    "last_activation_date": "2026-12-04",
+    "last_activation_decision_id": 529
   },
   "session_freeze_history": [
     {
@@ -2606,17 +2633,33 @@
   },
   "next_session_adjustment": {
     "date": "2026-12-04",
-    "decision_id": 528,
-    "status": "planned-preview-not-performed",
+    "decision_id": 529,
+    "status": "planned-today-not-performed",
     "original_session": "Delts/arms B + bike",
-    "effective_session": "Delts/arms B + bike",
-    "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-528",
-    "source": "../history/adjustments.md#2026-12-03--forearm-review-and-two-set-prescription",
-    "preview": true,
+    "effective_session": "Delts/arms B — bike omitted",
+    "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-529",
+    "source": "../history/adjustments.md#2026-12-04--publish-friday-lifting-and-omit-bike",
+    "preview": false,
     "stage": "D",
     "working_sets": 15,
-    "cycling_minutes": 25,
-    "reason": "Revise the unperformed Friday preview after explicit no worsening from either forearm exercise. Two sets each now eligible; retain cautious27.5×15 at≥4RIR. Core and25-minute bike doses unchanged."
+    "cycling_minutes": 0,
+    "reason": "Publish the unchanged 15-set Friday lift with observed good recovery. Omit this session’s bike at the athlete’s request due to lack of time; preserve normal bike tolerance and all local lifting limits.",
+    "cycling_omission": {
+      "id": "2026-12-04-friday-bike-time-constraint",
+      "decision_id": 529,
+      "date": "2026-12-04",
+      "recorded_at": "2026-12-04T18:48:55-05:00",
+      "status": "omitted-by-athlete-time-constraint",
+      "reason": "No time to bike today.",
+      "original_prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-528",
+      "effective_prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-529",
+      "original_prescribed_minutes": 25,
+      "effective_prescribed_minutes": 0,
+      "completed_ride": false,
+      "normal_tolerated_minutes_preserved": 25,
+      "scope": "This session only; no makeup minutes, actual ride or fatigue/return restriction.",
+      "source": "../history/adjustments.md#2026-12-04--publish-friday-lifting-and-omit-bike"
+    }
   },
   "next_session_adjustment_history": [
     {
@@ -3112,6 +3155,22 @@
       "reason": "Next scheduled workout after Upper B. Apply independent Friday loads, achieved Stage D, pushdown hold and cautious one-set forearms pending specific W6 review; resume established 25-minute bike dose.",
       "superseded_by": "hybrid-2026-10-26-fri-delts-arms-b-528",
       "supersession_decision_id": 528
+    },
+    {
+      "date": "2026-12-04",
+      "decision_id": 528,
+      "status": "superseded-unperformed",
+      "original_session": "Delts/arms B + bike",
+      "effective_session": "Delts/arms B + bike",
+      "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-528",
+      "source": "../history/adjustments.md#2026-12-03--forearm-review-and-two-set-prescription",
+      "preview": true,
+      "stage": "D",
+      "working_sets": 15,
+      "cycling_minutes": 25,
+      "reason": "Revise the unperformed Friday preview after explicit no worsening from either forearm exercise. Two sets each now eligible; retain cautious27.5×15 at≥4RIR. Core and25-minute bike doses unchanged.",
+      "superseded_by": "hybrid-2026-10-26-fri-delts-arms-b-529",
+      "supersession_decision_id": 529
     }
   ],
   "assessment_boundary_review": {

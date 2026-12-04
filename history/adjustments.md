@@ -1631,3 +1631,22 @@ Retain the cautious27.5lb/fixed15-rep/≥4RIR overlay while adding only the seco
 Reset ordinary qualification for the changed set count: **S5 0→0, S6 1→0**; archive the one-set comparison windows. This is not use of the previous single-set source to earn a load increase. **Retain the fixed first-set anchors**, since load, target reps and first-set RIR remain unchanged; later-set changes do not erase that reference under [comparison rules](../program/adjustments.md#compare-performance). Keep a separate pending two-set dose-validation record and collect new full-dose performance. All performed sets, exposure counts, verification dates and skipped-session records remain unchanged.
 
 The **25-minute bike atRPE3 (2–4 acceptable)** after lifting is unchanged; saved seat+4,handle+3,height10.5. Update all Friday prescription-ID mirrors and caches together. Live date remains December3 and the workout remains a December4 preview. W6 actuals remain four completed sessions,53 lifting sets,4.42 run miles and25 bike minutes. Preserve general recovery, unrelated injury limits, pushdown hold, running state and shoe mileage. Validate and publish.
+
+## 2026-12-04 — publish Friday lifting and omit bike
+
+529. Athlete reports **“Recovery is good publish today but I have no time to bike.”** Today is Friday December4, W6 in America/New_York. Record observed current general recovery and next-day recovery after Thursday’s20-set Upper B. Revise the unperformed combined #528 preview to **`hybrid-2026-10-26-fri-delts-arms-b-529`**, active today: unchanged **15 lifting sets**, **bike omitted for time**. No completion or new progression is inferred from generation.
+
+| Exercise | Load | Sets × reps | RIR | Rest |
+|---|---|---|---|---|
+| DB lateral raise |35 lb|4×12–20|First three1–2; final0–1|2 min|
+| Incline DB curl |30 lb|2×8–12|First1–2; final0–1|2 min|
+| Cable pushdown |30 lb|3×10–15|≥3|2 min|
+| Reverse pec deck |145 lb|2×12–20|1–2|2 min|
+| Cable reverse curl |27.5 lb|2×15|≥4|2 min|
+| Cable wrist curl |27.5 lb|2×15|≥4|2 min|
+
+Retain #528’s forearm two-set eligibility from explicit no worsening, with cautious load/reps/effort and fixed first-set anchors. The new full dose remains unperformed; update its pending-validation prescription references without another qualification reset. Keep independent Friday core loads and the explicit30lb pushdown hold; general good recovery supplies no new local symptom clearance.
+
+Omit only this session’s bike at the athlete’s request. Preserve normal25-minute tolerance, last performed bike, equipment settings and future schedule; no makeup, new ride, fatigue flag or automatic running restriction. Record the omission separately from the unperformed lifting session. Saturday’s missed-run review remains pending. Update Wednesday bike review only with Thursday’s observed next-day lifting recovery; keep its dated bike recovery and unperformed Saturday requirement distinct.
+
+Archive the superseded combined preview and prior assumed readiness, update current/post-session recovery, Thursday actual follow-ups, all Friday prescription IDs and daily/week caches. Live date becomes December4 while actual W6 totals stay four completed sessions,53 lifting sets,4.42 run miles and25 bike minutes. Validate and publish.

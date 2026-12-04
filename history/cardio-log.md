@@ -520,3 +520,9 @@ After Thursday logging, issue **Friday December4 — preview**, `hybrid-2026-10-
 ## 2026-12-03 — Friday preview identity revised after forearm review
 
 Decision #528 revises Friday’s unperformed whole-session prescription to `hybrid-2026-10-26-fri-delts-arms-b-528` after the forearm no-worsening answer. The **25-minute bike after lifting atRPE3 (2–4 acceptable)** and saved settings are unchanged. Preserve the original #527 preview as superseded without performance. No bike actual, tolerance award, running or shoe mileage is added.
+
+## 2026-12-04 — Friday bike omitted for time
+
+Decision #529. Athlete reports good recovery but **no time to bike today**. Remove the unperformed25-minute ride from Friday’s effective prescription. Revised lifting-only ID: `hybrid-2026-10-26-fri-delts-arms-b-529`; supersede the combined #528 preview without inventing a ride. Record a one-session planned omission, **zero prescribed bike minutes**, no makeup, no cycling actual and no change to the recurring schedule.
+
+Preserve Friday’s last actual November27 and established normal25-minute tolerance. This omission neither validates nor revokes a dose, and does not create a fatigue/return restriction. Saved bike settings remain unchanged. Wednesday bike’s subsequent-lifting review now includes observed good next-day recovery after Thursday’s completed lift; its own next-day bike recovery remains the dated December3 report. Saturday running is still unperformed, numeric Wednesday bike RPE remains unknown and no new duration award is earned. No running or shoe mileage changes.

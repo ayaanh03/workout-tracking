@@ -359,3 +359,7 @@ At the first normal-D forearm generation in W6, ask once whether cable reverse c
 Decision #528. Asked whether cable reverse curls or wrist curls have caused or worsened elbow discomfort since introduction, the athlete answers **“No worsening from either exercise.”** This completes the specific first normal-D W6 eligibility review. It does not report a new workout, blanket absence of elbow symptoms, general next-day recovery or clearance for unrelated tendon/ab restrictions.
 
 Permit **two sets each** in S5/S6. Retain **27.5 lb,15 reps per set, ≥4 RIR and2-minute rests** under the athlete’s gradual-progression preference: add volume without also increasing load or effort. The general program’s two-set effort is2–3RIR; the higher local floor is a deliberate cautious overlay. The former forearm gate is resolved; other gates and the30lb pushdown hold remain active. The new two-set dose is prescribed, not yet performed or validated.
+
+## 2026-12-04 — good recovery after Thursday
+
+Decision #529. Athlete reports **“Recovery is good publish today but I have no time to bike.”** Record observed good current Friday general recovery and next-day general recovery after Thursday’s 20-set Upper B. Preserve prior assumed recovery. No numeric metrics or new ab, elbow, Achilles or triceps response is supplied. The bike omission is explicitly a time constraint, not poor recovery, illness or fatigue. Keep the forearm eligibility decision, cautious effort, pushdown hold and all other local limits.
