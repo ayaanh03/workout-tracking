@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 530,
+  "last_adjustment_id": 531,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -1335,21 +1335,18 @@
       "calendar_week": "W6",
       "session": "Delts/arms B — lifting only",
       "session_id": "hybrid-2026-10-26-w6-fri-2026-12-04",
-      "status": "completed-with-unreported-slots",
+      "status": "completed-with-skipped-slots",
       "decision_id": 530,
       "reported_at": "2026-12-04T19:34:41-05:00",
       "stage": "D",
-      "working_sets": null,
+      "working_sets": 11,
       "known_working_sets": 11,
       "reported_working_sets": 11,
       "prescribed_working_sets": 15,
-      "unresolved_slots": [
-        "S5",
-        "S6"
-      ],
+      "unresolved_slots": [],
       "actual_ref": "../history/lifting-log.md#2026-12-04--hybrid-v11-w6-friday-deltsarms-b",
       "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-529",
-      "working_sets_note": "Eleven core sets reported; cable reverse and wrist curls are n/r. Their four prescribed sets remain unresolved, not inferred skipped or completed.",
+      "working_sets_note": "Eleven core sets completed. Both forearm exercises explicitly skipped: four prescribed sets not performed.",
       "recovery_status": "general-recovery-assumed-specific-response-unreported",
       "recovery_decision": {
         "status": "assumed-good",
@@ -1375,7 +1372,20 @@
         "scope": "This session only; no makeup minutes, actual ride or fatigue/return restriction.",
         "source": "../history/adjustments.md#2026-12-04--publish-friday-lifting-and-omit-bike"
       },
-      "review_note": "All 11 reported core sets logged literally. Hold all loads; final-set lateral and first-set curl progress count at matching reserve. Friday pushdown full three-set performance established, with explicit30lb hold and ≥3RIR retained; local response unreported. Reverse pec deck has only two matching normal exposures, not a plateau. S5/S6 n/r supplies no exposure, qualification or two-set validation. The stale +bike/preview header does not override the effective lifting-only #529 prescription or supply a ride. Earlier good recovery was pre-session; post-session recovery assumed."
+      "review_note": "All 11 reported core sets logged literally. Hold all loads; final-set lateral and first-set curl progress count at matching reserve. Friday pushdown full three-set performance established, with explicit30lb hold and ≥3RIR retained; local response unreported. Reverse pec deck has only two matching normal exposures, not a plateau. S5/S6 were confirmed skipped under #531; no exposure, qualification or two-set validation. The stale +bike/preview header does not override the effective lifting-only #529 prescription or supply a ride. Earlier good recovery was pre-session; post-session recovery assumed.",
+      "skipped_slots": [
+        "S5",
+        "S6"
+      ],
+      "skipped_prescribed_sets": 4,
+      "followup": {
+        "decision_id": 531,
+        "reported_on": "2026-12-04",
+        "recorded_at": "2026-12-04T20:04:42-05:00",
+        "question": "Were cable reverse curls and wrist curls skipped, or completed with the results left out?",
+        "answer": "Skipped both",
+        "source": "../history/lifting-log.md#2026-12-04--friday-forearms-confirmed-skipped"
+      }
     }
   },
   "planned_start_date": "2026-10-26",
@@ -1623,9 +1633,9 @@
       "known_cycling_minutes": 25,
       "manageable": null,
       "status": "week-in-progress",
-      "decision_id": 530,
-      "source": "../history/adjustments.md#2026-12-04--log-friday-and-preview-saturday",
-      "note": "Monday through Friday reported: 64 known lifting sets including Wednesday’s extra hammer set, 12 run work minutes/4.42 miles and 25 bike minutes. Friday S5/S6 remain unresolved (four prescribed sets); Friday bike was omitted for time, with no ride inferred. Saturday normal-dose validation is a preview, not a completed run; week remains in progress."
+      "decision_id": 531,
+      "source": "../history/adjustments.md#2026-12-04--confirm-skipped-friday-forearms",
+      "note": "Monday through Friday reported: 64 lifting sets including Wednesday’s extra hammer set, 12 run work minutes/4.42 miles and25 bike minutes. Friday S5/S6 are confirmed skipped (four prescribed sets); bike omitted for time. Saturday remains an unperformed preview; week in progress."
     }
   },
   "program_amendments": [
@@ -1737,8 +1747,8 @@
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
     "last_generation_trigger": "automatic-next-workout-after-log",
     "last_generation_decision_id": 530,
-    "last_review_decision_id": 530,
-    "last_review_reason": "Log Friday core actuals with forearms unresolved; generate the next Saturday preview as no-credit normal-dose validation after resolved pre-run tiredness and the longer-track gap.",
+    "last_review_decision_id": 531,
+    "last_review_reason": "Resolved Friday forearms as explicitly skipped. Keep the existing Saturday December5 preview #530, dose and Watch file unchanged; do not generate a duplicate or advance to Sunday.",
     "last_activation_date": "2026-12-04",
     "last_activation_decision_id": 529
   },

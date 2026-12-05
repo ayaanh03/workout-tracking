@@ -1677,3 +1677,11 @@ Automatically issue **Saturday December5 — preview**, `hybrid-2026-10-26-sat-i
 This Saturday earns **no progression hit**. Controlled full intended dose and **reported normal next-day recovery** validate normal tolerance; only subsequent normal sessions count. Missing required recovery/uncertain conditions leave validation pending. Poor tolerance/recovery requires reassessment and a reduced route. Appropriate slowing within the effort cap alone does not fail validation; retain a slower target if needed. Preserve skipped assessment history, normal references, cleared0/0counts and cancelled credit; no makeup, pace/minute award or test.
 
 Whole-week budget: confirmedTuesday4.42mi plus plannedSaturday5.33515731874145mi = **9.75515731874145mi**; upper **10.372941176470588mi** with optional extra warmup/fast alert edge, below15. Actual running and EvoSL mileage remain unchanged. Update state, logs, caches and Watch export together; verify and publish.
+
+## 2026-12-04 — confirm skipped Friday forearms
+
+531. Athlete clarifies **“Skipped both”** for W6 Friday cable reverse curls and wrist curls. Resolve the pending S5/S6 performance question: zero performed sets in each, **11 completed Friday sets out of15 prescribed**. Mark both exercises skipped in the lifting history and current-state mirrors; move the question to resolved details. Preserve the earlier n/r report in append-only history.
+
+No new exposure, qualification, actual load, symptom clearance or forearm-dose validation. Retain December3 two-set eligibility and the cautious27.5lb2×15≥4RIR recommendation. The reason for skipping remains unreported; do not infer tendon discomfort or fatigue. All core actuals, their adaptation, pushdown30lbhold and ordinary recovery basis remain unchanged.
+
+W6 stays **five reported sessions,64 lifting sets,12 run work minutes,4.42 run miles and25 bike minutes**. Keep SaturdayDecember5 preview **`hybrid-2026-10-26-sat-intervals-530`** and its Watch file/dose/validation requirements exactly as issued. This is a log clarification, not a new session or run-generation trigger. Update caches and publish.

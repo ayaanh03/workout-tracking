@@ -1308,16 +1308,13 @@
   "post_session": {
     "date": "2026-12-04",
     "session_id": "hybrid-2026-10-26-w6-fri-2026-12-04",
-    "completion": "reported-with-unreported-slots",
+    "completion": "reported-with-skipped-slots",
     "decision_id": 530,
-    "working_sets": null,
+    "working_sets": 11,
     "known_working_sets": 11,
     "reported_working_sets": 11,
     "prescribed_working_sets": 15,
-    "unresolved_slots": [
-      "S5",
-      "S6"
-    ],
+    "unresolved_slots": [],
     "status": "general-recovery-assumed-local-responses-unreported",
     "lower_ab_response": null,
     "achilles_response": null,
@@ -1348,7 +1345,20 @@
       "scope": "This session only; no makeup minutes, actual ride or fatigue/return restriction.",
       "source": "../history/adjustments.md#2026-12-04--publish-friday-lifting-and-omit-bike"
     },
-    "note": "Friday11core sets reported; four forearm sets remain unresolved n/r. Earlier good recovery was pre-session, so post-session and Saturday planning use the standing assumption. No new local response or actual ride supplied; retain all local limits."
+    "note": "Friday11core sets completed; both forearm exercises explicitly skipped. Earlier good recovery was pre-session; post-session/Saturday planning remain assumed-good. This clarification supplies no new symptoms, recovery observation or ride.",
+    "skipped_slots": [
+      "S5",
+      "S6"
+    ],
+    "skipped_prescribed_sets": 4,
+    "followup": {
+      "decision_id": 531,
+      "reported_on": "2026-12-04",
+      "recorded_at": "2026-12-04T20:04:42-05:00",
+      "question": "Were cable reverse curls and wrist curls skipped, or completed with the results left out?",
+      "answer": "Skipped both",
+      "source": "../history/lifting-log.md#2026-12-04--friday-forearms-confirmed-skipped"
+    }
   },
   "prior_pending_post_sessions": [
     {
@@ -2926,23 +2936,6 @@
       "asked": false,
       "question": null,
       "scope": "Two pushdown sets reported against three prescribed. Do not invent the third as completed or explicitly skipped. Ten lifting sets are known; full prescribed dose is not established."
-    },
-    {
-      "session_id": "hybrid-2026-10-26-w6-fri-2026-12-04",
-      "date": "2026-12-04",
-      "decision_id": 530,
-      "slot_ids": [
-        "S5",
-        "S6"
-      ],
-      "status": "forearm-completion-and-actuals-unreported-asked-once",
-      "asked": true,
-      "report": "Cable reverse curl: n/r; Cable wrist curl: n/r",
-      "remaining_unknowns": [
-        "Skipped versus completed status for each forearm exercise",
-        "Any completed forearm load/reps/RIR"
-      ],
-      "scope": "Preserve n/r as unresolved. No actual sets, exposure, qualification or two-set-dose validation is inferred; ordinary Saturday generation proceeds independently."
     }
   ],
   "resolved_log_details": [
@@ -3017,6 +3010,25 @@
       "question": "Is the triceps tendon currently painful, and did the 30 lb pushdowns feel comfortable during and afterward?",
       "answer": "Was fine during and after",
       "response_scope": "Confirms comfort during and after the two reported 30 lb pushdown sets. Does not establish tendon diagnosis, side, resting pain status, next-morning response, full three-set tolerance, other exercise tolerance or unrestricted loading clearance."
+    },
+    {
+      "session_id": "hybrid-2026-10-26-w6-fri-2026-12-04",
+      "date": "2026-12-04",
+      "decision_id": 530,
+      "slot_ids": [
+        "S5",
+        "S6"
+      ],
+      "status": "resolved-both-exercises-skipped",
+      "asked": true,
+      "report": "Cable reverse curl: n/r; Cable wrist curl: n/r",
+      "remaining_unknowns": [],
+      "scope": "Resolves performance status only: zero forearm sets performed. No reason for skipping, symptom change or new recovery report supplied.",
+      "resolved_on": "2026-12-04",
+      "resolution_decision_id": 531,
+      "question": "Were cable reverse curls and wrist curls skipped, or completed with the results left out?",
+      "answer": "Skipped both",
+      "source": "../history/lifting-log.md#2026-12-04--friday-forearms-confirmed-skipped"
     }
   ],
   "active_recovery_override": null,

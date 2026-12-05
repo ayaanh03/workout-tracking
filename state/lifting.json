@@ -21742,10 +21742,10 @@
         "ordinary_qualifying_exposures": 0,
         "required_qualifying_exposures": 2,
         "load_increase_earned": false,
-        "decision_id": 530,
+        "decision_id": 531,
         "status": "recommendation-for-next-matching-exposure",
         "source": "../history/lifting-log.md#2026-11-20--hybrid-v11-w4-friday-deltsarms-b",
-        "reason": "Retain 27.5 lb for 2×15 at ≥4 RIR and 2-minute rests. December 4 actuals are n/r and unresolved; the authorized two-set dose is still unvalidated, so no further progression or new exposure is awarded.",
+        "reason": "Keep 27.5 lb for 2×15 at ≥4 RIR and two-minute rests. December 4 was skipped, so the authorized two-set dose remains unperformed and unvalidated; no further progression.",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
@@ -21755,7 +21755,8 @@
           "reason": "Standing athlete default supplies ordinary post-session recovery and Saturday readiness. Earlier December 4 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
         },
         "forearm_review_status": "completed-no-worsening-two-sets-eligible",
-        "full_two_set_dose_validated": false
+        "full_two_set_dose_validated": false,
+        "followup_source": "../history/lifting-log.md#2026-12-04--friday-forearms-confirmed-skipped"
       },
       "units": "lb",
       "load_status": "established",
@@ -22216,6 +22217,44 @@
               "reason": "Standing athlete default supplies ordinary post-session recovery and Friday readiness. Earlier December 3 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
             }
           ]
+        },
+        {
+          "sets": 2,
+          "rep_range": [
+            15,
+            15
+          ],
+          "target_rir_range": [
+            4,
+            4
+          ],
+          "minimum_rir": 4,
+          "rest_seconds": 120,
+          "reps_per_set": [
+            15,
+            15
+          ],
+          "stage": "D",
+          "load_lb": 27.5,
+          "action": "add-second-set-after-no-worsening-review",
+          "symptom_action": "Reduce or omit aggravating work if symptoms occur.",
+          "ordinary_qualifying_exposures": 0,
+          "required_qualifying_exposures": 2,
+          "load_increase_earned": false,
+          "decision_id": 530,
+          "status": "recommendation-for-next-matching-exposure",
+          "source": "../history/lifting-log.md#2026-11-20--hybrid-v11-w4-friday-deltsarms-b",
+          "reason": "Retain 27.5 lb for 2×15 at ≥4 RIR and 2-minute rests. December 4 actuals are n/r and unresolved; the authorized two-set dose is still unvalidated, so no further progression or new exposure is awarded.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 530,
+            "recorded_at": "2026-12-04T19:34:41-05:00",
+            "observed": false,
+            "reason": "Standing athlete default supplies ordinary post-session recovery and Saturday readiness. Earlier December 4 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+          },
+          "forearm_review_status": "completed-no-worsening-two-sets-eligible",
+          "full_two_set_dose_validated": false
         }
       ],
       "actual_history": [
@@ -22279,14 +22318,14 @@
           "elbow_response": null
         }
       ],
-      "note": "Reported n/r. It is unresolved whether the two prescribed sets were skipped or completed without results; no actual sets, exposure or qualification is inferred. Keep the last reported actual and fixed first-set anchor unchanged. The new two-set dose remains unvalidated.",
+      "note": "Athlete confirms “Skipped both” for December 4 cable reverse curls and wrist curls. Zero performed sets in each slot; no new exposure, qualification or two-set-dose validation. Preserve November 20 actuals and fixed first-set anchors; December 3 no-worsening eligibility remains valid.",
       "progression_review": {
-        "decision_id": 530,
+        "decision_id": 531,
         "date": "2026-12-04",
-        "status": "two-set-dose-actuals-unreported",
+        "status": "two-set-dose-skipped-unvalidated",
         "previous_prescribed_sets": 1,
         "prescribed_sets": 2,
-        "actual_sets": null,
+        "actual_sets": 0,
         "qualifying_exposures": 0,
         "required_qualifying_exposures": 2,
         "load_increase_earned": false,
@@ -22294,8 +22333,8 @@
         "effective_prescribed_rep_target": 15,
         "cautious_dose_preserved": true,
         "automatic_progression_authorized": false,
-        "source": "../history/lifting-log.md#2026-12-04--hybrid-v11-w6-friday-deltsarms-b",
-        "reason": "Reported n/r. It is unresolved whether the two prescribed sets were skipped or completed without results; no actual sets, exposure or qualification is inferred. Keep the last reported actual and fixed first-set anchor unchanged. The new two-set dose remains unvalidated.",
+        "source": "../history/lifting-log.md#2026-12-04--friday-forearms-confirmed-skipped",
+        "reason": "Athlete confirms “Skipped both” for December 4 cable reverse curls and wrist curls. Zero performed sets in each slot; no new exposure, qualification or two-set-dose validation. Preserve November 20 actuals and fixed first-set anchors; December 3 no-worsening eligibility remains valid.",
         "source_session_id": "hybrid-2026-10-26-w6-fri-2026-12-04",
         "all_prescribed_sets_reported": false
       },
@@ -22308,20 +22347,37 @@
           "decision_id": 515,
           "reason": "Athlete explicitly skipped wrist and reverse curls.",
           "performed_sets": 0
+        },
+        {
+          "date": "2026-12-04",
+          "session_id": "hybrid-2026-10-26-w6-fri-2026-12-04",
+          "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-529",
+          "source": "../history/lifting-log.md#2026-12-04--friday-forearms-confirmed-skipped",
+          "decision_id": 531,
+          "reason": "Athlete explicitly confirms both forearm exercises skipped; reason for omission not reported.",
+          "performed_sets": 0
         }
       ],
       "last_scheduled_outcome": {
         "date": "2026-12-04",
-        "status": "unreported",
-        "decision_id": 530,
+        "status": "skipped",
+        "decision_id": 531,
         "session_id": "hybrid-2026-10-26-w6-fri-2026-12-04",
         "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-529",
-        "source": "../history/lifting-log.md#2026-12-04--hybrid-v11-w6-friday-deltsarms-b",
-        "report": "n/r",
-        "actual_sets": null,
+        "source": "../history/lifting-log.md#2026-12-04--friday-forearms-confirmed-skipped",
+        "report": "Skipped both",
+        "actual_sets": 0,
         "prescribed_sets": 2,
-        "full_prescribed_dose_completed": null,
-        "reason": "Reported n/r. It is unresolved whether the two prescribed sets were skipped or completed without results; no actual sets, exposure or qualification is inferred. Keep the last reported actual and fixed first-set anchor unchanged. The new two-set dose remains unvalidated."
+        "full_prescribed_dose_completed": false,
+        "reason": "Athlete confirms “Skipped both” for December 4 cable reverse curls and wrist curls. Zero performed sets in each slot; no new exposure, qualification or two-set-dose validation. Preserve November 20 actuals and fixed first-set anchors; December 3 no-worsening eligibility remains valid.",
+        "followup": {
+          "decision_id": 531,
+          "reported_on": "2026-12-04",
+          "recorded_at": "2026-12-04T20:04:42-05:00",
+          "question": "Were cable reverse curls and wrist curls skipped, or completed with the results left out?",
+          "answer": "Skipped both",
+          "source": "../history/lifting-log.md#2026-12-04--friday-forearms-confirmed-skipped"
+        }
       },
       "qualification_reset_history": [
         {
@@ -22401,7 +22457,7 @@
         "decision_id": 528,
         "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-529",
         "for_date": "2026-12-04",
-        "status": "two-set-dose-performance-unreported",
+        "status": "two-set-dose-not-performed-skipped",
         "sets": 2,
         "load_lb": 27.5,
         "reps_per_set": [
@@ -22410,9 +22466,9 @@
         ],
         "minimum_rir": 4,
         "first_set_anchor_preserved": true,
-        "reason": "Reported n/r. It is unresolved whether the two prescribed sets were skipped or completed without results; no actual sets, exposure or qualification is inferred. Keep the last reported actual and fixed first-set anchor unchanged. The new two-set dose remains unvalidated.",
-        "last_review_decision_id": 530,
-        "full_dose_completed": null
+        "reason": "Athlete confirms “Skipped both” for December 4 cable reverse curls and wrist curls. Zero performed sets in each slot; no new exposure, qualification or two-set-dose validation. Preserve November 20 actuals and fixed first-set anchors; December 3 no-worsening eligibility remains valid.",
+        "last_review_decision_id": 531,
+        "full_dose_completed": false
       },
       "progression_review_history": [
         {
@@ -22450,6 +22506,25 @@
           "automatic_progression_authorized": false,
           "source": "../history/adjustments.md#2026-12-03--forearm-review-and-two-set-prescription",
           "reason": "New two-set prescription resets the ordinary qualification window. Retain load and first-set RIR/reference; no new performed sets or automatic load award. Review actual tolerance before further cautious progression."
+        },
+        {
+          "decision_id": 530,
+          "date": "2026-12-04",
+          "status": "two-set-dose-actuals-unreported",
+          "previous_prescribed_sets": 1,
+          "prescribed_sets": 2,
+          "actual_sets": null,
+          "qualifying_exposures": 0,
+          "required_qualifying_exposures": 2,
+          "load_increase_earned": false,
+          "ordinary_rep_ceiling": 20,
+          "effective_prescribed_rep_target": 15,
+          "cautious_dose_preserved": true,
+          "automatic_progression_authorized": false,
+          "source": "../history/lifting-log.md#2026-12-04--hybrid-v11-w6-friday-deltsarms-b",
+          "reason": "Reported n/r. It is unresolved whether the two prescribed sets were skipped or completed without results; no actual sets, exposure or qualification is inferred. Keep the last reported actual and fixed first-set anchor unchanged. The new two-set dose remains unvalidated.",
+          "source_session_id": "hybrid-2026-10-26-w6-fri-2026-12-04",
+          "all_prescribed_sets_reported": false
         }
       ],
       "pending_dose_validation_history": [
@@ -22483,6 +22558,23 @@
           "first_set_anchor_preserved": true,
           "reason": "Collect actual two-set performance and response; prior single-set actuals do not establish the new full dose. Keep fixed prechange first-set reference for monitoring.",
           "last_review_decision_id": 529
+        },
+        {
+          "decision_id": 528,
+          "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-529",
+          "for_date": "2026-12-04",
+          "status": "two-set-dose-performance-unreported",
+          "sets": 2,
+          "load_lb": 27.5,
+          "reps_per_set": [
+            15,
+            15
+          ],
+          "minimum_rir": 4,
+          "first_set_anchor_preserved": true,
+          "reason": "Reported n/r. It is unresolved whether the two prescribed sets were skipped or completed without results; no actual sets, exposure or qualification is inferred. Keep the last reported actual and fixed first-set anchor unchanged. The new two-set dose remains unvalidated.",
+          "last_review_decision_id": 530,
+          "full_dose_completed": null
         }
       ],
       "scheduled_outcome_history": [
@@ -22492,6 +22584,19 @@
           "decision_id": 515,
           "session_id": "hybrid-2026-10-26-w5-fri-2026-11-27",
           "source": "../history/lifting-log.md#2026-11-27--hybrid-v11-w5-friday-deltsarms-b"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "unreported",
+          "decision_id": 530,
+          "session_id": "hybrid-2026-10-26-w6-fri-2026-12-04",
+          "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-529",
+          "source": "../history/lifting-log.md#2026-12-04--hybrid-v11-w6-friday-deltsarms-b",
+          "report": "n/r",
+          "actual_sets": null,
+          "prescribed_sets": 2,
+          "full_prescribed_dose_completed": null,
+          "reason": "Reported n/r. It is unresolved whether the two prescribed sets were skipped or completed without results; no actual sets, exposure or qualification is inferred. Keep the last reported actual and fixed first-set anchor unchanged. The new two-set dose remains unvalidated."
         }
       ]
     },
@@ -22521,10 +22626,10 @@
         "ordinary_qualifying_exposures": 0,
         "required_qualifying_exposures": 2,
         "load_increase_earned": false,
-        "decision_id": 530,
+        "decision_id": 531,
         "status": "recommendation-for-next-matching-exposure",
         "source": "../history/lifting-log.md#2026-11-20--hybrid-v11-w4-friday-deltsarms-b",
-        "reason": "Retain 27.5 lb for 2×15 at ≥4 RIR and 2-minute rests. December 4 actuals are n/r and unresolved; the authorized two-set dose is still unvalidated, so no further progression or new exposure is awarded.",
+        "reason": "Keep 27.5 lb for 2×15 at ≥4 RIR and two-minute rests. December 4 was skipped, so the authorized two-set dose remains unperformed and unvalidated; no further progression.",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
@@ -22534,7 +22639,8 @@
           "reason": "Standing athlete default supplies ordinary post-session recovery and Saturday readiness. Earlier December 4 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
         },
         "forearm_review_status": "completed-no-worsening-two-sets-eligible",
-        "full_two_set_dose_validated": false
+        "full_two_set_dose_validated": false,
+        "followup_source": "../history/lifting-log.md#2026-12-04--friday-forearms-confirmed-skipped"
       },
       "units": "lb",
       "load_status": "established",
@@ -23004,6 +23110,44 @@
               "reason": "Standing athlete default supplies ordinary post-session recovery and Friday readiness. Earlier December 3 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
             }
           ]
+        },
+        {
+          "sets": 2,
+          "rep_range": [
+            15,
+            15
+          ],
+          "target_rir_range": [
+            4,
+            4
+          ],
+          "minimum_rir": 4,
+          "rest_seconds": 120,
+          "reps_per_set": [
+            15,
+            15
+          ],
+          "stage": "D",
+          "load_lb": 27.5,
+          "action": "add-second-set-after-no-worsening-review",
+          "symptom_action": "Reduce or omit aggravating work if symptoms occur.",
+          "ordinary_qualifying_exposures": 0,
+          "required_qualifying_exposures": 2,
+          "load_increase_earned": false,
+          "decision_id": 530,
+          "status": "recommendation-for-next-matching-exposure",
+          "source": "../history/lifting-log.md#2026-11-20--hybrid-v11-w4-friday-deltsarms-b",
+          "reason": "Retain 27.5 lb for 2×15 at ≥4 RIR and 2-minute rests. December 4 actuals are n/r and unresolved; the authorized two-set dose is still unvalidated, so no further progression or new exposure is awarded.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 530,
+            "recorded_at": "2026-12-04T19:34:41-05:00",
+            "observed": false,
+            "reason": "Standing athlete default supplies ordinary post-session recovery and Saturday readiness. Earlier December 4 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+          },
+          "forearm_review_status": "completed-no-worsening-two-sets-eligible",
+          "full_two_set_dose_validated": false
         }
       ],
       "actual_history": [
@@ -23067,14 +23211,14 @@
           "elbow_response": null
         }
       ],
-      "note": "Reported n/r. It is unresolved whether the two prescribed sets were skipped or completed without results; no actual sets, exposure or qualification is inferred. Keep the last reported actual and fixed first-set anchor unchanged. The new two-set dose remains unvalidated.",
+      "note": "Athlete confirms “Skipped both” for December 4 cable reverse curls and wrist curls. Zero performed sets in each slot; no new exposure, qualification or two-set-dose validation. Preserve November 20 actuals and fixed first-set anchors; December 3 no-worsening eligibility remains valid.",
       "progression_review": {
-        "decision_id": 530,
+        "decision_id": 531,
         "date": "2026-12-04",
-        "status": "two-set-dose-actuals-unreported",
+        "status": "two-set-dose-skipped-unvalidated",
         "previous_prescribed_sets": 1,
         "prescribed_sets": 2,
-        "actual_sets": null,
+        "actual_sets": 0,
         "qualifying_exposures": 0,
         "required_qualifying_exposures": 2,
         "load_increase_earned": false,
@@ -23082,8 +23226,8 @@
         "effective_prescribed_rep_target": 15,
         "cautious_dose_preserved": true,
         "automatic_progression_authorized": false,
-        "source": "../history/lifting-log.md#2026-12-04--hybrid-v11-w6-friday-deltsarms-b",
-        "reason": "Reported n/r. It is unresolved whether the two prescribed sets were skipped or completed without results; no actual sets, exposure or qualification is inferred. Keep the last reported actual and fixed first-set anchor unchanged. The new two-set dose remains unvalidated.",
+        "source": "../history/lifting-log.md#2026-12-04--friday-forearms-confirmed-skipped",
+        "reason": "Athlete confirms “Skipped both” for December 4 cable reverse curls and wrist curls. Zero performed sets in each slot; no new exposure, qualification or two-set-dose validation. Preserve November 20 actuals and fixed first-set anchors; December 3 no-worsening eligibility remains valid.",
         "source_session_id": "hybrid-2026-10-26-w6-fri-2026-12-04",
         "all_prescribed_sets_reported": false
       },
@@ -23096,20 +23240,37 @@
           "decision_id": 515,
           "reason": "Athlete explicitly skipped wrist and reverse curls.",
           "performed_sets": 0
+        },
+        {
+          "date": "2026-12-04",
+          "session_id": "hybrid-2026-10-26-w6-fri-2026-12-04",
+          "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-529",
+          "source": "../history/lifting-log.md#2026-12-04--friday-forearms-confirmed-skipped",
+          "decision_id": 531,
+          "reason": "Athlete explicitly confirms both forearm exercises skipped; reason for omission not reported.",
+          "performed_sets": 0
         }
       ],
       "last_scheduled_outcome": {
         "date": "2026-12-04",
-        "status": "unreported",
-        "decision_id": 530,
+        "status": "skipped",
+        "decision_id": 531,
         "session_id": "hybrid-2026-10-26-w6-fri-2026-12-04",
         "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-529",
-        "source": "../history/lifting-log.md#2026-12-04--hybrid-v11-w6-friday-deltsarms-b",
-        "report": "n/r",
-        "actual_sets": null,
+        "source": "../history/lifting-log.md#2026-12-04--friday-forearms-confirmed-skipped",
+        "report": "Skipped both",
+        "actual_sets": 0,
         "prescribed_sets": 2,
-        "full_prescribed_dose_completed": null,
-        "reason": "Reported n/r. It is unresolved whether the two prescribed sets were skipped or completed without results; no actual sets, exposure or qualification is inferred. Keep the last reported actual and fixed first-set anchor unchanged. The new two-set dose remains unvalidated."
+        "full_prescribed_dose_completed": false,
+        "reason": "Athlete confirms “Skipped both” for December 4 cable reverse curls and wrist curls. Zero performed sets in each slot; no new exposure, qualification or two-set-dose validation. Preserve November 20 actuals and fixed first-set anchors; December 3 no-worsening eligibility remains valid.",
+        "followup": {
+          "decision_id": 531,
+          "reported_on": "2026-12-04",
+          "recorded_at": "2026-12-04T20:04:42-05:00",
+          "question": "Were cable reverse curls and wrist curls skipped, or completed with the results left out?",
+          "answer": "Skipped both",
+          "source": "../history/lifting-log.md#2026-12-04--friday-forearms-confirmed-skipped"
+        }
       },
       "qualification_reset_history": [
         {
@@ -23189,7 +23350,7 @@
         "decision_id": 528,
         "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-529",
         "for_date": "2026-12-04",
-        "status": "two-set-dose-performance-unreported",
+        "status": "two-set-dose-not-performed-skipped",
         "sets": 2,
         "load_lb": 27.5,
         "reps_per_set": [
@@ -23198,9 +23359,9 @@
         ],
         "minimum_rir": 4,
         "first_set_anchor_preserved": true,
-        "reason": "Reported n/r. It is unresolved whether the two prescribed sets were skipped or completed without results; no actual sets, exposure or qualification is inferred. Keep the last reported actual and fixed first-set anchor unchanged. The new two-set dose remains unvalidated.",
-        "last_review_decision_id": 530,
-        "full_dose_completed": null
+        "reason": "Athlete confirms “Skipped both” for December 4 cable reverse curls and wrist curls. Zero performed sets in each slot; no new exposure, qualification or two-set-dose validation. Preserve November 20 actuals and fixed first-set anchors; December 3 no-worsening eligibility remains valid.",
+        "last_review_decision_id": 531,
+        "full_dose_completed": false
       },
       "progression_review_history": [
         {
@@ -23238,6 +23399,25 @@
           "automatic_progression_authorized": false,
           "source": "../history/adjustments.md#2026-12-03--forearm-review-and-two-set-prescription",
           "reason": "New two-set prescription resets the ordinary qualification window. Retain load and first-set RIR/reference; no new performed sets or automatic load award. Review actual tolerance before further cautious progression."
+        },
+        {
+          "decision_id": 530,
+          "date": "2026-12-04",
+          "status": "two-set-dose-actuals-unreported",
+          "previous_prescribed_sets": 1,
+          "prescribed_sets": 2,
+          "actual_sets": null,
+          "qualifying_exposures": 0,
+          "required_qualifying_exposures": 2,
+          "load_increase_earned": false,
+          "ordinary_rep_ceiling": 20,
+          "effective_prescribed_rep_target": 15,
+          "cautious_dose_preserved": true,
+          "automatic_progression_authorized": false,
+          "source": "../history/lifting-log.md#2026-12-04--hybrid-v11-w6-friday-deltsarms-b",
+          "reason": "Reported n/r. It is unresolved whether the two prescribed sets were skipped or completed without results; no actual sets, exposure or qualification is inferred. Keep the last reported actual and fixed first-set anchor unchanged. The new two-set dose remains unvalidated.",
+          "source_session_id": "hybrid-2026-10-26-w6-fri-2026-12-04",
+          "all_prescribed_sets_reported": false
         }
       ],
       "pending_dose_validation_history": [
@@ -23271,6 +23451,23 @@
           "first_set_anchor_preserved": true,
           "reason": "Collect actual two-set performance and response; prior single-set actuals do not establish the new full dose. Keep fixed prechange first-set reference for monitoring.",
           "last_review_decision_id": 529
+        },
+        {
+          "decision_id": 528,
+          "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-529",
+          "for_date": "2026-12-04",
+          "status": "two-set-dose-performance-unreported",
+          "sets": 2,
+          "load_lb": 27.5,
+          "reps_per_set": [
+            15,
+            15
+          ],
+          "minimum_rir": 4,
+          "first_set_anchor_preserved": true,
+          "reason": "Reported n/r. It is unresolved whether the two prescribed sets were skipped or completed without results; no actual sets, exposure or qualification is inferred. Keep the last reported actual and fixed first-set anchor unchanged. The new two-set dose remains unvalidated.",
+          "last_review_decision_id": 530,
+          "full_dose_completed": null
         }
       ],
       "scheduled_outcome_history": [
@@ -23280,6 +23477,19 @@
           "decision_id": 515,
           "session_id": "hybrid-2026-10-26-w5-fri-2026-11-27",
           "source": "../history/lifting-log.md#2026-11-27--hybrid-v11-w5-friday-deltsarms-b"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "unreported",
+          "decision_id": 530,
+          "session_id": "hybrid-2026-10-26-w6-fri-2026-12-04",
+          "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-529",
+          "source": "../history/lifting-log.md#2026-12-04--hybrid-v11-w6-friday-deltsarms-b",
+          "report": "n/r",
+          "actual_sets": null,
+          "prescribed_sets": 2,
+          "full_prescribed_dose_completed": null,
+          "reason": "Reported n/r. It is unresolved whether the two prescribed sets were skipped or completed without results; no actual sets, exposure or qualification is inferred. Keep the last reported actual and fixed first-set anchor unchanged. The new two-set dose remains unvalidated."
         }
       ]
     },
@@ -26872,7 +27082,7 @@
     }
   },
   "forearms": {
-    "exposure_stage": "two-set-dose-actuals-unreported",
+    "exposure_stage": "two-set-dose-not-performed-skipped",
     "two_set_eligible": true,
     "elbow_response": "No worsening from either exercise",
     "reviewed_on": "2026-12-03",
@@ -27127,18 +27337,44 @@
       "date": "2026-12-04",
       "session_id": "hybrid-2026-10-26-w6-fri-2026-12-04",
       "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-529",
-      "decision_id": 530,
-      "source": "../history/lifting-log.md#2026-12-04--hybrid-v11-w6-friday-deltsarms-b",
-      "status": "unreported",
+      "decision_id": 531,
+      "source": "../history/lifting-log.md#2026-12-04--friday-forearms-confirmed-skipped",
+      "status": "skipped",
       "slots": [
         "S5",
         "S6"
       ],
       "prescribed_sets_per_slot": 2,
-      "actual_sets_per_slot": null,
+      "actual_sets_per_slot": 0,
       "full_two_set_dose_validated": false,
-      "note": "Both forearm exercises reported n/r. Completion status and any actual results remain unresolved; preserve November20latest actuals, exposure counts and December3no-worsening eligibility. No new tolerance or progression awarded."
-    }
+      "note": "Athlete confirms “Skipped both” for December 4 cable reverse curls and wrist curls. Zero performed sets in each slot; no new exposure, qualification or two-set-dose validation. Preserve November 20 actuals and fixed first-set anchors; December 3 no-worsening eligibility remains valid.",
+      "followup": {
+        "decision_id": 531,
+        "reported_on": "2026-12-04",
+        "recorded_at": "2026-12-04T20:04:42-05:00",
+        "question": "Were cable reverse curls and wrist curls skipped, or completed with the results left out?",
+        "answer": "Skipped both",
+        "source": "../history/lifting-log.md#2026-12-04--friday-forearms-confirmed-skipped"
+      }
+    },
+    "scheduled_outcome_history": [
+      {
+        "date": "2026-12-04",
+        "session_id": "hybrid-2026-10-26-w6-fri-2026-12-04",
+        "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-529",
+        "decision_id": 530,
+        "source": "../history/lifting-log.md#2026-12-04--hybrid-v11-w6-friday-deltsarms-b",
+        "status": "unreported",
+        "slots": [
+          "S5",
+          "S6"
+        ],
+        "prescribed_sets_per_slot": 2,
+        "actual_sets_per_slot": null,
+        "full_two_set_dose_validated": false,
+        "note": "Both forearm exercises reported n/r. Completion status and any actual results remain unresolved; preserve November20latest actuals, exposure counts and December3no-worsening eligibility. No new tolerance or progression awarded."
+      }
+    ]
   },
   "cross_day_cuts_used": {
     "WE1": false,

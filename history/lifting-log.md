@@ -612,3 +612,9 @@ Session `hybrid-2026-10-26-w6-fri-2026-12-04`, effective prescription `hybrid-20
 **Forearms:** both n/r entries remain unresolved; do not infer skipped or completed work. Preserve November 20 actuals, exposure counts and fixed first-set references. The authorized two-set dose remains unvalidated, with no new qualification or further progression.
 
 Increment only reported core exposures once: S1/S2/S4 **5→6**, S3 **4→5**; S5/S6 remain **3** each. Earlier December 4 good recovery was pre-session; ordinary post-session/Saturday planning uses the standing good-recovery assumption. No new elbow, triceps, ab or Achilles clearance or observed next-day recovery is inferred. Decision **#530**.
+
+## 2026-12-04 — Friday forearms confirmed skipped
+
+Decision #531. Asked whether the cable reverse curls and wrist curls were skipped or completed without results, the athlete answers **“Skipped both.”** Resolve S5/S6 from the Friday December4 log as explicitly skipped: **zero performed sets each**, four prescribed forearm sets not performed. Friday’s total is **11 completed lifting sets** against15 prescribed.
+
+Preserve the original #529 prescription and all reported S1–S4 results. No new forearm exposure, qualification or two-set-dose validation; November20 remains the latest actual. December3 no-worsening eligibility and the cautious next dose **27.5lb,2×15 each,≥4RIR,2min rest** remain. No reason for skipping or symptom response was supplied. Bike omission for time and Saturday’s #530 preview are unchanged.

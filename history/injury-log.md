@@ -371,3 +371,7 @@ Decision #530. Friday’s three pushdown sets are **30×15/15/13 atRIR3**. Estab
 Both forearm entries are n/r. Asked once whether they were skipped or performed with results omitted; answer pending. Keep December3’s no-worsening eligibility review, but do not infer a new exposure, current elbow response or validation of two sets. No other local response is supplied. Friday bike remains omitted for time.
 
 EarlierDecember4 good recovery was pre-session. Ordinary post-session recovery/Saturday readiness use the standing assumed-good policy. Saturday’s future no-credit longer-dose validation specifically requires reported normal next-day recovery; this planning assumption cannot certify that future outcome.
+
+## 2026-12-04 — forearm omission clarified
+
+Decision #531. **“Skipped both”** confirms no cable reverse or wrist curls were performed in Friday’s session. Resolve only the missing performance detail. No cause, worsening elbow symptom, improved symptom response or new recovery observation is reported. Preserve December3 no-worsening eligibility, cautious next dose, the30lbpushdown hold and all other local limits. No forearm tolerance is inferred from skipped work.
