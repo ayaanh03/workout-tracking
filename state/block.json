@@ -6,7 +6,7 @@
   "start_date": "2026-10-25",
   "end_date": "2027-01-03",
   "timezone": "America/New_York",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "activation_status": "active",
   "calendar_week": "W6",
   "calendar_phase": "Build",
@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 531,
+  "last_adjustment_id": 532,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -1633,9 +1633,9 @@
       "known_cycling_minutes": 25,
       "manageable": null,
       "status": "week-in-progress",
-      "decision_id": 531,
-      "source": "../history/adjustments.md#2026-12-04--confirm-skipped-friday-forearms",
-      "note": "Monday through Friday reported: 64 lifting sets including Wednesday’s extra hammer set, 12 run work minutes/4.42 miles and25 bike minutes. Friday S5/S6 are confirmed skipped (four prescribed sets); bike omitted for time. Saturday remains an unperformed preview; week in progress."
+      "decision_id": 532,
+      "source": "../history/adjustments.md#2026-12-05--swap-weekend-legs-and-run",
+      "note": "Five sessions reported throughFriday:64lifting sets,12runworkminutes,4.42runmiles,25bikeminutes. This weekend only,17-setlegs move toSaturdayDecember5 and reduced2×6run toSundayDecember6. Neither is performed; no total or manageability advance."
     }
   },
   "program_amendments": [
@@ -1742,15 +1742,15 @@
     "default_recovery": "assumed-good-unless-reported-otherwise",
     "source": "../program/readiness.md",
     "last_generated_date": "2026-12-05",
-    "last_generated_prescription_id": "hybrid-2026-10-26-sat-intervals-530",
+    "last_generated_prescription_id": "hybrid-2026-10-26-sat-legs-532",
     "last_generated_from_session_id": "hybrid-2026-10-26-w6-fri-2026-12-04",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
-    "last_generation_trigger": "automatic-next-workout-after-log",
-    "last_generation_decision_id": 530,
-    "last_review_decision_id": 531,
-    "last_review_reason": "Resolved Friday forearms as explicitly skipped. Keep the existing Saturday December5 preview #530, dose and Watch file unchanged; do not generate a duplicate or advance to Sunday.",
-    "last_activation_date": "2026-12-04",
-    "last_activation_decision_id": 529
+    "last_generation_trigger": "athlete-requested-one-off-weather-swap",
+    "last_generation_decision_id": 532,
+    "last_review_decision_id": 532,
+    "last_review_reason": "MoveSundaylegs toSaturday and longer run toSunday; apply updated15-daygap return limit. Do not advance or log either session as complete.",
+    "last_activation_date": "2026-12-05",
+    "last_activation_decision_id": 532
   },
   "session_freeze_history": [
     {
@@ -2517,6 +2517,59 @@
       "closed_on": "2026-11-30",
       "closure_decision_id": 519,
       "closure_note": "November 23–29 window ended; original entries and skipped November 29 run remain historical. Normal recurring placement resumes."
+    },
+    {
+      "id": "2026-12-05-weather-swap-legs-and-run",
+      "type": "one-time-session-swap",
+      "status": "active",
+      "decision_id": 532,
+      "requested_on": "2026-12-05",
+      "recorded_at": "2026-12-05T17:40:07-05:00",
+      "instruction": "Swap tomorrow’s workout w today. It’s better weather for running tomorrow",
+      "dates": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "range_start": "2026-12-05",
+      "range_end": "2026-12-06",
+      "normal_schedule_resumes": "2026-12-07",
+      "sessions": [
+        {
+          "scheduled_date": "2026-12-05",
+          "original_date": "2026-12-06",
+          "template_day": "Sunday",
+          "session": "Legs, bodyweight abs + calves — moved from Sunday",
+          "lifting_slots": [
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5",
+            "L6"
+          ],
+          "status": "planned-today-not-performed",
+          "preview": false,
+          "prescription_id": "hybrid-2026-10-26-sat-legs-532",
+          "working_sets": 17
+        },
+        {
+          "scheduled_date": "2026-12-06",
+          "original_date": "2026-12-05",
+          "template_day": "Friday",
+          "session": "Longer intervals — moved from Saturday",
+          "running_track": "friday",
+          "status": "planned-preview-not-performed",
+          "preview": true,
+          "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
+          "test_selected": false,
+          "work_minutes": 12,
+          "format": "2x6",
+          "pace_seconds_per_mile": 430
+        }
+      ],
+      "selection_rule": "Select the dated override before recurring templates. After Saturday legs, generate the existing Sunday return run, not a duplicate leg day; resume regular MondayUpperA December7.",
+      "compatibility_review": "Legs seven days afterNovember28. Sunday run follows legs;12minutes controlledwork andRPE≤7, slow/shorten if adverse leg/Achilles response. Weather preference is not a fatigue report. No makeup or extra sessions.",
+      "source": "../history/adjustments.md#2026-12-05--swap-weekend-legs-and-run"
     }
   ],
   "manageable_week_history": [
@@ -2689,35 +2742,28 @@
   },
   "next_session_adjustment": {
     "date": "2026-12-05",
-    "decision_id": 530,
-    "status": "planned-next-session-not-performed",
+    "decision_id": 532,
+    "status": "planned-today-not-performed",
     "original_session": "Longer intervals",
-    "effective_session": "Longer intervals — normal-dose validation",
-    "prescription_id": "hybrid-2026-10-26-sat-intervals-530",
-    "source": "../history/adjustments.md#2026-12-04--log-friday-and-preview-saturday",
-    "preview": true,
-    "workout_type": "outdoor-run",
-    "track_key": "friday",
-    "work_reps": 3,
-    "work_minutes_per_rep": 6,
-    "work_minutes": 18,
-    "target_pace_per_mile": "7:10",
-    "target_seconds_per_mile": 430,
-    "recovery_minutes_between_reps": 2,
-    "warmup_minutes": 10,
-    "cooldown_minutes": 10,
-    "total_minutes": 42,
-    "final_rep_rpe_ceiling": 7,
-    "progression_eligible": false,
+    "effective_session": "Legs, bodyweight abs + calves — moved from Sunday",
+    "prescription_id": "hybrid-2026-10-26-sat-legs-532",
+    "source": "../history/adjustments.md#2026-12-05--swap-weekend-legs-and-run",
+    "preview": false,
+    "stage": "D",
+    "working_sets": 17,
+    "schedule_override_id": "2026-12-05-weather-swap-legs-and-run",
+    "original_date": "2026-12-06",
+    "template_day": "Sunday",
     "recovery_basis": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 530,
-      "recorded_at": "2026-12-04T19:34:41-05:00",
+      "decision_id": 532,
+      "recorded_at": "2026-12-05T17:40:07-05:00",
       "observed": false,
-      "reason": "Standing athlete default supplies ordinary post-session recovery and Saturday readiness. Earlier December 4 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+      "for_date": "2026-12-05",
+      "reason": "Standing default supplies ordinary readiness. Athlete requests a one-off weather swap, not an adverse recovery report or new symptom clearance. Active local restrictions and the longer-track return rule remain."
     },
-    "reason": "Resume the previously demonstrated 3×6 at7:10 dose for no-credit normal-dose validation after the resolved pre-run tiredness and 14-day gap from November21. Normal Saturday readiness is assumed, but validation requires actual full work/rest, finalRPE≤7 and reported normal next-day recovery. Do not carry assessment or Tuesday credit into this track, increase pace/minutes, or infer a completed run."
+    "reason": "One-off athlete-requested weather swap. Seven days since matching legs; retain achievedD and local limits. Sunday run is separately reduced by its15-daygap rule."
   },
   "next_session_adjustment_history": [
     {
@@ -3259,6 +3305,40 @@
         "scope": "This session only; no makeup minutes, actual ride or fatigue/return restriction.",
         "source": "../history/adjustments.md#2026-12-04--publish-friday-lifting-and-omit-bike"
       }
+    },
+    {
+      "date": "2026-12-05",
+      "decision_id": 530,
+      "status": "superseded-unperformed",
+      "original_session": "Longer intervals",
+      "effective_session": "Longer intervals — normal-dose validation",
+      "prescription_id": "hybrid-2026-10-26-sat-intervals-530",
+      "source": "../history/adjustments.md#2026-12-04--log-friday-and-preview-saturday",
+      "preview": true,
+      "workout_type": "outdoor-run",
+      "track_key": "friday",
+      "work_reps": 3,
+      "work_minutes_per_rep": 6,
+      "work_minutes": 18,
+      "target_pace_per_mile": "7:10",
+      "target_seconds_per_mile": 430,
+      "recovery_minutes_between_reps": 2,
+      "warmup_minutes": 10,
+      "cooldown_minutes": 10,
+      "total_minutes": 42,
+      "final_rep_rpe_ceiling": 7,
+      "progression_eligible": false,
+      "recovery_basis": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 530,
+        "recorded_at": "2026-12-04T19:34:41-05:00",
+        "observed": false,
+        "reason": "Standing athlete default supplies ordinary post-session recovery and Saturday readiness. Earlier December 4 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+      },
+      "reason": "Resume the previously demonstrated 3×6 at7:10 dose for no-credit normal-dose validation after the resolved pre-run tiredness and 14-day gap from November21. Normal Saturday readiness is assumed, but validation requires actual full work/rest, finalRPE≤7 and reported normal next-day recovery. Do not carry assessment or Tuesday credit into this track, increase pace/minutes, or infer a completed run.",
+      "superseded_by": "hybrid-2026-10-26-sun-intervals-532",
+      "supersession_decision_id": 532
     }
   ],
   "assessment_boundary_review": {

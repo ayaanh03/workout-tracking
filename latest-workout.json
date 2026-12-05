@@ -1,76 +1,163 @@
 {
-  "generatedAt": "2026-12-04T20:04:42-05:00",
+  "generatedAt": "2026-12-05T17:40:07-05:00",
   "blockId": "hybrid-2026-10-26",
-  "prescriptionId": "hybrid-2026-10-26-sat-intervals-530",
-  "preview": true,
+  "prescriptionId": "hybrid-2026-10-26-sat-legs-532",
+  "preview": false,
   "week": "W6",
   "day": "Sat",
   "date": "2026-12-05",
-  "phase": "Hybrid v11 — Stage D / longer-run dose validation",
-  "sessionName": "Longer intervals — preview",
+  "phase": "Hybrid v11 — Stage D / normal build",
+  "sessionName": "Legs, bodyweight abs + calves — moved from Sunday",
   "why": [
-    "Saturday is your scheduled longer run. Friday’s 11 lifting sets are saved; reverse curls and wrist curls were skipped.",
-    "Repeat the established 3×6 at 7:10 after a 14-day gap since November 21. November 29 was skipped for tiredness, which resolved; December 1’s normal run and subsequent good recovery support this dose.",
-    "Ordinary readiness is assumed good under your standing instruction. This is a dose-validation session: keep the final rep at RPE 7 or lower and report next-day recovery."
+    "This weekend only: legs today, running tomorrow for better weather. Your regular Friday-lift/Saturday-run schedule resumes next week.",
+    "Seven days since the November 28 leg session. Use the established Stage D dose with bodyweight-only abs: 17 working sets. Ordinary recovery is assumed good under your standing instruction.",
+    "Sunday’s run is now 15 days after the last longer run, so the saved return rule reduces it to 2×6 at 7:10/mi, final RPE ≤7. This is a programming boundary, not a claim of sudden fitness loss."
   ],
-  "intro": [],
-  "lift": null,
-  "cardio": {
-    "workout": "3 × 6 min at 7:10/mi; 2 min easy between reps only",
-    "warmup": "10 min easy; optional 5 min more if needed",
-    "cooldown": "10 min easy",
-    "targets": {
-      "pace": "7:10/mi, slowing as needed to stay controlled",
-      "rpe": "Final rep no higher than 7/10"
-    },
-    "flags": [
-      "No progression credit: validate the previous normal longer-run dose.",
-      "Report next-day recovery before this validation can be completed."
+  "intro": [
+    "Abs remain bodyweight only. Back extension starts at 30.8 lb for both sets; adjust if needed to meet 8–12 reps at 2 RIR."
+  ],
+  "lift": {
+    "table": [
+      {
+        "slotId": "L1",
+        "exercise": "Decline crunch — bodyweight",
+        "load": "BW",
+        "setsReps": "2×10–15",
+        "rir": "≥3",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "L2",
+        "exercise": "Leg-press calf raise",
+        "load": "380 lb",
+        "setsReps": "4×10–15",
+        "rir": "1–2",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "L3",
+        "exercise": "Hack squat",
+        "load": "135 lb",
+        "setsReps": "3×6–10",
+        "rir": "2",
+        "rest": "2–3 min"
+      },
+      {
+        "slotId": "L4",
+        "exercise": "Seated leg curl",
+        "load": "115 lb",
+        "setsReps": "3×8–12",
+        "rir": "2",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "L5",
+        "exercise": "Leg extension",
+        "load": "130 lb",
+        "setsReps": "3×10–15",
+        "rir": "1–2",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "L6",
+        "exercise": "45-degree back extension",
+        "load": "30.8 lb starting",
+        "setsReps": "2×8–12",
+        "rir": "2",
+        "rest": "2 min"
+      }
     ],
-    "workoutFile": "runs/2026-12-05.workout"
+    "lastWeek": {
+      "label": "Last matching legs session — November 28",
+      "table": [
+        {
+          "slotId": "L1",
+          "exercise": "Decline crunch — bodyweight",
+          "load": "BW / BW",
+          "reps": "15 / 12",
+          "rir": "3 / 3"
+        },
+        {
+          "slotId": "L2",
+          "exercise": "Leg-press calf raise",
+          "load": "380 lb / 380 lb / 380 lb / 380 lb",
+          "reps": "10 / 10 / 10 / 10",
+          "rir": "2 / 2 / 2 / 2"
+        },
+        {
+          "slotId": "L3",
+          "exercise": "Hack squat",
+          "load": "135 lb / 135 lb / 135 lb",
+          "reps": "6 / 6 / 6",
+          "rir": "2 / 2 / 2"
+        },
+        {
+          "slotId": "L4",
+          "exercise": "Seated leg curl",
+          "load": "115 lb / 115 lb / 115 lb",
+          "reps": "10 / 10 / 10",
+          "rir": "2 / 2 / 2"
+        },
+        {
+          "slotId": "L5",
+          "exercise": "Leg extension",
+          "load": "130 lb / 130 lb / 130 lb",
+          "reps": "15 / 15 / 13",
+          "rir": "2 / 2 / 2"
+        },
+        {
+          "slotId": "L6",
+          "exercise": "45-degree back extension",
+          "load": "26.2 lb / 30.8 lb",
+          "reps": "12 / 12",
+          "rir": "5 / 5"
+        }
+      ]
+    }
   },
+  "cardio": null,
   "adaptation": [
     {
-      "exercise": "Saturday longer intervals",
-      "previous": "November 21: 3×6 at 7:09/6:54/6:43, RPE 7/7/7; target 7:10. November 29 skipped for tiredness.",
-      "decision": "Repeat 3×6 at 7:10; no progression credit for this validation.",
-      "reason": "Resolved one-day tiredness, 14-day gap and a successful normal Tuesday run support repeating the saved dose. This is an individual review, not a pure scheduling miss. Controlled completion plus reported normal next-day recovery validates the dose for subsequent counting."
+      "exercise": "Decline crunch — bodyweight",
+      "previous": "November 28: BW×15 RIR 3 / BW×12 RIR 3.",
+      "decision": "Keep bodyweight, two sets and ≥3 RIR.",
+      "reason": "November 28: BW×15/12 at RIR 3/3. Retain bodyweight only, maximum two sets and ≥3 RIR; no new ab-loading response or clearance."
     },
     {
-      "exercise": "Friday DB lateral raise",
-      "previous": "December 4: 35×15/15/15/15, RIR 2/1/1/0.",
-      "decision": "Hold 35 lb; build toward 20 on all four sets.",
-      "reason": "Final set improved 13→15 at the same RIR 0. Middle sets used less reserve, so not all added reps are matched-effort progress."
+      "exercise": "Leg-press calf raise",
+      "previous": "November 28: 380×10 RIR 2 / 380×10 RIR 2 / 380×10 RIR 2 / 380×10 RIR 2.",
+      "decision": "Hold 380 lb; build reps and monitor.",
+      "reason": "November 28: 380×10/10/10/10 at RIR 2. Hold 380 lb. First set fell from 12 to 10 at the same reported RIR; retain the November 23 reference and monitor. This single two-rep drop does not establish persistent decline or justify a cut. Actual rest/setup and Achilles response remain unreported."
     },
     {
-      "exercise": "Friday incline DB curl",
-      "previous": "December 4: 30×10/9, RIR 1/0.",
-      "decision": "Hold 30 lb; build toward 12 on both sets.",
-      "reason": "First set improved 8→10 at the same RIR 1; final set unchanged."
+      "exercise": "Hack squat",
+      "previous": "November 28: 135×6 RIR 2 / 135×6 RIR 2 / 135×6 RIR 2.",
+      "decision": "Hold 135 lb; build toward 10 on all three sets.",
+      "reason": "November 28: 135×6/6/6 at RIR 2 throughout. This validates the full three-set dose at the intended reserve, improving the previous final-set RIR 1. Hold 135 lb and build toward ten on every set."
     },
     {
-      "exercise": "Friday cable pushdown",
-      "previous": "December 4: 30×15/15/13, all RIR 3.",
-      "decision": "Hold 30 lb and ≥3 RIR.",
-      "reason": "Your explicit load hold stays active. All three sets now establish Friday’s performance reference; tendon response was not supplied."
+      "exercise": "Seated leg curl",
+      "previous": "November 28: 115×10 RIR 2 / 115×10 RIR 2 / 115×10 RIR 2.",
+      "decision": "Use the demonstrated 115 lb; build toward 12.",
+      "reason": "November 28: 115×10/10/10 at RIR 2, above the prescribed 110. All three sets demonstrate 115 lb within range and intended reserve. Retain 115 lb as the performed load; no further award until all sets reach 12."
     },
     {
-      "exercise": "Friday reverse pec deck",
-      "previous": "December 4: 145×14/14, RIR 2/1; matches November 27.",
-      "decision": "Hold 145 lb; build reps.",
-      "reason": "Below the 20-rep ceiling; only two comparable exposures, so no plateau adjustment."
+      "exercise": "Leg extension",
+      "previous": "November 28: 130×15 RIR 2 / 130×15 RIR 2 / 130×13 RIR 2.",
+      "decision": "Hold 130 lb; build the third set toward 15.",
+      "reason": "November 28: 130×15/15/13 at RIR 2. The earned increase applied in #516 is now performed at 130. Hold 130 lb; the third set did not reach 15, so no new award or repeated consumption of the November 23 source."
     },
     {
-      "exercise": "Friday reverse/wrist curls",
-      "previous": "December 4: both explicitly skipped; latest confirmed actuals November 20.",
-      "decision": "Keep 27.5 lb for 2×15 at ≥4 RIR next time.",
-      "reason": "No new exposure or progression. The authorized two-set dose remains unperformed and unvalidated."
+      "exercise": "45-degree back extension",
+      "previous": "November 28: 26.2×12 RIR 5 / 30.8×12 RIR 5.",
+      "decision": "Start 30.8 lb for both sets; calibrate to 8–12 at 2 RIR.",
+      "reason": "November 28: 26.2×12 at RIR 5, then 30.8×12 at RIR 5. Preserve both exact loads in the existing lb convention. Use 30.8 lb as the next starting calibration for two sets of 8–12 at 2 RIR. One set at 30.8 does not validate both sets or earn another increase. Reduce if the later set cannot meet eight at the intended reserve."
     },
     {
-      "exercise": "Weekly running volume",
-      "previous": "Tuesday December 1: 4.42 mi confirmed.",
-      "decision": "Expected week 9.76 mi; upper allowance 10.37 mi, below 15.",
-      "reason": "Includes the full Saturday warmup, 18 work minutes, two recoveries and cooldown; upper allowance includes an extra five-minute warmup. No future distance is logged."
+      "exercise": "Weekend schedule and Sunday run",
+      "previous": "Last longer run November 21; December 5 preview was 3×6 at 7:10 after a 14-day gap.",
+      "decision": "Move legs to December 5; prescribe December 6 run as 2×6 at 7:10, with 10-minute warmup/cooldown and one 2-minute recovery.",
+      "reason": "Sunday extends the longer-track gap to 15 days, triggering one level below the saved normal 3×6. No progression credit on return/restoration. Review the leg session and run recovery before restoring; the recurring schedule is unchanged."
     }
   ],
   "currentLoads": [
@@ -265,7 +352,7 @@
     },
     {
       "slotId": "L1",
-      "exercise": "L1 — Decline crunch (temporary)",
+      "exercise": "L1 — Decline crunch — bodyweight",
       "load": "BW",
       "lastVerified": "2026-11-28",
       "note": "November 28: BW×15/12 at RIR 3/3. Retain bodyweight only, maximum two sets and ≥3 RIR; no new ab-loading response or clearance."
@@ -300,7 +387,7 @@
     },
     {
       "slotId": "L6",
-      "exercise": "L6 — Loaded 45-degree back extension",
+      "exercise": "L6 — 45-degree back extension",
       "load": "30.8 lb starting",
       "lastVerified": "2026-11-28",
       "note": "November 28: 26.2×12 at RIR 5, then 30.8×12 at RIR 5. Preserve both exact loads in the existing lb convention. Use 30.8 lb as the next starting calibration for two sets of 8–12 at 2 RIR. One set at 30.8 does not validate both sets or earn another increase. Reduce if the later set cannot meet eight at the intended reserve."

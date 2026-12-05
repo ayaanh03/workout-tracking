@@ -1146,24 +1146,31 @@
       "reviewed_on": "2026-12-03"
     },
     {
-      "id": "friday-track-normal-dose-validation-2026-12-05",
-      "status": "awaiting-prescribed-session-and-reported-next-day-recovery",
-      "decision_id": 530,
-      "reviewed_on": "2026-12-04",
-      "for_date": "2026-12-05",
-      "prescription_id": "hybrid-2026-10-26-sat-intervals-530",
-      "source": "../history/adjustments.md#2026-12-04--log-friday-and-preview-saturday",
+      "id": "friday-track-gap-return-2026-12-06",
+      "status": "awaiting-reduced-return-then-normal-dose-validation",
+      "decision_id": 532,
+      "reviewed_on": "2026-12-05",
+      "for_date": "2026-12-06",
+      "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
+      "source": "../history/adjustments.md#2026-12-05--swap-weekend-legs-and-run",
       "track_key": "friday",
-      "required_dose": {
-        "reps": 3,
+      "required_reduced_dose": {
+        "reps": 2,
         "minutes_per_rep": 6,
         "pace_per_mile": "7:10",
         "recovery_minutes": 2,
         "final_rep_rpe_ceiling": 7
       },
-      "blocks": "Ordinary progression credit on the longer-run track until the full normal-dose validation and reported normal next-day recovery are reviewed. Does not block performing the preview or unrelated ordinary training.",
-      "reason": "Normal-dose validation after resolved pre-run tiredness and the14-day longer-run gap. Assumed ordinary readiness is distinct from the required observed validation response.",
-      "pace_note": "Start no faster than7:10/mi and slow to respect the cap. Appropriate slowing alone does not fail dose validation; save a slower target if needed."
+      "intended_normal": {
+        "pace_seconds_per_mile": 430,
+        "work_minutes": 18,
+        "format": "3x6"
+      },
+      "blocks": "Longer-track ordinary progression until normal dose is restored and validated. Does not restrict unrelated ordinary lifting orTuesday running.",
+      "on_tolerated_reduced_dose": "Controlled completion of the reduced dose with reported normal next-day recovery permits at most one restored level next time, toward3×6. Restoration remains no-credit and requires intended-normal-dose validation before subsequent full normal sessions count. Assumed planning readiness cannot certify return tolerance; missing recovery keeps review pending.",
+      "normal_validation_requirement": "Controlled full intended normal dose plus reported normal next-day recovery; keep pending if evidence is missing.",
+      "pace_note": "Start no faster than7:10/mi and slow to respectRPE≤7. Appropriate slowing alone is not failure of dose tolerance; save a slower target if needed.",
+      "reason": "Sunday is15days since the last completed longer run. No new illness, global fatigue or isolatedpoor-postrun two-exposure pathway inferred."
     }
   ],
   "global_fatigue": null,
@@ -2640,13 +2647,12 @@
   "planning_readiness": {
     "status": "assumed-good",
     "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-    "decision_id": 530,
-    "recorded_at": "2026-12-04T19:34:41-05:00",
+    "decision_id": 532,
+    "recorded_at": "2026-12-05T17:40:07-05:00",
     "observed": false,
-    "reason": "Standing athlete default supplies ordinary post-session recovery and Saturday readiness. Earlier December 4 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance.",
     "for_date": "2026-12-05",
-    "preview": true,
-    "validation_scope": "Assumed ordinary readiness permits the prescribed Saturday normal-dose validation. Successful validation still requires a reported normal next-day response; the default does not supply that observation."
+    "reason": "Standing default supplies ordinary readiness. Athlete requests a one-off weather swap, not an adverse recovery report or new symptom clearance. Active local restrictions and the longer-track return rule remain.",
+    "preview": false
   },
   "general_readiness_history": [
     {
@@ -3417,6 +3423,17 @@
       "numeric_metrics": null,
       "for_date": "2026-12-04",
       "preview": false
+    },
+    {
+      "status": "assumed-good",
+      "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+      "decision_id": 530,
+      "recorded_at": "2026-12-04T19:34:41-05:00",
+      "observed": false,
+      "reason": "Standing athlete default supplies ordinary post-session recovery and Saturday readiness. Earlier December 4 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance.",
+      "for_date": "2026-12-05",
+      "preview": true,
+      "validation_scope": "Assumed ordinary readiness permits the prescribed Saturday normal-dose validation. Successful validation still requires a reported normal next-day response; the default does not supply that observation."
     }
   ],
   "recovery_override_history": [
@@ -3880,6 +3897,30 @@
       "superseded_on": "2026-11-30",
       "supersession_decision_id": 520,
       "superseded_by_prescription_id": "hybrid-2026-10-26-mon-upper-a-520"
+    }
+  ],
+  "superseded_gates": [
+    {
+      "id": "friday-track-normal-dose-validation-2026-12-05",
+      "status": "superseded-unperformed-by-gap-return",
+      "decision_id": 530,
+      "reviewed_on": "2026-12-04",
+      "for_date": "2026-12-05",
+      "prescription_id": "hybrid-2026-10-26-sat-intervals-530",
+      "source": "../history/adjustments.md#2026-12-04--log-friday-and-preview-saturday",
+      "track_key": "friday",
+      "required_dose": {
+        "reps": 3,
+        "minutes_per_rep": 6,
+        "pace_per_mile": "7:10",
+        "recovery_minutes": 2,
+        "final_rep_rpe_ceiling": 7
+      },
+      "blocks": "Ordinary progression credit on the longer-run track until the full normal-dose validation and reported normal next-day recovery are reviewed. Does not block performing the preview or unrelated ordinary training.",
+      "reason": "Normal-dose validation after resolved pre-run tiredness and the14-day longer-run gap. Assumed ordinary readiness is distinct from the required observed validation response.",
+      "pace_note": "Start no faster than7:10/mi and slow to respect the cap. Appropriate slowing alone does not fail dose validation; save a slower target if needed.",
+      "supersession_decision_id": 532,
+      "superseded_by_prescription_id": "hybrid-2026-10-26-sun-intervals-532"
     }
   ]
 }

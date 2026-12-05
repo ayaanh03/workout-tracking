@@ -536,3 +536,11 @@ Issue December5 future preview `hybrid-2026-10-26-sat-intervals-530`: **10-minut
 Repeat November21’s normal dose after a14-day longer-track gap. November29 was skipped for pre-run tiredness, resolvedNovember30; recent normalTuesday completion and explicit good subsequent recovery support this individualized review. Do not recategorize the tiredness miss as purely scheduling. No established illness, OptionC, ≥15-day gap, global fatigue or poor-post-run recovery pathway requires a lower dose. Apply **no-credit normal-dose validation**, requiring controlled full dose and reported normal next-day recovery before subsequent ordinary counting. Missing recovery stays pending; appropriate slowing alone does not invalidate tolerance. No new hit, miss, pace/minute award, test or reused cancelled credit.
 
 W6 confirmed running stays4.42mi; issued Saturday estimates5.33515731874145mi, yielding9.75515731874145mi expected and10.372941176470588mi upper, both below15. Preserve historical actuals, shoe mileage and existing bike tolerance. Saturday remains unperformed.
+
+## 2026-12-05 — move longer run to Sunday
+
+Decision #532. Athlete swaps today and tomorrow for better running weather Sunday. Supersede unperformed December5 #530 normal-dose-validation preview; preserve the old Watch file. New **December6 preview** `hybrid-2026-10-26-sun-intervals-532`: **10min warmup,2×6min at7:10/mi,one2min recovery,10min cooldown**,34min total,12workmin,finalRPE≤7. Work-only alerts7:05–7:15; optional five extra warmup minutes. Export `runs/2026-12-06.workout`.
+
+The longer-track gap fromNovember21 is now15days, so apply the explicit one-level reduction to2×6. Saved normal3×6at7:10, lastactual, counts and canceledcredit remain unchanged. No hit for return/restoration. Review reduced-dose performance and reported normal next-day recovery before at most one-level restoration; subsequentfullnormaldose validation still required. Weather preference does not establish fatigue or an isolatedpoor-postrun two-exposure protocol. Legs now occurSaturday; adverse lower-body response can reduce/omitSunday.
+
+Wholeweek expected8.682653898768809mi, upper9.290588235294116mi; actualrunning remains4.42mi. No new ride orshoemileage. Wednesdaybike follow-up now awaitsSunday’s rescheduledrunning; preserved25-minute tolerance and actualride unchanged.

@@ -375,3 +375,9 @@ EarlierDecember4 good recovery was pre-session. Ordinary post-session recovery/S
 ## 2026-12-04 — forearm omission clarified
 
 Decision #531. **“Skipped both”** confirms no cable reverse or wrist curls were performed in Friday’s session. Resolve only the missing performance detail. No cause, worsening elbow symptom, improved symptom response or new recovery observation is reported. Preserve December3 no-worsening eligibility, cautious next dose, the30lbpushdown hold and all other local limits. No forearm tolerance is inferred from skipped work.
+
+## 2026-12-05 — weather swap and preserved local limits
+
+Decision #532. Weekend swap requested for better running weather tomorrow. This is a scheduling preference, not a report of poor recovery or new symptoms. Use standing assumed-good ordinary readiness for today’s17-setlegwork; keep bodyweight-only/max-two-set/≥3RIR abs and conditionalAchillescomfort. No new local clearance or recoveryobservation is inferred.
+
+Sunday’s15-day longer-track gap activates the saved reducedreturn rule independently of generalreadiness. Replace the unperformedSaturdaynormalvalidation gate with reduced-return tolerance followed by intendednormaldose validation. Do not create globalfatigue or the two-exposure isolatedpostrun-recovery protocol. Actuallegresponse, runeffort and requiredrecovery evidence govern laterrestoration; no futurecompletion is assumed.

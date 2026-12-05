@@ -1685,3 +1685,34 @@ Whole-week budget: confirmedTuesday4.42mi plus plannedSaturday5.33515731874145mi
 No new exposure, qualification, actual load, symptom clearance or forearm-dose validation. Retain December3 two-set eligibility and the cautious27.5lb2×15≥4RIR recommendation. The reason for skipping remains unreported; do not infer tendon discomfort or fatigue. All core actuals, their adaptation, pushdown30lbhold and ordinary recovery basis remain unchanged.
 
 W6 stays **five reported sessions,64 lifting sets,12 run work minutes,4.42 run miles and25 bike minutes**. Keep SaturdayDecember5 preview **`hybrid-2026-10-26-sat-intervals-530`** and its Watch file/dose/validation requirements exactly as issued. This is a log clarification, not a new session or run-generation trigger. Update caches and publish.
+
+## 2026-12-05 — swap weekend legs and run
+
+532. Athlete requests **“Swap tomorrow’s workout w today. It’s better weather for running tomorrow.”** Resolve today as Saturday December5 in America/New_York. Make a one-time override: **Saturday legs moved from Sunday; Sunday longer run moved from Saturday**. Recurring Friday delts/arms B, Saturday run and Sunday legs remain unchanged after this weekend; normal MondayUpperA resumes December7. Weather preference supplies no new adverse recovery or symptom report.
+
+### Saturday December5 — active legs
+
+Prescription **`hybrid-2026-10-26-sat-legs-532`**,17 working sets, normal achievedD. Seven days since the matching November28 session; ordinary recovery assumed, with local limits retained.
+
+| Slot | Exercise | Load | Sets × reps | RIR | Rest |
+|---|---|---|---|---|---|
+| L1 | Decline crunch — bodyweight | BW | 2×10–15 | ≥3 | 2 min |
+| L2 | Leg-press calf raise | 380 lb | 4×10–15 | 1–2 | 2 min |
+| L3 | Hack squat | 135 lb | 3×6–10 | 2 | 2–3 min |
+| L4 | Seated leg curl | 115 lb | 3×8–12 | 2 | 2 min |
+| L5 | Leg extension | 130 lb | 3×10–15 | 1–2 | 2 min |
+| L6 | 45-degree back extension | 30.8 lb starting | 2×8–12 | 2 | 2 min |
+
+Use November28 independent L-slot evidence. BW15/12 does not clear added ab loading; retain maximumtwo sets and≥3RIR. Calf380×10/10/10/10 is a single lower result, not persistent decline; keep380 without borrowing Wednesday credit. Hack135×6/6/6 meets reserve but not ceiling. Curl115×10/10/10 establishes115, without a further award. Extension130×15/15/13 has not reached all-set15. Back extension26.2×12 and30.8×12, bothRIR5, supplies only one set at30.8: use **30.8 as a starting calibration for both sets**, not another load award or validated full dose. No actuals, anchors, qualifications or exposure counts change merely from prescribing.
+
+### Sunday December6 — preview return run
+
+Prescription **`hybrid-2026-10-26-sun-intervals-532`** supersedes unperformed `hybrid-2026-10-26-sat-intervals-530`. Keep its original source/export as history; issue new `runs/2026-12-06.workout`.
+
+**10min easy warmup →2×6min at7:10/mi, one2min easy jog/walk recovery between →10min easy cooldown.** Optional five extra warmup minutes. **34min total;12workmin; finalRPE≤7**. Work-only Watch alerts7:05–7:15 guide pacing; start no faster than7:10 and slow to respect the cap.
+
+November21→December6 is **15days** on this run track. The explicit [15–28-day return rule](../program/run-return.md#missed-work-illness-and-return) now prescribes one level below the last successful normal18min3×6; the [dose ladder](../program/run-progression.md) gives12min2×6. This is the saved programming threshold, not a claim that fitness disappears overnight. November29pre-run tiredness remains resolved history; today’s weather swap is not new fatigue. No illness, global fatigue or isolatedpoor-postrun two-reduced-exposure protocol is inferred.
+
+Preserve normal7:10/18min3×6, lastcompletedNovember21,0hits/0misses, canceled carry and all prioractuals. Archive #530normal-dosevalidation as supersededunperformed and replace it with reduced-return tolerance review. A controlled reduced exposure with reported normal next-day recovery permits **at most one level restored next time**; return and restoration earn no hits. The intended full3×6 still needs controlled completion and reported normalnextday recovery before subsequentnormal sessions count. Missing evidence stays pending; poor tolerance holds lower/omits. Saturday legs now precede the run; actual lower-body/Achilles response can revise Sunday without altering the saved normal prescription.
+
+W6 remains64actual lifting sets,12runworkmin,4.42mi and25bike minutes. PlannedSunday4.26265389876881mi plus confirmedTuesday4.42 = **8.682653898768809mi**, upper **9.290588235294116mi** with optionalextra warmup andfastalert edge, below15. No makeup or futureactual mileage. Wednesday bike’s pending subsequent-run date follows Sunday; no new cyclingtolerance is awarded. Update dateoverride, recovery/return state, slotprescriptions, caches andnewWatchfile together; verify andpublish.
