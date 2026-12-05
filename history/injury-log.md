@@ -363,3 +363,11 @@ Permit **two sets each** in S5/S6. Retain **27.5 lb,15 reps per set, ≥4 RIR an
 ## 2026-12-04 — good recovery after Thursday
 
 Decision #529. Athlete reports **“Recovery is good publish today but I have no time to bike.”** Record observed good current Friday general recovery and next-day general recovery after Thursday’s 20-set Upper B. Preserve prior assumed recovery. No numeric metrics or new ab, elbow, Achilles or triceps response is supplied. The bike omission is explicitly a time constraint, not poor recovery, illness or fatigue. Keep the forearm eligibility decision, cautious effort, pushdown hold and all other local limits.
+
+## 2026-12-04 — Friday log and local-response uncertainty
+
+Decision #530. Friday’s three pushdown sets are **30×15/15/13 atRIR3**. Establish its performance dose without inferring a during/after or next-morning tendon response. Keep the explicit30lb hold and≥3RIR. Lateral/curl finalRIR0 matches their allowed final-set effort and is not a new symptom report.
+
+Both forearm entries are n/r. Asked once whether they were skipped or performed with results omitted; answer pending. Keep December3’s no-worsening eligibility review, but do not infer a new exposure, current elbow response or validation of two sets. No other local response is supplied. Friday bike remains omitted for time.
+
+EarlierDecember4 good recovery was pre-session. Ordinary post-session recovery/Saturday readiness use the standing assumed-good policy. Saturday’s future no-credit longer-dose validation specifically requires reported normal next-day recovery; this planning assumption cannot certify that future outcome.

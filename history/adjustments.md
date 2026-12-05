@@ -1650,3 +1650,30 @@ Retain #528’s forearm two-set eligibility from explicit no worsening, with cau
 Omit only this session’s bike at the athlete’s request. Preserve normal25-minute tolerance, last performed bike, equipment settings and future schedule; no makeup, new ride, fatigue flag or automatic running restriction. Record the omission separately from the unperformed lifting session. Saturday’s missed-run review remains pending. Update Wednesday bike review only with Thursday’s observed next-day lifting recovery; keep its dated bike recovery and unperformed Saturday requirement distinct.
 
 Archive the superseded combined preview and prior assumed readiness, update current/post-session recovery, Thursday actual follow-ups, all Friday prescription IDs and daily/week caches. Live date becomes December4 while actual W6 totals stay four completed sessions,53 lifting sets,4.42 run miles and25 bike minutes. Validate and publish.
+
+## 2026-12-04 — log Friday and preview Saturday
+
+530. Log W6 Friday December 4 against the active lifting-only **`hybrid-2026-10-26-fri-delts-arms-b-529`**. The pasted “+ bike — preview” header is stale: the bike was omitted for time under #529 and no ride is reported. Save **11 known core sets against 15 prescribed**. Both forearm entries are **n/r**, with skipped versus performed-with-missing-results unresolved; ask once and preserve that uncertainty. Do not infer four completed sets, a skip, new forearm exposure or two-set validation.
+
+| Slot | Actual | Adaptation |
+|---|---|---|
+| S1 lateral raise |35×15/15/15/15, RIR 2/1/1/0|Hold35. Final13→15 at the same RIR0; first15 atRIR2 unchanged. Middle reserve changed2→1, so total53→60 is not entirely matched-effort improvement.|
+| S2 incline DB curl |30×10/9, RIR1/0|Hold30. First8→10 at matched RIR1; final9 unchanged. Neither reaches12.|
+| S3 pushdown |30×15/15/13, RIR3/3/3|Establish this slot’s complete three-set performance reference; explicit30lb hold and≥3RIR remain. No qualification banked.|
+| S4 reverse pec deck |145×14/14, RIR2/1|Hold145; matchesNovember27. Only two comparable normal exposures, not the three-exposure plateau criterion.|
+| S5/S6 forearms |n/r|Keep actuals unresolved and prior actuals/anchors/exposure counts unchanged. Authorized27.5lb2×15≥4RIR remains unvalidated.|
+
+Ordinary post-Friday recovery and Saturday readiness are assumed good under the standing directive. The earlier December4 observed good recovery was pre-session; no new post-session or local tendon response is invented. Keep all local restrictions. W6 now has **five reported sessions,64 known lifting sets,12 run work minutes,4.42 running miles and25 bike minutes**, with four Friday prescribed forearm sets unresolved.
+
+Automatically issue **Saturday December5 — preview**, `hybrid-2026-10-26-sat-intervals-530`; live date remains December4:
+
+- 10 minutes easy warmup; optional five additional minutes if needed.
+- **3×6 minutes at7:10/mi**, with **two2-minute easy jog/walk recoveries between reps only**.
+- 10 minutes easy cooldown. **42 minutes total,18 work minutes; final-rep RPE≤7.** Start no faster than7:10 and slow to respect the cap.
+- Work-only Watch alerts7:05–7:15/mi guide pacing. Export `runs/2026-12-05.workout`.
+
+**Dose/gap review:** last successful longer run November21 used this same3×6/7:10 dose. December5 is a14-day gap. November29 really was skipped for pre-run tiredness, resolved by explicit good recovery November30; it is not a pure scheduling miss. December1 normal3×4 completed atRPE7/8/8 with good next-day recovery December2, and good pre-lift recovery was reported December4. No illness, OptionC, ≥15-day gap, global fatigue or established isolated/repeated poor-post-run recovery pathway currently requires a reduced2×6 route. This is an individualized coaching decision using the [run-return](../program/run-return.md) no-credit normal-dose-validation safeguard, not a false claim of literal scheduling-miss eligibility.
+
+This Saturday earns **no progression hit**. Controlled full intended dose and **reported normal next-day recovery** validate normal tolerance; only subsequent normal sessions count. Missing required recovery/uncertain conditions leave validation pending. Poor tolerance/recovery requires reassessment and a reduced route. Appropriate slowing within the effort cap alone does not fail validation; retain a slower target if needed. Preserve skipped assessment history, normal references, cleared0/0counts and cancelled credit; no makeup, pace/minute award or test.
+
+Whole-week budget: confirmedTuesday4.42mi plus plannedSaturday5.33515731874145mi = **9.75515731874145mi**; upper **10.372941176470588mi** with optional extra warmup/fast alert edge, below15. Actual running and EvoSL mileage remain unchanged. Update state, logs, caches and Watch export together; verify and publish.

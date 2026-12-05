@@ -591,3 +591,24 @@ Preacher75×9/8RIR3 improves first-set8→9 versus November26; retain the fixed 
 **Pushdown hold:** Thursday’s first full30lb dose is now **30×15/15/15 atRIR3**. This establishes the three-set performance reference, not new tendon tolerance. Keep30lb and≥3RIR under the athlete’s explicit hold; no automatic award or banked qualification. Preserve the prior50lb record and other pushdown slots’ independent actuals. BW decline15/15RIR3 remains a temporary substitute with two-set/bodyweight/≥3RIR limits; no added-ab-loading clearance or baseline cable-crunch exposure.
 
 Increment only performed Thursday exposures once: T1/T3/T4/T5/T6/T8 **5→6**, T2 preacher **3→4**, and T7 bodyweight substitute **4→5**. No cardio or new site-specific symptom/next-day recovery report. Earlier December3 good recovery was pre-session; use standing assumed-good ordinary recovery for post-session decisions and the next Friday preview. Decision **#527**.
+
+## 2026-12-04 — Hybrid v11 W6 Friday delts/arms B
+
+Session `hybrid-2026-10-26-w6-fri-2026-12-04`, effective prescription `hybrid-2026-10-26-fri-delts-arms-b-529`. **Stage D: 11 core working sets reported of 15 prescribed; four forearm sets remain unreported.** The pasted “+ bike — preview” header is stale: #529 activated Friday lifting and omitted the bike for the athlete’s time constraint. No ride is inferred. Actual rest, setup changes and site-specific responses are unreported.
+
+| Slot | Exercise | Effective prescription | Actual sets: load × reps, RIR |
+|---|---|---|---|
+| S1 | DB lateral raise | 35 lb · 4×12–20 · first three RIR 1–2; final 0–1 · rest 2 min | 35×15, RIR 2 / 35×15, RIR 1 / 35×15, RIR 1 / 35×15, RIR 0 |
+| S2 | Incline DB curl | 30 lb · 2×8–12 · first RIR 1–2; final 0–1 · rest 2 min | 30×10, RIR 1 / 30×9, RIR 0 |
+| S3 | Cable pushdown | 30 lb · 3×10–15 · RIR ≥3 · rest 2 min | 30×15, RIR 3 / 30×15, RIR 3 / 30×13, RIR 3 |
+| S4 | Reverse pec deck | 145 lb · 2×12–20 · RIR 1–2 · rest 2 min | 145×14, RIR 2 / 145×14, RIR 1 |
+| S5 | Cable reverse curl | 27.5 lb · 2×15 · RIR ≥4 · rest 2 min | n/r — skipped versus completed without results unresolved |
+| S6 | Cable wrist curl | 27.5 lb · 2×15 · RIR ≥4 · rest 2 min | n/r — skipped versus completed without results unresolved |
+
+**Hold all core loads.** Lateral total reps rise 53→60, but middle-set RIR changed 2→1. The matched-effort improvement is the final set **13→15 at RIR 0**, with the first set unchanged at 15, RIR 2. Retain the fixed November 20 first-set reference; this is not a plateau. Incline DB curl first-set reps improve **8→10 at RIR 1**, with the final set unchanged at nine, RIR 0; retain the November 27 reference. Neither lift reaches its ceiling on every set, so neither earns a load increase.
+
+**Pushdowns:** the first complete Friday three-set dose at 30 lb is now **15/15/13 at RIR 3**. Establish a same-slot full-dose performance reference; this does not establish new tendon tolerance. Preserve the prior partial November 27 actual and its unreported third set. Keep **30 lb and ≥3 RIR** under the explicit hold, without automatic awards or banked qualification. Reverse pec deck matches November 27 at **145×14/14, RIR 2/1**: only two normal comparable exposures since the changed-effort anchor, below the three-exposure plateau criterion.
+
+**Forearms:** both n/r entries remain unresolved; do not infer skipped or completed work. Preserve November 20 actuals, exposure counts and fixed first-set references. The authorized two-set dose remains unvalidated, with no new qualification or further progression.
+
+Increment only reported core exposures once: S1/S2/S4 **5→6**, S3 **4→5**; S5/S6 remain **3** each. Earlier December 4 good recovery was pre-session; ordinary post-session/Saturday planning uses the standing good-recovery assumption. No new elbow, triceps, ab or Achilles clearance or observed next-day recovery is inferred. Decision **#530**.

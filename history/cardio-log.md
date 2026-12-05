@@ -526,3 +526,13 @@ Decision #528 revises Friday’s unperformed whole-session prescription to `hybr
 Decision #529. Athlete reports good recovery but **no time to bike today**. Remove the unperformed25-minute ride from Friday’s effective prescription. Revised lifting-only ID: `hybrid-2026-10-26-fri-delts-arms-b-529`; supersede the combined #528 preview without inventing a ride. Record a one-session planned omission, **zero prescribed bike minutes**, no makeup, no cycling actual and no change to the recurring schedule.
 
 Preserve Friday’s last actual November27 and established normal25-minute tolerance. This omission neither validates nor revokes a dose, and does not create a fatigue/return restriction. Saved bike settings remain unchanged. Wednesday bike’s subsequent-lifting review now includes observed good next-day recovery after Thursday’s completed lift; its own next-day bike recovery remains the dated December3 report. Saturday running is still unperformed, numeric Wednesday bike RPE remains unknown and no new duration award is earned. No running or shoe mileage changes.
+
+## 2026-12-04 — preview Saturday longer dose validation
+
+Decision #530. Friday’s lifting log retains the stale combined header but reports no bike. Keep #529’s time-based bike omission; no ride, additional cycling minutes or changed cycling tolerance is inferred.
+
+Issue December5 future preview `hybrid-2026-10-26-sat-intervals-530`: **10-minute easy warmup,3×6 minutes at7:10/mi,two2-minute easy recoveries between reps,10-minute easy cooldown**. Optional five extra warmup minutes; **42 minutes planned,18 work minutes, finalRPE≤7**. Watch work-only alerts7:05–7:15; `runs/2026-12-05.workout`. Slow as needed for the cap.
+
+Repeat November21’s normal dose after a14-day longer-track gap. November29 was skipped for pre-run tiredness, resolvedNovember30; recent normalTuesday completion and explicit good subsequent recovery support this individualized review. Do not recategorize the tiredness miss as purely scheduling. No established illness, OptionC, ≥15-day gap, global fatigue or poor-post-run recovery pathway requires a lower dose. Apply **no-credit normal-dose validation**, requiring controlled full dose and reported normal next-day recovery before subsequent ordinary counting. Missing recovery stays pending; appropriate slowing alone does not invalidate tolerance. No new hit, miss, pace/minute award, test or reused cancelled credit.
+
+W6 confirmed running stays4.42mi; issued Saturday estimates5.33515731874145mi, yielding9.75515731874145mi expected and10.372941176470588mi upper, both below15. Preserve historical actuals, shoe mileage and existing bike tolerance. Saturday remains unperformed.
