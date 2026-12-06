@@ -544,3 +544,9 @@ Decision #532. Athlete swaps today and tomorrow for better running weather Sunda
 The longer-track gap fromNovember21 is now15days, so apply the explicit one-level reduction to2×6. Saved normal3×6at7:10, lastactual, counts and canceledcredit remain unchanged. No hit for return/restoration. Review reduced-dose performance and reported normal next-day recovery before at most one-level restoration; subsequentfullnormaldose validation still required. Weather preference does not establish fatigue or an isolatedpoor-postrun two-exposure protocol. Legs now occurSaturday; adverse lower-body response can reduce/omitSunday.
 
 Wholeweek expected8.682653898768809mi, upper9.290588235294116mi; actualrunning remains4.42mi. No new ride orshoemileage. Wednesdaybike follow-up now awaitsSunday’s rescheduledrunning; preserved25-minute tolerance and actualride unchanged.
+
+## 2026-12-05 — Sunday return preview after completed legs
+
+Decision #533. Saturday’s17-setlegsession is complete. Keep SundayDecember6’s existing **`hybrid-2026-10-26-sun-intervals-532`** prescription and Watch export unchanged: **10min easy warmup,2×6min at7:10/mi,one2min recovery,10min easycooldown**,34min total,12workmin,finalRPE≤7. Optionalfiveextrawarmupminutes; slow torespectcap.
+
+Current prospective readiness updates to the standing post-leg assumption; no adverse report or observednextdayresponse is supplied. Retain the15-daygap reducedreturn, normal3×6 reference andno-credit restriction. Reportednormalnextday recovery isrequired before restoration; legcompletion doesnotvalidate running. Sunday remainsunperformed, confirmedweekrunning4.42mi, expectedweek8.682653898768809mi andupper9.290588235294116mi. No newbikeactual orshoe miles.

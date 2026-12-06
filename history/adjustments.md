@@ -1716,3 +1716,24 @@ November21→December6 is **15days** on this run track. The explicit [15–28-da
 Preserve normal7:10/18min3×6, lastcompletedNovember21,0hits/0misses, canceled carry and all prioractuals. Archive #530normal-dosevalidation as supersededunperformed and replace it with reduced-return tolerance review. A controlled reduced exposure with reported normal next-day recovery permits **at most one level restored next time**; return and restoration earn no hits. The intended full3×6 still needs controlled completion and reported normalnextday recovery before subsequentnormal sessions count. Missing evidence stays pending; poor tolerance holds lower/omits. Saturday legs now precede the run; actual lower-body/Achilles response can revise Sunday without altering the saved normal prescription.
 
 W6 remains64actual lifting sets,12runworkmin,4.42mi and25bike minutes. PlannedSunday4.26265389876881mi plus confirmedTuesday4.42 = **8.682653898768809mi**, upper **9.290588235294116mi** with optionalextra warmup andfastalert edge, below15. No makeup or futureactual mileage. Wednesday bike’s pending subsequent-run date follows Sunday; no new cyclingtolerance is awarded. Update dateoverride, recovery/return state, slotprescriptions, caches andnewWatchfile together; verify andpublish.
+
+## 2026-12-05 — log legs and preview Sunday run
+
+533. Log **all17sets** of W6 Saturday legs moved from Sunday against `hybrid-2026-10-26-sat-legs-532`. Preserve the effective prescription and literal actuals, including the above-ceiling extension20 and ascending130/135/140 loads. This log supplies no new symptom or observed next-day recovery report; ordinary post-session/Sunday readiness is assumed good.
+
+| Slot | Actual | Next matching-slot decision |
+|---|---|---|
+| L1 BW decline |BW×15/15,RIR3/3|Bodyweight only,2×10–15,≥3RIR; local loading gate stays pending.|
+| L2 leg-press calf |380×12/13/12/12,RIR2/2/1/1|Hold380,4×10–15,RIR1–2. Firstset10→12 at matchedRIR2; laterreserve differs. No all-setceiling or persistentdecline.|
+| L3 hack squat |135×8/8/8,RIR2|Hold135,3×6–10,RIR2. All three sets improve6→8 at matching reserve.|
+| L4 seated leg curl |115×12/12/10,RIR3/2/2|Hold115,3×8–12,RIR2; thirdset belowceiling. FirstsetRIR2→3 needs new comparisonreference.|
+| L5 extension |130×20RIR3,135×15RIR3,140×15RIR2|Recognize140 as performed and next startingload for3×10–15,RIR1–2. One140set doesnotvalidate allthree oraward beyond140. Preserve20actualreps; future cap15.|
+| L6 back extension |30.8×12/12,RIR4/4|Fulltwo-setdose nowestablished andceilingmet with extrareserve. Earn smallestavailable increment above30.8; exact nextload unknown. Keep2×8–12,RIR2; reduce if theavailable step prevents thefloor.|
+
+L6’s previous “starting calibration” was a full normal-D prescription with unchanged equipment; it is not a ramp/reduced/return/changed-equipment exclusion. The prior instruction withheld a further increase until a qualifyingfull dose; this dose now qualifies. Preserve30.8 as performed, bank only this new same-slot award, and do not invent35lb or consume the source twice. The separate longer-run return doesnot impose a liftingreturn restriction. L5’s mixedloadperformance changes the prospective startingreference, without another loadaward or reuse of the old130source.
+
+Update only the six performed legslots’ exposurecounts once, retain other27slots, and keep originalslot identities despite Saturdayplacement. No newtendon/ab clearance from completedperformance. W6 now has **six reported sessions,81lifting sets,12runworkminutes,4.42mi and25bike minutes**; Sunday is not completed and no stage/wholeweek advancement is inferred.
+
+Automatically publish **SundayDecember6 preview**, retaining prescription **`hybrid-2026-10-26-sun-intervals-532`** and byte-identical Watch export: **10min easy warmup →2×6min at7:10/mi with one2min easyrecovery →10min easycooldown**,34min total,finalRPE≤7; optionalfiveextrawarmupminutes. Keep the15-daygap reduced-return route, savednormal3×6,0hits/0misses andreportednormalnextdayrecovery requirement before restoration. No new runcredit, source consumption, completedreturn or duplicatelegday. Update only current prospective readiness after the completedlegsession; localresponse remains unknown.
+
+Wholeweek runningbudget remains expected8.682653898768809mi, upper9.290588235294116mi, below15. Actualrunning/shoemileage andbikeactuals unchanged. Verify andpublish caches with Sundayfuturepreview while the live date remainsDecember5.

@@ -618,3 +618,28 @@ Increment only reported core exposures once: S1/S2/S4 **5→6**, S3 **4→5**; S
 Decision #531. Asked whether the cable reverse curls and wrist curls were skipped or completed without results, the athlete answers **“Skipped both.”** Resolve S5/S6 from the Friday December4 log as explicitly skipped: **zero performed sets each**, four prescribed forearm sets not performed. Friday’s total is **11 completed lifting sets** against15 prescribed.
 
 Preserve the original #529 prescription and all reported S1–S4 results. No new forearm exposure, qualification or two-set-dose validation; November20 remains the latest actual. December3 no-worsening eligibility and the cautious next dose **27.5lb,2×15 each,≥4RIR,2min rest** remain. No reason for skipping or symptom response was supplied. Bike omission for time and Saturday’s #530 preview are unchanged.
+
+## 2026-12-05 — Hybrid v11 W6 Saturday legs moved from Sunday
+
+Session `hybrid-2026-10-26-w6-sat-2026-12-05`, effective prescription `hybrid-2026-10-26-sat-legs-532`, one-time weather swap from Sunday. **All 17 prescribed Stage D working sets reported.** Actual rest/setup changes and site-specific responses are unreported.
+
+| Slot | Exercise | Effective prescription | Actual sets: load × reps, RIR |
+|---|---|---|---|
+| L1 | Decline crunch — bodyweight | BW · 2×10–15 · RIR ≥3 · rest 2 min | BW×15, RIR 3 / BW×15, RIR 3 |
+| L2 | Leg-press calf raise | 380 lb · 4×10–15 · RIR 1–2 · rest 2 min | 380×12, RIR 2 / 380×13, RIR 2 / 380×12, RIR 1 / 380×12, RIR 1 |
+| L3 | Hack squat | 135 lb · 3×6–10 · RIR 2 · rest 2–3 min | 135×8, RIR 2 / 135×8, RIR 2 / 135×8, RIR 2 |
+| L4 | Seated leg curl | 115 lb · 3×8–12 · RIR 2 · rest 2 min | 115×12, RIR 3 / 115×12, RIR 2 / 115×10, RIR 2 |
+| L5 | Leg extension | 130 lb · 3×10–15 · RIR 1–2 · rest 2 min | 130×20, RIR 3 / 135×15, RIR 3 / 140×15, RIR 2 |
+| L6 | 45-degree back extension | 30.8 lb starting · 2×8–12 · RIR 2 · rest 2 min | 30.8×12, RIR 4 / 30.8×12, RIR 4 |
+
+**Calves and hack squat:** calf first set recovers10→12 at the sameRIR2, matching the fixedNovember23 reference; second set improves10→13 atRIR2. Later sets useRIR1 rather than2, so not all40→49total-rep gain is matched-effort. No persistentdecline; hold380. Hack135×8/8/8RIR2 improves every set fromsix; hold135untilallthree reachten. Retain both fixedfirst-setanchors.
+
+**Leg curl:**115×12/12/10RIR3/2/2 does not reach12on every set. The secondset improves10→12atRIR2; first-setRIR2→3requires a newreference and archivedpriorcomparisonwindow. Hold115; do not infer plateau/decline from changed effort.
+
+**Leg extension:** preserve130×20RIR3,135×15RIR3,140×15RIR2 exactly. The20reps exceed the prescribed15ceiling; stop future sets at15even if easy. Eachload is performed for onlyone set. Use140lb as a startingcalibration for the nextfull3×10–15at1–2RIR; no alreadyvalidatedthree-set140dose, additionalincrementabove140 or reuseofNovember23credit. Archivepriorordinarycomparisonwindow; establish a newnormalanchor only after a comparablefull-dose exposure.
+
+**Back extension:**30.8×12/12RIR4demonstrates the completeprescribed two-setdose at theceiling with more than intended2RIR. This new normalD exposure earns the **smallestavailableincrement above30.8lb** for nextmatchingwork. Exactimplementstep is unreported, so no exactweight is invented. Keep30.8as actual; qualification1and December5source remain unused untilprescribed. Establish the firstfull-dose reference at30.8RIR4; mixedNovember28loads are not retroactivequalification.
+
+**Abs:**BW15/15RIR3improves secondset12→15at matchingreserve, but does notclear the bodyweight-only/max-two-set/minimum3RIRrestriction. No ab/Achillesresponse or observednextdayrecovery is supplied. Ordinarypostlegrecovery andSundayplanning use the standingassumption; separate run-return requirements remain.
+
+Increment performed L1bodyweightsubstitute and L2–L6 exposurecounts **6→7** once each. Baselinehanginglegraise remainsuninitialized. Decision **#533**.

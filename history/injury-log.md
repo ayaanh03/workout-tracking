@@ -381,3 +381,9 @@ Decision #531. **“Skipped both”** confirms no cable reverse or wrist curls w
 Decision #532. Weekend swap requested for better running weather tomorrow. This is a scheduling preference, not a report of poor recovery or new symptoms. Use standing assumed-good ordinary readiness for today’s17-setlegwork; keep bodyweight-only/max-two-set/≥3RIR abs and conditionalAchillescomfort. No new local clearance or recoveryobservation is inferred.
 
 Sunday’s15-day longer-track gap activates the saved reducedreturn rule independently of generalreadiness. Replace the unperformedSaturdaynormalvalidation gate with reduced-return tolerance followed by intendednormaldose validation. Do not create globalfatigue or the two-exposure isolatedpostrun-recovery protocol. Actuallegresponse, runeffort and requiredrecovery evidence govern laterrestoration; no futurecompletion is assumed.
+
+## 2026-12-05 — completed legs and pending local responses
+
+Decision #533. Record **BW decline15/15 atRIR3** and **calf380×12/13/12/12 atRIR2/2/1/1** among17completedlegsets. No original-ab-site, Achilles, elbow or other tendon response is supplied. Save the new ab/calf exposure without treating reps or extrareserve as symptom clearance; retain bodyweight-only/max-two-set/≥3RIR abs and conditionalAchillescomfort.
+
+Ordinarypost-session recovery andSundayreadiness are assumedgood under the standingdirective. No observednextday recovery, newinjury orfatigueflag is inferred. The independentSundayrunreturn stillrequires its own completedperformance andreportednormalnextday recovery before restoration. AdjustSunday if adverseleg/Achilles response is laterreported.
