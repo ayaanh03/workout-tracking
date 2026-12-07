@@ -3811,8 +3811,8 @@
     "temporary_prescription": {
       "decision_id": 532,
       "kind": "gap-return-one-level-below-normal",
-      "status": "prescribed-not-performed",
-      "preview": true,
+      "status": "completed-with-shortened-easy-sections",
+      "preview": false,
       "for_date": "2026-12-06",
       "scheduled_day": "Sunday",
       "template_day": "Friday",
@@ -3920,7 +3920,14 @@
         "completed_sets": 17,
         "local_response": null,
         "decision": "Retain existingreducedreturn dose; no adverse recoveryreport. Review actual leg/Achillesresponse ifsupplied, and requiredreturn recoveryafterrun."
-      }
+      },
+      "completed_on": "2026-12-06",
+      "completion_session_id": "hybrid-2026-10-26-w6-sun-2026-12-06",
+      "completion_decision_id": 534,
+      "actual_ref": "../history/cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run",
+      "actual_work_minutes": 12,
+      "actual_workout_duration_seconds": 1811,
+      "return_tolerance_validated": false
     },
     "last_successful_normal": {
       "date": "2026-11-21",
@@ -3933,209 +3940,212 @@
       "decision_id": 505,
       "qualification_note": "Full3×6 with two displayed2-minute recoveries. All reps pass the one-sided target-plus5seconds criterion and finalRPE7 meets cap. Ordinary recovery assumed good; no extra rest reported. Original target7:10 remains separate from faster actuals."
     },
-    "last_completed": "2026-11-21",
+    "last_completed": "2026-12-06",
     "latest_actual": {
-      "date": "2026-11-21",
-      "session_id": "hybrid-2026-10-26-w4-sat-2026-11-21",
-      "prescription_id": "hybrid-2026-10-26-sat-intervals-504",
-      "source": "../history/cardio-log.md#2026-11-21--hybrid-v11-w4-saturday-longer-intervals",
-      "scheduled_day": "Saturday",
+      "date": "2026-12-06",
+      "session_id": "hybrid-2026-10-26-w6-sun-2026-12-06",
+      "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
+      "source": "../history/cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run",
+      "scheduled_day": "Sunday",
       "legacy_running_track": "friday",
-      "provenance": "Three Apple Fitness screenshots supply interval metrics; athlete confirms work-rep RPE 7/7/7 and total distance 5.1 miles.",
+      "schedule_override_id": "2026-12-05-weather-swap-legs-and-run",
+      "provenance": "Four Apple Fitness screenshots provide summary and interval metrics. Athlete confirms work-rep RPE 7/7 and explains the shorter warmup/cooldown as lack of time. The summary explicitly shows 3.72 mi.",
       "prescribed_pace_seconds_per_mile": 430,
-      "work_minutes": 18,
-      "format": "3x6",
+      "work_minutes": 12,
+      "format": "2x6",
       "rep_paces_seconds_per_mile": [
-        429,
-        414,
-        403
+        405,
+        404
       ],
       "rep_rpe": [
-        7,
         7,
         7
       ],
       "final_rep_rpe": 7,
       "recovery_seconds": [
-        120,
         120
       ],
-      "distance_miles": 5.1,
+      "distance_miles": 3.72,
       "shoe": "Evo SL",
-      "shoe_basis": "Standing sole current pair; athlete confirmed only Evo SL remains on November7. Total5.1mi confirmed for this run.",
-      "duration_seconds_from_segments": 2528,
-      "duration_note": "42:08 summed from displayed intervals, including eight-second open segment. Independent workout-summary and elapsed durations are not supplied.",
+      "shoe_basis": "Standing sole current running pair per November 7 report. Screenshot summary supplies this run’s 3.72 mi.",
+      "workout_duration_seconds": 1811,
+      "elapsed_duration_seconds": 2102,
+      "elapsed_minus_workout_seconds": 291,
+      "duration_seconds_from_segments": 1813,
+      "duration_note": "Summary 30:11, elapsed 35:02. Displayed interval times total 30:13, two seconds above the summary. Preserve both; do not alter recorded segment durations to force agreement.",
       "segments": [
         {
           "segment": "Warmup",
-          "duration_seconds": 600,
-          "displayed_distance": 1.12,
+          "duration_seconds": 443,
+          "displayed_distance": 0.91,
           "distance_unit": "mi",
-          "pace_seconds_per_mile": 532,
-          "average_heart_rate_bpm": 152,
-          "average_power_watts": 215,
-          "average_cadence_spm": 171
+          "pace_seconds_per_mile": 482,
+          "average_heart_rate_bpm": 160,
+          "average_power_watts": 234,
+          "average_cadence_spm": 176
         },
         {
           "segment": "Work 1",
           "duration_seconds": 360,
-          "displayed_distance": 0.84,
+          "displayed_distance": 0.88,
           "distance_unit": "mi",
-          "pace_seconds_per_mile": 429,
-          "average_heart_rate_bpm": 177,
-          "average_power_watts": 282,
-          "average_cadence_spm": 182
+          "pace_seconds_per_mile": 405,
+          "average_heart_rate_bpm": 182,
+          "average_power_watts": 287,
+          "average_cadence_spm": 185
         },
         {
           "segment": "Recovery 1",
           "duration_seconds": 120,
-          "displayed_distance": 0.19,
+          "displayed_distance": 0.18,
           "distance_unit": "mi",
-          "pace_seconds_per_mile": 628,
-          "average_heart_rate_bpm": 172,
-          "average_power_watts": 196,
-          "average_cadence_spm": 166
+          "pace_seconds_per_mile": 645,
+          "average_heart_rate_bpm": 180,
+          "average_power_watts": 178,
+          "average_cadence_spm": 163
         },
         {
           "segment": "Work 2",
           "duration_seconds": 360,
-          "displayed_distance": 0.86,
-          "distance_unit": "mi",
-          "pace_seconds_per_mile": 414,
-          "average_heart_rate_bpm": 180,
-          "average_power_watts": 287,
-          "average_cadence_spm": 182
-        },
-        {
-          "segment": "Recovery 2",
-          "duration_seconds": 120,
-          "displayed_distance": 0.19,
-          "distance_unit": "mi",
-          "pace_seconds_per_mile": 629,
-          "average_heart_rate_bpm": 176,
-          "average_power_watts": 192,
-          "average_cadence_spm": 167
-        },
-        {
-          "segment": "Work 3",
-          "duration_seconds": 360,
           "displayed_distance": 0.89,
           "distance_unit": "mi",
-          "pace_seconds_per_mile": 403,
-          "average_heart_rate_bpm": 184,
-          "average_power_watts": 296,
-          "average_cadence_spm": 184
+          "pace_seconds_per_mile": 404,
+          "average_heart_rate_bpm": 186,
+          "average_power_watts": 292,
+          "average_cadence_spm": 186
         },
         {
           "segment": "Cooldown",
-          "duration_seconds": 600,
-          "displayed_distance": 0.99,
+          "duration_seconds": 530,
+          "displayed_distance": 0.84,
           "distance_unit": "mi",
-          "pace_seconds_per_mile": 605,
-          "average_heart_rate_bpm": 172,
-          "average_power_watts": 200,
-          "average_cadence_spm": 166
-        },
-        {
-          "segment": "Open",
-          "duration_seconds": 8,
-          "displayed_distance": 34,
-          "distance_unit": "ft",
-          "pace_seconds_per_mile": 1152,
-          "average_heart_rate_bpm": 166,
-          "average_power_watts": 194,
-          "average_cadence_spm": 117
+          "pace_seconds_per_mile": 628,
+          "average_heart_rate_bpm": 176,
+          "average_power_watts": 203,
+          "average_cadence_spm": 167
         }
       ],
-      "displayed_segment_distance_sum_miles": 5.086439393939394,
-      "distance_note": "Use athlete-confirmed5.1mi for totals and shoe mileage; displayed segment distances are rounded and their sum is not the measured total.",
-      "average_heart_rate_bpm": 170,
+      "displayed_segment_distance_sum_miles": 3.7,
+      "distance_note": "Use screenshot summary 3.72 mi for totals/shoes. The rounded segment sum of 3.70 mi is not the total-distance measurement.",
+      "average_heart_rate_bpm": 177,
+      "average_power_watts": 243,
+      "average_cadence_spm": 175,
+      "average_pace_seconds_per_mile": 486,
+      "active_calories_kcal": 406,
+      "total_calories_kcal": 452,
       "heart_rate_zones": [
         {
           "zone": 1,
-          "seconds": 16,
-          "displayed_range_bpm": "<137"
+          "seconds": 19,
+          "displayed_range_bpm": "<136"
         },
         {
           "zone": 2,
-          "seconds": 30,
-          "displayed_range_bpm": "138–150"
+          "seconds": 24,
+          "displayed_range_bpm": "137–149"
         },
         {
           "zone": 3,
-          "seconds": 377,
-          "displayed_range_bpm": "151–163"
+          "seconds": 81,
+          "displayed_range_bpm": "150–162"
         },
         {
           "zone": 4,
-          "seconds": 955,
-          "displayed_range_bpm": "164–175"
+          "seconds": 669,
+          "displayed_range_bpm": "163–175"
         },
         {
           "zone": 5,
-          "seconds": 1140,
+          "seconds": 1016,
           "displayed_range_bpm": "176+"
         }
       ],
-      "heart_rate_zone_total_seconds": 2518,
-      "heart_rate_note": "Estimated zone times total41:58, ten seconds less than the displayed interval sum42:08. HR-chart gaps do not establish pauses or extra interval rest. Chart upper-axis192 is not treated as measured peak HR.",
+      "heart_rate_zone_total_seconds": 1809,
+      "heart_rate_note": "Estimated zone times total 30:09, two seconds below summary duration. Chart upper-axis value 190 is not a measured peak. HR is descriptive, not the prescribed effort target.",
+      "mile_splits": [
+        {
+          "split": 1,
+          "duration_seconds": 475,
+          "pace_seconds_per_mile": 475,
+          "average_heart_rate_bpm": 160
+        },
+        {
+          "split": 2,
+          "duration_seconds": 451,
+          "pace_seconds_per_mile": 451,
+          "average_heart_rate_bpm": 181
+        },
+        {
+          "split": 3,
+          "duration_seconds": 429,
+          "pace_seconds_per_mile": 429,
+          "average_heart_rate_bpm": 186
+        },
+        {
+          "split": 4,
+          "partial": true,
+          "duration_seconds": 452,
+          "pace_seconds_per_mile": 624,
+          "average_heart_rate_bpm": 175
+        }
+      ],
+      "weather": {
+        "temperature_f": 48,
+        "humidity_percent": 72,
+        "air_quality_index": 33
+      },
       "surface": null,
       "recovery_mode": null,
       "extra_rest_reported": null,
-      "next_day_recovery": {
-        "status": "observed-good",
-        "decision_id": 506,
-        "recorded_at": "2026-11-22T13:51:27-05:00",
-        "reported_on": "2026-11-22",
-        "observed": true,
-        "observation_type": "athlete-self-report",
-        "report": "Recovery is good generate today",
-        "source": "../history/injury-log.md#2026-11-22--good-recovery-after-saturday",
-        "reason": "Athlete reports good current Sunday general recovery, also supplying next-day general recovery after Saturday’s completed run. No numeric metrics or site-specific symptom clearance are supplied."
+      "pause_placement": null,
+      "pause_review": {
+        "elapsed_minus_workout_seconds": 291,
+        "question_asked": true,
+        "question": "What was your RPE for each of the two six-minute reps? Were the pauses only outside the interval block, or also during/between work reps?",
+        "answer": "7,7",
+        "answer_scope": "Supplies both effort ratings only; pause placement remains unanswered.",
+        "status": "placement-unreported",
+        "interpretation": "The 4:51 elapsed-time gap does not locate pauses. Do not assert extra work-block rest or uninterrupted intervals without the missing detail.",
+        "followup": {
+          "question": "One remaining detail: were any pauses during or between the two work reps, or only outside that interval block?",
+          "answer": null,
+          "status": "unanswered",
+          "decision_id": 534
+        }
       },
+      "prescription_deviation": {
+        "warmup_prescribed_seconds": 600,
+        "warmup_actual_seconds": 443,
+        "cooldown_prescribed_seconds": 600,
+        "cooldown_actual_seconds": 530,
+        "reason": "Had to do short warmup and cooldown because I had no time",
+        "full_prescribed_work_duration_completed": true,
+        "recorded_between_rep_recovery_matches": true,
+        "full_prescribed_easy_sections_completed": false,
+        "note": "Shortened easy sections are recorded as a time constraint. They do not by themselves establish fatigue or failed work-dose tolerance. Work-block continuity and next-day recovery remain separate review items."
+      },
+      "next_day_recovery": null,
       "achilles_response": null,
       "lower_ab_response": null,
       "recovery_decision": {
-        "status": "observed-good",
-        "decision_id": 506,
-        "recorded_at": "2026-11-22T13:51:27-05:00",
-        "reported_on": "2026-11-22",
-        "observed": true,
-        "observation_type": "athlete-self-report",
-        "report": "Recovery is good generate today",
-        "source": "../history/injury-log.md#2026-11-22--good-recovery-after-saturday",
-        "reason": "Athlete reports good current Sunday general recovery, also supplying next-day general recovery after Saturday’s completed run. No numeric metrics or site-specific symptom clearance are supplied."
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 534,
+        "recorded_at": "2026-12-06T21:11:52-05:00",
+        "observed": false,
+        "reason": "Standing athlete default supplies ordinary post-run recovery and Monday planning. The athlete reports shortened easy sections for lack of time, not poor recovery. No observed next-day recovery or site-specific response is supplied; the active return still requires its own reported recovery and interval-continuity review."
       },
-      "recovery_decision_history": [
-        {
-          "status": "assumed-good",
-          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 505,
-          "recorded_at": "2026-11-21T21:00:43-05:00",
-          "observed": false,
-          "reason": "Standing athlete default supplies ordinary post-run recovery and Sunday readiness. No new adverse recovery or symptom report accompanies the completed run; observed next-day recovery and site-specific responses remain unknown."
-        }
-      ]
+      "ordinary_progression_eligible": false
     },
-    "classification": "hit",
+    "classification": "no-count",
     "hits": 0,
     "misses": 0,
     "comfortable_pair": [],
-    "next_day_recovery": {
-      "status": "observed-good",
-      "decision_id": 506,
-      "recorded_at": "2026-11-22T13:51:27-05:00",
-      "reported_on": "2026-11-22",
-      "observed": true,
-      "observation_type": "athlete-self-report",
-      "report": "Recovery is good generate today",
-      "source": "../history/injury-log.md#2026-11-22--good-recovery-after-saturday",
-      "reason": "Athlete reports good current Sunday general recovery, also supplying next-day general recovery after Saturday’s completed run. No numeric metrics or site-specific symptom clearance are supplied."
-    },
+    "next_day_recovery": null,
     "poor_recovery_pattern": [],
     "return": {
       "decision_id": 532,
-      "reviewed_on": "2026-12-05",
+      "reviewed_on": "2026-12-06",
       "for_date": "2026-12-06",
       "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
       "source": "../history/adjustments.md#2026-12-05--swap-weekend-legs-and-run",
@@ -4153,13 +4163,13 @@
         "work_minutes": 12,
         "format": "2x6"
       },
-      "status": "reduced-return-prescribed-not-performed",
+      "status": "reduced-dose-performed-tolerance-pending",
       "normal_dose_validated": false,
       "ordinary_progression_eligible": false,
       "isolated_poor_postrun_recovery_path_established": false,
       "global_fatigue_protocol_started": false,
       "minimum_required_reduced_exposures": 1,
-      "reduced_exposures_completed": 0,
+      "reduced_exposures_completed": 1,
       "on_tolerated_reduced_dose": "Controlled completion of the reduced dose with reported normal next-day recovery permits at most one restored level next time, toward3×6. Restoration remains no-credit and requires intended-normal-dose validation before subsequent full normal sessions count. Assumed planning readiness cannot certify return tolerance; missing recovery keeps review pending.",
       "on_poor_tolerance": "Hold lower or omit and reassess; symptoms override the timetable. No automatic restoration.",
       "normal_validation_requirement": "Controlled full intended normal dose plus reported normal next-day recovery; keep pending if evidence is missing.",
@@ -4169,187 +4179,169 @@
         "misses": 0,
         "comfortable_pair": [],
         "action": "Counts already cleared; remain zero. No credit/source reused."
-      }
+      },
+      "review_decision_id": 534,
+      "last_return_attempt": "2026-12-06",
+      "last_return_session_id": "hybrid-2026-10-26-w6-sun-2026-12-06",
+      "last_return_actual_ref": "../history/cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run",
+      "well_recovered_reduced_exposures": 0,
+      "next_day_recovery": null,
+      "pending_evidence": [
+        "Whether pauses occurred during/between work reps",
+        "Reported normal next-day recovery"
+      ],
+      "current_attempt": {
+        "work_minutes": 12,
+        "format": "2x6",
+        "rep_paces_seconds_per_mile": [
+          405,
+          404
+        ],
+        "rep_rpe": [
+          7,
+          7
+        ],
+        "recorded_recovery_seconds": [
+          120
+        ],
+        "easy_sections_shortened_for_time": true,
+        "interval_continuity_confirmed": null,
+        "controlled_full_work_and_recovery_validated": false
+      },
+      "review_note": "Keep the original pre-interruption November 21 reference and 15-day return trigger. Updating last_completed to December 6 does not erase the saved path. One reduced exposure is performed, but tolerance is not yet validated. No isolated poor-recovery or global-fatigue protocol is created."
     },
     "pending_validation": {
       "decision_id": 532,
       "for_date": "2026-12-06",
       "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
-      "status": "pending-reduced-return-performance-and-recovery",
+      "status": "pending-interval-continuity-and-reported-next-day-recovery",
       "type": "reduced-return-dose-tolerance",
       "ordinary_progression_eligible": false,
-      "required_evidence": "Complete2×6at controlled effort and review reported normal next-day recovery before any one-level restoration. Assumed readiness alone is insufficient; missing recovery leaves review pending. The reduced dose cannot validate the saved normal3×6.",
+      "required_evidence": "Clarify work-block pause placement and obtain the reported normal next-day response before any one-level restoration. Missing evidence keeps return review pending; the reduced dose cannot validate the saved normal 3×6.",
       "normal_dose_validation_still_required": true,
-      "source": "../history/adjustments.md#2026-12-05--swap-weekend-legs-and-run",
-      "actual": null,
-      "next_day_recovery": null
+      "source": "../history/cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run",
+      "actual": {
+        "date": "2026-12-06",
+        "session_id": "hybrid-2026-10-26-w6-sun-2026-12-06",
+        "source": "../history/cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run",
+        "work_minutes": 12,
+        "format": "2x6",
+        "rep_paces_seconds_per_mile": [
+          405,
+          404
+        ],
+        "rep_rpe": [
+          7,
+          7
+        ],
+        "recorded_recovery_seconds": [
+          120
+        ],
+        "summary_distance_miles": 3.72,
+        "full_work_duration_completed": true,
+        "interval_continuity_confirmed": null,
+        "easy_sections_shortened_for_time": true
+      },
+      "next_day_recovery": null,
+      "review_decision_id": 534,
+      "reviewed_on": "2026-12-06"
     },
     "carried_adjustment": null,
     "classification_review": {
-      "decision_id": 505,
-      "classified_on": "2026-11-21",
-      "status": "classified",
-      "classification": "hit",
-      "source_session_id": "hybrid-2026-10-26-w4-sat-2026-11-21",
+      "decision_id": 534,
+      "reviewed_on": "2026-12-06",
+      "session_id": "hybrid-2026-10-26-w6-sun-2026-12-06",
+      "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
+      "status": "return-work-no-ordinary-credit-tolerance-pending",
+      "classification": "no-count",
+      "classification_reason": "prescribed-reduced-return",
       "prescribed_target_seconds_per_mile": 430,
+      "pace_pass_cutoff_seconds_per_mile": 435,
       "pace_offsets_seconds_per_mile": [
-        -1,
-        -16,
-        -27
+        -25,
+        -26
       ],
       "rep_pace_checks_passed": [
         true,
-        true,
         true
       ],
-      "full_work_confirmed": true,
-      "displayed_recoveries_seconds": [
-        120,
+      "full_work_completed": true,
+      "recorded_recovery_seconds": [
         120
       ],
-      "extra_rest_reported": null,
       "effort_cap_exceeded": false,
       "final_rep_rpe": 7,
-      "comfortable_effort_threshold_met": false,
-      "recovery_evidence": {
-        "status": "observed-good",
-        "decision_id": 506,
-        "recorded_at": "2026-11-22T13:51:27-05:00",
-        "reported_on": "2026-11-22",
-        "observed": true,
-        "observation_type": "athlete-self-report",
-        "report": "Recovery is good generate today",
-        "source": "../history/injury-log.md#2026-11-22--good-recovery-after-saturday",
-        "reason": "Athlete reports good current Sunday general recovery, also supplying next-day general recovery after Saturday’s completed run. No numeric metrics or site-specific symptom clearance are supplied."
+      "rpe_cap": 7,
+      "ordinary_progression_eligible": false,
+      "pace_increase_earned": false,
+      "work_minute_increase_earned": false,
+      "hit_count_before": 0,
+      "hit_count_after": 0,
+      "miss_count_before": 0,
+      "miss_count_after": 0,
+      "extra_rest_reported": null,
+      "interval_continuity_status": "pending-pause-placement",
+      "next_day_recovery": null,
+      "return_tolerance_status": "pending-interval-continuity-and-reported-next-day-recovery",
+      "easy_section_deviation": {
+        "warmup_prescribed_seconds": 600,
+        "warmup_actual_seconds": 443,
+        "cooldown_prescribed_seconds": 600,
+        "cooldown_actual_seconds": 530,
+        "reason": "Had to do short warmup and cooldown because I had no time",
+        "full_prescribed_work_duration_completed": true,
+        "recorded_between_rep_recovery_matches": true,
+        "full_prescribed_easy_sections_completed": false,
+        "note": "Shortened easy sections are recorded as a time constraint. They do not by themselves establish fatigue or failed work-dose tolerance. Work-block continuity and next-day recovery remain separate review items."
       },
-      "reason": "All18work minutes and both2-minute recoveries completed. Paces7:09/6:54/6:43 pass7:15-or-faster; RPE7/7/7 meets the final cap. First eligible hit since November14 no-count. HR gaps alone do not establish extra rest or invalidate supplied interval pace/dose.",
-      "recovery_evidence_history": [
-        {
-          "status": "assumed-good",
-          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 505,
-          "recorded_at": "2026-11-21T21:00:43-05:00",
-          "observed": false,
-          "reason": "Standing athlete default supplies ordinary post-run recovery and Sunday readiness. No new adverse recovery or symptom report accompanies the completed run; observed next-day recovery and site-specific responses remain unknown."
-        }
-      ],
-      "recovery_review_decision_id": 506
+      "recovery_basis": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 534,
+        "recorded_at": "2026-12-06T21:11:52-05:00",
+        "observed": false,
+        "reason": "Standing athlete default supplies ordinary post-run recovery and Monday planning. The athlete reports shortened easy sections for lack of time, not poor recovery. No observed next-day recovery or site-specific response is supplied; the active return still requires its own reported recovery and interval-continuity review."
+      },
+      "reason": "Both 6-minute work bouts and the displayed 2-minute recovery completed. Paces 6:45/6:44 pass the one-sided 7:15-or-faster criterion; RPE 7/7 meets the cap. This was a prescribed reduced return, so it earns no ordinary hit or pace award regardless of the faster paces. Short easy sections for time are not an automatic work-dose failure. Pause placement within the elapsed-time gap and the required reported normal next-day response remain unresolved before restoration."
     },
     "next_action": {
-      "decision_id": 532,
-      "kind": "gap-return-one-level-below-normal",
-      "status": "prescribed-not-performed",
-      "preview": true,
-      "for_date": "2026-12-06",
-      "scheduled_day": "Sunday",
-      "template_day": "Friday",
-      "schedule_override_id": "2026-12-05-weather-swap-legs-and-run",
-      "rescheduled_from": "2026-12-05",
-      "rescheduled_from_prescription_id": "hybrid-2026-10-26-sat-intervals-530",
-      "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
-      "pace_seconds_per_mile": 430,
-      "work_minutes": 12,
-      "format": "2x6",
-      "rpe_cap": 7,
-      "recovery_seconds": 120,
-      "recovery_count": 1,
-      "warmup_seconds": 600,
-      "optional_extra_warmup_seconds": 300,
-      "cooldown_seconds": 600,
-      "total_planned_seconds": 2040,
-      "workout_file": "runs/2026-12-06.workout",
-      "work_pace_alert_seconds_per_mile": [
-        425,
-        435
-      ],
+      "decision_id": 534,
+      "action": "review-return-tolerance-before-restoration",
+      "status": "conditional-next-matching-exposure-not-prescribed",
+      "candidate_date": "2026-12-12",
+      "scheduled_day": "Saturday",
+      "source": "../history/cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run",
+      "source_session_id": "hybrid-2026-10-26-w6-sun-2026-12-06",
       "normal_prescription_preserved": {
         "pace_seconds_per_mile": 430,
         "work_minutes": 18,
         "format": "3x6"
       },
-      "ordinary_progression_eligible": false,
-      "test_selected": false,
+      "current_return_dose": {
+        "pace_seconds_per_mile": 430,
+        "work_minutes": 12,
+        "format": "2x6"
+      },
+      "conditional_restoration": {
+        "pace_seconds_per_mile": 430,
+        "work_minutes": 18,
+        "format": "3x6",
+        "ordinary_progression_eligible": false,
+        "condition": "Controlled work-block continuity and reported normal next-day recovery confirmed; no active adverse response."
+      },
+      "if_missing_or_uncertain": "Keep return review pending; no automatic restoration. Review or repeat an appropriate reduced dose at the next prescription.",
+      "if_poor_response": "Hold lower or omit and reassess.",
       "recovery_basis": {
         "status": "assumed-good",
         "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-        "decision_id": 533,
-        "recorded_at": "2026-12-05T19:39:42-05:00",
+        "decision_id": 534,
+        "recorded_at": "2026-12-06T21:11:52-05:00",
         "observed": false,
-        "reason": "Standing athlete default supplies ordinary post-leg recovery and Sunday planning. This completed log supplies no new adverse recovery, observed next-day response or site-specific ab/Achilles report. Preserve local limits and the separate run-return validation requirements.",
-        "for_date": "2026-12-06"
+        "reason": "Standing athlete default supplies ordinary post-run recovery and Monday planning. The athlete reports shortened easy sections for lack of time, not poor recovery. No observed next-day recovery or site-specific response is supplied; the active return still requires its own reported recovery and interval-continuity review."
       },
-      "mileage_check": {
-        "decision_id": 532,
-        "week": "W6",
-        "range_start": "2026-11-30",
-        "range_end": "2026-12-06",
-        "confirmed_running_miles": 4.42,
-        "estimated_complete_week_miles": 8.682653898768809,
-        "upper_complete_week_miles": 9.290588235294116,
-        "limit_miles": 15,
-        "status": "actual-tuesday-plus-issued-sunday-reduced-return",
-        "source": "../history/cardio-log.md#2026-12-05--move-longer-run-to-sunday",
-        "assumptions": "Tuesday confirmed4.42mi plus Sunday2×6at7:10, one2-minute recovery and10-minute warmup/cooldown. Easy sections budgeted at8:30/mi; upper allowance includes five extra warmup minutes and7:05 work alert edge. No future mileage is logged."
-      },
-      "source": "../history/cardio-log.md#2026-12-05--move-longer-run-to-sunday",
-      "source_session_id": "hybrid-2026-10-26-w4-sat-2026-11-21",
-      "reason": "Weather swap moves the longer run to December6,15days after its last completed exposure. Apply the explicit15–28-day one-level-reduction rule. PriorNovember29pre-run tiredness remains historical and resolved; weather is not new fatigue.",
-      "return_review": {
-        "decision_id": 532,
-        "reviewed_on": "2026-12-05",
-        "for_date": "2026-12-06",
-        "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
-        "source": "../history/adjustments.md#2026-12-05--swap-weekend-legs-and-run",
-        "last_completed_longer_run": "2026-11-21",
-        "gap_days": 15,
-        "reason": "Weather swap moves the longer run to December6,15days after its last completed exposure. Apply the explicit15–28-day one-level-reduction rule. PriorNovember29pre-run tiredness remains historical and resolved; weather is not new fatigue.",
-        "rule": "../program/run-return.md#missed-work-illness-and-return",
-        "intended_normal": {
-          "pace_seconds_per_mile": 430,
-          "work_minutes": 18,
-          "format": "3x6"
-        },
-        "initial_return_dose": {
-          "pace_seconds_per_mile": 430,
-          "work_minutes": 12,
-          "format": "2x6"
-        },
-        "status": "reduced-return-prescribed-not-performed",
-        "normal_dose_validated": false,
-        "ordinary_progression_eligible": false,
-        "isolated_poor_postrun_recovery_path_established": false,
-        "global_fatigue_protocol_started": false,
-        "minimum_required_reduced_exposures": 1,
-        "reduced_exposures_completed": 0,
-        "on_tolerated_reduced_dose": "Controlled completion of the reduced dose with reported normal next-day recovery permits at most one restored level next time, toward3×6. Restoration remains no-credit and requires intended-normal-dose validation before subsequent full normal sessions count. Assumed planning readiness cannot certify return tolerance; missing recovery keeps review pending.",
-        "on_poor_tolerance": "Hold lower or omit and reassess; symptoms override the timetable. No automatic restoration.",
-        "normal_validation_requirement": "Controlled full intended normal dose plus reported normal next-day recovery; keep pending if evidence is missing.",
-        "pace_note": "Start no faster than7:10/mi and slow to respectRPE≤7. Appropriate slowing alone is not failure of dose tolerance; save a slower target if needed."
-      },
-      "action": "one-level-reduced-return-after-15-day-gap",
-      "next_step": "Controlled completion of the reduced dose with reported normal next-day recovery permits at most one restored level next time, toward3×6. Restoration remains no-credit and requires intended-normal-dose validation before subsequent full normal sessions count. Assumed planning readiness cannot certify return tolerance; missing recovery keeps review pending.",
-      "recovery_basis_history": [
-        {
-          "status": "assumed-good",
-          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 532,
-          "recorded_at": "2026-12-05T17:40:07-05:00",
-          "observed": false,
-          "for_date": "2026-12-06",
-          "reason": "Standing default supports planning Sunday’s reduced return run. Saturday legs are not yet performed; actual lower-body response may revise Sunday. No observed future recovery is inferred."
-        }
-      ],
-      "review_decision_id": 533,
-      "reviewed_on": "2026-12-05",
-      "post_leg_review": {
-        "date": "2026-12-05",
-        "decision_id": 533,
-        "session_id": "hybrid-2026-10-26-w6-sat-2026-12-05",
-        "source": "../history/lifting-log.md#2026-12-05--hybrid-v11-w6-saturday-legs-moved-from-sunday",
-        "completed_sets": 17,
-        "local_response": null,
-        "decision": "Retain existingreducedreturn dose; no adverse recoveryreport. Review actual leg/Achillesresponse ifsupplied, and requiredreturn recoveryafterrun."
-      }
+      "reason": "Both 6-minute work bouts and the displayed 2-minute recovery completed. Paces 6:45/6:44 pass the one-sided 7:15-or-faster criterion; RPE 7/7 meets the cap. This was a prescribed reduced return, so it earns no ordinary hit or pace award regardless of the faster paces. Short easy sections for time are not an automatic work-dose failure. Pause placement within the elapsed-time gap and the required reported normal next-day response remain unresolved before restoration.",
+      "prescription_id": null,
+      "workout_file": null
     },
     "pace_adjustment_history": [
       {
@@ -4887,8 +4879,8 @@
       {
         "decision_id": 532,
         "kind": "gap-return-one-level-below-normal",
-        "status": "prescribed-not-performed",
-        "preview": true,
+        "status": "completed-with-shortened-easy-sections",
+        "preview": false,
         "for_date": "2026-12-06",
         "scheduled_day": "Sunday",
         "template_day": "Friday",
@@ -4996,7 +4988,11 @@
           "completed_sets": 17,
           "local_response": null,
           "decision": "Retain existingreducedreturn dose; no adverse recoveryreport. Review actual leg/Achillesresponse ifsupplied, and requiredreturn recoveryafterrun."
-        }
+        },
+        "completed_on": "2026-12-06",
+        "completion_session_id": "hybrid-2026-10-26-w6-sun-2026-12-06",
+        "completion_decision_id": 534,
+        "actual_ref": "../history/cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run"
       }
     ],
     "actual_history": [
@@ -5453,6 +5449,189 @@
           "source": "../history/cardio-log.md#2026-11-14--saturday-distance-and-effort-confirmed",
           "scope": "Confirms completed distance and all three work-rep RPEs. Does not revise the same-day poor-recovery report or provide a new recovery update."
         }
+      },
+      {
+        "date": "2026-11-21",
+        "session_id": "hybrid-2026-10-26-w4-sat-2026-11-21",
+        "prescription_id": "hybrid-2026-10-26-sat-intervals-504",
+        "source": "../history/cardio-log.md#2026-11-21--hybrid-v11-w4-saturday-longer-intervals",
+        "scheduled_day": "Saturday",
+        "legacy_running_track": "friday",
+        "provenance": "Three Apple Fitness screenshots supply interval metrics; athlete confirms work-rep RPE 7/7/7 and total distance 5.1 miles.",
+        "prescribed_pace_seconds_per_mile": 430,
+        "work_minutes": 18,
+        "format": "3x6",
+        "rep_paces_seconds_per_mile": [
+          429,
+          414,
+          403
+        ],
+        "rep_rpe": [
+          7,
+          7,
+          7
+        ],
+        "final_rep_rpe": 7,
+        "recovery_seconds": [
+          120,
+          120
+        ],
+        "distance_miles": 5.1,
+        "shoe": "Evo SL",
+        "shoe_basis": "Standing sole current pair; athlete confirmed only Evo SL remains on November7. Total5.1mi confirmed for this run.",
+        "duration_seconds_from_segments": 2528,
+        "duration_note": "42:08 summed from displayed intervals, including eight-second open segment. Independent workout-summary and elapsed durations are not supplied.",
+        "segments": [
+          {
+            "segment": "Warmup",
+            "duration_seconds": 600,
+            "displayed_distance": 1.12,
+            "distance_unit": "mi",
+            "pace_seconds_per_mile": 532,
+            "average_heart_rate_bpm": 152,
+            "average_power_watts": 215,
+            "average_cadence_spm": 171
+          },
+          {
+            "segment": "Work 1",
+            "duration_seconds": 360,
+            "displayed_distance": 0.84,
+            "distance_unit": "mi",
+            "pace_seconds_per_mile": 429,
+            "average_heart_rate_bpm": 177,
+            "average_power_watts": 282,
+            "average_cadence_spm": 182
+          },
+          {
+            "segment": "Recovery 1",
+            "duration_seconds": 120,
+            "displayed_distance": 0.19,
+            "distance_unit": "mi",
+            "pace_seconds_per_mile": 628,
+            "average_heart_rate_bpm": 172,
+            "average_power_watts": 196,
+            "average_cadence_spm": 166
+          },
+          {
+            "segment": "Work 2",
+            "duration_seconds": 360,
+            "displayed_distance": 0.86,
+            "distance_unit": "mi",
+            "pace_seconds_per_mile": 414,
+            "average_heart_rate_bpm": 180,
+            "average_power_watts": 287,
+            "average_cadence_spm": 182
+          },
+          {
+            "segment": "Recovery 2",
+            "duration_seconds": 120,
+            "displayed_distance": 0.19,
+            "distance_unit": "mi",
+            "pace_seconds_per_mile": 629,
+            "average_heart_rate_bpm": 176,
+            "average_power_watts": 192,
+            "average_cadence_spm": 167
+          },
+          {
+            "segment": "Work 3",
+            "duration_seconds": 360,
+            "displayed_distance": 0.89,
+            "distance_unit": "mi",
+            "pace_seconds_per_mile": 403,
+            "average_heart_rate_bpm": 184,
+            "average_power_watts": 296,
+            "average_cadence_spm": 184
+          },
+          {
+            "segment": "Cooldown",
+            "duration_seconds": 600,
+            "displayed_distance": 0.99,
+            "distance_unit": "mi",
+            "pace_seconds_per_mile": 605,
+            "average_heart_rate_bpm": 172,
+            "average_power_watts": 200,
+            "average_cadence_spm": 166
+          },
+          {
+            "segment": "Open",
+            "duration_seconds": 8,
+            "displayed_distance": 34,
+            "distance_unit": "ft",
+            "pace_seconds_per_mile": 1152,
+            "average_heart_rate_bpm": 166,
+            "average_power_watts": 194,
+            "average_cadence_spm": 117
+          }
+        ],
+        "displayed_segment_distance_sum_miles": 5.086439393939394,
+        "distance_note": "Use athlete-confirmed5.1mi for totals and shoe mileage; displayed segment distances are rounded and their sum is not the measured total.",
+        "average_heart_rate_bpm": 170,
+        "heart_rate_zones": [
+          {
+            "zone": 1,
+            "seconds": 16,
+            "displayed_range_bpm": "<137"
+          },
+          {
+            "zone": 2,
+            "seconds": 30,
+            "displayed_range_bpm": "138–150"
+          },
+          {
+            "zone": 3,
+            "seconds": 377,
+            "displayed_range_bpm": "151–163"
+          },
+          {
+            "zone": 4,
+            "seconds": 955,
+            "displayed_range_bpm": "164–175"
+          },
+          {
+            "zone": 5,
+            "seconds": 1140,
+            "displayed_range_bpm": "176+"
+          }
+        ],
+        "heart_rate_zone_total_seconds": 2518,
+        "heart_rate_note": "Estimated zone times total41:58, ten seconds less than the displayed interval sum42:08. HR-chart gaps do not establish pauses or extra interval rest. Chart upper-axis192 is not treated as measured peak HR.",
+        "surface": null,
+        "recovery_mode": null,
+        "extra_rest_reported": null,
+        "next_day_recovery": {
+          "status": "observed-good",
+          "decision_id": 506,
+          "recorded_at": "2026-11-22T13:51:27-05:00",
+          "reported_on": "2026-11-22",
+          "observed": true,
+          "observation_type": "athlete-self-report",
+          "report": "Recovery is good generate today",
+          "source": "../history/injury-log.md#2026-11-22--good-recovery-after-saturday",
+          "reason": "Athlete reports good current Sunday general recovery, also supplying next-day general recovery after Saturday’s completed run. No numeric metrics or site-specific symptom clearance are supplied."
+        },
+        "achilles_response": null,
+        "lower_ab_response": null,
+        "recovery_decision": {
+          "status": "observed-good",
+          "decision_id": 506,
+          "recorded_at": "2026-11-22T13:51:27-05:00",
+          "reported_on": "2026-11-22",
+          "observed": true,
+          "observation_type": "athlete-self-report",
+          "report": "Recovery is good generate today",
+          "source": "../history/injury-log.md#2026-11-22--good-recovery-after-saturday",
+          "reason": "Athlete reports good current Sunday general recovery, also supplying next-day general recovery after Saturday’s completed run. No numeric metrics or site-specific symptom clearance are supplied."
+        },
+        "recovery_decision_history": [
+          {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 505,
+            "recorded_at": "2026-11-21T21:00:43-05:00",
+            "observed": false,
+            "reason": "Standing athlete default supplies ordinary post-run recovery and Sunday readiness. No new adverse recovery or symptom report accompanies the completed run; observed next-day recovery and site-specific responses remain unknown."
+          }
+        ]
       }
     ],
     "decision_history": [
@@ -5580,6 +5759,14 @@
         "action": "reschedule-and-apply15-day-gap-reduction",
         "reason": "Weather swap moves the longer run to December6,15days after its last completed exposure. Apply the explicit15–28-day one-level-reduction rule. PriorNovember29pre-run tiredness remains historical and resolved; weather is not new fatigue.",
         "classification": null
+      },
+      {
+        "decision_id": 534,
+        "date": "2026-12-06",
+        "session_id": "hybrid-2026-10-26-w6-sun-2026-12-06",
+        "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
+        "classification": "no-count",
+        "reason": "Reduced return 2×6 completed at 6:45/6:44, RPE 7/7; no ordinary credit. Easy sections shortened for time; pause placement and reported next-day recovery remain pending for restoration."
       }
     ],
     "schedule": {
@@ -6245,6 +6432,122 @@
         },
         "action": "repeat-prior-normal-dose-for-validation",
         "next_step": "Complete controlled dose and report normal next-day recovery; no hit for this validation session."
+      },
+      {
+        "decision_id": 532,
+        "kind": "gap-return-one-level-below-normal",
+        "status": "prescribed-not-performed",
+        "preview": true,
+        "for_date": "2026-12-06",
+        "scheduled_day": "Sunday",
+        "template_day": "Friday",
+        "schedule_override_id": "2026-12-05-weather-swap-legs-and-run",
+        "rescheduled_from": "2026-12-05",
+        "rescheduled_from_prescription_id": "hybrid-2026-10-26-sat-intervals-530",
+        "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
+        "pace_seconds_per_mile": 430,
+        "work_minutes": 12,
+        "format": "2x6",
+        "rpe_cap": 7,
+        "recovery_seconds": 120,
+        "recovery_count": 1,
+        "warmup_seconds": 600,
+        "optional_extra_warmup_seconds": 300,
+        "cooldown_seconds": 600,
+        "total_planned_seconds": 2040,
+        "workout_file": "runs/2026-12-06.workout",
+        "work_pace_alert_seconds_per_mile": [
+          425,
+          435
+        ],
+        "normal_prescription_preserved": {
+          "pace_seconds_per_mile": 430,
+          "work_minutes": 18,
+          "format": "3x6"
+        },
+        "ordinary_progression_eligible": false,
+        "test_selected": false,
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 533,
+          "recorded_at": "2026-12-05T19:39:42-05:00",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary post-leg recovery and Sunday planning. This completed log supplies no new adverse recovery, observed next-day response or site-specific ab/Achilles report. Preserve local limits and the separate run-return validation requirements.",
+          "for_date": "2026-12-06"
+        },
+        "mileage_check": {
+          "decision_id": 532,
+          "week": "W6",
+          "range_start": "2026-11-30",
+          "range_end": "2026-12-06",
+          "confirmed_running_miles": 4.42,
+          "estimated_complete_week_miles": 8.682653898768809,
+          "upper_complete_week_miles": 9.290588235294116,
+          "limit_miles": 15,
+          "status": "actual-tuesday-plus-issued-sunday-reduced-return",
+          "source": "../history/cardio-log.md#2026-12-05--move-longer-run-to-sunday",
+          "assumptions": "Tuesday confirmed4.42mi plus Sunday2×6at7:10, one2-minute recovery and10-minute warmup/cooldown. Easy sections budgeted at8:30/mi; upper allowance includes five extra warmup minutes and7:05 work alert edge. No future mileage is logged."
+        },
+        "source": "../history/cardio-log.md#2026-12-05--move-longer-run-to-sunday",
+        "source_session_id": "hybrid-2026-10-26-w4-sat-2026-11-21",
+        "reason": "Weather swap moves the longer run to December6,15days after its last completed exposure. Apply the explicit15–28-day one-level-reduction rule. PriorNovember29pre-run tiredness remains historical and resolved; weather is not new fatigue.",
+        "return_review": {
+          "decision_id": 532,
+          "reviewed_on": "2026-12-05",
+          "for_date": "2026-12-06",
+          "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
+          "source": "../history/adjustments.md#2026-12-05--swap-weekend-legs-and-run",
+          "last_completed_longer_run": "2026-11-21",
+          "gap_days": 15,
+          "reason": "Weather swap moves the longer run to December6,15days after its last completed exposure. Apply the explicit15–28-day one-level-reduction rule. PriorNovember29pre-run tiredness remains historical and resolved; weather is not new fatigue.",
+          "rule": "../program/run-return.md#missed-work-illness-and-return",
+          "intended_normal": {
+            "pace_seconds_per_mile": 430,
+            "work_minutes": 18,
+            "format": "3x6"
+          },
+          "initial_return_dose": {
+            "pace_seconds_per_mile": 430,
+            "work_minutes": 12,
+            "format": "2x6"
+          },
+          "status": "reduced-return-prescribed-not-performed",
+          "normal_dose_validated": false,
+          "ordinary_progression_eligible": false,
+          "isolated_poor_postrun_recovery_path_established": false,
+          "global_fatigue_protocol_started": false,
+          "minimum_required_reduced_exposures": 1,
+          "reduced_exposures_completed": 0,
+          "on_tolerated_reduced_dose": "Controlled completion of the reduced dose with reported normal next-day recovery permits at most one restored level next time, toward3×6. Restoration remains no-credit and requires intended-normal-dose validation before subsequent full normal sessions count. Assumed planning readiness cannot certify return tolerance; missing recovery keeps review pending.",
+          "on_poor_tolerance": "Hold lower or omit and reassess; symptoms override the timetable. No automatic restoration.",
+          "normal_validation_requirement": "Controlled full intended normal dose plus reported normal next-day recovery; keep pending if evidence is missing.",
+          "pace_note": "Start no faster than7:10/mi and slow to respectRPE≤7. Appropriate slowing alone is not failure of dose tolerance; save a slower target if needed."
+        },
+        "action": "one-level-reduced-return-after-15-day-gap",
+        "next_step": "Controlled completion of the reduced dose with reported normal next-day recovery permits at most one restored level next time, toward3×6. Restoration remains no-credit and requires intended-normal-dose validation before subsequent full normal sessions count. Assumed planning readiness cannot certify return tolerance; missing recovery keeps review pending.",
+        "recovery_basis_history": [
+          {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 532,
+            "recorded_at": "2026-12-05T17:40:07-05:00",
+            "observed": false,
+            "for_date": "2026-12-06",
+            "reason": "Standing default supports planning Sunday’s reduced return run. Saturday legs are not yet performed; actual lower-body response may revise Sunday. No observed future recovery is inferred."
+          }
+        ],
+        "review_decision_id": 533,
+        "reviewed_on": "2026-12-05",
+        "post_leg_review": {
+          "date": "2026-12-05",
+          "decision_id": 533,
+          "session_id": "hybrid-2026-10-26-w6-sat-2026-12-05",
+          "source": "../history/lifting-log.md#2026-12-05--hybrid-v11-w6-saturday-legs-moved-from-sunday",
+          "completed_sets": 17,
+          "local_response": null,
+          "decision": "Retain existingreducedreturn dose; no adverse recoveryreport. Review actual leg/Achillesresponse ifsupplied, and requiredreturn recoveryafterrun."
+        }
       }
     ],
     "counter_reset": {
@@ -6330,6 +6633,56 @@
           "reason": "Explicit sleep deprivation and under-recovery make this session ineligible for ordinary progression; no hit or miss is awarded."
         },
         "reason": "Full3×6 at433/426/426s/mi and finalRPE7 meet pace and effort limits. Explicit poor current readiness still takes precedence: no-count, no new hit/miss or progression. The confirmation does not resolve sleep deprivation or establish next-day recovery."
+      },
+      {
+        "decision_id": 505,
+        "classified_on": "2026-11-21",
+        "status": "classified",
+        "classification": "hit",
+        "source_session_id": "hybrid-2026-10-26-w4-sat-2026-11-21",
+        "prescribed_target_seconds_per_mile": 430,
+        "pace_offsets_seconds_per_mile": [
+          -1,
+          -16,
+          -27
+        ],
+        "rep_pace_checks_passed": [
+          true,
+          true,
+          true
+        ],
+        "full_work_confirmed": true,
+        "displayed_recoveries_seconds": [
+          120,
+          120
+        ],
+        "extra_rest_reported": null,
+        "effort_cap_exceeded": false,
+        "final_rep_rpe": 7,
+        "comfortable_effort_threshold_met": false,
+        "recovery_evidence": {
+          "status": "observed-good",
+          "decision_id": 506,
+          "recorded_at": "2026-11-22T13:51:27-05:00",
+          "reported_on": "2026-11-22",
+          "observed": true,
+          "observation_type": "athlete-self-report",
+          "report": "Recovery is good generate today",
+          "source": "../history/injury-log.md#2026-11-22--good-recovery-after-saturday",
+          "reason": "Athlete reports good current Sunday general recovery, also supplying next-day general recovery after Saturday’s completed run. No numeric metrics or site-specific symptom clearance are supplied."
+        },
+        "reason": "All18work minutes and both2-minute recoveries completed. Paces7:09/6:54/6:43 pass7:15-or-faster; RPE7/7/7 meets the final cap. First eligible hit since November14 no-count. HR gaps alone do not establish extra rest or invalidate supplied interval pace/dose.",
+        "recovery_evidence_history": [
+          {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 505,
+            "recorded_at": "2026-11-21T21:00:43-05:00",
+            "observed": false,
+            "reason": "Standing athlete default supplies ordinary post-run recovery and Sunday readiness. No new adverse recovery or symptom report accompanies the completed run; observed next-day recovery and site-specific responses remain unknown."
+          }
+        ],
+        "recovery_review_decision_id": 506
       }
     ],
     "current_readiness_issue": null,
@@ -6384,51 +6737,125 @@
       }
     ],
     "completed_prescription": {
-      "decision_id": 504,
-      "policy_id": "2026-11-03-pace-first",
-      "action": "hold-normal-pace-and-minutes",
-      "status": "completed",
+      "decision_id": 532,
+      "kind": "gap-return-one-level-below-normal",
+      "status": "completed-with-shortened-easy-sections",
       "preview": false,
-      "for_date": "2026-11-21",
-      "prescription_id": "hybrid-2026-10-26-sat-intervals-504",
+      "for_date": "2026-12-06",
+      "scheduled_day": "Sunday",
+      "template_day": "Friday",
+      "schedule_override_id": "2026-12-05-weather-swap-legs-and-run",
+      "rescheduled_from": "2026-12-05",
+      "rescheduled_from_prescription_id": "hybrid-2026-10-26-sat-intervals-530",
+      "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
       "pace_seconds_per_mile": 430,
-      "work_minutes": 18,
-      "format": "3x6",
+      "work_minutes": 12,
+      "format": "2x6",
       "rpe_cap": 7,
       "recovery_seconds": 120,
-      "recovery_count": 2,
-      "warmup_minutes": 10,
-      "optional_extra_warmup_minutes": 5,
-      "cooldown_minutes": 10,
-      "total_minutes": 42,
-      "workout_file": "runs/2026-11-21.workout",
-      "source_session_id": "hybrid-2026-10-26-w3-sat-2026-11-14",
-      "source_prescription_id": "hybrid-2026-10-26-sat-intervals-489",
-      "new_progression_source_consumed": false,
+      "recovery_count": 1,
+      "warmup_seconds": 600,
+      "optional_extra_warmup_seconds": 300,
+      "cooldown_seconds": 600,
+      "total_planned_seconds": 2040,
+      "workout_file": "runs/2026-12-06.workout",
+      "work_pace_alert_seconds_per_mile": [
+        425,
+        435
+      ],
+      "normal_prescription_preserved": {
+        "pace_seconds_per_mile": 430,
+        "work_minutes": 18,
+        "format": "3x6"
+      },
+      "ordinary_progression_eligible": false,
+      "test_selected": false,
       "recovery_basis": {
         "status": "assumed-good",
         "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-        "decision_id": 504,
-        "recorded_at": "2026-11-20T19:34:29-05:00",
-        "for_date": "2026-11-21",
+        "decision_id": 533,
+        "recorded_at": "2026-12-05T19:39:42-05:00",
         "observed": false,
-        "reason": "Standing athlete default supplies ordinary post-Friday recovery and Saturday readiness. Friday completion and bike RPE 3 are reported; no new general recovery or site-specific symptom response is supplied. Existing local limits remain."
+        "reason": "Standing athlete default supplies ordinary post-leg recovery and Sunday planning. This completed log supplies no new adverse recovery, observed next-day response or site-specific ab/Achilles report. Preserve local limits and the separate run-return validation requirements.",
+        "for_date": "2026-12-06"
       },
       "mileage_check": {
-        "week": "W4",
-        "range_start": "2026-11-16",
-        "range_end": "2026-11-22",
-        "actual_miles": 4.38,
-        "estimated_planned_miles": 9.71515731874145,
-        "upper_planned_miles": 10.332941176470587,
+        "decision_id": 532,
+        "week": "W6",
+        "range_start": "2026-11-30",
+        "range_end": "2026-12-06",
+        "confirmed_running_miles": 4.42,
+        "estimated_complete_week_miles": 8.682653898768809,
+        "upper_complete_week_miles": 9.290588235294116,
         "limit_miles": 15,
-        "status": "actual-plus-plan-below-limit",
-        "assumptions": "Tuesday confirmed4.38mi plus Saturday18workmin at7:10/mi and24easymin budgeted at8:30/mi. Upper uses7:05work pace and five extra warmup minutes. No future completed run or shoe mileage."
+        "status": "actual-tuesday-plus-issued-sunday-reduced-return",
+        "source": "../history/cardio-log.md#2026-12-05--move-longer-run-to-sunday",
+        "assumptions": "Tuesday confirmed4.42mi plus Sunday2×6at7:10, one2-minute recovery and10-minute warmup/cooldown. Easy sections budgeted at8:30/mi; upper allowance includes five extra warmup minutes and7:05 work alert edge. No future mileage is logged."
       },
-      "reason": "Hold normal7:10/mi and3×6 after the November14 no-count for explicit sleep deprivation/under-recovery. Current acute hold is resolved for planning; use ordinary recovery assumption without changing the historical classification. No new hit, miss, pace/minute award, reused November7 source or early test. Calendar ceiling does not force progression.",
-      "completed_on": "2026-11-21",
-      "completion_session_id": "hybrid-2026-10-26-w4-sat-2026-11-21",
-      "completion_decision_id": 505
+      "source": "../history/cardio-log.md#2026-12-05--move-longer-run-to-sunday",
+      "source_session_id": "hybrid-2026-10-26-w4-sat-2026-11-21",
+      "reason": "Weather swap moves the longer run to December6,15days after its last completed exposure. Apply the explicit15–28-day one-level-reduction rule. PriorNovember29pre-run tiredness remains historical and resolved; weather is not new fatigue.",
+      "return_review": {
+        "decision_id": 532,
+        "reviewed_on": "2026-12-05",
+        "for_date": "2026-12-06",
+        "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
+        "source": "../history/adjustments.md#2026-12-05--swap-weekend-legs-and-run",
+        "last_completed_longer_run": "2026-11-21",
+        "gap_days": 15,
+        "reason": "Weather swap moves the longer run to December6,15days after its last completed exposure. Apply the explicit15–28-day one-level-reduction rule. PriorNovember29pre-run tiredness remains historical and resolved; weather is not new fatigue.",
+        "rule": "../program/run-return.md#missed-work-illness-and-return",
+        "intended_normal": {
+          "pace_seconds_per_mile": 430,
+          "work_minutes": 18,
+          "format": "3x6"
+        },
+        "initial_return_dose": {
+          "pace_seconds_per_mile": 430,
+          "work_minutes": 12,
+          "format": "2x6"
+        },
+        "status": "reduced-return-prescribed-not-performed",
+        "normal_dose_validated": false,
+        "ordinary_progression_eligible": false,
+        "isolated_poor_postrun_recovery_path_established": false,
+        "global_fatigue_protocol_started": false,
+        "minimum_required_reduced_exposures": 1,
+        "reduced_exposures_completed": 0,
+        "on_tolerated_reduced_dose": "Controlled completion of the reduced dose with reported normal next-day recovery permits at most one restored level next time, toward3×6. Restoration remains no-credit and requires intended-normal-dose validation before subsequent full normal sessions count. Assumed planning readiness cannot certify return tolerance; missing recovery keeps review pending.",
+        "on_poor_tolerance": "Hold lower or omit and reassess; symptoms override the timetable. No automatic restoration.",
+        "normal_validation_requirement": "Controlled full intended normal dose plus reported normal next-day recovery; keep pending if evidence is missing.",
+        "pace_note": "Start no faster than7:10/mi and slow to respectRPE≤7. Appropriate slowing alone is not failure of dose tolerance; save a slower target if needed."
+      },
+      "recovery_basis_history": [
+        {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 532,
+          "recorded_at": "2026-12-05T17:40:07-05:00",
+          "observed": false,
+          "for_date": "2026-12-06",
+          "reason": "Standing default supports planning Sunday’s reduced return run. Saturday legs are not yet performed; actual lower-body response may revise Sunday. No observed future recovery is inferred."
+        }
+      ],
+      "review_decision_id": 533,
+      "reviewed_on": "2026-12-05",
+      "post_leg_review": {
+        "date": "2026-12-05",
+        "decision_id": 533,
+        "session_id": "hybrid-2026-10-26-w6-sat-2026-12-05",
+        "source": "../history/lifting-log.md#2026-12-05--hybrid-v11-w6-saturday-legs-moved-from-sunday",
+        "completed_sets": 17,
+        "local_response": null,
+        "decision": "Retain existingreducedreturn dose; no adverse recoveryreport. Review actual leg/Achillesresponse ifsupplied, and requiredreturn recoveryafterrun."
+      },
+      "completed_on": "2026-12-06",
+      "completion_session_id": "hybrid-2026-10-26-w6-sun-2026-12-06",
+      "completion_decision_id": 534,
+      "actual_ref": "../history/cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run",
+      "actual_work_minutes": 12,
+      "actual_workout_duration_seconds": 1811,
+      "return_tolerance_validated": false
     },
     "assessment_boundary_reviews": [
       {
@@ -6664,6 +7091,120 @@
         "superseded_on": "2026-12-05",
         "supersession_decision_id": 532,
         "superseded_by_prescription_id": "hybrid-2026-10-26-sun-intervals-532"
+      },
+      {
+        "decision_id": 532,
+        "kind": "gap-return-one-level-below-normal",
+        "status": "prescribed-not-performed",
+        "preview": true,
+        "for_date": "2026-12-06",
+        "scheduled_day": "Sunday",
+        "template_day": "Friday",
+        "schedule_override_id": "2026-12-05-weather-swap-legs-and-run",
+        "rescheduled_from": "2026-12-05",
+        "rescheduled_from_prescription_id": "hybrid-2026-10-26-sat-intervals-530",
+        "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
+        "pace_seconds_per_mile": 430,
+        "work_minutes": 12,
+        "format": "2x6",
+        "rpe_cap": 7,
+        "recovery_seconds": 120,
+        "recovery_count": 1,
+        "warmup_seconds": 600,
+        "optional_extra_warmup_seconds": 300,
+        "cooldown_seconds": 600,
+        "total_planned_seconds": 2040,
+        "workout_file": "runs/2026-12-06.workout",
+        "work_pace_alert_seconds_per_mile": [
+          425,
+          435
+        ],
+        "normal_prescription_preserved": {
+          "pace_seconds_per_mile": 430,
+          "work_minutes": 18,
+          "format": "3x6"
+        },
+        "ordinary_progression_eligible": false,
+        "test_selected": false,
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 533,
+          "recorded_at": "2026-12-05T19:39:42-05:00",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary post-leg recovery and Sunday planning. This completed log supplies no new adverse recovery, observed next-day response or site-specific ab/Achilles report. Preserve local limits and the separate run-return validation requirements.",
+          "for_date": "2026-12-06"
+        },
+        "mileage_check": {
+          "decision_id": 532,
+          "week": "W6",
+          "range_start": "2026-11-30",
+          "range_end": "2026-12-06",
+          "confirmed_running_miles": 4.42,
+          "estimated_complete_week_miles": 8.682653898768809,
+          "upper_complete_week_miles": 9.290588235294116,
+          "limit_miles": 15,
+          "status": "actual-tuesday-plus-issued-sunday-reduced-return",
+          "source": "../history/cardio-log.md#2026-12-05--move-longer-run-to-sunday",
+          "assumptions": "Tuesday confirmed4.42mi plus Sunday2×6at7:10, one2-minute recovery and10-minute warmup/cooldown. Easy sections budgeted at8:30/mi; upper allowance includes five extra warmup minutes and7:05 work alert edge. No future mileage is logged."
+        },
+        "source": "../history/cardio-log.md#2026-12-05--move-longer-run-to-sunday",
+        "source_session_id": "hybrid-2026-10-26-w4-sat-2026-11-21",
+        "reason": "Weather swap moves the longer run to December6,15days after its last completed exposure. Apply the explicit15–28-day one-level-reduction rule. PriorNovember29pre-run tiredness remains historical and resolved; weather is not new fatigue.",
+        "return_review": {
+          "decision_id": 532,
+          "reviewed_on": "2026-12-05",
+          "for_date": "2026-12-06",
+          "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
+          "source": "../history/adjustments.md#2026-12-05--swap-weekend-legs-and-run",
+          "last_completed_longer_run": "2026-11-21",
+          "gap_days": 15,
+          "reason": "Weather swap moves the longer run to December6,15days after its last completed exposure. Apply the explicit15–28-day one-level-reduction rule. PriorNovember29pre-run tiredness remains historical and resolved; weather is not new fatigue.",
+          "rule": "../program/run-return.md#missed-work-illness-and-return",
+          "intended_normal": {
+            "pace_seconds_per_mile": 430,
+            "work_minutes": 18,
+            "format": "3x6"
+          },
+          "initial_return_dose": {
+            "pace_seconds_per_mile": 430,
+            "work_minutes": 12,
+            "format": "2x6"
+          },
+          "status": "reduced-return-prescribed-not-performed",
+          "normal_dose_validated": false,
+          "ordinary_progression_eligible": false,
+          "isolated_poor_postrun_recovery_path_established": false,
+          "global_fatigue_protocol_started": false,
+          "minimum_required_reduced_exposures": 1,
+          "reduced_exposures_completed": 0,
+          "on_tolerated_reduced_dose": "Controlled completion of the reduced dose with reported normal next-day recovery permits at most one restored level next time, toward3×6. Restoration remains no-credit and requires intended-normal-dose validation before subsequent full normal sessions count. Assumed planning readiness cannot certify return tolerance; missing recovery keeps review pending.",
+          "on_poor_tolerance": "Hold lower or omit and reassess; symptoms override the timetable. No automatic restoration.",
+          "normal_validation_requirement": "Controlled full intended normal dose plus reported normal next-day recovery; keep pending if evidence is missing.",
+          "pace_note": "Start no faster than7:10/mi and slow to respectRPE≤7. Appropriate slowing alone is not failure of dose tolerance; save a slower target if needed."
+        },
+        "recovery_basis_history": [
+          {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 532,
+            "recorded_at": "2026-12-05T17:40:07-05:00",
+            "observed": false,
+            "for_date": "2026-12-06",
+            "reason": "Standing default supports planning Sunday’s reduced return run. Saturday legs are not yet performed; actual lower-body response may revise Sunday. No observed future recovery is inferred."
+          }
+        ],
+        "review_decision_id": 533,
+        "reviewed_on": "2026-12-05",
+        "post_leg_review": {
+          "date": "2026-12-05",
+          "decision_id": 533,
+          "session_id": "hybrid-2026-10-26-w6-sat-2026-12-05",
+          "source": "../history/lifting-log.md#2026-12-05--hybrid-v11-w6-saturday-legs-moved-from-sunday",
+          "completed_sets": 17,
+          "local_response": null,
+          "decision": "Retain existingreducedreturn dose; no adverse recoveryreport. Review actual leg/Achillesresponse ifsupplied, and requiredreturn recoveryafterrun."
+        }
       }
     ],
     "return_history": [
@@ -6713,6 +7254,44 @@
         "normal_dose_validated": false,
         "supersession_decision_id": 532,
         "superseded_by_prescription_id": "hybrid-2026-10-26-sun-intervals-532"
+      },
+      {
+        "decision_id": 532,
+        "reviewed_on": "2026-12-05",
+        "for_date": "2026-12-06",
+        "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
+        "source": "../history/adjustments.md#2026-12-05--swap-weekend-legs-and-run",
+        "last_completed_longer_run": "2026-11-21",
+        "gap_days": 15,
+        "reason": "Weather swap moves the longer run to December6,15days after its last completed exposure. Apply the explicit15–28-day one-level-reduction rule. PriorNovember29pre-run tiredness remains historical and resolved; weather is not new fatigue.",
+        "rule": "../program/run-return.md#missed-work-illness-and-return",
+        "intended_normal": {
+          "pace_seconds_per_mile": 430,
+          "work_minutes": 18,
+          "format": "3x6"
+        },
+        "initial_return_dose": {
+          "pace_seconds_per_mile": 430,
+          "work_minutes": 12,
+          "format": "2x6"
+        },
+        "status": "reduced-return-prescribed-not-performed",
+        "normal_dose_validated": false,
+        "ordinary_progression_eligible": false,
+        "isolated_poor_postrun_recovery_path_established": false,
+        "global_fatigue_protocol_started": false,
+        "minimum_required_reduced_exposures": 1,
+        "reduced_exposures_completed": 0,
+        "on_tolerated_reduced_dose": "Controlled completion of the reduced dose with reported normal next-day recovery permits at most one restored level next time, toward3×6. Restoration remains no-credit and requires intended-normal-dose validation before subsequent full normal sessions count. Assumed planning readiness cannot certify return tolerance; missing recovery keeps review pending.",
+        "on_poor_tolerance": "Hold lower or omit and reassess; symptoms override the timetable. No automatic restoration.",
+        "normal_validation_requirement": "Controlled full intended normal dose plus reported normal next-day recovery; keep pending if evidence is missing.",
+        "pace_note": "Start no faster than7:10/mi and slow to respectRPE≤7. Appropriate slowing alone is not failure of dose tolerance; save a slower target if needed.",
+        "counter_review": {
+          "hits": 0,
+          "misses": 0,
+          "comfortable_pair": [],
+          "action": "Counts already cleared; remain zero. No credit/source reused."
+        }
       }
     ],
     "pending_validation_history": [
@@ -6729,6 +7308,81 @@
         "next_day_recovery": null,
         "supersession_decision_id": 532,
         "superseded_by_prescription_id": "hybrid-2026-10-26-sun-intervals-532"
+      },
+      {
+        "decision_id": 532,
+        "for_date": "2026-12-06",
+        "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
+        "status": "pending-reduced-return-performance-and-recovery",
+        "type": "reduced-return-dose-tolerance",
+        "ordinary_progression_eligible": false,
+        "required_evidence": "Complete2×6at controlled effort and review reported normal next-day recovery before any one-level restoration. Assumed readiness alone is insufficient; missing recovery leaves review pending. The reduced dose cannot validate the saved normal3×6.",
+        "normal_dose_validation_still_required": true,
+        "source": "../history/adjustments.md#2026-12-05--swap-weekend-legs-and-run",
+        "actual": null,
+        "next_day_recovery": null
+      }
+    ],
+    "next_day_recovery_history": [
+      {
+        "status": "observed-good",
+        "decision_id": 506,
+        "recorded_at": "2026-11-22T13:51:27-05:00",
+        "reported_on": "2026-11-22",
+        "observed": true,
+        "observation_type": "athlete-self-report",
+        "report": "Recovery is good generate today",
+        "source": "../history/injury-log.md#2026-11-22--good-recovery-after-saturday",
+        "reason": "Athlete reports good current Sunday general recovery, also supplying next-day general recovery after Saturday’s completed run. No numeric metrics or site-specific symptom clearance are supplied."
+      }
+    ],
+    "completed_prescription_history": [
+      {
+        "decision_id": 504,
+        "policy_id": "2026-11-03-pace-first",
+        "action": "hold-normal-pace-and-minutes",
+        "status": "completed",
+        "preview": false,
+        "for_date": "2026-11-21",
+        "prescription_id": "hybrid-2026-10-26-sat-intervals-504",
+        "pace_seconds_per_mile": 430,
+        "work_minutes": 18,
+        "format": "3x6",
+        "rpe_cap": 7,
+        "recovery_seconds": 120,
+        "recovery_count": 2,
+        "warmup_minutes": 10,
+        "optional_extra_warmup_minutes": 5,
+        "cooldown_minutes": 10,
+        "total_minutes": 42,
+        "workout_file": "runs/2026-11-21.workout",
+        "source_session_id": "hybrid-2026-10-26-w3-sat-2026-11-14",
+        "source_prescription_id": "hybrid-2026-10-26-sat-intervals-489",
+        "new_progression_source_consumed": false,
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 504,
+          "recorded_at": "2026-11-20T19:34:29-05:00",
+          "for_date": "2026-11-21",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary post-Friday recovery and Saturday readiness. Friday completion and bike RPE 3 are reported; no new general recovery or site-specific symptom response is supplied. Existing local limits remain."
+        },
+        "mileage_check": {
+          "week": "W4",
+          "range_start": "2026-11-16",
+          "range_end": "2026-11-22",
+          "actual_miles": 4.38,
+          "estimated_planned_miles": 9.71515731874145,
+          "upper_planned_miles": 10.332941176470587,
+          "limit_miles": 15,
+          "status": "actual-plus-plan-below-limit",
+          "assumptions": "Tuesday confirmed4.38mi plus Saturday18workmin at7:10/mi and24easymin budgeted at8:30/mi. Upper uses7:05work pace and five extra warmup minutes. No future completed run or shoe mileage."
+        },
+        "reason": "Hold normal7:10/mi and3×6 after the November14 no-count for explicit sleep deprivation/under-recovery. Current acute hold is resolved for planning; use ordinary recovery assumption without changing the historical classification. No new hit, miss, pace/minute award, reused November7 source or early test. Calendar ceiling does not force progression.",
+        "completed_on": "2026-11-21",
+        "completion_session_id": "hybrid-2026-10-26-w4-sat-2026-11-21",
+        "completion_decision_id": 505
       }
     ]
   },
@@ -7065,8 +7719,8 @@
       },
       "pending_validation": {
         "decision_id": 525,
-        "status": "lifting-supported-running-performance-pending",
-        "reviewed_on": "2026-12-05",
+        "status": "lifting-supported-reduced-running-completed-tolerance-pending",
+        "reviewed_on": "2026-12-06",
         "source_session_id": "hybrid-2026-10-26-w6-wed-2026-12-02-bike",
         "completed_minutes": 25,
         "previous_validated_normal_minutes": 25,
@@ -7132,11 +7786,14 @@
         },
         "running": {
           "date": "2026-12-06",
-          "status": "unperformed",
-          "performance": null,
+          "session_id": "hybrid-2026-10-26-w6-sun-2026-12-06",
           "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
+          "source": "../history/cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run",
           "rescheduled_from": "2026-12-05",
-          "note": "Sunday reduced return after weather swap and15-daygap; no running performance or bike-duration award yet."
+          "status": "reduced-return-work-completed-tolerance-review-pending",
+          "performance": "Both 6-minute reps completed at 6:45/6:44, RPE 7/7, with a displayed 2-minute recovery. Easy sections shortened for time. Work-block pause placement and the required next-day response remain unresolved.",
+          "full_normal_running_dose": false,
+          "next_day_recovery": null
         },
         "recovery_basis": {
           "status": "observed-good",
@@ -7150,7 +7807,7 @@
           "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
           "numeric_metrics": null
         },
-        "reason": "Thursday lifting performance and recovery are supported. The subsequent longer run is now scheduledSundayDecember6 as2×6gap-return; it is unperformed. Preserve established25-minute bike tolerance; no new duration award.",
+        "reason": "Thursday lifting is supported. The subsequent Sunday reduced run meets displayed work and effort requirements, but pause placement and reported next-day response remain unresolved. Preserve previously validated normal 25-minute tolerance; no additional bike-duration award.",
         "recovery_basis_history": [
           {
             "status": "assumed-good",
@@ -7173,8 +7830,8 @@
           "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
           "numeric_metrics": null
         },
-        "recovery_followup_note": "Dated bike/Thursday recovery observations are unchanged. Running follow-up moves toSunday; Saturday legs may affect its response and require separate review.",
-        "review_decision_id": 532
+        "recovery_followup_note": "Dated bike and Thursday recovery observations remain unchanged. This Sunday run report supplies performance, not observed next-day recovery or full normal-run validation.",
+        "review_decision_id": 534
       },
       "next_action": {
         "decision_id": 525,
@@ -8876,6 +9533,119 @@
           },
           "recovery_followup_note": "December4 good general recovery confirms the next-day response after the completed Thursday lift. Keep December3 as Wednesday bike’s own next-day recovery report. Saturday running remains unperformed; no new duration validation or award.",
           "review_decision_id": 529
+        },
+        {
+          "decision_id": 525,
+          "status": "lifting-supported-running-performance-pending",
+          "reviewed_on": "2026-12-05",
+          "source_session_id": "hybrid-2026-10-26-w6-wed-2026-12-02-bike",
+          "completed_minutes": 25,
+          "previous_validated_normal_minutes": 25,
+          "previous_validation_decision_id": 505,
+          "numeric_rpe": null,
+          "reported_zone": "Z2",
+          "lifting": {
+            "date": "2026-12-03",
+            "session_id": "hybrid-2026-10-26-w6-thu-2026-12-03",
+            "prescription_id": "hybrid-2026-10-26-thu-upper-b-525",
+            "status": "completed-acceptable-performance",
+            "source": "../history/lifting-log.md#2026-12-03--hybrid-v11-w6-thursday-upper-b",
+            "working_sets": 20,
+            "all_sets_in_range": true,
+            "all_sets_meet_effort_or_more_reserve": true,
+            "performance": "All 20 Upper B sets meet their rep ranges and effort targets or more reserve. Preacher first set and row later set improve; no comparable persistent priority-lift decline. First-set RIR changes are recorded separately. No new adverse response reported.",
+            "recovery_basis": {
+              "status": "observed-good",
+              "decision_id": 529,
+              "reported_on": "2026-12-04",
+              "recorded_at": "2026-12-04T18:48:55-05:00",
+              "observed": true,
+              "observation_type": "athlete-self-report",
+              "report": "Recovery is good publish today but I have no time to bike",
+              "source": "../history/injury-log.md#2026-12-04--good-recovery-after-thursday",
+              "reason": "Good current Friday general recovery and next-day general recovery after Thursday’s 20-set Upper B. Bike omission is explicitly due to time availability; no adverse recovery, numeric metrics or new site-specific clearance supplied.",
+              "numeric_metrics": null
+            },
+            "recovery_basis_history": [
+              {
+                "status": "assumed-good",
+                "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+                "decision_id": 527,
+                "recorded_at": "2026-12-03T20:18:19-05:00",
+                "observed": false,
+                "reason": "Standing athlete default supplies ordinary post-session recovery and Friday readiness. Earlier December 3 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+              }
+            ],
+            "next_day_recovery": {
+              "status": "observed-good",
+              "decision_id": 529,
+              "reported_on": "2026-12-04",
+              "recorded_at": "2026-12-04T18:48:55-05:00",
+              "observed": true,
+              "observation_type": "athlete-self-report",
+              "report": "Recovery is good publish today but I have no time to bike",
+              "source": "../history/injury-log.md#2026-12-04--good-recovery-after-thursday",
+              "reason": "Good current Friday general recovery and next-day general recovery after Thursday’s 20-set Upper B. Bike omission is explicitly due to time availability; no adverse recovery, numeric metrics or new site-specific clearance supplied.",
+              "numeric_metrics": null
+            },
+            "recovery_followup": {
+              "status": "observed-good",
+              "decision_id": 529,
+              "reported_on": "2026-12-04",
+              "recorded_at": "2026-12-04T18:48:55-05:00",
+              "observed": true,
+              "observation_type": "athlete-self-report",
+              "report": "Recovery is good publish today but I have no time to bike",
+              "source": "../history/injury-log.md#2026-12-04--good-recovery-after-thursday",
+              "reason": "Good current Friday general recovery and next-day general recovery after Thursday’s 20-set Upper B. Bike omission is explicitly due to time availability; no adverse recovery, numeric metrics or new site-specific clearance supplied.",
+              "numeric_metrics": null
+            }
+          },
+          "running": {
+            "date": "2026-12-06",
+            "status": "unperformed",
+            "performance": null,
+            "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
+            "rescheduled_from": "2026-12-05",
+            "note": "Sunday reduced return after weather swap and15-daygap; no running performance or bike-duration award yet."
+          },
+          "recovery_basis": {
+            "status": "observed-good",
+            "decision_id": 526,
+            "reported_on": "2026-12-03",
+            "recorded_at": "2026-12-03T18:51:23-05:00",
+            "observed": true,
+            "observation_type": "athlete-self-report",
+            "report": "Generate today. Recovery is good",
+            "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
+            "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
+            "numeric_metrics": null
+          },
+          "reason": "Thursday lifting performance and recovery are supported. The subsequent longer run is now scheduledSundayDecember6 as2×6gap-return; it is unperformed. Preserve established25-minute bike tolerance; no new duration award.",
+          "recovery_basis_history": [
+            {
+              "status": "assumed-good",
+              "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+              "decision_id": 525,
+              "recorded_at": "2026-12-02T20:32:45-05:00",
+              "observed": false,
+              "reason": "Standing athlete default supplies ordinary post-session recovery and Thursday readiness. Earlier December 2 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+            }
+          ],
+          "next_day_recovery": {
+            "status": "observed-good",
+            "decision_id": 526,
+            "reported_on": "2026-12-03",
+            "recorded_at": "2026-12-03T18:51:23-05:00",
+            "observed": true,
+            "observation_type": "athlete-self-report",
+            "report": "Generate today. Recovery is good",
+            "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
+            "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
+            "numeric_metrics": null
+          },
+          "recovery_followup_note": "Dated bike/Thursday recovery observations are unchanged. Running follow-up moves toSunday; Saturday legs may affect its response and require separate review.",
+          "review_decision_id": 532
         }
       ],
       "recovery_decision_history": [
@@ -11129,17 +11899,18 @@
     "scope": "Tuesday and Friday independently. Pace-first progression replaces calendar speed waits and automatic minutes-first priority. Normal recovery, effort caps, return/assessment, mileage and relevant symptom/tolerance checks remain."
   },
   "current_week_mileage_review": {
-    "decision_id": 532,
+    "decision_id": 534,
     "week": "W6",
     "range_start": "2026-11-30",
     "range_end": "2026-12-06",
-    "confirmed_running_miles": 4.42,
-    "estimated_complete_week_miles": 8.682653898768809,
-    "upper_complete_week_miles": 9.290588235294116,
+    "confirmed_running_miles": 8.14,
+    "estimated_complete_week_miles": 8.14,
+    "upper_complete_week_miles": 8.14,
+    "known_running_work_minutes": 24,
     "limit_miles": 15,
-    "status": "actual-tuesday-plus-issued-sunday-reduced-return",
-    "source": "../history/cardio-log.md#2026-12-05--move-longer-run-to-sunday",
-    "assumptions": "Tuesday confirmed4.42mi plus Sunday2×6at7:10, one2-minute recovery and10-minute warmup/cooldown. Easy sections budgeted at8:30/mi; upper allowance includes five extra warmup minutes and7:05 work alert edge. No future mileage is logged."
+    "status": "completed-week-confirmed-actuals-below-limit",
+    "source": "../history/cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run",
+    "assumptions": "Both W6 runs have confirmed totals: Tuesday 4.42 plus Sunday 3.72 = 8.14 mi. No planned or rounded-segment mileage added. W7 running remains unprescribed and needs its own future whole-week budget."
   },
   "current_week_mileage_review_history": [
     {
@@ -11224,6 +11995,19 @@
       "status": "actual-tuesday-plus-issued-saturday-validation",
       "source": "../history/cardio-log.md#2026-12-04--preview-saturday-longer-dose-validation",
       "assumptions": "10-minute warmup, 10-minute cooldown, two 2-minute recoveries. Easy segments budgeted at 8:30/mi; upper allowance includes an optional extra 5-minute warmup and the 7:05/mi fast alert edge. Actual running mileage remains the controlling total. Tuesday uses confirmed 4.42 mi. Saturday is now prescribed as a preview, not completed mileage."
+    },
+    {
+      "decision_id": 532,
+      "week": "W6",
+      "range_start": "2026-11-30",
+      "range_end": "2026-12-06",
+      "confirmed_running_miles": 4.42,
+      "estimated_complete_week_miles": 8.682653898768809,
+      "upper_complete_week_miles": 9.290588235294116,
+      "limit_miles": 15,
+      "status": "actual-tuesday-plus-issued-sunday-reduced-return",
+      "source": "../history/cardio-log.md#2026-12-05--move-longer-run-to-sunday",
+      "assumptions": "Tuesday confirmed4.42mi plus Sunday2×6at7:10, one2-minute recovery and10-minute warmup/cooldown. Easy sections budgeted at8:30/mi; upper allowance includes five extra warmup minutes and7:05 work alert edge. No future mileage is logged."
     }
   ]
 }

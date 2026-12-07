@@ -80,33 +80,52 @@
           180,
           240
         ],
-        "decision_id": 521,
+        "decision_id": 534,
         "action": "increase-ordinary-top-set",
-        "status": "earned-for-next-exposure",
+        "status": "prescribed-not-performed",
         "for_date": "2026-12-07",
         "scheduled_day": "Monday",
         "template_day": "Monday",
-        "load": null,
+        "load": 152.5,
         "units": "lb",
         "source": "../history/lifting-log.md#2026-11-30--hybrid-v11-w6-monday-upper-a",
-        "reason": "November 30: 150×6 at RIR 2, performing the increase applied in #520. This new full normal top set earns 152.5 lb next matching Monday, or 155 if +2.5 total is unavailable. Keep actual load 150; new source remains unused until prescribed.",
+        "reason": "November 30: 150×6 at RIR 2 earns one ordinary top-set increase. Apply 152.5 lb to this December 7 preview, or 155 lb only if +2.5 lb total is unavailable. This consumes the November 30 source once; actual load remains 150 until performed.",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 521,
-          "recorded_at": "2026-11-30T20:35:58-05:00",
+          "decision_id": 534,
+          "recorded_at": "2026-12-06T21:12:37-05:00",
+          "for_date": "2026-12-07",
           "observed": false,
-          "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+          "reason": "Standing default supplies ordinary Monday readiness; no new adverse recovery report accompanies the December 6 run. Monday remains a preview. The separate longer-run return still needs its own next-day recovery evidence and does not create a lifting-return or global-fatigue restriction. Existing local limits remain."
         },
         "preferred_load_lb": 152.5,
         "fallback_load_lb": 155,
         "fallback_condition": "Use 155 lb only if +2.5 lb total is unavailable.",
         "increment_lb": 2.5,
         "increment_availability": "unreported",
-        "application_status": "earned-not-yet-prescribed-or-performed",
+        "application_status": "applied-to-prescription-not-performed",
         "qualification_source_session_id": "hybrid-2026-10-26-w6-mon-2026-11-30",
-        "qualification_source_consumed": false,
-        "calibration": "If the smallest increment prevents four reps at 2 RIR, use a smaller increment if available or hold 150 and review."
+        "qualification_source_consumed": true,
+        "calibration": "If the smallest increment prevents four reps at 2 RIR, use a smaller increment if available or hold 150 and review.",
+        "dose_kind": "normal",
+        "prescription_id": "hybrid-2026-10-26-mon-upper-a-534",
+        "preview": true,
+        "prescription_source": "../history/adjustments.md#2026-12-06--log-return-run-and-preview-monday",
+        "recovery_basis_history": [
+          {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 521,
+            "recorded_at": "2026-11-30T20:35:58-05:00",
+            "observed": false,
+            "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+          }
+        ],
+        "qualification_source_applied_prescription_id": "hybrid-2026-10-26-mon-upper-a-534",
+        "qualification_source_applied_on": "2026-12-06",
+        "qualification_source_application_decision_id": 534,
+        "next_heavy_single_week": "W9"
       },
       "actual_history": [
         {
@@ -536,6 +555,48 @@
           "qualification_source_applied_prescription_id": "hybrid-2026-10-26-mon-upper-a-520",
           "qualification_source_applied_on": "2026-11-30",
           "qualification_source_application_decision_id": 520
+        },
+        {
+          "stage": "D",
+          "sets": 1,
+          "rep_range": [
+            4,
+            6
+          ],
+          "rir_by_set": [
+            "2"
+          ],
+          "rest_seconds": [
+            180,
+            240
+          ],
+          "decision_id": 521,
+          "action": "increase-ordinary-top-set",
+          "status": "earned-for-next-exposure",
+          "for_date": "2026-12-07",
+          "scheduled_day": "Monday",
+          "template_day": "Monday",
+          "load": null,
+          "units": "lb",
+          "source": "../history/lifting-log.md#2026-11-30--hybrid-v11-w6-monday-upper-a",
+          "reason": "November 30: 150×6 at RIR 2, performing the increase applied in #520. This new full normal top set earns 152.5 lb next matching Monday, or 155 if +2.5 total is unavailable. Keep actual load 150; new source remains unused until prescribed.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 521,
+            "recorded_at": "2026-11-30T20:35:58-05:00",
+            "observed": false,
+            "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+          },
+          "preferred_load_lb": 152.5,
+          "fallback_load_lb": 155,
+          "fallback_condition": "Use 155 lb only if +2.5 lb total is unavailable.",
+          "increment_lb": 2.5,
+          "increment_availability": "unreported",
+          "application_status": "earned-not-yet-prescribed-or-performed",
+          "qualification_source_session_id": "hybrid-2026-10-26-w6-mon-2026-11-30",
+          "qualification_source_consumed": false,
+          "calibration": "If the smallest increment prevents four reps at 2 RIR, use a smaller increment if available or hold 150 and review."
         }
       ],
       "ordinary_exposure_count": 5,
@@ -611,8 +672,8 @@
           }
         }
       ],
-      "qualifying_exposures": 1,
-      "note": "November 30: 150×6 at RIR 2, performing the increase applied in #520. This new full normal top set earns 152.5 lb next matching Monday, or 155 if +2.5 total is unavailable. Keep actual load 150; new source remains unused until prescribed.",
+      "qualifying_exposures": 0,
+      "note": "November 30: 150×6 at RIR 2 earns one ordinary top-set increase. Apply 152.5 lb to this December 7 preview, or 155 lb only if +2.5 lb total is unavailable. This consumes the November 30 source once; actual load remains 150 until performed.",
       "progression_review": {
         "decision_id": 521,
         "date": "2026-11-30",
@@ -626,63 +687,18 @@
         "qualifying_exposures": 1,
         "required_qualifying_exposures": 1,
         "load_increase_earned": true,
-        "reason": "November 30: 150×6 at RIR 2, performing the increase applied in #520. This new full normal top set earns 152.5 lb next matching Monday, or 155 if +2.5 total is unavailable. Keep actual load 150; new source remains unused until prescribed."
-      },
-      "first_set_anchor": {
-        "date": "2026-11-30",
-        "session_id": "hybrid-2026-10-26-w6-mon-2026-11-30",
-        "source": "../history/lifting-log.md#2026-11-30--hybrid-v11-w6-monday-upper-a",
-        "stage": "D",
-        "load": 150,
-        "reps": 6,
-        "rir": 2,
-        "equipment": "Barbell and incline bench",
-        "setup": null,
-        "rep_range": [
-          4,
-          6
-        ],
-        "prescribed_sets": 1,
-        "prescribed_rir_by_set": [
-          "2"
-        ],
-        "rest_seconds": [
-          180,
-          240
-        ],
-        "actual_rest_seconds": null,
-        "note": "New reference after changed load or first-set RIR. Actual rest/setup remains unreported; compare only matching conditions."
-      },
-      "comparable_sessions": [
-        {
-          "date": "2026-11-30",
-          "session_id": "hybrid-2026-10-26-w6-mon-2026-11-30",
-          "source": "../history/lifting-log.md#2026-11-30--hybrid-v11-w6-monday-upper-a",
-          "stage": "D",
-          "sets": [
-            {
-              "load": 150,
-              "reps": 6,
-              "rir": 2
-            }
-          ],
-          "first_set_rir": 2,
-          "prescribed_rir_by_set": [
-            "2"
-          ],
-          "rep_range": [
-            4,
-            6
-          ],
-          "rest_seconds": [
-            180,
-            240
-          ],
-          "actual_rest_seconds": null,
-          "setup_change_reported": null,
-          "classification": "new-reference"
+        "reason": "November 30: 150×6 at RIR 2, performing the increase applied in #520. This new full normal top set earns 152.5 lb next matching Monday, or 155 if +2.5 total is unavailable. Keep actual load 150; new source remains unused until prescribed.",
+        "award_application": {
+          "decision_id": 534,
+          "date": "2026-12-06",
+          "for_date": "2026-12-07",
+          "prescription_id": "hybrid-2026-10-26-mon-upper-a-534",
+          "status": "applied-not-performed",
+          "source_consumed": true
         }
-      ],
+      },
+      "first_set_anchor": null,
+      "comparable_sessions": [],
       "deferred_normal_action_history": [
         {
           "decision_id": 510,
@@ -736,6 +752,15 @@
           "previous_count": 1,
           "new_count": 0,
           "reason": "Apply the independently earned November 24 increase once after current recovery is confirmed; reset before the changed-load exposure. No higher actual inferred."
+        },
+        {
+          "decision_id": 534,
+          "date": "2026-12-06",
+          "effective_for_date": "2026-12-07",
+          "effective_prescription_id": "hybrid-2026-10-26-mon-upper-a-534",
+          "previous_count": 1,
+          "new_count": 0,
+          "reason": "Apply the independently earned November 30 increase once to normal-D Monday. Reset before the changed-load exposure; preserve the performed 150 lb actual."
         }
       ],
       "progression_review_history": [
@@ -773,6 +798,21 @@
             "status": "applied-not-performed",
             "source_consumed": true
           }
+        },
+        {
+          "decision_id": 521,
+          "date": "2026-11-30",
+          "source": "../history/lifting-log.md#2026-11-30--hybrid-v11-w6-monday-upper-a",
+          "source_session_id": "hybrid-2026-10-26-w6-mon-2026-11-30",
+          "all_prescribed_sets_reported": true,
+          "all_sets_at_rep_ceiling": true,
+          "all_sets_at_same_load": true,
+          "intended_rir_or_more_reserve": true,
+          "progression_eligible": true,
+          "qualifying_exposures": 1,
+          "required_qualifying_exposures": 1,
+          "load_increase_earned": true,
+          "reason": "November 30: 150×6 at RIR 2, performing the increase applied in #520. This new full normal top set earns 152.5 lb next matching Monday, or 155 if +2.5 total is unavailable. Keep actual load 150; new source remains unused until prescribed."
         }
       ],
       "completed_prescription": {
@@ -872,6 +912,32 @@
           "actual_rest_seconds": null,
           "note": "New normal-D reference at reported load and first-set effort. Actual setup/rest are unreported; do not manufacture comparability or a decline from changed conditions.",
           "pending_load_change": "Earned increase applied in #520; establish a new reference only after the changed load is performed."
+        },
+        {
+          "date": "2026-11-30",
+          "session_id": "hybrid-2026-10-26-w6-mon-2026-11-30",
+          "source": "../history/lifting-log.md#2026-11-30--hybrid-v11-w6-monday-upper-a",
+          "stage": "D",
+          "load": 150,
+          "reps": 6,
+          "rir": 2,
+          "equipment": "Barbell and incline bench",
+          "setup": null,
+          "rep_range": [
+            4,
+            6
+          ],
+          "prescribed_sets": 1,
+          "prescribed_rir_by_set": [
+            "2"
+          ],
+          "rest_seconds": [
+            180,
+            240
+          ],
+          "actual_rest_seconds": null,
+          "note": "New reference after changed load or first-set RIR. Actual rest/setup remains unreported; compare only matching conditions.",
+          "pending_load_change": "Earned increase applied in #534; establish a new reference only after the changed load is performed."
         }
       ],
       "comparable_sessions_history": [
@@ -904,6 +970,36 @@
             "setup_change_reported": null,
             "classification": "new-load-or-first-set-effort-reference",
             "comparison_conditions": "Only compare matching apparatus/setup/rest and effort. Unknown actual rest/setup remains unknown."
+          }
+        ],
+        [
+          {
+            "date": "2026-11-30",
+            "session_id": "hybrid-2026-10-26-w6-mon-2026-11-30",
+            "source": "../history/lifting-log.md#2026-11-30--hybrid-v11-w6-monday-upper-a",
+            "stage": "D",
+            "sets": [
+              {
+                "load": 150,
+                "reps": 6,
+                "rir": 2
+              }
+            ],
+            "first_set_rir": 2,
+            "prescribed_rir_by_set": [
+              "2"
+            ],
+            "rep_range": [
+              4,
+              6
+            ],
+            "rest_seconds": [
+              180,
+              240
+            ],
+            "actual_rest_seconds": null,
+            "setup_change_reported": null,
+            "classification": "new-reference"
           }
         ]
       ]
@@ -973,9 +1069,9 @@
           180,
           240
         ],
-        "decision_id": 521,
+        "decision_id": 534,
         "action": "hold-load-build-reps",
-        "status": "recommendation-for-next-matching-exposure",
+        "status": "prescribed-not-performed",
         "for_date": "2026-12-07",
         "scheduled_day": "Monday",
         "template_day": "Monday",
@@ -986,11 +1082,26 @@
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 521,
-          "recorded_at": "2026-11-30T20:35:58-05:00",
+          "decision_id": 534,
+          "recorded_at": "2026-12-06T21:12:37-05:00",
+          "for_date": "2026-12-07",
           "observed": false,
-          "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
-        }
+          "reason": "Standing default supplies ordinary Monday readiness; no new adverse recovery report accompanies the December 6 run. Monday remains a preview. The separate longer-run return still needs its own next-day recovery evidence and does not create a lifting-return or global-fatigue restriction. Existing local limits remain."
+        },
+        "dose_kind": "normal",
+        "prescription_id": "hybrid-2026-10-26-mon-upper-a-534",
+        "preview": true,
+        "prescription_source": "../history/adjustments.md#2026-12-06--log-return-run-and-preview-monday",
+        "recovery_basis_history": [
+          {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 521,
+            "recorded_at": "2026-11-30T20:35:58-05:00",
+            "observed": false,
+            "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+          }
+        ]
       },
       "actual_history": [
         {
@@ -1393,6 +1504,40 @@
           "preview": false,
           "prescription_source": "../history/adjustments.md#2026-11-30--good-recovery-full-upper-a",
           "supersedes_prescription_id": "hybrid-2026-10-26-mon-upper-a-light-519"
+        },
+        {
+          "stage": "D",
+          "sets": 2,
+          "rep_range": [
+            6,
+            8
+          ],
+          "rir_by_set": [
+            "2–3",
+            "2–3"
+          ],
+          "rest_seconds": [
+            180,
+            240
+          ],
+          "decision_id": 521,
+          "action": "hold-load-build-reps",
+          "status": "recommendation-for-next-matching-exposure",
+          "for_date": "2026-12-07",
+          "scheduled_day": "Monday",
+          "template_day": "Monday",
+          "load": 140,
+          "units": "lb",
+          "source": "../history/lifting-log.md#2026-11-30--hybrid-v11-w6-monday-upper-a",
+          "reason": "November 30: 140×6/7 at RIR 3/2. Hold 140 and build toward eight on both sets. First-set RIR changed from 2 to 3, so preserve the old anchor and establish a new matched-effort reference; no decline inferred.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 521,
+            "recorded_at": "2026-11-30T20:35:58-05:00",
+            "observed": false,
+            "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+          }
         }
       ],
       "qualifying_exposures": 0,
@@ -1815,9 +1960,9 @@
           120,
           120
         ],
-        "decision_id": 521,
+        "decision_id": 534,
         "action": "retain-single-set-reference-and-calibrate-full-dose",
-        "status": "recommendation-for-next-matching-exposure",
+        "status": "prescribed-not-performed",
         "for_date": "2026-12-07",
         "scheduled_day": "Monday",
         "template_day": "Monday",
@@ -1828,12 +1973,27 @@
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 521,
-          "recorded_at": "2026-11-30T20:35:58-05:00",
+          "decision_id": 534,
+          "recorded_at": "2026-12-06T21:12:37-05:00",
+          "for_date": "2026-12-07",
           "observed": false,
-          "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+          "reason": "Standing default supplies ordinary Monday readiness; no new adverse recovery report accompanies the December 6 run. Monday remains a preview. The separate longer-run return still needs its own next-day recovery evidence and does not create a lifting-return or global-fatigue restriction. Existing local limits remain."
         },
-        "full_dose_at_reference_load_validated": false
+        "full_dose_at_reference_load_validated": false,
+        "dose_kind": "normal",
+        "prescription_id": "hybrid-2026-10-26-mon-upper-a-534",
+        "preview": true,
+        "prescription_source": "../history/adjustments.md#2026-12-06--log-return-run-and-preview-monday",
+        "recovery_basis_history": [
+          {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 521,
+            "recorded_at": "2026-11-30T20:35:58-05:00",
+            "observed": false,
+            "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+          }
+        ]
       },
       "actual_history": [
         {
@@ -2201,6 +2361,41 @@
           "preview": false,
           "prescription_source": "../history/adjustments.md#2026-11-30--good-recovery-full-upper-a",
           "supersedes_prescription_id": "hybrid-2026-10-26-mon-upper-a-light-519"
+        },
+        {
+          "stage": "D",
+          "sets": 2,
+          "rep_range": [
+            8,
+            12
+          ],
+          "rir_by_set": [
+            "1–2",
+            "0–1"
+          ],
+          "rest_seconds": [
+            120,
+            120
+          ],
+          "decision_id": 521,
+          "action": "retain-single-set-reference-and-calibrate-full-dose",
+          "status": "recommendation-for-next-matching-exposure",
+          "for_date": "2026-12-07",
+          "scheduled_day": "Monday",
+          "template_day": "Monday",
+          "load": 30,
+          "units": "lb",
+          "source": "../history/lifting-log.md#2026-11-30--hybrid-v11-w6-monday-upper-a",
+          "reason": "November 30: 25×12 at RIR 4, then 30×11 at RIR 0. Retain exact mixed loads. Use 30 lb as the next starting calibration for two sets of 8–12, first at 1–2 RIR and final at 0–1; reduce if the rep floor cannot fit the intended reserve. A single 30 lb set does not validate the full dose or earn another increase.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 521,
+            "recorded_at": "2026-11-30T20:35:58-05:00",
+            "observed": false,
+            "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+          },
+          "full_dose_at_reference_load_validated": false
         }
       ],
       "qualifying_exposures": 0,
@@ -2589,9 +2784,9 @@
           120,
           120
         ],
-        "decision_id": 521,
+        "decision_id": 534,
         "action": "hold-load-build-reps",
-        "status": "recommendation-for-next-matching-exposure",
+        "status": "prescribed-not-performed",
         "for_date": "2026-12-07",
         "scheduled_day": "Monday",
         "template_day": "Monday",
@@ -2602,11 +2797,26 @@
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 521,
-          "recorded_at": "2026-11-30T20:35:58-05:00",
+          "decision_id": 534,
+          "recorded_at": "2026-12-06T21:12:37-05:00",
+          "for_date": "2026-12-07",
           "observed": false,
-          "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
-        }
+          "reason": "Standing default supplies ordinary Monday readiness; no new adverse recovery report accompanies the December 6 run. Monday remains a preview. The separate longer-run return still needs its own next-day recovery evidence and does not create a lifting-return or global-fatigue restriction. Existing local limits remain."
+        },
+        "dose_kind": "normal",
+        "prescription_id": "hybrid-2026-10-26-mon-upper-a-534",
+        "preview": true,
+        "prescription_source": "../history/adjustments.md#2026-12-06--log-return-run-and-preview-monday",
+        "recovery_basis_history": [
+          {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 521,
+            "recorded_at": "2026-11-30T20:35:58-05:00",
+            "observed": false,
+            "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+          }
+        ]
       },
       "actual_history": [
         {
@@ -3015,6 +3225,42 @@
           "preview": false,
           "prescription_source": "../history/adjustments.md#2026-11-30--good-recovery-full-upper-a",
           "supersedes_prescription_id": "hybrid-2026-10-26-mon-upper-a-light-519"
+        },
+        {
+          "stage": "D",
+          "sets": 4,
+          "rep_range": [
+            12,
+            20
+          ],
+          "rir_by_set": [
+            "1–2",
+            "1–2",
+            "1–2",
+            "0–1"
+          ],
+          "rest_seconds": [
+            120,
+            120
+          ],
+          "decision_id": 521,
+          "action": "hold-load-build-reps",
+          "status": "recommendation-for-next-matching-exposure",
+          "for_date": "2026-12-07",
+          "scheduled_day": "Monday",
+          "template_day": "Monday",
+          "load": 35,
+          "units": "lb",
+          "source": "../history/lifting-log.md#2026-11-30--hybrid-v11-w6-monday-upper-a",
+          "reason": "November 30: 35×15/16/13/12 at RIR 2/1/1/0, 56 total reps versus 53 previously. Hold 35; later-set improvement counts, but all four sets must reach 20 on two qualifying exposures for a load increase. Keep the fixed first-set reference.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 521,
+            "recorded_at": "2026-11-30T20:35:58-05:00",
+            "observed": false,
+            "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+          }
         }
       ],
       "qualifying_exposures": 0,
@@ -3517,9 +3763,9 @@
         "rest_seconds": 120,
         "minimum_rir": 3,
         "near_failure_suspended": true,
-        "decision_id": 521,
+        "decision_id": 534,
         "action": "hold-30lb-per-athlete",
-        "status": "recommendation-for-next-matching-exposure",
+        "status": "prescribed-not-performed",
         "for_date": "2026-12-07",
         "scheduled_day": "Monday",
         "template_day": "Monday",
@@ -3530,13 +3776,28 @@
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 521,
-          "recorded_at": "2026-11-30T20:35:58-05:00",
+          "decision_id": 534,
+          "recorded_at": "2026-12-06T21:12:37-05:00",
+          "for_date": "2026-12-07",
           "observed": false,
-          "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+          "reason": "Standing default supplies ordinary Monday readiness; no new adverse recovery report accompanies the December 6 run. Monday remains a preview. The separate longer-run return still needs its own next-day recovery evidence and does not create a lifting-return or global-fatigue restriction. Existing local limits remain."
         },
         "directive_id": "2026-11-30-pushdown-hold-30lb",
-        "load_increases_allowed": false
+        "load_increases_allowed": false,
+        "dose_kind": "normal",
+        "prescription_id": "hybrid-2026-10-26-mon-upper-a-534",
+        "preview": true,
+        "prescription_source": "../history/adjustments.md#2026-12-06--log-return-run-and-preview-monday",
+        "recovery_basis_history": [
+          {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 521,
+            "recorded_at": "2026-11-30T20:35:58-05:00",
+            "observed": false,
+            "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+          }
+        ]
       },
       "actual_history": [
         {
@@ -3982,6 +4243,42 @@
           "preview": false,
           "prescription_source": "../history/adjustments.md#2026-11-30--good-recovery-full-upper-a",
           "supersedes_prescription_id": "hybrid-2026-10-26-mon-upper-a-light-519"
+        },
+        {
+          "stage": "D",
+          "sets": 3,
+          "rep_range": [
+            10,
+            15
+          ],
+          "rir_by_set": [
+            "≥3",
+            "≥3",
+            "≥3"
+          ],
+          "rest_seconds": 120,
+          "minimum_rir": 3,
+          "near_failure_suspended": true,
+          "decision_id": 521,
+          "action": "hold-30lb-per-athlete",
+          "status": "recommendation-for-next-matching-exposure",
+          "for_date": "2026-12-07",
+          "scheduled_day": "Monday",
+          "template_day": "Monday",
+          "load": 30,
+          "units": "lb",
+          "source": "../history/lifting-log.md#2026-11-30--hybrid-v11-w6-monday-upper-a",
+          "reason": "November 30: 30×15/15/15 at RIR 5/3/3. Full three-set performance recorded. Athlete explicitly says hold pushdown at 30, so maintain 30 with ≥3 RIR throughout and no increase or banked qualification. New during/after tendon response is unreported.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 521,
+            "recorded_at": "2026-11-30T20:35:58-05:00",
+            "observed": false,
+            "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+          },
+          "directive_id": "2026-11-30-pushdown-hold-30lb",
+          "load_increases_allowed": false
         }
       ],
       "progression_review": {
@@ -4427,9 +4724,9 @@
           120,
           180
         ],
-        "decision_id": 521,
+        "decision_id": 534,
         "action": "hold-load-build-reps",
-        "status": "recommendation-for-next-matching-exposure",
+        "status": "prescribed-not-performed",
         "for_date": "2026-12-07",
         "scheduled_day": "Monday",
         "template_day": "Monday",
@@ -4440,11 +4737,26 @@
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 521,
-          "recorded_at": "2026-11-30T20:35:58-05:00",
+          "decision_id": 534,
+          "recorded_at": "2026-12-06T21:12:37-05:00",
+          "for_date": "2026-12-07",
           "observed": false,
-          "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
-        }
+          "reason": "Standing default supplies ordinary Monday readiness; no new adverse recovery report accompanies the December 6 run. Monday remains a preview. The separate longer-run return still needs its own next-day recovery evidence and does not create a lifting-return or global-fatigue restriction. Existing local limits remain."
+        },
+        "dose_kind": "normal",
+        "prescription_id": "hybrid-2026-10-26-mon-upper-a-534",
+        "preview": true,
+        "prescription_source": "../history/adjustments.md#2026-12-06--log-return-run-and-preview-monday",
+        "recovery_basis_history": [
+          {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 521,
+            "recorded_at": "2026-11-30T20:35:58-05:00",
+            "observed": false,
+            "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+          }
+        ]
       },
       "actual_history": [
         {
@@ -4824,6 +5136,40 @@
           "preview": false,
           "prescription_source": "../history/adjustments.md#2026-11-30--good-recovery-full-upper-a",
           "supersedes_prescription_id": "hybrid-2026-10-26-mon-upper-a-light-519"
+        },
+        {
+          "stage": "D",
+          "sets": 2,
+          "rep_range": [
+            8,
+            12
+          ],
+          "rir_by_set": [
+            "2",
+            "2"
+          ],
+          "rest_seconds": [
+            120,
+            180
+          ],
+          "decision_id": 521,
+          "action": "hold-load-build-reps",
+          "status": "recommendation-for-next-matching-exposure",
+          "for_date": "2026-12-07",
+          "scheduled_day": "Monday",
+          "template_day": "Monday",
+          "load": 160,
+          "units": "lb",
+          "source": "../history/lifting-log.md#2026-11-30--hybrid-v11-w6-monday-upper-a",
+          "reason": "November 30: 160×10/8 at RIR 2/2. Hold 160; not both sets reach 12. This repeat does not establish three comparable exposures without progress; keep the fixed first-set reference.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 521,
+            "recorded_at": "2026-11-30T20:35:58-05:00",
+            "observed": false,
+            "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+          }
         }
       ],
       "qualifying_exposures": 0,
@@ -5181,9 +5527,9 @@
           "minimum_rir": 3,
           "maximum_sets": 2,
           "external_load_lb": 0,
-          "decision_id": 521,
+          "decision_id": 534,
           "action": "hold-bodyweight-local-limit",
-          "status": "recommendation-for-next-matching-exposure",
+          "status": "prescribed-not-performed",
           "for_date": "2026-12-07",
           "scheduled_day": "Monday",
           "template_day": "Monday",
@@ -5194,11 +5540,26 @@
           "recovery_basis": {
             "status": "assumed-good",
             "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-            "decision_id": 521,
-            "recorded_at": "2026-11-30T20:35:58-05:00",
+            "decision_id": 534,
+            "recorded_at": "2026-12-06T21:12:37-05:00",
+            "for_date": "2026-12-07",
             "observed": false,
-            "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
-          }
+            "reason": "Standing default supplies ordinary Monday readiness; no new adverse recovery report accompanies the December 6 run. Monday remains a preview. The separate longer-run return still needs its own next-day recovery evidence and does not create a lifting-return or global-fatigue restriction. Existing local limits remain."
+          },
+          "dose_kind": "normal",
+          "prescription_id": "hybrid-2026-10-26-mon-upper-a-534",
+          "preview": true,
+          "prescription_source": "../history/adjustments.md#2026-12-06--log-return-run-and-preview-monday",
+          "recovery_basis_history": [
+            {
+              "status": "assumed-good",
+              "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+              "decision_id": 521,
+              "recorded_at": "2026-11-30T20:35:58-05:00",
+              "observed": false,
+              "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+            }
+          ]
         },
         "actual_history": [
           {
@@ -5577,6 +5938,43 @@
             "preview": false,
             "prescription_source": "../history/adjustments.md#2026-11-30--good-recovery-full-upper-a",
             "supersedes_prescription_id": "hybrid-2026-10-26-mon-upper-a-light-519"
+          },
+          {
+            "stage": "D",
+            "sets": 2,
+            "rep_range": [
+              10,
+              15
+            ],
+            "rir_by_set": [
+              "≥3",
+              "≥3"
+            ],
+            "rest_seconds": [
+              120,
+              120
+            ],
+            "minimum_rir": 3,
+            "maximum_sets": 2,
+            "external_load_lb": 0,
+            "decision_id": 521,
+            "action": "hold-bodyweight-local-limit",
+            "status": "recommendation-for-next-matching-exposure",
+            "for_date": "2026-12-07",
+            "scheduled_day": "Monday",
+            "template_day": "Monday",
+            "load": "BW",
+            "units": "bodyweight",
+            "source": "../history/lifting-log.md#2026-11-30--hybrid-v11-w6-monday-upper-a",
+            "reason": "November 30: BW×15/15 at RIR 5/5. Hold bodyweight only, maximum two sets and minimum 3 RIR. No new strain-site response or loading clearance.",
+            "recovery_basis": {
+              "status": "assumed-good",
+              "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+              "decision_id": 521,
+              "recorded_at": "2026-11-30T20:35:58-05:00",
+              "observed": false,
+              "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+            }
           }
         ],
         "progression_review": {
@@ -5777,9 +6175,9 @@
           120,
           180
         ],
-        "decision_id": 521,
+        "decision_id": 534,
         "action": "hold-load-build-reps",
-        "status": "recommendation-for-next-matching-exposure",
+        "status": "prescribed-not-performed",
         "for_date": "2026-12-07",
         "scheduled_day": "Monday",
         "template_day": "Monday",
@@ -5790,11 +6188,26 @@
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 521,
-          "recorded_at": "2026-11-30T20:35:58-05:00",
+          "decision_id": 534,
+          "recorded_at": "2026-12-06T21:12:37-05:00",
+          "for_date": "2026-12-07",
           "observed": false,
-          "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
-        }
+          "reason": "Standing default supplies ordinary Monday readiness; no new adverse recovery report accompanies the December 6 run. Monday remains a preview. The separate longer-run return still needs its own next-day recovery evidence and does not create a lifting-return or global-fatigue restriction. Existing local limits remain."
+        },
+        "dose_kind": "normal",
+        "prescription_id": "hybrid-2026-10-26-mon-upper-a-534",
+        "preview": true,
+        "prescription_source": "../history/adjustments.md#2026-12-06--log-return-run-and-preview-monday",
+        "recovery_basis_history": [
+          {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 521,
+            "recorded_at": "2026-11-30T20:35:58-05:00",
+            "observed": false,
+            "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+          }
+        ]
       },
       "clarification": {
         "requested_on": "2026-10-26",
@@ -6186,6 +6599,40 @@
           "qualification_source_applied_prescription_id": "hybrid-2026-10-26-mon-upper-a-520",
           "qualification_source_applied_on": "2026-11-30",
           "qualification_source_application_decision_id": 520
+        },
+        {
+          "stage": "D",
+          "sets": 2,
+          "rep_range": [
+            8,
+            12
+          ],
+          "rir_by_set": [
+            "2",
+            "2"
+          ],
+          "rest_seconds": [
+            120,
+            180
+          ],
+          "decision_id": 521,
+          "action": "hold-load-build-reps",
+          "status": "recommendation-for-next-matching-exposure",
+          "for_date": "2026-12-07",
+          "scheduled_day": "Monday",
+          "template_day": "Monday",
+          "load": 75,
+          "units": "lb",
+          "source": "../history/lifting-log.md#2026-11-30--hybrid-v11-w6-monday-upper-a",
+          "reason": "November 30: 75×12/8 at RIR 2/2, performing the increase applied in #520. Hold the demonstrated 75 lb for two sets of 8–12; second set has not reached the ceiling. No repeated use of the November 24 source.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 521,
+            "recorded_at": "2026-11-30T20:35:58-05:00",
+            "observed": false,
+            "reason": "Latest explicit pre-session recovery November 30 was good and resolved isolated tiredness. No new adverse recovery report accompanies this log. Standing default supplies ordinary post-session recovery and Tuesday readiness; local symptoms and next-day observations remain unreported."
+          }
         }
       ],
       "qualifying_exposures": 0,

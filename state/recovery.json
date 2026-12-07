@@ -538,7 +538,17 @@
           "next_morning_response": null,
           "note": "Allfoursets completed at380lb versus365prescribed; specific Achilles response pending."
         }
-      ]
+      ],
+      "last_running_exposure": {
+        "date": "2026-12-06",
+        "session_id": "hybrid-2026-10-26-w6-sun-2026-12-06",
+        "source": "../history/cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run",
+        "distance_miles": 3.72,
+        "work_minutes": 12,
+        "symptom_response": null,
+        "next_morning_response": null,
+        "note": "Returnrun completed; no Achillesreport supplied. Preserve conditionalrestriction and priorcalfresponse."
+      }
     },
     {
       "id": "overhead-triceps-tendon-stress",
@@ -1190,9 +1200,9 @@
     },
     {
       "id": "friday-track-gap-return-2026-12-06",
-      "status": "awaiting-reduced-return-then-normal-dose-validation",
+      "status": "reduced-work-completed-pause-and-next-day-review-pending",
       "decision_id": 532,
-      "reviewed_on": "2026-12-05",
+      "reviewed_on": "2026-12-06",
       "for_date": "2026-12-06",
       "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
       "source": "../history/adjustments.md#2026-12-05--swap-weekend-legs-and-run",
@@ -1213,7 +1223,21 @@
       "on_tolerated_reduced_dose": "Controlled completion of the reduced dose with reported normal next-day recovery permits at most one restored level next time, toward3×6. Restoration remains no-credit and requires intended-normal-dose validation before subsequent full normal sessions count. Assumed planning readiness cannot certify return tolerance; missing recovery keeps review pending.",
       "normal_validation_requirement": "Controlled full intended normal dose plus reported normal next-day recovery; keep pending if evidence is missing.",
       "pace_note": "Start no faster than7:10/mi and slow to respectRPE≤7. Appropriate slowing alone is not failure of dose tolerance; save a slower target if needed.",
-      "reason": "Sunday is15days since the last completed longer run. No new illness, global fatigue or isolatedpoor-postrun two-exposure pathway inferred."
+      "reason": "Sunday is15days since the last completed longer run. No new illness, global fatigue or isolatedpoor-postrun two-exposure pathway inferred.",
+      "review_decision_id": 534,
+      "source_session_id": "hybrid-2026-10-26-w6-sun-2026-12-06",
+      "actual_source": "../history/cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run",
+      "completed_work_minutes": 12,
+      "rep_rpe": [
+        7,
+        7
+      ],
+      "displayed_recovery_seconds": [
+        120
+      ],
+      "next_day_recovery": null,
+      "pause_placement": null,
+      "note": "Workduration and effortcap satisfied; warmup/cooldown were shortened fortime. Needreportednormalnextdayrecovery andintervalpauseclarification before restoration; missingevidence isnotpoor recovery or automaticfailure."
     }
   ],
   "global_fatigue": null,
@@ -1222,10 +1246,10 @@
   "general_readiness": {
     "status": "assumed-good",
     "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-    "decision_id": 533,
-    "recorded_at": "2026-12-05T19:39:42-05:00",
+    "decision_id": 534,
+    "recorded_at": "2026-12-06T21:11:52-05:00",
     "observed": false,
-    "reason": "Standing athlete default supplies ordinary post-leg recovery and Sunday planning. This completed log supplies no new adverse recovery, observed next-day response or site-specific ab/Achilles report. Preserve local limits and the separate run-return validation requirements."
+    "reason": "Standing athlete default supplies ordinary post-run recovery and Monday planning. The athlete reports shortened easy sections for lack of time, not poor recovery. No observed next-day recovery or site-specific response is supplied; the active return still requires its own reported recovery and interval-continuity review."
   },
   "resolved_gates": [
     {
@@ -1356,12 +1380,17 @@
     }
   ],
   "post_session": {
-    "date": "2026-12-05",
-    "session_id": "hybrid-2026-10-26-w6-sat-2026-12-05",
+    "date": "2026-12-06",
+    "session_id": "hybrid-2026-10-26-w6-sun-2026-12-06",
     "completion": "reported",
-    "decision_id": 533,
-    "working_sets": 17,
-    "status": "general-recovery-assumed-local-responses-unreported",
+    "decision_id": 534,
+    "status": "ordinary-recovery-assumed-return-evidence-pending",
+    "work_minutes": 12,
+    "distance_miles": 3.72,
+    "rep_rpe": [
+      7,
+      7
+    ],
     "lower_ab_response": null,
     "achilles_response": null,
     "elbow_response": null,
@@ -1370,12 +1399,13 @@
     "recovery_decision": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 533,
-      "recorded_at": "2026-12-05T19:39:42-05:00",
+      "decision_id": 534,
+      "recorded_at": "2026-12-06T21:11:52-05:00",
       "observed": false,
-      "reason": "Standing athlete default supplies ordinary post-leg recovery and Sunday planning. This completed log supplies no new adverse recovery, observed next-day response or site-specific ab/Achilles report. Preserve local limits and the separate run-return validation requirements."
+      "reason": "Standing athlete default supplies ordinary post-run recovery and Monday planning. The athlete reports shortened easy sections for lack of time, not poor recovery. No observed next-day recovery or site-specific response is supplied; the active return still requires its own reported recovery and interval-continuity review."
     },
-    "note": "Completed17legsets; actualsmeet or exceedrep floors/reserve, withmixedextensionloads andabove-cap20reps loggedliterally. No newlocalresponse ornextdayobservation. PreserveBWablimit andconditionalAchillescomfort; Sundayreducedreturn unchanged."
+    "pause_placement": null,
+    "note": "Full2×6work and displayed2-minrecovery,RPE7/7. Warmup7:23 andcooldown8:50 shortened fortime. No adverse symptomreport; elapsedgaplocation andrequirednextdayreturnresponse unreported."
   },
   "prior_pending_post_sessions": [
     {
@@ -2283,6 +2313,28 @@
         "answer": "Skipped both",
         "source": "../history/lifting-log.md#2026-12-04--friday-forearms-confirmed-skipped"
       }
+    },
+    {
+      "date": "2026-12-05",
+      "session_id": "hybrid-2026-10-26-w6-sat-2026-12-05",
+      "completion": "reported",
+      "decision_id": 533,
+      "working_sets": 17,
+      "status": "general-recovery-assumed-local-responses-unreported",
+      "lower_ab_response": null,
+      "achilles_response": null,
+      "elbow_response": null,
+      "triceps_pushdown_response": null,
+      "next_day_recovery": null,
+      "recovery_decision": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 533,
+        "recorded_at": "2026-12-05T19:39:42-05:00",
+        "observed": false,
+        "reason": "Standing athlete default supplies ordinary post-leg recovery and Sunday planning. This completed log supplies no new adverse recovery, observed next-day response or site-specific ab/Achilles report. Preserve local limits and the separate run-return validation requirements."
+      },
+      "note": "Completed17legsets; actualsmeet or exceedrep floors/reserve, withmixedextensionloads andabove-cap20reps loggedliterally. No newlocalresponse ornextdayobservation. PreserveBWablimit andconditionalAchillescomfort; Sundayreducedreturn unchanged."
     }
   ],
   "resolved_post_sessions": [
@@ -2712,13 +2764,13 @@
   "planning_readiness": {
     "status": "assumed-good",
     "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-    "decision_id": 533,
-    "recorded_at": "2026-12-05T19:39:42-05:00",
+    "decision_id": 534,
+    "recorded_at": "2026-12-06T21:11:52-05:00",
     "observed": false,
-    "reason": "Standing athlete default supplies ordinary post-leg recovery and Sunday planning. This completed log supplies no new adverse recovery, observed next-day response or site-specific ab/Achilles report. Preserve local limits and the separate run-return validation requirements.",
-    "for_date": "2026-12-06",
+    "reason": "Standing athlete default supplies ordinary post-run recovery and Monday planning. The athlete reports shortened easy sections for lack of time, not poor recovery. No observed next-day recovery or site-specific response is supplied; the active return still requires its own reported recovery and interval-continuity review.",
+    "for_date": "2026-12-07",
     "preview": true,
-    "validation_scope": "Ordinary readiness is assumed. Sundayreturn stillneeds controlledperformance andreportednormalnextday recovery before restoration; this assumption doesnotcomplete thegate."
+    "validation_scope": "Assumed ordinaryreadiness supportsMondaylifting; it cannot supplyreportednextdayresponse orclarifyelapsedgap to completeSundayreturnvalidation."
   },
   "general_readiness_history": [
     {
@@ -2900,6 +2952,14 @@
       "recorded_at": "2026-12-04T19:34:41-05:00",
       "observed": false,
       "reason": "Standing athlete default supplies ordinary post-session recovery and Saturday readiness. Earlier December 4 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+    },
+    {
+      "status": "assumed-good",
+      "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+      "decision_id": 533,
+      "recorded_at": "2026-12-05T19:39:42-05:00",
+      "observed": false,
+      "reason": "Standing athlete default supplies ordinary post-leg recovery and Sunday planning. This completed log supplies no new adverse recovery, observed next-day response or site-specific ab/Achilles report. Preserve local limits and the separate run-return validation requirements."
     }
   ],
   "exercise_caution_reports": [
@@ -3016,6 +3076,31 @@
       "asked": false,
       "question": null,
       "scope": "Two pushdown sets reported against three prescribed. Do not invent the third as completed or explicitly skipped. Ten lifting sets are known; full prescribed dose is not established."
+    },
+    {
+      "date": "2026-12-06",
+      "session_id": "hybrid-2026-10-26-w6-sun-2026-12-06",
+      "decision_id": 534,
+      "status": "pause-placement-unreported-followup-pending",
+      "asked": true,
+      "question": "What was your RPE for each of the two six-minute reps? Were the pauses only outside the interval block, or also during/between work reps?",
+      "answer": "7,7",
+      "resolved_fields": {
+        "rep_rpe": [
+          7,
+          7
+        ]
+      },
+      "remaining_unknowns": [
+        "Location of any pauses or extra rest explaining the 4:51 elapsed-time gap"
+      ],
+      "scope": "RPE is resolved. Pause location is unknown; do not infer extra interval rest or an uninterrupted block from silence. Return review remains pending; Monday generation proceeds.",
+      "followup": {
+        "question": "One remaining detail: were any pauses during or between the two work reps, or only outside that interval block?",
+        "answer": null,
+        "status": "unanswered",
+        "decision_id": 534
+      }
     }
   ],
   "resolved_log_details": [
@@ -3109,6 +3194,20 @@
       "question": "Were cable reverse curls and wrist curls skipped, or completed with the results left out?",
       "answer": "Skipped both",
       "source": "../history/lifting-log.md#2026-12-04--friday-forearms-confirmed-skipped"
+    },
+    {
+      "date": "2026-12-06",
+      "session_id": "hybrid-2026-10-26-w6-sun-2026-12-06",
+      "decision_id": 534,
+      "status": "work-rep-rpe-confirmed",
+      "question": "What was your RPE for each of the two six-minute reps?",
+      "answer": "7,7",
+      "rep_rpe": [
+        7,
+        7
+      ],
+      "source": "../history/cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run",
+      "scope": "Confirms effort only; pauseplacement andnextdayrecovery remainunknown."
     }
   ],
   "active_recovery_override": null,
@@ -3518,6 +3617,17 @@
       "for_date": "2026-12-05",
       "reason": "Standing default supplies ordinary readiness. Athlete requests a one-off weather swap, not an adverse recovery report or new symptom clearance. Active local restrictions and the longer-track return rule remain.",
       "preview": false
+    },
+    {
+      "status": "assumed-good",
+      "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+      "decision_id": 533,
+      "recorded_at": "2026-12-05T19:39:42-05:00",
+      "observed": false,
+      "reason": "Standing athlete default supplies ordinary post-leg recovery and Sunday planning. This completed log supplies no new adverse recovery, observed next-day response or site-specific ab/Achilles report. Preserve local limits and the separate run-return validation requirements.",
+      "for_date": "2026-12-06",
+      "preview": true,
+      "validation_scope": "Ordinary readiness is assumed. Sundayreturn stillneeds controlledperformance andreportednormalnextday recovery before restoration; this assumption doesnotcomplete thegate."
     }
   ],
   "recovery_override_history": [

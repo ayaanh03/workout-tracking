@@ -79,3 +79,14 @@ Running **eight work minutes, 3.48 confirmed miles** from Wednesday's 2×4, RPE 
 Record outcomes without certifying a fully tolerated recovered week: current Sunday tiredness contradicts the ordinary recovery default, so manageability remains unconfirmed and readiness review is pending. Achieved Stage D and all local limits stay unchanged. A single tired day does not establish persistent global fatigue or automatic multi-day reduction.
 
 Clear both prospective run counts/comfortable credit at W5 close, retaining historical classifications, normal doses and last successful work. The unused Tuesday 6:35 carry is cancelled because prescribed assessment work was skipped and current recovery is not acceptable; it cannot be revived after rest. Review readiness and per-track gaps before the next run. Normal schedule resumes November 30, starting with a conditional Upper A readiness preview; no makeup session.
+
+## 2026-12-06 — W6 outcomes
+
+Decision #534. November30–December6,achievedStageD: **allseven scheduledsessions reported**. Theone-offweather swap placedlegsSaturday andlonger-runreturnSunday; recurringnormal schedule resumesDecember7.
+
+- **Lifting81sets:** Monday18,Wednesday15,Thursday20,Friday11,Saturdaylegs17. Wednesday includesoneextra hammer-curl set; Friday’sfourprescribedforearmsets wereexplicitlyskipped. No extra volume adopted.
+- **Running24workminutes,8.14confirmedmi:** Tuesday3×4,4.42mi,RPE7/8/8; Sunday2×6,3.72mi,RPE7/7. Sundaywarmup7:23/cooldown8:50 shortenedfortime. Returnnextdayresponse andelapsedgapplacement remainpending; noordinaryhit fromthisreturn.
+- **Cycling25min:** Wednesday105W,reportedZ2,numericRPEunknown. Fridaybike omittedfortime. Noadditionalrideinferred.
+- **EvoSL39.89trackedmi** afterSunday’sconfirmed3.72mi addition.
+
+Prioritylifting performance supports continuedachievedD andearned independentload decisions. Recordweek outcomeswithout inventing a fullyvalidatedrunreturn orsite-specificsymptomclearance; globalfatigue isnotestablished. Generalordinaryrecovery uses theathlete’sstandingdefault, while explicitreturnrequirements remainpending. MondayW7preview has18sets andtheearned152.5lb incline top-set target(155onlyif+2.5totalunavailable),withpushdown30hold andBWabs retained. Nofuturecompletion orcalendar-stageadvance.

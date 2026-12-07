@@ -550,3 +550,25 @@ Wholeweek expected8.682653898768809mi, upper9.290588235294116mi; actualrunning r
 Decision #533. Saturday’s17-setlegsession is complete. Keep SundayDecember6’s existing **`hybrid-2026-10-26-sun-intervals-532`** prescription and Watch export unchanged: **10min easy warmup,2×6min at7:10/mi,one2min recovery,10min easycooldown**,34min total,12workmin,finalRPE≤7. Optionalfiveextrawarmupminutes; slow torespectcap.
 
 Current prospective readiness updates to the standing post-leg assumption; no adverse report or observednextdayresponse is supplied. Retain the15-daygap reducedreturn, normal3×6 reference andno-credit restriction. Reportednormalnextday recovery isrequired before restoration; legcompletion doesnotvalidate running. Sunday remainsunperformed, confirmedweekrunning4.42mi, expectedweek8.682653898768809mi andupper9.290588235294116mi. No newbikeactual orshoe miles.
+
+## 2026-12-06 — Hybrid v11 W6 Sunday return run
+
+Decision #534. Session `hybrid-2026-10-26-w6-sun-2026-12-06`, moved from Saturday under the weather swap, completed against **`hybrid-2026-10-26-sun-intervals-532`**. Apple Fitness title confirms “W6 Return 2x6 - Dec 6.” Athlete explains **“Had to do short warmup and cooldown because I had no time”** and confirms work-rep **RPE 7/7**. The reason is time, not an adverse recovery report.
+
+| Segment | Duration | Displayed distance | Pace /mi | HR | Power | Cadence |
+|---|---|---|---|---|---|---|
+| Warmup | 7:23 | 0.91 mi | 8:02 | 160 bpm | 234 W | 176 spm |
+| Work 1 | 6:00 | 0.88 mi | 6:45 | 182 bpm | 287 W | 185 spm |
+| Recovery | 2:00 | 0.18 mi | 10:45 | 180 bpm | 178 W | 163 spm |
+| Work 2 | 6:00 | 0.89 mi | 6:44 | 186 bpm | 292 W | 186 spm |
+| Cooldown | 8:50 | 0.84 mi | 10:28 | 176 bpm | 203 W | 167 spm |
+
+Summary: **3.72 mi, 30:11 workout time, 35:02 elapsed**, average pace 8:06, HR 177, power 243 W, cadence 175; 406 active / 452 total kcal. Use the displayed summary total for mileage. Rounded segments sum to 3.70 mi; durations sum to 30:13, two seconds above the summary. Keep these separate rather than force agreement. Estimated HR-zone times 19/24/81/669/1016 seconds total 30:09; chart-axis value 190 is not a measured peak.
+
+Both prescribed six-minute work bouts and the displayed two-minute recovery are complete. Actual 6:45/6:44 passes the one-sided 7:15-or-faster criterion and RPE 7 meets the cap; faster than the Watch alert is not disqualifying. Warmup 7:23 and cooldown 8:50 are shorter than the issued 10/10 minutes. Record this time-driven deviation without treating it alone as failed work-dose tolerance, injury or fatigue.
+
+**Classification: no ordinary credit because this was a prescribed reduced return.** No hit, miss, pace award or work increase; retain normal 3×6 at 7:10 and 0 hits / 0 misses. The saved return retains pre-interruption November 21 and the 15-day gap, even though the latest completed run is now December 6. The 12-minute work dose is performed, but return tolerance is pending: the **4:51 elapsed-time gap does not locate pauses**, and the combined question was answered only with RPE 7/7. Work-block continuity remains unreported; do not infer extra rest or assert none. Required reported normal next-day recovery is also pending.
+
+After a controlled work block and normal reported next-day response are confirmed, at most one level may be restored toward 3×6. Restoration remains without ordinary credit until intended normal-dose validation; no future Saturday workout is issued here. Ordinary Monday readiness uses the standing assumed-good policy independently of these unresolved return details. No new Achilles or ab response is supplied.
+
+Add **3.72 mi once to Evo SL: 36.17 → 39.89 tracked miles**, using the standing sole-pair attribution. W6 actual running totals **8.14 mi and 24 work minutes** (Tuesday 4.42 mi plus Sunday 3.72). No bicycle actual is added. Wednesday bike’s pending running follow-up now records the reduced-work performance but awaits tolerance review; keep established 25-minute normal bike tolerance without a new award.

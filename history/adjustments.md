@@ -1737,3 +1737,30 @@ Update only the six performed legslots’ exposurecounts once, retain other27slo
 Automatically publish **SundayDecember6 preview**, retaining prescription **`hybrid-2026-10-26-sun-intervals-532`** and byte-identical Watch export: **10min easy warmup →2×6min at7:10/mi with one2min easyrecovery →10min easycooldown**,34min total,finalRPE≤7; optionalfiveextrawarmupminutes. Keep the15-daygap reduced-return route, savednormal3×6,0hits/0misses andreportednormalnextdayrecovery requirement before restoration. No new runcredit, source consumption, completedreturn or duplicatelegday. Update only current prospective readiness after the completedlegsession; localresponse remains unknown.
 
 Wholeweek runningbudget remains expected8.682653898768809mi, upper9.290588235294116mi, below15. Actualrunning/shoemileage andbikeactuals unchanged. Verify andpublish caches with Sundayfuturepreview while the live date remainsDecember5.
+
+## 2026-12-06 — log return run and preview Monday
+
+534. Log W6 Sunday December6’s return run, moved fromSaturday, against **`hybrid-2026-10-26-sun-intervals-532`**. Screenshots show **3.72mi**,30:11workout and35:02elapsed. Athlete confirms work-rep **RPE7/7** and says warmup/cooldown were shortened because no time.
+
+Actual intervals: **7:23warmup at8:02/mi;6:00work at6:45;2:00recovery at10:45;6:00work at6:44;8:50cooldown at10:28**. Preserve exact segment HR/power/cadence in runningstate/cardiohistory. Segmenttimes sum30:13 versus30:11summary; roundedsegmentdistance3.70mi doesnotreplace exactdisplayed3.72mi. Elapsedminusworkout is4:51; pauseplacement was asked withRPE butnotanswered. Do not infer additional intervalrest, uninterruptedwork orfatigue fromthegap. UserRPE answer resolves effortonly.
+
+**Both prescribed six-minute work reps are completed** andRPE7 meetscap; fasterpaces pass theone-sided pacecheck. Shorter easysections are a timeconstraint deviation, not a reported recoveryproblem or automatic intervalfailure. Theexisting reduced-return exclusion still meansnoordinaryhit orpaceaward. Keep returntolerance pending reportednormalnextday recovery andintervalcontinuity clarification; nofailure presumed frommissingdata. Save lastcompletedDecember6 while retaining preinterruptionNovember21,normal3×6at7:10,clearedcounts,canceledcredit andunvalidatednormaldose. Atmostone-levelrestoration is conditional onthe requiredreview, notissued here.
+
+Add **3.72mi once** toEvoSL:36.17→**39.89trackedmi**. W6 actualrunning8.14mi/24workmin, lifting81sets,bike25min. Allseven scheduledsessions are reported, withFridayforearm skips/bikeomission,Wednesdayextra hammer set andSundayshort easysections retained. Recordcompleted outcomes withoutcertifying pendingreturnrecovery oradvancingstage. Wednesdaybike follow-up receives thecompletedreducedrun metrics butno newdurationaward while continuity/recoveryreview remainsopen.
+
+Automatically issue **MondayDecember7,W7UpperA — preview**, **`hybrid-2026-10-26-mon-upper-a-534`**,18working sets. Live date remainsDecember6; recurringnormal schedule resumesMonday.
+
+| Slot | Exercise | Load | Sets × reps | RIR | Rest |
+|---|---|---|---|---|---|
+| M1a | Incline barbell bench — top set | 152.5 lb; 155 lb if +2.5 total unavailable | 1×4–6 | 2 | 3–4 min |
+| M1b | Incline barbell bench — back-offs | 140 lb | 2×6–8 | 2–3 | 3–4 min |
+| M2 | Incline DB curl | 30 lb starting | 2×8–12 | First: 1–2; final: 0–1 | 2 min |
+| M3 | DB lateral raise | 35 lb | 4×12–20 | Sets 1–3: 1–2; final: 0–1 | 2 min |
+| M4 | Cable pushdown | 30 lb | 3×10–15 | ≥3 | 2 min |
+| M5 | Lat pulldown | 160 lb | 2×8–12 | 2 | 2–3 min |
+| M6 | Decline crunch — bodyweight | BW | 2×10–15 | ≥3 | 2 min |
+| M7 | Chest-supported row | 75 lb | 2×8–12 | 2 | 2–3 min |
+
+ApplyNovember30 **150×6RIR2** once toM1a: preferred152.5lb,155onlyif+2.5totalunavailable. Archive/consume theearnedsource andresetprospectivecomparison atapplication, withoutchanging theperformed150lb oradding anexposure. M1b140×6/7 hasnotreached8onboth; hold140. M2’s mixed25×12RIR4/30×11RIR0 supports30startingcalibration, notafulltwo-setdose ornewaward. KeepM335,M5160,M775 fromtheirown results. M4staysexplicitly30lb at≥3RIR; M6BW-only,max2sets,≥3RIR. NoW7single. The separate longer-runreturn doesnot impose a liftingreturn orfreeze thisearned top-setincrease.
+
+Publishexactprescription,datedsame-slotreferences/rests andadaptationcheck. W7futureendurance mileagewill bereviewed whenprescribed; do notdisplayW6actual8.14mi asW7mileage. PreservecompletedWatchfiles,actuals andlocalrestrictions. Verify andpublish.

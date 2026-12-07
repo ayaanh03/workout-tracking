@@ -387,3 +387,9 @@ Sunday’s15-day longer-track gap activates the saved reducedreturn rule indepen
 Decision #533. Record **BW decline15/15 atRIR3** and **calf380×12/13/12/12 atRIR2/2/1/1** among17completedlegsets. No original-ab-site, Achilles, elbow or other tendon response is supplied. Save the new ab/calf exposure without treating reps or extrareserve as symptom clearance; retain bodyweight-only/max-two-set/≥3RIR abs and conditionalAchillescomfort.
 
 Ordinarypost-session recovery andSundayreadiness are assumedgood under the standingdirective. No observednextday recovery, newinjury orfatigueflag is inferred. The independentSundayrunreturn stillrequires its own completedperformance andreportednormalnextday recovery before restoration. AdjustSunday if adverseleg/Achilles response is laterreported.
+
+## 2026-12-06 — return run effort and time constraint
+
+Decision #534. Athlete says shortwarmup/cooldown were due to no time andconfirmsRPE7/7. Both6-minreps completed,withdisplayed2-minrecovery; no newAchilles,ab,elbow ortriceps symptomresponse reported. Timeconstraint isnotfatigue. Recordordinarypost-run recovery/Mondayreadiness asassumedgood, keepingobservednextdayrecovery null.
+
+The4:51elapsed-time gap’slocation remainsunanswered after thecombinedRPE/pausequestion. Do notinventextra intervalrest orcleancontinuousblock. Theactive reduced-return reviewstillrequires intervalcontinuity andreportednormalnextdayrecovery before restoration; missingevidence isnot anadverse response. Preserve localab/pushdown/conditionalAchilles limits. MondayUpperA may proceed underordinaryreadiness withoutclearing runningreturn.
