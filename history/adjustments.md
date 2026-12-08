@@ -1789,3 +1789,28 @@ Automatically prescribe **Tuesday December8 — preview**, `hybrid-2026-10-26-tu
 Sunday December6’s longer-track return remains pending interval-pause clarification and reported normal next-day recovery. Do not turn Monday completion or ordinary planning readiness into that evidence. No Saturday prescription or restoration is issued. W7 mileage budget includes Tuesday plus conditional Saturday scenarios: repeated2×6 gives9.121477428180574mi expected/10.340431868950112 upper; restored3×6, only if separately cleared, gives10.193980848153213mi expected/11.422784810126583 upper. Both fit15mi under saved pace assumptions, including all easy running and optional warmup in the upper scenario. Recalculate when Saturday is prescribed or actuals change; planned mileage is not shoe mileage.
 
 Save state, exact lifting history, next-workout cache, week view and new Watch export together. Preserve Sunday’s performed Watch file and all prior actuals; verify and publish.
+
+## 2026-12-08 — swap Tuesday run and Wednesday lift
+
+536. Athlete requests: “literally no mood to run today, swap tomorrow's lift with today's run”. Apply a **one-time December 8–9 swap**: Tuesday delts/arms A plus bike; Wednesday the Tuesday run. This is a scheduling preference, not a report of fatigue, illness or tendon symptoms. Ordinary recovery remains assumed good. The usual schedule resumes Thursday December 10. No session is marked completed or missed merely by moving it.
+
+Today’s prescription is **`hybrid-2026-10-26-tue-delts-arms-a-536`**, using the independent Wednesday slots and achieved Stage D.
+
+| Slot | Exercise | Load | Sets × reps | RIR | Rest |
+|---|---|---|---|---|---|
+| WE1 | DB lateral raise | 35 lb | 4×12–20 | 2–3 | 2 min |
+| WE2 | Unilateral machine preacher curl | 75 lb | 2×8–12 per arm | ≥3 | 2 min |
+| WE3 | Reverse pec deck | 145 lb | 2×12–20 | 1–2 | 2 min |
+| WE4 | Rope cable hammer curl | 57.5 lb | 2×10–15 | 3 | 2 min |
+
+**10 working sets**, followed by **25 minutes easy bike**, target RPE 3 (acceptable 2–4), comfortable full sentences. Saved bike settings: **seat +4, handle +3, height 10.5**. Keep the validated 25-minute duration; the latest subsequent-run tolerance review is still pending, so no increase to the W7 ceiling is awarded. No watt or HR target is introduced.
+
+**Omit WE5 calf raises for this swap only**, following the [schedule constraint](../program/schedule.md#constraints-that-affect-selection) against hard running the day after direct leg/calf lifting. Do not make up these four sets, move them elsewhere, or change the saved normal WE5 load/dose (380 lb, four sets). Sunday calves remain as scheduled. Retain Wednesday’s restrained arm/delt effort as this moved session follows Monday Upper A; no extra sets or failure targets are added.
+
+Use [December 2 same-slot results](lifting-log.md#2026-12-02--hybrid-v11-w6-wednesday-deltsarms-a): lateral 35×14/14/14/14 at RIR 2; preacher 75×11/9 at RIR 3; reverse pec deck 145×20/15 at RIR 1; hammer 57.5×12/12/12 at RIR 3. None reached every prescribed set’s rep ceiling. Hold all loads. The extra third hammer set remains a performed deviation, not an adopted set increase: prescribe the normal two sets. Preserve actuals, fixed references, qualifications and exposure counts.
+
+Move the unperformed Tuesday run from `hybrid-2026-10-26-tue-intervals-535` to **Wednesday December 9 preview**, **`hybrid-2026-10-26-wed-intervals-536`**: **10 min easy warmup → 3×4 min at 6:40/mi, with 3 min easy jog/walk between reps only → 10 min easy cooldown**. Final-rep **RPE ≤8**, 38 minutes total; up to five additional warmup minutes if needed. Preserve the old December 8 export as superseded/unperformed and issue `runs/2026-12-09.workout`. Watch work alerts remain 6:35–6:45 as pacing guides.
+
+December 1 remains one fresh qualifying Tuesday hit; its slowest rep equals the 6:40 target and final RPE 8 earns no further speed or volume increase. An eight-day gap due to this authorized one-day move does not create a missed-run return or reset the hit. Preserve cancelled W5 credit. The separate December 6 longer-run return remains pending pause placement and reported normal next-day recovery; this swap supplies neither. No Saturday restoration or prescription is issued.
+
+W7 mileage budget changes dates only: conditional full-week expected 10.193980848153213 miles and upper 11.422784810126583, including all easy running, assuming at most separately cleared Saturday restoration to 3×6. The repeated reduced Saturday scenario is lower. Actual W7 totals remain one completed session and 18 lifting sets, with no running or bike mileage/duration added. Shoe totals, completed lifting history, Sunday’s performed run, and all other days remain unchanged. Save the dated override, prospective state, caches and new Watch export together; verify and publish.
