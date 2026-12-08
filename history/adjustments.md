@@ -1764,3 +1764,28 @@ Automatically issue **MondayDecember7,W7UpperA — preview**, **`hybrid-2026-10-
 ApplyNovember30 **150×6RIR2** once toM1a: preferred152.5lb,155onlyif+2.5totalunavailable. Archive/consume theearnedsource andresetprospectivecomparison atapplication, withoutchanging theperformed150lb oradding anexposure. M1b140×6/7 hasnotreached8onboth; hold140. M2’s mixed25×12RIR4/30×11RIR0 supports30startingcalibration, notafulltwo-setdose ornewaward. KeepM335,M5160,M775 fromtheirown results. M4staysexplicitly30lb at≥3RIR; M6BW-only,max2sets,≥3RIR. NoW7single. The separate longer-runreturn doesnot impose a liftingreturn orfreeze thisearned top-setincrease.
 
 Publishexactprescription,datedsame-slotreferences/rests andadaptationcheck. W7futureendurance mileagewill bereviewed whenprescribed; do notdisplayW6actual8.14mi asW7mileage. PreservecompletedWatchfiles,actuals andlocalrestrictions. Verify andpublish.
+
+## 2026-12-07 — log Upper A and preview Tuesday
+
+535. Record **all18 sets** of W7 Monday Upper A against `hybrid-2026-10-26-mon-upper-a-534`. The user’s pasted preview title is a completed log, not a future session. Live calendar is December7/W7/Build; achieved stage remainsD. Ordinary recovery is assumed good under the standing directive; no observed local or next-day response is supplied.
+
+| Slot | Actual load × reps, RIR | Next matching-slot decision |
+|---|---|---|
+| M1a |155×5,2|Prior prescribed fallback increase performed. Hold155 and build to6; no new award.|
+| M1b |140×6/8,3/2|Hold140. Second set improves7→8; first still below8.|
+| M2 |30×12/10,2/0|Full two-set30lb dose now established. Hold30; second set below12.|
+| M3 |35×15/15/15/13,2/2/1/0|Hold35; not all four sets at20 and no two-exposure qualification.|
+| M4 |30×15/15/15,3/3/3|Explicit30lb hold with ≥3RIR remains. No automatic or banked award.|
+| M5 |160×9/9,2/2|Hold160. Total18 reps matches prior10/8; second-set improvement and no persistent decline.|
+| M6 BW decline |BW×15/15,5/3|Keep bodyweight only, maximum two sets, ≥3RIR. No loading clearance.|
+| M7 |75×12/10,2/2|Hold75. Second set improves8→10; both must reach12.|
+
+[Independent-slot progression](../program/lift-progression.md) uses actual155 and actual30 for the new top-set/curl references without reusing the November30 incline award. Keep remaining fixed references when comparable and record changed first-set RIR where required. All eight Monday slots gain exactly one reported exposure; no other slot does. No extra set, single, new symptom, or performance decline is inferred. W7 totals are one session/18 lifting sets, with no run or bike actual yet.
+
+Automatically prescribe **Tuesday December8 — preview**, `hybrid-2026-10-26-tue-intervals-535`: **10min easy warmup →3×4min at6:40/mi, with3min easy jog/walk between reps only →10min easy cooldown**. Final-rep **RPE≤8**;38min total,12work minutes. Up to5 optional extra warmup minutes. New Watch file: `runs/2026-12-08.workout`; work alerts6:35–6:45 are pacing guides, not fast-side disqualifications.
+
+[December1](cardio-log.md#2026-12-01--hybrid-v11-w6-tuesday-intervals) completed6:40/6:26/6:25 atRPE7/8/8; December2 good recovery confirmed fresh hit1. The [pace-first rule](../program/run-progression.md#choose-the-next-normal-prescription) uses the slowest rep: headroom0. FinalRPE8 does not meet comfortable-hit or extra-minute thresholds, and there is only one fresh hit. Hold6:40/3×4; preserve hit1 and the cancelled W5 award. The seven-day Tuesday gap contains no missed Tuesday or new return restriction. Monday’s local arm/ab limits do not freeze this independent run.
+
+Sunday December6’s longer-track return remains pending interval-pause clarification and reported normal next-day recovery. Do not turn Monday completion or ordinary planning readiness into that evidence. No Saturday prescription or restoration is issued. W7 mileage budget includes Tuesday plus conditional Saturday scenarios: repeated2×6 gives9.121477428180574mi expected/10.340431868950112 upper; restored3×6, only if separately cleared, gives10.193980848153213mi expected/11.422784810126583 upper. Both fit15mi under saved pace assumptions, including all easy running and optional warmup in the upper scenario. Recalculate when Saturday is prescribed or actuals change; planned mileage is not shoe mileage.
+
+Save state, exact lifting history, next-workout cache, week view and new Watch export together. Preserve Sunday’s performed Watch file and all prior actuals; verify and publish.

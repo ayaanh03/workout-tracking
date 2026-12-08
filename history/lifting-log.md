@@ -643,3 +643,26 @@ Session `hybrid-2026-10-26-w6-sat-2026-12-05`, effective prescription `hybrid-20
 **Abs:**BW15/15RIR3improves secondset12→15at matchingreserve, but does notclear the bodyweight-only/max-two-set/minimum3RIRrestriction. No ab/Achillesresponse or observednextdayrecovery is supplied. Ordinarypostlegrecovery andSundayplanning use the standingassumption; separate run-return requirements remain.
 
 Increment performed L1bodyweightsubstitute and L2–L6 exposurecounts **6→7** once each. Baselinehanginglegraise remainsuninitialized. Decision **#533**.
+
+## 2026-12-07 — Hybrid v11 W7 Monday Upper A
+
+Session `hybrid-2026-10-26-w7-mon-2026-12-07`, effective prescription `hybrid-2026-10-26-mon-upper-a-534`. **All 18 prescribed Stage D working sets reported.** The pasted “preview” header is stale; these are completed actuals. Rest, setup changes, site-specific responses and observed next-day recovery are unreported.
+
+| Slot | Exercise | Effective prescription | Actual sets: load × reps, RIR |
+|---|---|---|---|
+| M1a | Incline barbell bench — top set | 152.5 lb; 155 lb if +2.5 total unavailable · 1×4–6 · RIR 2 · rest 3–4 min | 155×5, RIR 2 |
+| M1b | Incline barbell bench — back-offs | 140 lb · 2×6–8 · RIR 2–3 · rest 3–4 min | 140×6, RIR 3 / 140×8, RIR 2 |
+| M2 | Incline DB curl | 30 lb starting · 2×8–12 · RIR First: 1–2; final: 0–1 · rest 2 min | 30×12, RIR 2 / 30×10, RIR 0 |
+| M3 | DB lateral raise | 35 lb · 4×12–20 · RIR Sets 1–3: 1–2; final: 0–1 · rest 2 min | 35×15, RIR 2 / 35×15, RIR 2 / 35×15, RIR 1 / 35×13, RIR 0 |
+| M4 | Cable pushdown | 30 lb · 3×10–15 · RIR ≥3 · rest 2 min | 30×15, RIR 3 / 30×15, RIR 3 / 30×15, RIR 3 |
+| M5 | Lat pulldown | 160 lb · 2×8–12 · RIR 2 · rest 2–3 min | 160×9, RIR 2 / 160×9, RIR 2 |
+| M6 | Decline crunch — bodyweight | BW · 2×10–15 · RIR ≥3 · rest 2 min | BW×15, RIR 5 / BW×15, RIR 3 |
+| M7 | Chest-supported row | 75 lb · 2×8–12 · RIR 2 · rest 2–3 min | 75×12, RIR 2 / 75×10, RIR 2 |
+
+**Incline:** 155×5 at RIR 2 performs the fallback from #534; plate-increment availability itself was not reported. Hold 155 and build toward six. Establish the new 155 lb anchor; the November 30 award stays consumed once. Back-offs improve 140×6/7 to 6/8 at matching RIR 3/2, but both sets have not reached eight.
+
+**Arms and delts:** 30×12/10 at RIR 2/0 validates the full two-set Monday curl dose and establishes its own reference; the mixed 25/30 lb prior exposure is not a matched full-dose decline comparison. Lateral third/final sets improve 13→15 and 12→13 at matched RIR 1/0; the second set uses more reserve. Hold 35 until all four sets reach 20 on two qualifying exposures. Pushdowns reach 30×15/15/15 at RIR 3, but the explicit 30 lb hold and ≥3 RIR floor override automatic increases; no qualification is banked. Archive the old first-set RIR 5 comparison and establish RIR 3. No tendon clearance is inferred.
+
+**Back and abs:** pulldowns redistribute 160×10/8 into 9/9 at RIR 2, keeping 18 total reps while improving the second set. No two-rep persistent decline or established plateau; hold 160. Row improves 75×12/8 to 12/10 at RIR 2; hold 75. Retain both fixed first-set references. BW crunch 15/15 at RIR 5/3 remains under the bodyweight-only, two-set, ≥3 RIR restriction; no baseline cable-crunch exposure or added-load clearance.
+
+Increment only performed exposures once: M1a/M1b/M2/M3/M5/M7 and M6 bodyweight substitute **6→7**; M4 **5→6**. M1a ordinary exposure count **5→6** and single count unchanged at one. No new load increase, extra sets, symptom clearance or global recovery restriction. Ordinary post-session and Tuesday readiness use the standing good-recovery assumption; Sunday’s separate run-return review remains unresolved. Decision **#535**.

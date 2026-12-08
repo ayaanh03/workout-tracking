@@ -393,3 +393,9 @@ Ordinarypost-session recovery andSundayreadiness are assumedgood under the stand
 Decision #534. Athlete says shortwarmup/cooldown were due to no time andconfirmsRPE7/7. Both6-minreps completed,withdisplayed2-minrecovery; no newAchilles,ab,elbow ortriceps symptomresponse reported. Timeconstraint isnotfatigue. Recordordinarypost-run recovery/Mondayreadiness asassumedgood, keepingobservednextdayrecovery null.
 
 The4:51elapsed-time gap’slocation remainsunanswered after thecombinedRPE/pausequestion. Do notinventextra intervalrest orcleancontinuousblock. Theactive reduced-return reviewstillrequires intervalcontinuity andreportednormalnextdayrecovery before restoration; missingevidence isnot anadverse response. Preserve localab/pushdown/conditionalAchilles limits. MondayUpperA may proceed underordinaryreadiness withoutclearing runningreturn.
+
+## 2026-12-07 — Upper A with existing local limits
+
+All 18 prescribed sets reported. M6 decline crunch: BW×15 at RIR5 and BW×15 at RIR3. M4 pushdown: 30 lb×15 at RIR3 for all three sets. The log supplies no new symptom or next-day recovery report. Ordinary readiness is assumed good under the standing directive; preserve bodyweight-only abs (maximum two sets, ≥3 RIR), the explicit pushdown hold at30 lb (≥3 RIR), and prior exercise replacements. Completing the ceiling does not release the hold or bank a load award.
+
+Sunday December6’s longer-run return still awaits pause placement and reported normal next-day recovery. Monday lifting completion is not that recovery report and does not create a global fatigue restriction. Tuesday running remains independent. Decision #535.
