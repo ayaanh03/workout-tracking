@@ -565,10 +565,10 @@
       "recovery_basis": {
         "status": "assumed-good",
         "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-        "decision_id": 536,
-        "recorded_at": "2026-12-08T17:31:37-05:00",
+        "decision_id": 537,
+        "recorded_at": "2026-12-08T20:51:53-05:00",
         "observed": false,
-        "reason": "The athlete requests a one-day swap because they are not in the mood to run. This is a scheduling preference, not a report of physical under-recovery, illness or new symptoms. Ordinary readiness remains assumed good; active local and longer-run return requirements are unchanged."
+        "reason": "Standing athlete default supplies ordinary post-lift/bike recovery and Wednesday run planning. The log supplies completed work but no new adverse response, numeric bike RPE, or observed next-day recovery. Local limits and the separate Sunday return review remain unchanged."
       },
       "mileage_check": {
         "decision_id": 536,
@@ -648,12 +648,13 @@
         "current_planning_recovery": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 536,
-          "recorded_at": "2026-12-08T17:31:37-05:00",
+          "decision_id": 537,
+          "recorded_at": "2026-12-08T20:51:53-05:00",
           "observed": false,
-          "reason": "The athlete requests a one-day swap because they are not in the mood to run. This is a scheduling preference, not a report of physical under-recovery, illness or new symptoms. Ordinary readiness remains assumed good; active local and longer-run return requirements are unchanged."
+          "reason": "Standing athlete default supplies ordinary post-lift/bike recovery and Wednesday run planning. The log supplies completed work but no new adverse response, numeric bike RPE, or observed next-day recovery. Local limits and the separate Sunday return review remain unchanged."
         },
-        "reason": "December 1 remains the first fresh normal hit: 6:40/6:26/6:25 at RPE 7/8/8 with December 2 good recovery. Slowest-rep headroom is zero; final RPE 8 does not earn spare-effort or extra-minute progression. Moving this unperformed run one day preserves hit 1, normal 3×4 at 6:40 and cancelled W5 credit; no new result or return is inferred."
+        "reason": "December 1 remains the first fresh normal hit: 6:40/6:26/6:25 at RPE 7/8/8 with December 2 good recovery. Slowest-rep headroom is zero; final RPE 8 does not earn spare-effort or extra-minute progression. Moving this unperformed run one day preserves hit 1, normal 3×4 at 6:40 and cancelled W5 credit; no new result or return is inferred.",
+        "review_decision_id": 537
       },
       "return_review": {
         "decision_id": 536,
@@ -669,7 +670,21 @@
       "template_day": "Tuesday",
       "schedule_override_id": "2026-12-08-swap-run-and-delts-arms-a",
       "rescheduled_from": "2026-12-08",
-      "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-tue-intervals-535"
+      "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-tue-intervals-535",
+      "recovery_basis_history": [
+        {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 536,
+          "recorded_at": "2026-12-08T17:31:37-05:00",
+          "observed": false,
+          "reason": "The athlete requests a one-day swap because they are not in the mood to run. This is a scheduling preference, not a report of physical under-recovery, illness or new symptoms. Ordinary readiness remains assumed good; active local and longer-run return requirements are unchanged."
+        }
+      ],
+      "review_decision_id": 537,
+      "reviewed_on": "2026-12-08",
+      "review_source": "../history/adjustments.md#2026-12-08--log-moved-lift-and-preview-wednesday-run",
+      "review_note": "December 8 moved lift and 25-minute bike are complete; no adverse response is supplied. Retain the already-issued December 9 preview, its 3×4 at 6:40/mi, two 3-minute recoveries, 10-minute warmup/cooldown, cap 8 and unchanged Watch file. No new run result, source consumption, pace/minute award or return clearance."
     },
     "pace_adjustment_history": [
       {
@@ -2289,6 +2304,144 @@
         "superseded_by": "hybrid-2026-10-26-wed-intervals-536",
         "supersession_decision_id": 536,
         "supersession_reason": "One-time swap moves this same short-track prescription from Tuesday December8 to Wednesday December9; no work skipped or performed."
+      },
+      {
+        "decision_id": 536,
+        "action": "move-unchanged-short-track-run-to-wednesday",
+        "status": "prescribed-preview",
+        "for_date": "2026-12-09",
+        "scheduled_day": "Wednesday",
+        "preview": true,
+        "prescription_id": "hybrid-2026-10-26-wed-intervals-536",
+        "pace_seconds_per_mile": 400,
+        "work_minutes": 12,
+        "format": "3x4",
+        "rpe_cap": 8,
+        "recovery_seconds": 180,
+        "recovery_count": 2,
+        "warmup_seconds": 600,
+        "optional_extra_warmup_seconds": 300,
+        "cooldown_seconds": 600,
+        "total_planned_seconds": 2280,
+        "workout_file": "runs/2026-12-09.workout",
+        "work_pace_alert_seconds_per_mile": [
+          395,
+          405
+        ],
+        "ordinary_progression_eligible": true,
+        "new_pace_award": false,
+        "new_minutes_award": false,
+        "source": "../history/adjustments.md#2026-12-08--swap-tuesday-run-and-wednesday-lift",
+        "source_session_id": "hybrid-2026-10-26-w6-tue-2026-12-01",
+        "source_actual": "../history/cardio-log.md#2026-12-01--hybrid-v11-w6-tuesday-intervals",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 536,
+          "recorded_at": "2026-12-08T17:31:37-05:00",
+          "observed": false,
+          "reason": "The athlete requests a one-day swap because they are not in the mood to run. This is a scheduling preference, not a report of physical under-recovery, illness or new symptoms. Ordinary readiness remains assumed good; active local and longer-run return requirements are unchanged."
+        },
+        "mileage_check": {
+          "decision_id": 536,
+          "week": "W7",
+          "range_start": "2026-12-07",
+          "range_end": "2026-12-13",
+          "confirmed_running_miles": 0,
+          "estimated_complete_week_miles": 10.193980848153213,
+          "upper_complete_week_miles": 11.422784810126583,
+          "limit_miles": 15,
+          "status": "prescribed-wednesday-short-track-plus-conditional-saturday-budget",
+          "source": "../program/endurance.md#running-mileage-ceiling",
+          "assumptions": "The Tuesday-track run moved to Wednesday is prescribed 3×4 at 6:40 with two 3-minute recoveries and 10-minute warmup/cooldown. Saturday is not prescribed: budget at most saved normal 3×6 at 7:10 with two 2-minute recoveries, only if its return review permits restoration. A repeated reduced 2×6 or omission uses less mileage. Easy-running budget is 8:30/mi; upper includes five optional extra warmup minutes on each run and fast alert edges 6:35/7:05. This is a planning estimate under those pace assumptions, not a measured total or guaranteed speed limit; faster actual running must be reconciled. No planned mileage is added to shoes or completed totals.",
+          "tuesday": {
+            "date": "2026-12-09",
+            "prescription_id": "hybrid-2026-10-26-wed-intervals-536",
+            "estimated_miles": 4.858823529411764,
+            "upper_miles": 5.469843633655994,
+            "scheduled_day": "Wednesday",
+            "template_day": "Tuesday",
+            "rescheduled_from": "2026-12-08"
+          },
+          "saturday": {
+            "date": "2026-12-12",
+            "prescription_id": null,
+            "status": "unprescribed-return-review-pending",
+            "scenario_repeated_reduced_2x6": {
+              "estimated_complete_week_miles": 9.121477428180574,
+              "upper_complete_week_miles": 10.340431868950112
+            },
+            "scenario_restored_3x6_if_cleared": {
+              "estimated_complete_week_miles": 10.193980848153213,
+              "upper_complete_week_miles": 11.422784810126583
+            },
+            "restoration_approved": false,
+            "pending": [
+              "Pause placement in December 6 work block",
+              "Reported normal next-day recovery after December 6"
+            ]
+          }
+        },
+        "progression_review": {
+          "decision_id": 536,
+          "reviewed_on": "2026-12-08",
+          "source_session_id": "hybrid-2026-10-26-w6-tue-2026-12-01",
+          "source_prescription_id": "hybrid-2026-10-26-tue-intervals-521",
+          "original_target_seconds_per_mile": 400,
+          "rep_paces_seconds_per_mile": [
+            400,
+            386,
+            385
+          ],
+          "slowest_rep_seconds_per_mile": 400,
+          "headroom_seconds_per_mile": 0,
+          "rep_rpe": [
+            7,
+            8,
+            8
+          ],
+          "final_rep_rpe": 8,
+          "normal_hit_count": 1,
+          "new_pace_award": false,
+          "new_minutes_award": false,
+          "rule": "../program/run-progression.md#choose-the-next-normal-prescription",
+          "source_recovery": {
+            "status": "observed-good",
+            "decision_id": 524,
+            "reported_on": "2026-12-02",
+            "recorded_at": "2026-12-02T18:26:23-05:00",
+            "observed": true,
+            "observation_type": "athlete-self-report",
+            "report": "Recovery is good. Generate today",
+            "source": "../history/injury-log.md#2026-12-02--good-recovery-after-tuesday",
+            "reason": "Good current Wednesday general recovery also confirms next-day general recovery after the December 1 run. No numeric metrics or new site-specific symptom clearance supplied.",
+            "numeric_metrics": null
+          },
+          "current_planning_recovery": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 536,
+            "recorded_at": "2026-12-08T17:31:37-05:00",
+            "observed": false,
+            "reason": "The athlete requests a one-day swap because they are not in the mood to run. This is a scheduling preference, not a report of physical under-recovery, illness or new symptoms. Ordinary readiness remains assumed good; active local and longer-run return requirements are unchanged."
+          },
+          "reason": "December 1 remains the first fresh normal hit: 6:40/6:26/6:25 at RPE 7/8/8 with December 2 good recovery. Slowest-rep headroom is zero; final RPE 8 does not earn spare-effort or extra-minute progression. Moving this unperformed run one day preserves hit 1, normal 3×4 at 6:40 and cancelled W5 credit; no new result or return is inferred."
+        },
+        "return_review": {
+          "decision_id": 536,
+          "last_completed_interval_date": "2026-12-01",
+          "next_prescribed_date": "2026-12-09",
+          "gap_days": 8,
+          "short_track_work_skipped": false,
+          "active_return_restriction": false,
+          "longer_track_return_preserved": true,
+          "note": "Eight days since December1 reflects a one-day rescheduling, not an omitted session. Keep the short-track prescription and hit1. The separate Sunday longer-track return is neither cleared nor transferred to this run."
+        },
+        "reason": "One-time athlete-requested Tuesday/Wednesday swap. Keep the previously issued 3×4 at 6:40/mi, two 3-minute recoveries, 10-minute warmup/cooldown and final RPE ≤8. Today’s calf work is omitted under the saved no-hard-run-after-direct-leg/calf rule. No extra workload, missed-session penalty, counter reset or new fatigue report.",
+        "template_day": "Tuesday",
+        "schedule_override_id": "2026-12-08-swap-run-and-delts-arms-a",
+        "rescheduled_from": "2026-12-08",
+        "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-tue-intervals-535"
       }
     ],
     "counter_reset": {
@@ -7796,478 +7949,167 @@
   },
   "cycling": {
     "wednesday": {
-      "last_completed": "2026-12-02",
+      "last_completed": "2026-12-08",
       "last_tolerated_minutes": 25,
       "latest_actual": {
-        "date": "2026-12-02",
-        "session_id": "hybrid-2026-10-26-w6-wed-2026-12-02-bike",
-        "parent_lifting_session_id": "hybrid-2026-10-26-w6-wed-2026-12-02",
-        "prescription_id": "hybrid-2026-10-26-wed-delts-arms-a-523",
-        "source": "../history/cardio-log.md#2026-12-02--hybrid-v11-w6-wednesday-bike",
-        "decision_id": 525,
-        "reported_at": "2026-12-02T20:33:39-05:00",
+        "date": "2026-12-08",
+        "session_id": "hybrid-2026-10-26-w7-tue-2026-12-08-bike",
+        "parent_lifting_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08",
+        "prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-536",
+        "source": "../history/cardio-log.md#2026-12-08--hybrid-v11-w7-tuesday-bike-moved-from-wednesday",
+        "decision_id": 537,
+        "reported_at": "2026-12-08T20:51:53-05:00",
+        "scheduled_day": "Tuesday",
+        "template_day": "Wednesday",
+        "schedule_override_id": "2026-12-08-swap-run-and-delts-arms-a",
+        "moved_from": "2026-12-09",
         "duration_seconds": 1500,
-        "duration_source": "Athlete text: 25 min. No more precise device duration supplied.",
+        "duration_source": "Athlete text: Bike 25min. No more precise device duration supplied.",
         "prescribed_minutes": 25,
-        "average_power_watts": 105,
-        "average_power_source": "Athlete text.",
+        "average_power_watts": 110,
+        "average_power_source": "Athlete text: 110W.",
         "rpe": null,
         "displayed_effort": null,
         "reported_zone": "Z2",
-        "effort_source": "Reported Z2; numeric RPE and HR not supplied.",
+        "effort_source": "Athlete reports Z2; numeric RPE and HR were not supplied.",
         "average_heart_rate_bpm": null,
         "heart_rate_zones": null,
         "distance": null,
         "cadence": null,
-        "equipment_settings": null,
-        "equipment_settings_note": "Saved seat +4, handle +3 and height 10.5 remain available for future use; this log does not reconfirm which settings were used.",
+        "equipment_settings": {
+          "height": {
+            "value": 11,
+            "approximate": false,
+            "confirmed": true,
+            "status": "reported-used",
+            "reported_on": "2026-12-08",
+            "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08-bike"
+          }
+        },
+        "equipment_settings_note": "Only seat height 11 is newly confirmed. Global saved seat +4 and handle +3 remain historical settings, not a new assertion that they were used today.",
         "lower_ab_response": null,
         "achilles_response": null,
         "elbow_response": null,
-        "next_day_recovery": {
-          "status": "observed-good",
-          "decision_id": 526,
-          "reported_on": "2026-12-03",
-          "recorded_at": "2026-12-03T18:51:23-05:00",
-          "observed": true,
-          "observation_type": "athlete-self-report",
-          "report": "Generate today. Recovery is good",
-          "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
-          "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
-          "numeric_metrics": null
-        },
+        "next_day_recovery": null,
         "pre_session_recovery": {
-          "status": "observed-good",
-          "decision_id": 524,
-          "reported_on": "2026-12-02",
-          "recorded_at": "2026-12-02T18:26:23-05:00",
-          "observed": true,
-          "observation_type": "athlete-self-report",
-          "report": "Recovery is good. Generate today",
-          "source": "../history/injury-log.md#2026-12-02--good-recovery-after-tuesday",
-          "reason": "Good current Wednesday general recovery also confirms next-day general recovery after the December 1 run. No numeric metrics or new site-specific symptom clearance supplied.",
-          "numeric_metrics": null
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 536,
+          "recorded_at": "2026-12-08T17:31:37-05:00",
+          "observed": false,
+          "reason": "The athlete requests a one-day swap because they are not in the mood to run. This is a scheduling preference, not a report of physical under-recovery, illness or new symptoms. Ordinary readiness remains assumed good; active local and longer-run return requirements are unchanged."
         },
         "recovery_decision": {
-          "status": "observed-good",
-          "decision_id": 526,
-          "reported_on": "2026-12-03",
-          "recorded_at": "2026-12-03T18:51:23-05:00",
-          "observed": true,
-          "observation_type": "athlete-self-report",
-          "report": "Generate today. Recovery is good",
-          "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
-          "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
-          "numeric_metrics": null
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 537,
+          "recorded_at": "2026-12-08T20:51:53-05:00",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary post-lift/bike recovery and Wednesday run planning. The log supplies completed work but no new adverse response, numeric bike RPE, or observed next-day recovery. Local limits and the separate Sunday return review remain unchanged."
         },
         "subsequent_lifting_running_tolerance": {
-          "decision_id": 525,
-          "status": "lifting-supported-running-performance-pending",
-          "reviewed_on": "2026-12-04",
-          "source_session_id": "hybrid-2026-10-26-w6-wed-2026-12-02-bike",
+          "decision_id": 537,
+          "reviewed_on": "2026-12-08",
+          "status": "awaiting-subsequent-running-and-lifting",
+          "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08-bike",
+          "source": "../history/cardio-log.md#2026-12-08--hybrid-v11-w7-tuesday-bike-moved-from-wednesday",
           "completed_minutes": 25,
           "previous_validated_normal_minutes": 25,
           "previous_validation_decision_id": 505,
           "numeric_rpe": null,
           "reported_zone": "Z2",
-          "lifting": {
-            "date": "2026-12-03",
-            "session_id": "hybrid-2026-10-26-w6-thu-2026-12-03",
-            "prescription_id": "hybrid-2026-10-26-thu-upper-b-525",
-            "status": "completed-acceptable-performance",
-            "source": "../history/lifting-log.md#2026-12-03--hybrid-v11-w6-thursday-upper-b",
-            "working_sets": 20,
-            "all_sets_in_range": true,
-            "all_sets_meet_effort_or_more_reserve": true,
-            "performance": "All 20 Upper B sets meet their rep ranges and effort targets or more reserve. Preacher first set and row later set improve; no comparable persistent priority-lift decline. First-set RIR changes are recorded separately. No new adverse response reported.",
-            "recovery_basis": {
-              "status": "observed-good",
-              "decision_id": 529,
-              "reported_on": "2026-12-04",
-              "recorded_at": "2026-12-04T18:48:55-05:00",
-              "observed": true,
-              "observation_type": "athlete-self-report",
-              "report": "Recovery is good publish today but I have no time to bike",
-              "source": "../history/injury-log.md#2026-12-04--good-recovery-after-thursday",
-              "reason": "Good current Friday general recovery and next-day general recovery after Thursday’s 20-set Upper B. Bike omission is explicitly due to time availability; no adverse recovery, numeric metrics or new site-specific clearance supplied.",
-              "numeric_metrics": null
-            },
-            "recovery_basis_history": [
-              {
-                "status": "assumed-good",
-                "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-                "decision_id": 527,
-                "recorded_at": "2026-12-03T20:18:19-05:00",
-                "observed": false,
-                "reason": "Standing athlete default supplies ordinary post-session recovery and Friday readiness. Earlier December 3 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
-              }
-            ],
-            "next_day_recovery": {
-              "status": "observed-good",
-              "decision_id": 529,
-              "reported_on": "2026-12-04",
-              "recorded_at": "2026-12-04T18:48:55-05:00",
-              "observed": true,
-              "observation_type": "athlete-self-report",
-              "report": "Recovery is good publish today but I have no time to bike",
-              "source": "../history/injury-log.md#2026-12-04--good-recovery-after-thursday",
-              "reason": "Good current Friday general recovery and next-day general recovery after Thursday’s 20-set Upper B. Bike omission is explicitly due to time availability; no adverse recovery, numeric metrics or new site-specific clearance supplied.",
-              "numeric_metrics": null
-            },
-            "recovery_followup": {
-              "status": "observed-good",
-              "decision_id": 529,
-              "reported_on": "2026-12-04",
-              "recorded_at": "2026-12-04T18:48:55-05:00",
-              "observed": true,
-              "observation_type": "athlete-self-report",
-              "report": "Recovery is good publish today but I have no time to bike",
-              "source": "../history/injury-log.md#2026-12-04--good-recovery-after-thursday",
-              "reason": "Good current Friday general recovery and next-day general recovery after Thursday’s 20-set Upper B. Bike omission is explicitly due to time availability; no adverse recovery, numeric metrics or new site-specific clearance supplied.",
-              "numeric_metrics": null
-            }
-          },
           "running": {
-            "date": "2026-12-05",
+            "date": "2026-12-09",
+            "prescription_id": "hybrid-2026-10-26-wed-intervals-536",
+            "track_key": "tuesday",
+            "status": "unperformed",
+            "performance": null
+          },
+          "lifting": {
+            "date": "2026-12-10",
+            "session": "Upper B",
             "status": "unperformed",
             "performance": null
           },
           "recovery_basis": {
-            "status": "observed-good",
-            "decision_id": 526,
-            "reported_on": "2026-12-03",
-            "recorded_at": "2026-12-03T18:51:23-05:00",
-            "observed": true,
-            "observation_type": "athlete-self-report",
-            "report": "Generate today. Recovery is good",
-            "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
-            "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
-            "numeric_metrics": null
-          },
-          "reason": "Thursday’s completed 20-set lift supplies acceptable subsequent lifting after the December 2 bike. Saturday running is unperformed and latest bike numeric RPE remains unknown. Preserve prior validated normal 25-minute tolerance without a new duration award.",
-          "recovery_basis_history": [
-            {
-              "status": "assumed-good",
-              "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-              "decision_id": 525,
-              "recorded_at": "2026-12-02T20:32:45-05:00",
-              "observed": false,
-              "reason": "Standing athlete default supplies ordinary post-session recovery and Thursday readiness. Earlier December 2 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
-            }
-          ],
-          "next_day_recovery": {
-            "status": "observed-good",
-            "decision_id": 526,
-            "reported_on": "2026-12-03",
-            "recorded_at": "2026-12-03T18:51:23-05:00",
-            "observed": true,
-            "observation_type": "athlete-self-report",
-            "report": "Generate today. Recovery is good",
-            "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
-            "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
-            "numeric_metrics": null
-          },
-          "recovery_followup_note": "December4 good general recovery confirms the next-day response after the completed Thursday lift. Keep December3 as Wednesday bike’s own next-day recovery report. Saturday running remains unperformed; no new duration validation or award.",
-          "review_decision_id": 529
-        },
-        "note": "Completed 25-minute prescription at 105 W average and reported Z2. No running/shoe mileage; no new duration award or observed recovery.",
-        "recovery_decision_history": [
-          {
             "status": "assumed-good",
             "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-            "decision_id": 525,
-            "recorded_at": "2026-12-02T20:32:45-05:00",
+            "decision_id": 537,
+            "recorded_at": "2026-12-08T20:51:53-05:00",
             "observed": false,
-            "reason": "Standing athlete default supplies ordinary post-session recovery and Thursday readiness. Earlier December 2 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
-          }
-        ],
-        "recovery_followup": {
-          "status": "observed-good",
-          "decision_id": 526,
-          "reported_on": "2026-12-03",
-          "recorded_at": "2026-12-03T18:51:23-05:00",
-          "observed": true,
-          "observation_type": "athlete-self-report",
-          "report": "Generate today. Recovery is good",
-          "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
-          "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
-          "numeric_metrics": null
-        },
-        "subsequent_tolerance_review_history": [
-          {
-            "decision_id": 525,
-            "status": "latest-ride-review-pending-preserve-established-tolerance",
-            "reviewed_on": "2026-12-02",
-            "source_session_id": "hybrid-2026-10-26-w6-wed-2026-12-02-bike",
-            "completed_minutes": 25,
-            "previous_validated_normal_minutes": 25,
-            "previous_validation_decision_id": 505,
-            "numeric_rpe": null,
-            "reported_zone": "Z2",
-            "lifting": {
-              "date": "2026-12-03",
-              "status": "unperformed",
-              "performance": null
-            },
-            "running": {
-              "date": "2026-12-05",
-              "status": "unperformed",
-              "performance": null
-            },
-            "recovery_basis": {
-              "status": "observed-good",
-              "decision_id": 526,
-              "reported_on": "2026-12-03",
-              "recorded_at": "2026-12-03T18:51:23-05:00",
-              "observed": true,
-              "observation_type": "athlete-self-report",
-              "report": "Generate today. Recovery is good",
-              "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
-              "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
-              "numeric_metrics": null
-            },
-            "reason": "Latest completed normal-duration ride recorded. Preserve established 25-minute tolerance; future lifting/running evidence and effort review are needed before considering a duration increase. Numeric RPE is unreported, not inferred from Z2.",
-            "recovery_basis_history": [
-              {
-                "status": "assumed-good",
-                "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-                "decision_id": 525,
-                "recorded_at": "2026-12-02T20:32:45-05:00",
-                "observed": false,
-                "reason": "Standing athlete default supplies ordinary post-session recovery and Thursday readiness. Earlier December 2 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
-              }
-            ],
-            "next_day_recovery": {
-              "status": "observed-good",
-              "decision_id": 526,
-              "reported_on": "2026-12-03",
-              "recorded_at": "2026-12-03T18:51:23-05:00",
-              "observed": true,
-              "observation_type": "athlete-self-report",
-              "report": "Generate today. Recovery is good",
-              "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
-              "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
-              "numeric_metrics": null
-            },
-            "recovery_followup_note": "December 3 good next-day general recovery is observed. Thursday lifting and Saturday running remain unperformed; this follow-up alone does not validate subsequent performance or award more bike minutes."
+            "reason": "Standing athlete default supplies ordinary post-lift/bike recovery and Wednesday run planning. The log supplies completed work but no new adverse response, numeric bike RPE, or observed next-day recovery. Local limits and the separate Sunday return review remain unchanged."
           },
-          {
-            "decision_id": 525,
-            "status": "lifting-supported-running-performance-pending",
-            "reviewed_on": "2026-12-03",
-            "source_session_id": "hybrid-2026-10-26-w6-wed-2026-12-02-bike",
-            "completed_minutes": 25,
-            "previous_validated_normal_minutes": 25,
-            "previous_validation_decision_id": 505,
-            "numeric_rpe": null,
-            "reported_zone": "Z2",
-            "lifting": {
-              "date": "2026-12-03",
-              "session_id": "hybrid-2026-10-26-w6-thu-2026-12-03",
-              "prescription_id": "hybrid-2026-10-26-thu-upper-b-525",
-              "status": "completed-acceptable-performance",
-              "source": "../history/lifting-log.md#2026-12-03--hybrid-v11-w6-thursday-upper-b",
-              "working_sets": 20,
-              "all_sets_in_range": true,
-              "all_sets_meet_effort_or_more_reserve": true,
-              "performance": "All 20 Upper B sets meet their rep ranges and effort targets or more reserve. Preacher first set and row later set improve; no comparable persistent priority-lift decline. First-set RIR changes are recorded separately. No new adverse response reported.",
-              "recovery_basis": {
-                "status": "assumed-good",
-                "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-                "decision_id": 527,
-                "recorded_at": "2026-12-03T20:18:19-05:00",
-                "observed": false,
-                "reason": "Standing athlete default supplies ordinary post-session recovery and Friday readiness. Earlier December 3 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
-              }
-            },
-            "running": {
-              "date": "2026-12-05",
-              "status": "unperformed",
-              "performance": null
-            },
-            "recovery_basis": {
-              "status": "observed-good",
-              "decision_id": 526,
-              "reported_on": "2026-12-03",
-              "recorded_at": "2026-12-03T18:51:23-05:00",
-              "observed": true,
-              "observation_type": "athlete-self-report",
-              "report": "Generate today. Recovery is good",
-              "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
-              "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
-              "numeric_metrics": null
-            },
-            "reason": "Thursday’s completed 20-set lift supplies acceptable subsequent lifting after the December 2 bike. Saturday running is unperformed and latest bike numeric RPE remains unknown. Preserve prior validated normal 25-minute tolerance without a new duration award.",
-            "recovery_basis_history": [
-              {
-                "status": "assumed-good",
-                "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-                "decision_id": 525,
-                "recorded_at": "2026-12-02T20:32:45-05:00",
-                "observed": false,
-                "reason": "Standing athlete default supplies ordinary post-session recovery and Thursday readiness. Earlier December 2 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
-              }
-            ],
-            "next_day_recovery": {
-              "status": "observed-good",
-              "decision_id": 526,
-              "reported_on": "2026-12-03",
-              "recorded_at": "2026-12-03T18:51:23-05:00",
-              "observed": true,
-              "observation_type": "athlete-self-report",
-              "report": "Generate today. Recovery is good",
-              "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
-              "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
-              "numeric_metrics": null
-            },
-            "recovery_followup_note": "Good next-day general recovery was reported before the now-completed Thursday lift. Thursday performance is now recorded; Saturday running remains pending. No new post-Thursday observed recovery or local clearance is inferred.",
-            "review_decision_id": 527
-          }
-        ]
+          "next_day_recovery": null,
+          "reason": "The moved 25-minute ride is completed. Review actual subsequent Wednesday running and Thursday lifting before a duration increase; neither is performed yet. Ordinary recovery is assumed good, and missing numeric bike RPE is retained as unknown. Preserve the previously validated 25-minute duration without an automatic 30-minute award."
+        }
       },
       "pending_validation": {
-        "decision_id": 525,
-        "status": "lifting-supported-reduced-running-completed-tolerance-pending",
-        "reviewed_on": "2026-12-06",
-        "source_session_id": "hybrid-2026-10-26-w6-wed-2026-12-02-bike",
+        "decision_id": 537,
+        "reviewed_on": "2026-12-08",
+        "status": "awaiting-subsequent-running-and-lifting",
+        "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08-bike",
+        "source": "../history/cardio-log.md#2026-12-08--hybrid-v11-w7-tuesday-bike-moved-from-wednesday",
         "completed_minutes": 25,
         "previous_validated_normal_minutes": 25,
         "previous_validation_decision_id": 505,
         "numeric_rpe": null,
         "reported_zone": "Z2",
-        "lifting": {
-          "date": "2026-12-03",
-          "session_id": "hybrid-2026-10-26-w6-thu-2026-12-03",
-          "prescription_id": "hybrid-2026-10-26-thu-upper-b-525",
-          "status": "completed-acceptable-performance",
-          "source": "../history/lifting-log.md#2026-12-03--hybrid-v11-w6-thursday-upper-b",
-          "working_sets": 20,
-          "all_sets_in_range": true,
-          "all_sets_meet_effort_or_more_reserve": true,
-          "performance": "All 20 Upper B sets meet their rep ranges and effort targets or more reserve. Preacher first set and row later set improve; no comparable persistent priority-lift decline. First-set RIR changes are recorded separately. No new adverse response reported.",
-          "recovery_basis": {
-            "status": "observed-good",
-            "decision_id": 529,
-            "reported_on": "2026-12-04",
-            "recorded_at": "2026-12-04T18:48:55-05:00",
-            "observed": true,
-            "observation_type": "athlete-self-report",
-            "report": "Recovery is good publish today but I have no time to bike",
-            "source": "../history/injury-log.md#2026-12-04--good-recovery-after-thursday",
-            "reason": "Good current Friday general recovery and next-day general recovery after Thursday’s 20-set Upper B. Bike omission is explicitly due to time availability; no adverse recovery, numeric metrics or new site-specific clearance supplied.",
-            "numeric_metrics": null
-          },
-          "recovery_basis_history": [
-            {
-              "status": "assumed-good",
-              "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-              "decision_id": 527,
-              "recorded_at": "2026-12-03T20:18:19-05:00",
-              "observed": false,
-              "reason": "Standing athlete default supplies ordinary post-session recovery and Friday readiness. Earlier December 3 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
-            }
-          ],
-          "next_day_recovery": {
-            "status": "observed-good",
-            "decision_id": 529,
-            "reported_on": "2026-12-04",
-            "recorded_at": "2026-12-04T18:48:55-05:00",
-            "observed": true,
-            "observation_type": "athlete-self-report",
-            "report": "Recovery is good publish today but I have no time to bike",
-            "source": "../history/injury-log.md#2026-12-04--good-recovery-after-thursday",
-            "reason": "Good current Friday general recovery and next-day general recovery after Thursday’s 20-set Upper B. Bike omission is explicitly due to time availability; no adverse recovery, numeric metrics or new site-specific clearance supplied.",
-            "numeric_metrics": null
-          },
-          "recovery_followup": {
-            "status": "observed-good",
-            "decision_id": 529,
-            "reported_on": "2026-12-04",
-            "recorded_at": "2026-12-04T18:48:55-05:00",
-            "observed": true,
-            "observation_type": "athlete-self-report",
-            "report": "Recovery is good publish today but I have no time to bike",
-            "source": "../history/injury-log.md#2026-12-04--good-recovery-after-thursday",
-            "reason": "Good current Friday general recovery and next-day general recovery after Thursday’s 20-set Upper B. Bike omission is explicitly due to time availability; no adverse recovery, numeric metrics or new site-specific clearance supplied.",
-            "numeric_metrics": null
-          }
-        },
         "running": {
-          "date": "2026-12-06",
-          "session_id": "hybrid-2026-10-26-w6-sun-2026-12-06",
-          "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
-          "source": "../history/cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run",
-          "rescheduled_from": "2026-12-05",
-          "status": "reduced-return-work-completed-tolerance-review-pending",
-          "performance": "Both 6-minute reps completed at 6:45/6:44, RPE 7/7, with a displayed 2-minute recovery. Easy sections shortened for time. Work-block pause placement and the required next-day response remain unresolved.",
-          "full_normal_running_dose": false,
-          "next_day_recovery": null
+          "date": "2026-12-09",
+          "prescription_id": "hybrid-2026-10-26-wed-intervals-536",
+          "track_key": "tuesday",
+          "status": "unperformed",
+          "performance": null
+        },
+        "lifting": {
+          "date": "2026-12-10",
+          "session": "Upper B",
+          "status": "unperformed",
+          "performance": null
         },
         "recovery_basis": {
-          "status": "observed-good",
-          "decision_id": 526,
-          "reported_on": "2026-12-03",
-          "recorded_at": "2026-12-03T18:51:23-05:00",
-          "observed": true,
-          "observation_type": "athlete-self-report",
-          "report": "Generate today. Recovery is good",
-          "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
-          "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
-          "numeric_metrics": null
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 537,
+          "recorded_at": "2026-12-08T20:51:53-05:00",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary post-lift/bike recovery and Wednesday run planning. The log supplies completed work but no new adverse response, numeric bike RPE, or observed next-day recovery. Local limits and the separate Sunday return review remain unchanged."
         },
-        "reason": "Thursday lifting is supported. The subsequent Sunday reduced run meets displayed work and effort requirements, but pause placement and reported next-day response remain unresolved. Preserve previously validated normal 25-minute tolerance; no additional bike-duration award.",
-        "recovery_basis_history": [
-          {
-            "status": "assumed-good",
-            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-            "decision_id": 525,
-            "recorded_at": "2026-12-02T20:32:45-05:00",
-            "observed": false,
-            "reason": "Standing athlete default supplies ordinary post-session recovery and Thursday readiness. Earlier December 2 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
-          }
-        ],
-        "next_day_recovery": {
-          "status": "observed-good",
-          "decision_id": 526,
-          "reported_on": "2026-12-03",
-          "recorded_at": "2026-12-03T18:51:23-05:00",
-          "observed": true,
-          "observation_type": "athlete-self-report",
-          "report": "Generate today. Recovery is good",
-          "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
-          "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
-          "numeric_metrics": null
-        },
-        "recovery_followup_note": "Dated bike and Thursday recovery observations remain unchanged. This Sunday run report supplies performance, not observed next-day recovery or full normal-run validation.",
-        "review_decision_id": 534
+        "next_day_recovery": null,
+        "reason": "The moved 25-minute ride is completed. Review actual subsequent Wednesday running and Thursday lifting before a duration increase; neither is performed yet. Ordinary recovery is assumed good, and missing numeric bike RPE is retained as unknown. Preserve the previously validated 25-minute duration without an automatic 30-minute award."
       },
       "next_action": {
-        "decision_id": 536,
-        "action": "hold-validated-duration-on-moved-lifting-day",
-        "status": "prescribed",
-        "for_date": "2026-12-08",
-        "scheduled_day": "Tuesday",
-        "template_day": "Wednesday",
-        "rescheduled_from": "2026-12-09",
-        "preview": false,
-        "prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-536",
-        "schedule_override_id": "2026-12-08-swap-run-and-delts-arms-a",
+        "decision_id": 537,
+        "action": "hold-normal-duration-pending-subsequent-review",
+        "status": "candidate-not-prescribed",
+        "for_date": "2026-12-16",
+        "scheduled_day": "Wednesday",
         "minutes": 25,
-        "calendar_ceiling_minutes": 30,
-        "last_tolerated_minutes": 25,
+        "calendar_ceiling_minutes": 35,
         "rpe_target": 3,
         "rpe_acceptable_range": [
           2,
           4
         ],
         "after_lifting": true,
+        "last_tolerated_minutes": 25,
+        "source": "../history/cardio-log.md#2026-12-08--hybrid-v11-w7-tuesday-bike-moved-from-wednesday",
+        "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08-bike",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 537,
+          "recorded_at": "2026-12-08T20:51:53-05:00",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary post-lift/bike recovery and Wednesday run planning. The log supplies completed work but no new adverse response, numeric bike RPE, or observed next-day recovery. Local limits and the separate Sunday return review remain unchanged."
+        },
         "equipment_settings": {
-          "recorded_on": "2026-11-20",
-          "recorded_at": "2026-11-20T19:33:29-05:00",
-          "decision_id": 504,
-          "source_session_id": "hybrid-2026-10-26-w4-fri-2026-11-20-bike",
+          "recorded_on": "2026-12-08",
+          "recorded_at": "2026-12-08T20:51:53-05:00",
+          "decision_id": 537,
+          "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08-bike",
           "equipment": null,
-          "raw_report": "Readjusted handle to +3 and seat to +4",
+          "raw_report": "Seat height 11",
           "seat": {
             "value": 4,
             "confirmed": true,
@@ -8279,30 +8121,16 @@
             "status": "reported-used"
           },
           "height": {
-            "value": 10.5,
+            "value": 11,
             "approximate": false,
             "confirmed": true,
-            "status": "reported-used"
+            "status": "reported-used",
+            "reported_on": "2026-12-08",
+            "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08-bike"
           },
-          "note": "Seat position +4 and handle +3 reported in the completed November 20 session log. Seat position replaces the prior uncertain −2/−1 setting; it is separate from height. Preserve height 10.5 as last reported used November 18, without claiming it was reconfirmed today. No units or machine identity supplied."
+          "note": "Seat height 11 is reported in the completed December 8 bike log, replacing 10.5. Seat position +4 and handle +3 remain the last reported values from November 20; they were not reconfirmed by this log. Seat position and height are separate labels. No units or machine identity supplied."
         },
-        "recovery_basis": {
-          "status": "assumed-good",
-          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 536,
-          "recorded_at": "2026-12-08T17:31:37-05:00",
-          "observed": false,
-          "reason": "The athlete requests a one-day swap because they are not in the mood to run. This is a scheduling preference, not a report of physical under-recovery, illness or new symptoms. Ordinary readiness remains assumed good; active local and longer-run return requirements are unchanged."
-        },
-        "source": "../history/adjustments.md#2026-12-08--swap-tuesday-run-and-wednesday-lift",
-        "source_actual": "../history/cardio-log.md#2026-12-02--hybrid-v11-w6-wednesday-bike",
-        "reason": "Keep the previously validated 25-minute Wednesday-track dose after today’s moved lift. December 2 completed 25 minutes at 105 W and reported Z2, followed by acceptable Thursday lifting. Its subsequent reduced Sunday run still has a specific continuity/next-day tolerance review pending; that unresolved evidence does not award 30 minutes. This hold is not caused merely by absent ordinary recovery or today’s mood. No completed ride or new duration award is inferred.",
-        "planned_followup": {
-          "running_date": "2026-12-09",
-          "running_prescription_id": "hybrid-2026-10-26-wed-intervals-536",
-          "lifting_date": "2026-12-10",
-          "note": "Review actual subsequent running/lifting after the moved bike; these sessions are not yet completed."
-        }
+        "reason": "Hold the previously validated 25-minute Wednesday-track reference. December 8 completed 25 minutes at 110 W and reported Z2; subsequent December 9 running and December 10 lifting are still unperformed. Review their actual tolerance before a duration increase. No future bike prescription or automatic calendar increase is issued."
       },
       "validation_review": {
         "decision_id": 505,
@@ -8904,19 +8732,342 @@
               "recovery_followup_note": "November 19 good general recovery is reported. Thursday lifting and Saturday running remain unperformed; this follow-up alone does not establish the 25-minute dose as tolerated."
             }
           ]
+        },
+        {
+          "date": "2026-12-02",
+          "session_id": "hybrid-2026-10-26-w6-wed-2026-12-02-bike",
+          "parent_lifting_session_id": "hybrid-2026-10-26-w6-wed-2026-12-02",
+          "prescription_id": "hybrid-2026-10-26-wed-delts-arms-a-523",
+          "source": "../history/cardio-log.md#2026-12-02--hybrid-v11-w6-wednesday-bike",
+          "decision_id": 525,
+          "reported_at": "2026-12-02T20:33:39-05:00",
+          "duration_seconds": 1500,
+          "duration_source": "Athlete text: 25 min. No more precise device duration supplied.",
+          "prescribed_minutes": 25,
+          "average_power_watts": 105,
+          "average_power_source": "Athlete text.",
+          "rpe": null,
+          "displayed_effort": null,
+          "reported_zone": "Z2",
+          "effort_source": "Reported Z2; numeric RPE and HR not supplied.",
+          "average_heart_rate_bpm": null,
+          "heart_rate_zones": null,
+          "distance": null,
+          "cadence": null,
+          "equipment_settings": null,
+          "equipment_settings_note": "Saved seat +4, handle +3 and height 10.5 remain available for future use; this log does not reconfirm which settings were used.",
+          "lower_ab_response": null,
+          "achilles_response": null,
+          "elbow_response": null,
+          "next_day_recovery": {
+            "status": "observed-good",
+            "decision_id": 526,
+            "reported_on": "2026-12-03",
+            "recorded_at": "2026-12-03T18:51:23-05:00",
+            "observed": true,
+            "observation_type": "athlete-self-report",
+            "report": "Generate today. Recovery is good",
+            "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
+            "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
+            "numeric_metrics": null
+          },
+          "pre_session_recovery": {
+            "status": "observed-good",
+            "decision_id": 524,
+            "reported_on": "2026-12-02",
+            "recorded_at": "2026-12-02T18:26:23-05:00",
+            "observed": true,
+            "observation_type": "athlete-self-report",
+            "report": "Recovery is good. Generate today",
+            "source": "../history/injury-log.md#2026-12-02--good-recovery-after-tuesday",
+            "reason": "Good current Wednesday general recovery also confirms next-day general recovery after the December 1 run. No numeric metrics or new site-specific symptom clearance supplied.",
+            "numeric_metrics": null
+          },
+          "recovery_decision": {
+            "status": "observed-good",
+            "decision_id": 526,
+            "reported_on": "2026-12-03",
+            "recorded_at": "2026-12-03T18:51:23-05:00",
+            "observed": true,
+            "observation_type": "athlete-self-report",
+            "report": "Generate today. Recovery is good",
+            "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
+            "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
+            "numeric_metrics": null
+          },
+          "subsequent_lifting_running_tolerance": {
+            "decision_id": 525,
+            "status": "lifting-supported-running-performance-pending",
+            "reviewed_on": "2026-12-04",
+            "source_session_id": "hybrid-2026-10-26-w6-wed-2026-12-02-bike",
+            "completed_minutes": 25,
+            "previous_validated_normal_minutes": 25,
+            "previous_validation_decision_id": 505,
+            "numeric_rpe": null,
+            "reported_zone": "Z2",
+            "lifting": {
+              "date": "2026-12-03",
+              "session_id": "hybrid-2026-10-26-w6-thu-2026-12-03",
+              "prescription_id": "hybrid-2026-10-26-thu-upper-b-525",
+              "status": "completed-acceptable-performance",
+              "source": "../history/lifting-log.md#2026-12-03--hybrid-v11-w6-thursday-upper-b",
+              "working_sets": 20,
+              "all_sets_in_range": true,
+              "all_sets_meet_effort_or_more_reserve": true,
+              "performance": "All 20 Upper B sets meet their rep ranges and effort targets or more reserve. Preacher first set and row later set improve; no comparable persistent priority-lift decline. First-set RIR changes are recorded separately. No new adverse response reported.",
+              "recovery_basis": {
+                "status": "observed-good",
+                "decision_id": 529,
+                "reported_on": "2026-12-04",
+                "recorded_at": "2026-12-04T18:48:55-05:00",
+                "observed": true,
+                "observation_type": "athlete-self-report",
+                "report": "Recovery is good publish today but I have no time to bike",
+                "source": "../history/injury-log.md#2026-12-04--good-recovery-after-thursday",
+                "reason": "Good current Friday general recovery and next-day general recovery after Thursday’s 20-set Upper B. Bike omission is explicitly due to time availability; no adverse recovery, numeric metrics or new site-specific clearance supplied.",
+                "numeric_metrics": null
+              },
+              "recovery_basis_history": [
+                {
+                  "status": "assumed-good",
+                  "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+                  "decision_id": 527,
+                  "recorded_at": "2026-12-03T20:18:19-05:00",
+                  "observed": false,
+                  "reason": "Standing athlete default supplies ordinary post-session recovery and Friday readiness. Earlier December 3 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+                }
+              ],
+              "next_day_recovery": {
+                "status": "observed-good",
+                "decision_id": 529,
+                "reported_on": "2026-12-04",
+                "recorded_at": "2026-12-04T18:48:55-05:00",
+                "observed": true,
+                "observation_type": "athlete-self-report",
+                "report": "Recovery is good publish today but I have no time to bike",
+                "source": "../history/injury-log.md#2026-12-04--good-recovery-after-thursday",
+                "reason": "Good current Friday general recovery and next-day general recovery after Thursday’s 20-set Upper B. Bike omission is explicitly due to time availability; no adverse recovery, numeric metrics or new site-specific clearance supplied.",
+                "numeric_metrics": null
+              },
+              "recovery_followup": {
+                "status": "observed-good",
+                "decision_id": 529,
+                "reported_on": "2026-12-04",
+                "recorded_at": "2026-12-04T18:48:55-05:00",
+                "observed": true,
+                "observation_type": "athlete-self-report",
+                "report": "Recovery is good publish today but I have no time to bike",
+                "source": "../history/injury-log.md#2026-12-04--good-recovery-after-thursday",
+                "reason": "Good current Friday general recovery and next-day general recovery after Thursday’s 20-set Upper B. Bike omission is explicitly due to time availability; no adverse recovery, numeric metrics or new site-specific clearance supplied.",
+                "numeric_metrics": null
+              }
+            },
+            "running": {
+              "date": "2026-12-05",
+              "status": "unperformed",
+              "performance": null
+            },
+            "recovery_basis": {
+              "status": "observed-good",
+              "decision_id": 526,
+              "reported_on": "2026-12-03",
+              "recorded_at": "2026-12-03T18:51:23-05:00",
+              "observed": true,
+              "observation_type": "athlete-self-report",
+              "report": "Generate today. Recovery is good",
+              "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
+              "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
+              "numeric_metrics": null
+            },
+            "reason": "Thursday’s completed 20-set lift supplies acceptable subsequent lifting after the December 2 bike. Saturday running is unperformed and latest bike numeric RPE remains unknown. Preserve prior validated normal 25-minute tolerance without a new duration award.",
+            "recovery_basis_history": [
+              {
+                "status": "assumed-good",
+                "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+                "decision_id": 525,
+                "recorded_at": "2026-12-02T20:32:45-05:00",
+                "observed": false,
+                "reason": "Standing athlete default supplies ordinary post-session recovery and Thursday readiness. Earlier December 2 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+              }
+            ],
+            "next_day_recovery": {
+              "status": "observed-good",
+              "decision_id": 526,
+              "reported_on": "2026-12-03",
+              "recorded_at": "2026-12-03T18:51:23-05:00",
+              "observed": true,
+              "observation_type": "athlete-self-report",
+              "report": "Generate today. Recovery is good",
+              "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
+              "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
+              "numeric_metrics": null
+            },
+            "recovery_followup_note": "December4 good general recovery confirms the next-day response after the completed Thursday lift. Keep December3 as Wednesday bike’s own next-day recovery report. Saturday running remains unperformed; no new duration validation or award.",
+            "review_decision_id": 529
+          },
+          "note": "Completed 25-minute prescription at 105 W average and reported Z2. No running/shoe mileage; no new duration award or observed recovery.",
+          "recovery_decision_history": [
+            {
+              "status": "assumed-good",
+              "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+              "decision_id": 525,
+              "recorded_at": "2026-12-02T20:32:45-05:00",
+              "observed": false,
+              "reason": "Standing athlete default supplies ordinary post-session recovery and Thursday readiness. Earlier December 2 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+            }
+          ],
+          "recovery_followup": {
+            "status": "observed-good",
+            "decision_id": 526,
+            "reported_on": "2026-12-03",
+            "recorded_at": "2026-12-03T18:51:23-05:00",
+            "observed": true,
+            "observation_type": "athlete-self-report",
+            "report": "Generate today. Recovery is good",
+            "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
+            "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
+            "numeric_metrics": null
+          },
+          "subsequent_tolerance_review_history": [
+            {
+              "decision_id": 525,
+              "status": "latest-ride-review-pending-preserve-established-tolerance",
+              "reviewed_on": "2026-12-02",
+              "source_session_id": "hybrid-2026-10-26-w6-wed-2026-12-02-bike",
+              "completed_minutes": 25,
+              "previous_validated_normal_minutes": 25,
+              "previous_validation_decision_id": 505,
+              "numeric_rpe": null,
+              "reported_zone": "Z2",
+              "lifting": {
+                "date": "2026-12-03",
+                "status": "unperformed",
+                "performance": null
+              },
+              "running": {
+                "date": "2026-12-05",
+                "status": "unperformed",
+                "performance": null
+              },
+              "recovery_basis": {
+                "status": "observed-good",
+                "decision_id": 526,
+                "reported_on": "2026-12-03",
+                "recorded_at": "2026-12-03T18:51:23-05:00",
+                "observed": true,
+                "observation_type": "athlete-self-report",
+                "report": "Generate today. Recovery is good",
+                "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
+                "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
+                "numeric_metrics": null
+              },
+              "reason": "Latest completed normal-duration ride recorded. Preserve established 25-minute tolerance; future lifting/running evidence and effort review are needed before considering a duration increase. Numeric RPE is unreported, not inferred from Z2.",
+              "recovery_basis_history": [
+                {
+                  "status": "assumed-good",
+                  "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+                  "decision_id": 525,
+                  "recorded_at": "2026-12-02T20:32:45-05:00",
+                  "observed": false,
+                  "reason": "Standing athlete default supplies ordinary post-session recovery and Thursday readiness. Earlier December 2 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+                }
+              ],
+              "next_day_recovery": {
+                "status": "observed-good",
+                "decision_id": 526,
+                "reported_on": "2026-12-03",
+                "recorded_at": "2026-12-03T18:51:23-05:00",
+                "observed": true,
+                "observation_type": "athlete-self-report",
+                "report": "Generate today. Recovery is good",
+                "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
+                "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
+                "numeric_metrics": null
+              },
+              "recovery_followup_note": "December 3 good next-day general recovery is observed. Thursday lifting and Saturday running remain unperformed; this follow-up alone does not validate subsequent performance or award more bike minutes."
+            },
+            {
+              "decision_id": 525,
+              "status": "lifting-supported-running-performance-pending",
+              "reviewed_on": "2026-12-03",
+              "source_session_id": "hybrid-2026-10-26-w6-wed-2026-12-02-bike",
+              "completed_minutes": 25,
+              "previous_validated_normal_minutes": 25,
+              "previous_validation_decision_id": 505,
+              "numeric_rpe": null,
+              "reported_zone": "Z2",
+              "lifting": {
+                "date": "2026-12-03",
+                "session_id": "hybrid-2026-10-26-w6-thu-2026-12-03",
+                "prescription_id": "hybrid-2026-10-26-thu-upper-b-525",
+                "status": "completed-acceptable-performance",
+                "source": "../history/lifting-log.md#2026-12-03--hybrid-v11-w6-thursday-upper-b",
+                "working_sets": 20,
+                "all_sets_in_range": true,
+                "all_sets_meet_effort_or_more_reserve": true,
+                "performance": "All 20 Upper B sets meet their rep ranges and effort targets or more reserve. Preacher first set and row later set improve; no comparable persistent priority-lift decline. First-set RIR changes are recorded separately. No new adverse response reported.",
+                "recovery_basis": {
+                  "status": "assumed-good",
+                  "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+                  "decision_id": 527,
+                  "recorded_at": "2026-12-03T20:18:19-05:00",
+                  "observed": false,
+                  "reason": "Standing athlete default supplies ordinary post-session recovery and Friday readiness. Earlier December 3 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+                }
+              },
+              "running": {
+                "date": "2026-12-05",
+                "status": "unperformed",
+                "performance": null
+              },
+              "recovery_basis": {
+                "status": "observed-good",
+                "decision_id": 526,
+                "reported_on": "2026-12-03",
+                "recorded_at": "2026-12-03T18:51:23-05:00",
+                "observed": true,
+                "observation_type": "athlete-self-report",
+                "report": "Generate today. Recovery is good",
+                "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
+                "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
+                "numeric_metrics": null
+              },
+              "reason": "Thursday’s completed 20-set lift supplies acceptable subsequent lifting after the December 2 bike. Saturday running is unperformed and latest bike numeric RPE remains unknown. Preserve prior validated normal 25-minute tolerance without a new duration award.",
+              "recovery_basis_history": [
+                {
+                  "status": "assumed-good",
+                  "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+                  "decision_id": 525,
+                  "recorded_at": "2026-12-02T20:32:45-05:00",
+                  "observed": false,
+                  "reason": "Standing athlete default supplies ordinary post-session recovery and Thursday readiness. Earlier December 2 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+                }
+              ],
+              "next_day_recovery": {
+                "status": "observed-good",
+                "decision_id": 526,
+                "reported_on": "2026-12-03",
+                "recorded_at": "2026-12-03T18:51:23-05:00",
+                "observed": true,
+                "observation_type": "athlete-self-report",
+                "report": "Generate today. Recovery is good",
+                "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
+                "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
+                "numeric_metrics": null
+              },
+              "recovery_followup_note": "Good next-day general recovery was reported before the now-completed Thursday lift. Thursday performance is now recorded; Saturday running remains pending. No new post-Thursday observed recovery or local clearance is inferred.",
+              "review_decision_id": 527
+            }
+          ]
         }
       ],
       "recovery_decision": {
-        "status": "observed-good",
-        "decision_id": 526,
-        "reported_on": "2026-12-03",
-        "recorded_at": "2026-12-03T18:51:23-05:00",
-        "observed": true,
-        "observation_type": "athlete-self-report",
-        "report": "Generate today. Recovery is good",
-        "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
-        "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
-        "numeric_metrics": null
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 537,
+        "recorded_at": "2026-12-08T20:51:53-05:00",
+        "observed": false,
+        "reason": "Standing athlete default supplies ordinary post-lift/bike recovery and Wednesday run planning. The log supplies completed work but no new adverse response, numeric bike RPE, or observed next-day recovery. Local limits and the separate Sunday return review remain unchanged."
       },
       "validation_review_history": [
         {
@@ -9498,6 +9649,69 @@
             "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
             "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
             "numeric_metrics": null
+          }
+        },
+        {
+          "decision_id": 536,
+          "action": "hold-validated-duration-on-moved-lifting-day",
+          "status": "prescribed",
+          "for_date": "2026-12-08",
+          "scheduled_day": "Tuesday",
+          "template_day": "Wednesday",
+          "rescheduled_from": "2026-12-09",
+          "preview": false,
+          "prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-536",
+          "schedule_override_id": "2026-12-08-swap-run-and-delts-arms-a",
+          "minutes": 25,
+          "calendar_ceiling_minutes": 30,
+          "last_tolerated_minutes": 25,
+          "rpe_target": 3,
+          "rpe_acceptable_range": [
+            2,
+            4
+          ],
+          "after_lifting": true,
+          "equipment_settings": {
+            "recorded_on": "2026-11-20",
+            "recorded_at": "2026-11-20T19:33:29-05:00",
+            "decision_id": 504,
+            "source_session_id": "hybrid-2026-10-26-w4-fri-2026-11-20-bike",
+            "equipment": null,
+            "raw_report": "Readjusted handle to +3 and seat to +4",
+            "seat": {
+              "value": 4,
+              "confirmed": true,
+              "status": "reported-used"
+            },
+            "handle": {
+              "value": 3,
+              "confirmed": true,
+              "status": "reported-used"
+            },
+            "height": {
+              "value": 10.5,
+              "approximate": false,
+              "confirmed": true,
+              "status": "reported-used"
+            },
+            "note": "Seat position +4 and handle +3 reported in the completed November 20 session log. Seat position replaces the prior uncertain −2/−1 setting; it is separate from height. Preserve height 10.5 as last reported used November 18, without claiming it was reconfirmed today. No units or machine identity supplied."
+          },
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 536,
+            "recorded_at": "2026-12-08T17:31:37-05:00",
+            "observed": false,
+            "reason": "The athlete requests a one-day swap because they are not in the mood to run. This is a scheduling preference, not a report of physical under-recovery, illness or new symptoms. Ordinary readiness remains assumed good; active local and longer-run return requirements are unchanged."
+          },
+          "source": "../history/adjustments.md#2026-12-08--swap-tuesday-run-and-wednesday-lift",
+          "source_actual": "../history/cardio-log.md#2026-12-02--hybrid-v11-w6-wednesday-bike",
+          "reason": "Keep the previously validated 25-minute Wednesday-track dose after today’s moved lift. December 2 completed 25 minutes at 105 W and reported Z2, followed by acceptable Thursday lifting. Its subsequent reduced Sunday run still has a specific continuity/next-day tolerance review pending; that unresolved evidence does not award 30 minutes. This hold is not caused merely by absent ordinary recovery or today’s mood. No completed ride or new duration award is inferred.",
+          "planned_followup": {
+            "running_date": "2026-12-09",
+            "running_prescription_id": "hybrid-2026-10-26-wed-intervals-536",
+            "lifting_date": "2026-12-10",
+            "note": "Review actual subsequent running/lifting after the moved bike; these sessions are not yet completed."
           }
         }
       ],
@@ -10117,6 +10331,122 @@
           },
           "recovery_followup_note": "Dated bike/Thursday recovery observations are unchanged. Running follow-up moves toSunday; Saturday legs may affect its response and require separate review.",
           "review_decision_id": 532
+        },
+        {
+          "decision_id": 525,
+          "status": "lifting-supported-reduced-running-completed-tolerance-pending",
+          "reviewed_on": "2026-12-06",
+          "source_session_id": "hybrid-2026-10-26-w6-wed-2026-12-02-bike",
+          "completed_minutes": 25,
+          "previous_validated_normal_minutes": 25,
+          "previous_validation_decision_id": 505,
+          "numeric_rpe": null,
+          "reported_zone": "Z2",
+          "lifting": {
+            "date": "2026-12-03",
+            "session_id": "hybrid-2026-10-26-w6-thu-2026-12-03",
+            "prescription_id": "hybrid-2026-10-26-thu-upper-b-525",
+            "status": "completed-acceptable-performance",
+            "source": "../history/lifting-log.md#2026-12-03--hybrid-v11-w6-thursday-upper-b",
+            "working_sets": 20,
+            "all_sets_in_range": true,
+            "all_sets_meet_effort_or_more_reserve": true,
+            "performance": "All 20 Upper B sets meet their rep ranges and effort targets or more reserve. Preacher first set and row later set improve; no comparable persistent priority-lift decline. First-set RIR changes are recorded separately. No new adverse response reported.",
+            "recovery_basis": {
+              "status": "observed-good",
+              "decision_id": 529,
+              "reported_on": "2026-12-04",
+              "recorded_at": "2026-12-04T18:48:55-05:00",
+              "observed": true,
+              "observation_type": "athlete-self-report",
+              "report": "Recovery is good publish today but I have no time to bike",
+              "source": "../history/injury-log.md#2026-12-04--good-recovery-after-thursday",
+              "reason": "Good current Friday general recovery and next-day general recovery after Thursday’s 20-set Upper B. Bike omission is explicitly due to time availability; no adverse recovery, numeric metrics or new site-specific clearance supplied.",
+              "numeric_metrics": null
+            },
+            "recovery_basis_history": [
+              {
+                "status": "assumed-good",
+                "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+                "decision_id": 527,
+                "recorded_at": "2026-12-03T20:18:19-05:00",
+                "observed": false,
+                "reason": "Standing athlete default supplies ordinary post-session recovery and Friday readiness. Earlier December 3 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+              }
+            ],
+            "next_day_recovery": {
+              "status": "observed-good",
+              "decision_id": 529,
+              "reported_on": "2026-12-04",
+              "recorded_at": "2026-12-04T18:48:55-05:00",
+              "observed": true,
+              "observation_type": "athlete-self-report",
+              "report": "Recovery is good publish today but I have no time to bike",
+              "source": "../history/injury-log.md#2026-12-04--good-recovery-after-thursday",
+              "reason": "Good current Friday general recovery and next-day general recovery after Thursday’s 20-set Upper B. Bike omission is explicitly due to time availability; no adverse recovery, numeric metrics or new site-specific clearance supplied.",
+              "numeric_metrics": null
+            },
+            "recovery_followup": {
+              "status": "observed-good",
+              "decision_id": 529,
+              "reported_on": "2026-12-04",
+              "recorded_at": "2026-12-04T18:48:55-05:00",
+              "observed": true,
+              "observation_type": "athlete-self-report",
+              "report": "Recovery is good publish today but I have no time to bike",
+              "source": "../history/injury-log.md#2026-12-04--good-recovery-after-thursday",
+              "reason": "Good current Friday general recovery and next-day general recovery after Thursday’s 20-set Upper B. Bike omission is explicitly due to time availability; no adverse recovery, numeric metrics or new site-specific clearance supplied.",
+              "numeric_metrics": null
+            }
+          },
+          "running": {
+            "date": "2026-12-06",
+            "session_id": "hybrid-2026-10-26-w6-sun-2026-12-06",
+            "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
+            "source": "../history/cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run",
+            "rescheduled_from": "2026-12-05",
+            "status": "reduced-return-work-completed-tolerance-review-pending",
+            "performance": "Both 6-minute reps completed at 6:45/6:44, RPE 7/7, with a displayed 2-minute recovery. Easy sections shortened for time. Work-block pause placement and the required next-day response remain unresolved.",
+            "full_normal_running_dose": false,
+            "next_day_recovery": null
+          },
+          "recovery_basis": {
+            "status": "observed-good",
+            "decision_id": 526,
+            "reported_on": "2026-12-03",
+            "recorded_at": "2026-12-03T18:51:23-05:00",
+            "observed": true,
+            "observation_type": "athlete-self-report",
+            "report": "Generate today. Recovery is good",
+            "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
+            "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
+            "numeric_metrics": null
+          },
+          "reason": "Thursday lifting is supported. The subsequent Sunday reduced run meets displayed work and effort requirements, but pause placement and reported next-day response remain unresolved. Preserve previously validated normal 25-minute tolerance; no additional bike-duration award.",
+          "recovery_basis_history": [
+            {
+              "status": "assumed-good",
+              "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+              "decision_id": 525,
+              "recorded_at": "2026-12-02T20:32:45-05:00",
+              "observed": false,
+              "reason": "Standing athlete default supplies ordinary post-session recovery and Thursday readiness. Earlier December 2 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+            }
+          ],
+          "next_day_recovery": {
+            "status": "observed-good",
+            "decision_id": 526,
+            "reported_on": "2026-12-03",
+            "recorded_at": "2026-12-03T18:51:23-05:00",
+            "observed": true,
+            "observation_type": "athlete-self-report",
+            "report": "Generate today. Recovery is good",
+            "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
+            "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
+            "numeric_metrics": null
+          },
+          "recovery_followup_note": "Dated bike and Thursday recovery observations remain unchanged. This Sunday run report supplies performance, not observed next-day recovery or full normal-run validation.",
+          "review_decision_id": 534
         }
       ],
       "recovery_decision_history": [
@@ -10176,16 +10506,34 @@
           "recorded_at": "2026-12-02T20:32:45-05:00",
           "observed": false,
           "reason": "Standing athlete default supplies ordinary post-session recovery and Thursday readiness. Earlier December 2 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+        },
+        {
+          "status": "observed-good",
+          "decision_id": 526,
+          "reported_on": "2026-12-03",
+          "recorded_at": "2026-12-03T18:51:23-05:00",
+          "observed": true,
+          "observation_type": "athlete-self-report",
+          "report": "Generate today. Recovery is good",
+          "source": "../history/injury-log.md#2026-12-03--good-recovery-after-wednesday",
+          "reason": "Good current Thursday general recovery also confirms next-day general recovery after Wednesday’s 15 lifting sets and 25-minute bike. No numeric metrics or new site-specific symptom clearance supplied.",
+          "numeric_metrics": null
         }
       ],
       "completed_prescription": {
-        "decision_id": 523,
-        "action": "resume-last-validated-normal-dose",
+        "decision_id": 536,
+        "action": "hold-validated-duration-on-moved-lifting-day",
         "status": "completed",
-        "for_date": "2026-12-02",
+        "for_date": "2026-12-08",
+        "scheduled_day": "Tuesday",
+        "template_day": "Wednesday",
+        "rescheduled_from": "2026-12-09",
         "preview": false,
-        "prescription_id": "hybrid-2026-10-26-wed-delts-arms-a-523",
+        "prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-536",
+        "schedule_override_id": "2026-12-08-swap-run-and-delts-arms-a",
         "minutes": 25,
+        "calendar_ceiling_minutes": 30,
+        "last_tolerated_minutes": 25,
         "rpe_target": 3,
         "rpe_acceptable_range": [
           2,
@@ -10218,36 +10566,26 @@
           "note": "Seat position +4 and handle +3 reported in the completed November 20 session log. Seat position replaces the prior uncertain −2/−1 setting; it is separate from height. Preserve height 10.5 as last reported used November 18, without claiming it was reconfirmed today. No units or machine identity supplied."
         },
         "recovery_basis": {
-          "status": "observed-good",
-          "decision_id": 524,
-          "reported_on": "2026-12-02",
-          "recorded_at": "2026-12-02T18:26:23-05:00",
-          "observed": true,
-          "observation_type": "athlete-self-report",
-          "report": "Recovery is good. Generate today",
-          "source": "../history/injury-log.md#2026-12-02--good-recovery-after-tuesday",
-          "reason": "Good current Wednesday general recovery also confirms next-day general recovery after the December 1 run. No numeric metrics or new site-specific symptom clearance supplied.",
-          "numeric_metrics": null
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 536,
+          "recorded_at": "2026-12-08T17:31:37-05:00",
+          "observed": false,
+          "reason": "The athlete requests a one-day swap because they are not in the mood to run. This is a scheduling preference, not a report of physical under-recovery, illness or new symptoms. Ordinary readiness remains assumed good; active local and longer-run return requirements are unchanged."
         },
-        "source": "../history/adjustments.md#2026-12-01--log-tuesday-and-preview-wednesday",
-        "reason": "Resume the validated 25-minute normal Wednesday dose (#505), matching the W6 ceiling. Planned W5 omission is preserved, with no makeup or new duration increase; last completed lifting November 30 and full Tuesday run support ordinary readiness.",
-        "activation_decision_id": 524,
-        "activated_at": "2026-12-02T18:26:23-05:00",
-        "activation_source": "../history/adjustments.md#2026-12-02--activate-wednesday-with-good-recovery",
-        "recovery_basis_history": [
-          {
-            "status": "assumed-good",
-            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-            "decision_id": 523,
-            "recorded_at": "2026-12-01T20:45:07-05:00",
-            "observed": false,
-            "reason": "Standing athlete default supplies ordinary post-run recovery for classification and Wednesday planning. Earlier December 1 good recovery was pre-run; no new adverse recovery or local symptom report accompanies this log. Observed next-day recovery remains unreported."
-          }
-        ],
-        "completed_on": "2026-12-02",
-        "completion_decision_id": 525,
-        "actual_session_id": "hybrid-2026-10-26-w6-wed-2026-12-02-bike",
-        "actual_source": "../history/cardio-log.md#2026-12-02--hybrid-v11-w6-wednesday-bike"
+        "source": "../history/adjustments.md#2026-12-08--swap-tuesday-run-and-wednesday-lift",
+        "source_actual": "../history/cardio-log.md#2026-12-02--hybrid-v11-w6-wednesday-bike",
+        "reason": "Keep the previously validated 25-minute Wednesday-track dose after today’s moved lift. December 2 completed 25 minutes at 105 W and reported Z2, followed by acceptable Thursday lifting. Its subsequent reduced Sunday run still has a specific continuity/next-day tolerance review pending; that unresolved evidence does not award 30 minutes. This hold is not caused merely by absent ordinary recovery or today’s mood. No completed ride or new duration award is inferred.",
+        "planned_followup": {
+          "running_date": "2026-12-09",
+          "running_prescription_id": "hybrid-2026-10-26-wed-intervals-536",
+          "lifting_date": "2026-12-10",
+          "note": "Review actual subsequent running/lifting after the moved bike; these sessions are not yet completed."
+        },
+        "completed_on": "2026-12-08",
+        "completion_decision_id": 537,
+        "actual_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08-bike",
+        "actual_source": "../history/cardio-log.md#2026-12-08--hybrid-v11-w7-tuesday-bike-moved-from-wednesday"
       },
       "planned_omissions": [
         {
@@ -10299,6 +10637,77 @@
           "completion_decision_id": 500,
           "actual_session_id": "hybrid-2026-10-26-w4-wed-2026-11-18-bike",
           "actual_source": "../history/cardio-log.md#2026-11-18--hybrid-v11-w4-wednesday-bike"
+        },
+        {
+          "decision_id": 523,
+          "action": "resume-last-validated-normal-dose",
+          "status": "completed",
+          "for_date": "2026-12-02",
+          "preview": false,
+          "prescription_id": "hybrid-2026-10-26-wed-delts-arms-a-523",
+          "minutes": 25,
+          "rpe_target": 3,
+          "rpe_acceptable_range": [
+            2,
+            4
+          ],
+          "after_lifting": true,
+          "equipment_settings": {
+            "recorded_on": "2026-11-20",
+            "recorded_at": "2026-11-20T19:33:29-05:00",
+            "decision_id": 504,
+            "source_session_id": "hybrid-2026-10-26-w4-fri-2026-11-20-bike",
+            "equipment": null,
+            "raw_report": "Readjusted handle to +3 and seat to +4",
+            "seat": {
+              "value": 4,
+              "confirmed": true,
+              "status": "reported-used"
+            },
+            "handle": {
+              "value": 3,
+              "confirmed": true,
+              "status": "reported-used"
+            },
+            "height": {
+              "value": 10.5,
+              "approximate": false,
+              "confirmed": true,
+              "status": "reported-used"
+            },
+            "note": "Seat position +4 and handle +3 reported in the completed November 20 session log. Seat position replaces the prior uncertain −2/−1 setting; it is separate from height. Preserve height 10.5 as last reported used November 18, without claiming it was reconfirmed today. No units or machine identity supplied."
+          },
+          "recovery_basis": {
+            "status": "observed-good",
+            "decision_id": 524,
+            "reported_on": "2026-12-02",
+            "recorded_at": "2026-12-02T18:26:23-05:00",
+            "observed": true,
+            "observation_type": "athlete-self-report",
+            "report": "Recovery is good. Generate today",
+            "source": "../history/injury-log.md#2026-12-02--good-recovery-after-tuesday",
+            "reason": "Good current Wednesday general recovery also confirms next-day general recovery after the December 1 run. No numeric metrics or new site-specific symptom clearance supplied.",
+            "numeric_metrics": null
+          },
+          "source": "../history/adjustments.md#2026-12-01--log-tuesday-and-preview-wednesday",
+          "reason": "Resume the validated 25-minute normal Wednesday dose (#505), matching the W6 ceiling. Planned W5 omission is preserved, with no makeup or new duration increase; last completed lifting November 30 and full Tuesday run support ordinary readiness.",
+          "activation_decision_id": 524,
+          "activated_at": "2026-12-02T18:26:23-05:00",
+          "activation_source": "../history/adjustments.md#2026-12-02--activate-wednesday-with-good-recovery",
+          "recovery_basis_history": [
+            {
+              "status": "assumed-good",
+              "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+              "decision_id": 523,
+              "recorded_at": "2026-12-01T20:45:07-05:00",
+              "observed": false,
+              "reason": "Standing athlete default supplies ordinary post-run recovery for classification and Wednesday planning. Earlier December 1 good recovery was pre-run; no new adverse recovery or local symptom report accompanies this log. Observed next-day recovery remains unreported."
+            }
+          ],
+          "completed_on": "2026-12-02",
+          "completion_decision_id": 525,
+          "actual_session_id": "hybrid-2026-10-26-w6-wed-2026-12-02-bike",
+          "actual_source": "../history/cardio-log.md#2026-12-02--hybrid-v11-w6-wednesday-bike"
         }
       ]
     },
@@ -12262,12 +12671,12 @@
       ]
     },
     "equipment_settings": {
-      "recorded_on": "2026-11-20",
-      "recorded_at": "2026-11-20T19:33:29-05:00",
-      "decision_id": 504,
-      "source_session_id": "hybrid-2026-10-26-w4-fri-2026-11-20-bike",
+      "recorded_on": "2026-12-08",
+      "recorded_at": "2026-12-08T20:51:53-05:00",
+      "decision_id": 537,
+      "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08-bike",
       "equipment": null,
-      "raw_report": "Readjusted handle to +3 and seat to +4",
+      "raw_report": "Seat height 11",
       "seat": {
         "value": 4,
         "confirmed": true,
@@ -12279,12 +12688,14 @@
         "status": "reported-used"
       },
       "height": {
-        "value": 10.5,
+        "value": 11,
         "approximate": false,
         "confirmed": true,
-        "status": "reported-used"
+        "status": "reported-used",
+        "reported_on": "2026-12-08",
+        "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08-bike"
       },
-      "note": "Seat position +4 and handle +3 reported in the completed November 20 session log. Seat position replaces the prior uncertain −2/−1 setting; it is separate from height. Preserve height 10.5 as last reported used November 18, without claiming it was reconfirmed today. No units or machine identity supplied."
+      "note": "Seat height 11 is reported in the completed December 8 bike log, replacing 10.5. Seat position +4 and handle +3 remain the last reported values from November 20; they were not reconfirmed by this log. Seat position and height are separate labels. No units or machine identity supplied."
     },
     "equipment_settings_history": [
       {
@@ -12357,6 +12768,31 @@
           "status": "reported-used"
         },
         "note": "Height 10.5 reported in the completed November 18 session log. Retain saved seat position −2 (possibly −1) and handle +3 from prior reports; those settings were not independently reconfirmed as used today. No units or machine identity supplied."
+      },
+      {
+        "recorded_on": "2026-11-20",
+        "recorded_at": "2026-11-20T19:33:29-05:00",
+        "decision_id": 504,
+        "source_session_id": "hybrid-2026-10-26-w4-fri-2026-11-20-bike",
+        "equipment": null,
+        "raw_report": "Readjusted handle to +3 and seat to +4",
+        "seat": {
+          "value": 4,
+          "confirmed": true,
+          "status": "reported-used"
+        },
+        "handle": {
+          "value": 3,
+          "confirmed": true,
+          "status": "reported-used"
+        },
+        "height": {
+          "value": 10.5,
+          "approximate": false,
+          "confirmed": true,
+          "status": "reported-used"
+        },
+        "note": "Seat position +4 and handle +3 reported in the completed November 20 session log. Seat position replaces the prior uncertain −2/−1 setting; it is separate from height. Preserve height 10.5 as last reported used November 18, without claiming it was reconfirmed today. No units or machine identity supplied."
       }
     ]
   },

@@ -572,3 +572,13 @@ Both prescribed six-minute work bouts and the displayed two-minute recovery are 
 After a controlled work block and normal reported next-day response are confirmed, at most one level may be restored toward 3×6. Restoration remains without ordinary credit until intended normal-dose validation; no future Saturday workout is issued here. Ordinary Monday readiness uses the standing assumed-good policy independently of these unresolved return details. No new Achilles or ab response is supplied.
 
 Add **3.72 mi once to Evo SL: 36.17 → 39.89 tracked miles**, using the standing sole-pair attribution. W6 actual running totals **8.14 mi and 24 work minutes** (Tuesday 4.42 mi plus Sunday 3.72). No bicycle actual is added. Wednesday bike’s pending running follow-up now records the reduced-work performance but awaits tolerance review; keep established 25-minute normal bike tolerance without a new award.
+
+## 2026-12-08 — Hybrid v11 W7 Tuesday bike moved from Wednesday
+
+Decision #537. Bike session `hybrid-2026-10-26-w7-tue-2026-12-08-bike`, following the moved delts/arms A session under `hybrid-2026-10-26-tue-delts-arms-a-536`. Athlete reports **25 minutes, 110 W average, Z2**. Prescribed dose was 25 minutes after lifting at RPE 3 (acceptable 2–4). Numeric RPE, HR, distance, cadence and site-specific responses were not supplied; preserve them as unknown rather than convert Z2 into an RPE or heart-rate value.
+
+**Seat height 11** is newly reported used, replacing height 10.5. Keep saved seat position **+4** and handle **+3** from November 20; today’s height report does not reconfirm those positions or change their meaning. Preserve the prior settings snapshot.
+
+Ordinary post-session recovery and next-workout readiness are assumed good under the athlete’s standing directive. No observed next-day recovery or symptom clearance is inferred. Retain previously validated 25-minute Wednesday-track tolerance; review the actual subsequent **December 9 run** and **December 10 Upper B** before increasing duration. The current ride creates no automatic 30-minute award. Prior December 2 follow-up and its unresolved Sunday return details remain in history.
+
+Keep the already-issued **Wednesday December 9 preview**, `hybrid-2026-10-26-wed-intervals-536`, with byte-identical Watch export: **10 minutes easy → 3×4 minutes at 6:40/mi, with 3 minutes easy jog/walk between reps only → 10 minutes easy**, final RPE ≤8, 38 minutes total; up to five optional extra warmup minutes. Preserve one fresh Tuesday-track hit, cancelled W5 credit, and the separate Sunday longer-run return review. No run has been completed or added to shoe mileage.

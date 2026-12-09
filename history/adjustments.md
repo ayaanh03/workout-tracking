@@ -1814,3 +1814,26 @@ Move the unperformed Tuesday run from `hybrid-2026-10-26-tue-intervals-535` to *
 December 1 remains one fresh qualifying Tuesday hit; its slowest rep equals the 6:40 target and final RPE 8 earns no further speed or volume increase. An eight-day gap due to this authorized one-day move does not create a missed-run return or reset the hit. Preserve cancelled W5 credit. The separate December 6 longer-run return remains pending pause placement and reported normal next-day recovery; this swap supplies neither. No Saturday restoration or prescription is issued.
 
 W7 mileage budget changes dates only: conditional full-week expected 10.193980848153213 miles and upper 11.422784810126583, including all easy running, assuming at most separately cleared Saturday restoration to 3×6. The repeated reduced Saturday scenario is lower. Actual W7 totals remain one completed session and 18 lifting sets, with no running or bike mileage/duration added. Shoe totals, completed lifting history, Sunday’s performed run, and all other days remain unchanged. Save the dated override, prospective state, caches and new Watch export together; verify and publish.
+
+## 2026-12-08 — log moved lift and preview Wednesday run
+
+537. Log W7 Tuesday’s moved delts/arms A plus bike against **`hybrid-2026-10-26-tue-delts-arms-a-536`**. All **10 effective prescribed lifting sets** are complete. The duplicated date/title in the pasted log does not create another session. WE5 calves were omitted in the prescription; this adds no calf actual or exposure and creates no missing-work or makeup obligation.
+
+| Slot | Actual load × reps, RIR | Adaptation |
+|---|---|---|
+| WE1 | 35×15/15/15/15, 3/3/3/2 | Hold 35 lb. Total reps 56→60 with more reserve; first-set RIR 2→3 needs a new comparison reference. All sets have not reached 20. |
+| WE2 | 75×12/9, 3/3 | Hold 75 lb at ≥3 RIR. First set improves 11→12; second remains nine. Preserve the matched first-set reference. |
+| WE3 | 145×20/15, 2/1 | Hold 145 lb. First-set reserve improved from one to two; archive that comparison and set the new reference. Second set remains below 20. |
+| WE4 | 57.5×12/12, 3/3 | Hold 57.5 lb for two sets. Normal two-set dose completed; no extra third set or load award. |
+
+Apply [independent-slot progression](../program/lift-progression.md) without borrowing Monday results or treating changed RIR as identical conditions. Increment only WE1–4 exposures once. Close the one-time WE5 omission for this completed session, preserving its previous 380 lb/four-set normal recommendation, actuals, anchors and counters; the next matching session still needs generation.
+
+Bike actual: **25 minutes, 110 W average, reported Z2**. Numeric RPE and heart rate remain unknown. Save the athlete’s used **height 11**, replacing 10.5 prospectively; preserve the prior settings in history. **Seat position +4 and handle +3** remain saved from earlier reports, not reconfirmed today. Retain previously validated 25-minute tolerance; the current ride’s subsequent Wednesday run and Thursday lift are unperformed, so no new 30-minute duration award.
+
+No symptom or observed next-day recovery report accompanies this log. Apply the standing ordinary good-recovery assumption while preserving all local restrictions and the separate December 6 longer-run return evidence requirements. Completing this lift and bike does not establish Sunday’s pause placement, next-day recovery or normal-dose validation.
+
+W7 actual totals: **two sessions, 28 lifting sets, 25 bike minutes, zero run work minutes/miles**. Mark only the December 8 lift/bike entry of the one-time swap completed. Keep the December 9 run uncompleted and the override active until that date is resolved; normal scheduling resumes Thursday December 10. No shoe mileage is added.
+
+Automatically publish **Wednesday December 9 preview**, retaining **`hybrid-2026-10-26-wed-intervals-536`** and the byte-identical existing Watch export: **10 min easy warmup → 3×4 min at 6:40/mi, two 3-minute easy recoveries between reps → 10 min easy cooldown**. Final-rep **RPE ≤8**, 38 minutes total; up to five additional warmup minutes if needed.
+
+The latest qualifying short-track run remains December 1: 6:40/6:26/6:25, RPE 7/8/8, with December 2 good recovery. Keep hit one, current pace/duration and cancelled W5 credit unchanged; no progression is earned by this lifting log. Whole-week running budget remains unchanged, including the conditional unprescribed Saturday scenarios. Verify state, exact lifting history, settings, caches and preserved run export; publish.

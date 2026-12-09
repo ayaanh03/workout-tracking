@@ -666,3 +666,20 @@ Session `hybrid-2026-10-26-w7-mon-2026-12-07`, effective prescription `hybrid-20
 **Back and abs:** pulldowns redistribute 160×10/8 into 9/9 at RIR 2, keeping 18 total reps while improving the second set. No two-rep persistent decline or established plateau; hold 160. Row improves 75×12/8 to 12/10 at RIR 2; hold 75. Retain both fixed first-set references. BW crunch 15/15 at RIR 5/3 remains under the bodyweight-only, two-set, ≥3 RIR restriction; no baseline cable-crunch exposure or added-load clearance.
 
 Increment only performed exposures once: M1a/M1b/M2/M3/M5/M7 and M6 bodyweight substitute **6→7**; M4 **5→6**. M1a ordinary exposure count **5→6** and single count unchanged at one. No new load increase, extra sets, symptom clearance or global recovery restriction. Ordinary post-session and Tuesday readiness use the standing good-recovery assumption; Sunday’s separate run-return review remains unresolved. Decision **#535**.
+
+## 2026-12-08 — Hybrid v11 W7 Tuesday Delts/arms A moved from Wednesday
+
+Session `hybrid-2026-10-26-w7-tue-2026-12-08`, effective prescription `hybrid-2026-10-26-tue-delts-arms-a-536`. **All 10 prescribed working sets reported.** The one-time swap retains Wednesday slot identities. Calves were omitted by prescription to leave no direct calf lifting before Wednesday’s run; no missing calf set, extra exposure or makeup is inferred.
+
+| Slot | Exercise | Effective prescription | Actual sets: load × reps, RIR |
+|---|---|---|---|
+| WE1 | DB lateral raise | 35 lb · 4×12–20 · RIR 2–3 · rest 2 min | 35×15, RIR 3 / 35×15, RIR 3 / 35×15, RIR 3 / 35×15, RIR 2 |
+| WE2 | Unilateral machine preacher curl | 75 lb · 2×8–12 per arm · RIR ≥3 · rest 2 min | 75×12, RIR 3 / 75×9, RIR 3 |
+| WE3 | Reverse pec deck | 145 lb · 2×12–20 · RIR 1–2 · rest 2 min | 145×20, RIR 2 / 145×15, RIR 1 |
+| WE4 | Rope cable hammer curl | 57.5 lb · 2×10–15 · RIR 3 · rest 2 min | 57.5×12, RIR 3 / 57.5×12, RIR 3 |
+
+Lateral totals rise 56→60 with more reserve on the first three sets. First-set RIR changes 2→3, so archive the December 2 anchor and establish a matched-effort reference. Preacher first set improves 11→12 at the same RIR 3; second remains nine, so hold 75 lb and preserve the fixed November 18 reference. Reverse pec deck keeps 20/15 with first-set RIR 1→2; establish the new effort reference and hold 145 until both sets reach 20. Hammer returns to exactly two sets at 57.5 lb and RIR 3, establishing its ordinary two-set reference; the previous extra third set stays historical and is not adopted.
+
+**Hold all four loads.** No exercise reaches every required set’s ceiling, no load award or extra-set trial is earned, and no plateau/decline is inferred. Increment WE1–WE4 reported exposure counts 5→6 once each. WE5 actuals, exposure count, qualification and fixed reference remain unchanged; close only its one-time omission and retain the saved normal 380 lb/four-set recommendation for the next regular Wednesday.
+
+The athlete reports 25 minutes of bike at 110 W average in Z2 and seat height 11; cardio/settings are logged separately. No site-specific symptom response, actual rest/setup change, bike RPE or observed next-day recovery is supplied. Ordinary post-session recovery uses the standing good-recovery assumption; this does not clear the separate Sunday run-return requirements. Decision **#537**.

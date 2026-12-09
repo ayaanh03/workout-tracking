@@ -1293,10 +1293,10 @@
   "general_readiness": {
     "status": "assumed-good",
     "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-    "decision_id": 536,
-    "recorded_at": "2026-12-08T17:31:23-05:00",
+    "decision_id": 537,
+    "recorded_at": "2026-12-08T20:51:08-05:00",
     "observed": false,
-    "reason": "Athlete requests a one-time swap because not in the mood to run. This reports a scheduling preference, not poor recovery, illness or new symptoms. Ordinary readiness remains assumed good; no observed next-day recovery or local clearance is inferred."
+    "reason": "Standing default supplies ordinary post-session recovery and Wednesday run readiness. The completed lift/bike log reports no new adverse response; symptoms, bike RPE and observed next-day recovery remain unreported. This does not clear the separate Sunday longer-run return."
   },
   "resolved_gates": [
     {
@@ -1427,12 +1427,16 @@
     }
   ],
   "post_session": {
-    "date": "2026-12-07",
-    "session_id": "hybrid-2026-10-26-w7-mon-2026-12-07",
+    "date": "2026-12-08",
+    "session_id": "hybrid-2026-10-26-w7-tue-2026-12-08",
     "completion": "reported",
-    "decision_id": 535,
+    "decision_id": 537,
     "status": "ordinary-recovery-assumed-local-responses-unreported",
-    "working_sets": 18,
+    "working_sets": 10,
+    "cycling_minutes": 25,
+    "bike_average_power_watts": 110,
+    "bike_reported_zone": "Z2",
+    "bike_rpe": null,
     "lower_ab_response": null,
     "achilles_response": null,
     "elbow_response": null,
@@ -1441,12 +1445,12 @@
     "recovery_decision": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 535,
-      "recorded_at": "2026-12-07T21:45:09-05:00",
+      "decision_id": 537,
+      "recorded_at": "2026-12-08T20:51:08-05:00",
       "observed": false,
-      "reason": "Standing athlete default supplies ordinary post-session recovery and Tuesday readiness. No new adverse response is reported with Monday’s log. Site-specific symptoms and observed next-day recovery remain unreported; Monday completion does not validate Sunday’s separate longer-run return."
+      "reason": "Standing default supplies ordinary post-session recovery and Wednesday run readiness. The completed lift/bike log reports no new adverse response; symptoms, bike RPE and observed next-day recovery remain unreported. This does not clear the separate Sunday longer-run return."
     },
-    "note": "All prescribed sets logged; no symptom or next-day response supplied. Keep local limits and the independent Sunday return review."
+    "note": "All effective prescribed sets plus25min bike completed. Calves were omitted as planned before tomorrow’s run. No new symptom response supplied; do not infer clearance or fatigue."
   },
   "prior_pending_post_sessions": [
     {
@@ -2404,6 +2408,28 @@
       },
       "pause_placement": null,
       "note": "Full2×6work and displayed2-minrecovery,RPE7/7. Warmup7:23 andcooldown8:50 shortened fortime. No adverse symptomreport; elapsedgaplocation andrequirednextdayreturnresponse unreported."
+    },
+    {
+      "date": "2026-12-07",
+      "session_id": "hybrid-2026-10-26-w7-mon-2026-12-07",
+      "completion": "reported",
+      "decision_id": 535,
+      "status": "ordinary-recovery-assumed-local-responses-unreported",
+      "working_sets": 18,
+      "lower_ab_response": null,
+      "achilles_response": null,
+      "elbow_response": null,
+      "triceps_pushdown_response": null,
+      "next_day_recovery": null,
+      "recovery_decision": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 535,
+        "recorded_at": "2026-12-07T21:45:09-05:00",
+        "observed": false,
+        "reason": "Standing athlete default supplies ordinary post-session recovery and Tuesday readiness. No new adverse response is reported with Monday’s log. Site-specific symptoms and observed next-day recovery remain unreported; Monday completion does not validate Sunday’s separate longer-run return."
+      },
+      "note": "All prescribed sets logged; no symptom or next-day response supplied. Keep local limits and the independent Sunday return review."
     }
   ],
   "resolved_post_sessions": [
@@ -2833,13 +2859,13 @@
   "planning_readiness": {
     "status": "assumed-good",
     "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-    "decision_id": 536,
-    "recorded_at": "2026-12-08T17:31:23-05:00",
+    "decision_id": 537,
+    "recorded_at": "2026-12-08T20:51:08-05:00",
     "observed": false,
-    "reason": "Athlete requests a one-time swap because not in the mood to run. This reports a scheduling preference, not poor recovery, illness or new symptoms. Ordinary readiness remains assumed good; no observed next-day recovery or local clearance is inferred.",
-    "for_date": "2026-12-08",
-    "preview": false,
-    "validation_scope": "Ordinary readiness for the moved lift and next-day run; no clearance of the separate December6 longer-track return or existing local restrictions."
+    "reason": "Standing default supplies ordinary post-session recovery and Wednesday run readiness. The completed lift/bike log reports no new adverse response; symptoms, bike RPE and observed next-day recovery remain unreported. This does not clear the separate Sunday longer-run return.",
+    "for_date": "2026-12-09",
+    "preview": true,
+    "validation_scope": "Ordinary short-track run readiness. Does not establish site-specific responses or the required Sunday return evidence."
   },
   "general_readiness_history": [
     {
@@ -3045,6 +3071,14 @@
       "recorded_at": "2026-12-07T21:45:09-05:00",
       "observed": false,
       "reason": "Standing athlete default supplies ordinary post-session recovery and Tuesday readiness. No new adverse response is reported with Monday’s log. Site-specific symptoms and observed next-day recovery remain unreported; Monday completion does not validate Sunday’s separate longer-run return."
+    },
+    {
+      "status": "assumed-good",
+      "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+      "decision_id": 536,
+      "recorded_at": "2026-12-08T17:31:23-05:00",
+      "observed": false,
+      "reason": "Athlete requests a one-time swap because not in the mood to run. This reports a scheduling preference, not poor recovery, illness or new symptoms. Ordinary readiness remains assumed good; no observed next-day recovery or local clearance is inferred."
     }
   ],
   "exercise_caution_reports": [
@@ -3735,6 +3769,17 @@
       "for_date": "2026-12-08",
       "preview": true,
       "validation_scope": "Ordinary Tuesday planning only. Does not establish required next-day recovery or pause placement for Sunday’s longer-track return."
+    },
+    {
+      "status": "assumed-good",
+      "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+      "decision_id": 536,
+      "recorded_at": "2026-12-08T17:31:23-05:00",
+      "observed": false,
+      "reason": "Athlete requests a one-time swap because not in the mood to run. This reports a scheduling preference, not poor recovery, illness or new symptoms. Ordinary readiness remains assumed good; no observed next-day recovery or local clearance is inferred.",
+      "for_date": "2026-12-08",
+      "preview": false,
+      "validation_scope": "Ordinary readiness for the moved lift and next-day run; no clearance of the separate December6 longer-track return or existing local restrictions."
     }
   ],
   "recovery_override_history": [
