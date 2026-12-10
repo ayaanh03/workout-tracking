@@ -1837,3 +1837,30 @@ W7 actual totals: **two sessions, 28 lifting sets, 25 bike minutes, zero run wor
 Automatically publish **Wednesday December 9 preview**, retaining **`hybrid-2026-10-26-wed-intervals-536`** and the byte-identical existing Watch export: **10 min easy warmup → 3×4 min at 6:40/mi, two 3-minute easy recoveries between reps → 10 min easy cooldown**. Final-rep **RPE ≤8**, 38 minutes total; up to five additional warmup minutes if needed.
 
 The latest qualifying short-track run remains December 1: 6:40/6:26/6:25, RPE 7/8/8, with December 2 good recovery. Keep hit one, current pace/duration and cancelled W5 credit unchanged; no progression is earned by this lifting log. Whole-week running budget remains unchanged, including the conditional unprescribed Saturday scenarios. Verify state, exact lifting history, settings, caches and preserved run export; publish.
+
+## 2026-12-09 — log moved run and preview Thursday
+
+538. Log W7 Wednesday’s moved Tuesday run against **`hybrid-2026-10-26-wed-intervals-536`**. Screenshots supply **4.23 miles**, workout **35:46**, elapsed **42:25**. Athlete confirms work-rep **RPE 7/8/8** and that pauses were **only outside the interval block**. The 6:39 elapsed gap therefore does not constitute additional interval rest.
+
+Actual intervals: **10:00 warmup at 9:11/mi; 4:00 work at 6:34; 3:00 recovery at 11:26; 4:00 work at 6:21; 3:00 recovery at 11:20; 4:00 work at 6:24; 7:46 cooldown at 10:11**. Segment times total 35:46, matching the summary. The rounded distance sum 4.20 does not replace summary distance 4.23. Cooldown was shorter than the selected 10 minutes but within the program’s allowed 5–10; no missing work, fatigue or reason for shortening is inferred.
+
+This is **hit two at the unchanged 6:40/mi, 3×4-minute prescription**, following December 1. All work, two three-minute recoveries, effort and comparable interval continuity qualify; ordinary post-run recovery is assumed good under the standing directive. The [pace-first rule](../program/run-progression.md#choose-the-next-normal-prescription) uses slowest rep 394 s/mi versus target400: headroom6, so `min(15, 5×floor(6/5)) = 5` seconds. **Earn next target 6:35/mi, holding 12 work minutes (3×4)**. This measured-pace route is selected once; the coincident two-hit route does not add another step. Save the new award pending application at the next short-run generation; current performed target remains 6:40, counters remain two hits/zero misses, and source consumption/reset waits for the changed prescription. The cancelled W5 award stays cancelled.
+
+Add **4.23 miles once** to Evo SL: **39.89→44.12 tracked miles**. W7 has three completed sessions, 28 lifting sets, 25 bike minutes and 12 running work minutes/4.23 miles. Close the December 8–9 swap; normal Thursday scheduling resumes. December 8 bike’s subsequent run is now acceptable, while its next lift is unperformed; retain 25-minute bike tolerance without a new duration award. December 6 longer-run return remains independent and unresolved: this run’s pause answer is not an answer about that run.
+
+Automatically issue **Thursday December 10, Upper B — preview**, **`hybrid-2026-10-26-thu-upper-b-538`**, **20 working sets**. Live calendar remains December 9; no Thursday completion is inferred.
+
+| Slot | Exercise | Load | Sets × reps | RIR | Rest |
+|---|---|---|---|---|---|
+| T1 | Incline barbell bench | 140 lb | 3×6–8 | 2–3 | 3 min |
+| T2 | Unilateral machine preacher curl | 75 lb | 2×8–12 per arm | ≥3 | 2 min |
+| T3 | DB lateral raise | 35 lb | 4×12–20 | Sets 1–3: 1–2; final: 0–1 | 2 min |
+| T4 | Pull-up | BW + 10 lb | 2×6–12 | 2 | 2–3 min |
+| T5 | Cable pushdown | 30 lb | 3×10–15 | ≥3 | 2 min |
+| T6 | Seated cable row | 120 lb | 2×8–12 | 2 | 2–3 min |
+| T7 | Decline crunch — bodyweight | BW | 2×10–15 | ≥3 | 2 min |
+| T8 | Straight-arm cable pulldown | 50 lb | 2×10–15 | 1–2 | 2 min |
+
+Use December 3 same-slot results, never Monday or moved-Wednesday credit. Incline140×6/8/7 has not reached8 on all three; preacher75×9/8 has not reached12/12; lateral35×13/13/13/12 has not reached20 on all four. Pull-up+10×10/8, row120×10/10 and straight-arm50×12/10 all remain below their all-set ceilings. Hold those loads. Pushdowns stay explicitly30 lb at≥3RIR despite15/15/15; BW abs remain maximum two sets at≥3RIR. No new load award, single, extra set, symptom clearance or lifting-return restriction is created.
+
+Refresh exact prescriptions, same-slot references, rest times and adaptations. Preserve performed run exports and completed lifting history; no new future-run file or planned shoe mileage. Reconcile the full-week mileage budget using the actual4.23 miles plus Saturday’s still-conditional return scenarios, verify and publish.

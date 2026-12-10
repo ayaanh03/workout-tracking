@@ -582,3 +582,25 @@ Decision #537. Bike session `hybrid-2026-10-26-w7-tue-2026-12-08-bike`, followin
 Ordinary post-session recovery and next-workout readiness are assumed good under the athlete’s standing directive. No observed next-day recovery or symptom clearance is inferred. Retain previously validated 25-minute Wednesday-track tolerance; review the actual subsequent **December 9 run** and **December 10 Upper B** before increasing duration. The current ride creates no automatic 30-minute award. Prior December 2 follow-up and its unresolved Sunday return details remain in history.
 
 Keep the already-issued **Wednesday December 9 preview**, `hybrid-2026-10-26-wed-intervals-536`, with byte-identical Watch export: **10 minutes easy → 3×4 minutes at 6:40/mi, with 3 minutes easy jog/walk between reps only → 10 minutes easy**, final RPE ≤8, 38 minutes total; up to five optional extra warmup minutes. Preserve one fresh Tuesday-track hit, cancelled W5 credit, and the separate Sunday longer-run return review. No run has been completed or added to shoe mileage.
+
+## 2026-12-09 — Hybrid v11 W7 Wednesday intervals moved from Tuesday
+
+Session `hybrid-2026-10-26-w7-wed-2026-12-09`; performed prescription `hybrid-2026-10-26-wed-intervals-536`: 10 min easy warmup, **3×4 min at 6:40/mi**, two 3-minute easy recoveries between reps, 10 min easy cooldown; final RPE ≤8. One-time December 8–9 swap, normal Tuesday track.
+
+| Segment | Time | Displayed distance | Pace/mi | Avg HR | Avg W | Cadence |
+|---|---|---|---|---|---|---|
+| Warmup | 10:00 | 1.08 mi | 9:11 | 149 | 225 | 170 |
+| Work 1 | 4:00 | 0.60 mi | 6:34 | 176 | 305 | 186 |
+| Recovery 1 | 3:00 | 0.26 mi | 11:26 | 166 | 181 | 163 |
+| Work 2 | 4:00 | 0.62 mi | 6:21 | 180 | 315 | 187 |
+| Recovery 2 | 3:00 | 0.26 mi | 11:20 | 174 | 189 | 163 |
+| Work 3 | 4:00 | 0.62 mi | 6:24 | 182 | 309 | 187 |
+| Cooldown | 7:46 | 0.76 mi | 10:11 | 171 | 210 | 168 |
+
+Screenshot summary: **4.23 mi**, **35:46 workout / 42:25 elapsed**, average HR 167 bpm, power 243 W, cadence 172 spm and pace 8:27/mi; 478 active / 535 total kcal. Segment times sum exactly 35:46. Rounded segment distances sum 4.20 mi; use the displayed total4.23 for mileage. Weather41°F, humidity63%, AQI54. Estimated HR-zone times are1:42/1:24/8:05/12:01/12:31 (35:43 total); chart189 is not a measured maximum. Mile splits9:17/7:59/7:38/8:36 and partial2:16 at9:38/mi, HR149/171/178/175/174.
+
+Athlete first confirms **RPE 7/8/8**, then answers the pause follow-up: **“Only outside the interval block.”** The 6:39 elapsed-time gap therefore does not establish extra interval rest. Both prescribed recoveries and all12 hard-work minutes are complete. Cooldown7:46 differs from the chosen10-minute export but is inside the program’s5–10-minute allowance; no cause, poor recovery or shortened hard work is inferred.
+
+**Hit2** at the unchanged original6:40 target, using the standing good-recovery assumption; observed next-day recovery and site-specific responses remain unknown. All three pace checks pass, finalRPE8 meets the cap, and interval continuity is confirmed. Slowest rep6:34 gives6seconds/mile headroom: the first applicable pace route earns **one5-second step to6:35/mi**, holding **3×4 /12work minutes**. The two-hit route also qualifies but is not stacked. This is an earned candidate for the next matching prescription; current normal target remains6:40, counters remain2/0, and the source is not consumed until application. Cancelled W5 credit stays cancelled.
+
+Add **4.23 mi once** to the sole current Evo SL pair: **39.89→44.12 tracked miles**. W7 actual running is4.23mi/12work minutes. December8 bike’s subsequent running criterion is now supported by this completed run; December10 lifting remains unperformed, so no new bike-duration award. The independent Sunday longer-run return remains unchanged and pending. Decision #538.

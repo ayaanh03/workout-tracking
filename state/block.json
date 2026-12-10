@@ -6,7 +6,7 @@
   "start_date": "2026-10-25",
   "end_date": "2027-01-03",
   "timezone": "America/New_York",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "activation_status": "active",
   "calendar_week": "W7",
   "calendar_phase": "Build",
@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 537,
+  "last_adjustment_id": 538,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -1526,6 +1526,57 @@
       "schedule_override_id": "2026-12-08-swap-run-and-delts-arms-a",
       "original_scheduled_date": "2026-12-09",
       "review_note": "All10 prescribed sets and25-minute bike completed. Hold four lift loads; planned calf omission is not missing work or a performed calf exposure. Height11 reported used; no new symptom clearance."
+    },
+    "2026-12-09": {
+      "calendar_week": "W7",
+      "session": "Tuesday intervals — moved to Wednesday",
+      "session_id": "hybrid-2026-10-26-w7-wed-2026-12-09",
+      "status": "completed",
+      "decision_id": 538,
+      "reported_at": "2026-12-09T22:32:20-05:00",
+      "work_minutes": 12,
+      "distance_miles": 4.23,
+      "duration_seconds": 2146,
+      "duration_seconds_from_segments": 2146,
+      "elapsed_seconds": 2545,
+      "actual_ref": "../history/cardio-log.md#2026-12-09--hybrid-v11-w7-wednesday-intervals-moved-from-tuesday",
+      "prescription_id": "hybrid-2026-10-26-wed-intervals-536",
+      "classification": "hit",
+      "hit_number_at_current_target": 2,
+      "rep_paces_seconds_per_mile": [
+        394,
+        381,
+        384
+      ],
+      "rep_rpe": [
+        7,
+        8,
+        8
+      ],
+      "final_rep_rpe": 8,
+      "scheduled_recovery_seconds": [
+        180,
+        180
+      ],
+      "pause_placement": "outside-interval-block",
+      "extra_interval_rest_reported": false,
+      "full_prescribed_work_minutes_completed": true,
+      "warmup_seconds": 600,
+      "cooldown_seconds": 466,
+      "cooldown_note": "7:46 completed versus10min selected; within program5–10min range, not shortened work or evidence of poor recovery.",
+      "next_day_recovery": null,
+      "recovery_status": "ordinary-recovery-assumed",
+      "recovery_decision": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 538,
+        "recorded_at": "2026-12-09T22:32:20-05:00",
+        "observed": false,
+        "reason": "Standing default supplies ordinary post-run recovery for classification and Thursday planning. Athlete confirms effort and pauses outside the work block; no adverse recovery or local symptom report is supplied. These answers do not establish observed next-day recovery or resolve the separate December6 longer-run return."
+      },
+      "schedule_override_id": "2026-12-08-swap-run-and-delts-arms-a",
+      "original_scheduled_date": "2026-12-08",
+      "review_note": "Second fresh hit at6:40/3×4. Slowest6:34 gives6s headroom; measured route earns5s faster next normal target6:35, at held12minutes. Award pending application at next run generation; no cancelled credit reused."
     }
   },
   "planned_start_date": "2026-10-26",
@@ -1782,16 +1833,16 @@
       "range_end": "2026-12-13",
       "stage": "D",
       "completion": "in-progress",
-      "completed_sessions": 2,
+      "completed_sessions": 3,
       "known_lifting_sets": 28,
-      "known_running_work_minutes": 0,
-      "confirmed_running_miles": 0,
+      "known_running_work_minutes": 12,
+      "confirmed_running_miles": 4.23,
       "known_cycling_minutes": 25,
       "manageable": null,
       "status": "partial-week",
-      "decision_id": 537,
-      "source": "../history/adjustments.md#2026-12-08--log-moved-lift-and-preview-wednesday-run",
-      "note": "Monday and moved Tuesday lift/bike completed:28lifting sets and25bike minutes. No running yet. Planned WE5 omission retained; future sessions remain uncompleted.",
+      "decision_id": 538,
+      "source": "../history/adjustments.md#2026-12-09--log-moved-run-and-preview-thursday",
+      "note": "Three sessions completed:28lifting sets,25bike minutes,12run work minutes and4.23miles. No future workout or observed next-day recovery is inferred.",
       "known_cycling_seconds": 1500
     }
   },
@@ -1898,14 +1949,14 @@
     "publish_next_workout": true,
     "default_recovery": "assumed-good-unless-reported-otherwise",
     "source": "../program/readiness.md",
-    "last_generated_date": "2026-12-09",
-    "last_generated_prescription_id": "hybrid-2026-10-26-wed-intervals-536",
-    "last_generated_from_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08",
+    "last_generated_date": "2026-12-10",
+    "last_generated_prescription_id": "hybrid-2026-10-26-thu-upper-b-538",
+    "last_generated_from_session_id": "hybrid-2026-10-26-w7-wed-2026-12-09",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
     "last_generation_trigger": "automatic-next-workout-after-log",
-    "last_generation_decision_id": 537,
-    "last_review_decision_id": 537,
-    "last_review_reason": "Log moved Tuesday lift/bike and show the existing Wednesday run preview; keep later schedule and return review unchanged.",
+    "last_generation_decision_id": 538,
+    "last_review_decision_id": 538,
+    "last_review_reason": "Log completed moved run with confirmed effort and pause placement, save earned pending pace step, and publish Thursday Upper B preview.",
     "last_activation_date": "2026-12-08",
     "last_activation_decision_id": 536
   },
@@ -2743,7 +2794,7 @@
     {
       "id": "2026-12-08-swap-run-and-delts-arms-a",
       "type": "one-time-session-swap",
-      "status": "active",
+      "status": "completed",
       "decision_id": 536,
       "requested_on": "2026-12-08",
       "recorded_at": "2026-12-08T17:31:23-05:00",
@@ -2789,13 +2840,17 @@
           "template_day": "Tuesday",
           "session": "Tuesday intervals — moved to Wednesday",
           "running_track": "tuesday",
-          "status": "prescribed-not-performed",
-          "preview": true,
+          "status": "completed",
+          "preview": false,
           "prescription_id": "hybrid-2026-10-26-wed-intervals-536",
           "work_minutes": 12,
           "format": "3x4",
           "pace_seconds_per_mile": 400,
-          "rpe_cap": 8
+          "rpe_cap": 8,
+          "completion_decision_id": 538,
+          "completion_session_id": "hybrid-2026-10-26-w7-wed-2026-12-09",
+          "actual_ref": "../history/cardio-log.md#2026-12-09--hybrid-v11-w7-wednesday-intervals-moved-from-tuesday",
+          "distance_miles": 4.23
         }
       ],
       "one_time_omissions": [
@@ -2811,7 +2866,9 @@
       "selection_rule": "Select dated override before recurring schedule. After today’s lift is logged, show the existing December9 run, not another delts/arms session. Resume Thursday Upper B December10.",
       "compatibility_review": "Today’s upper-body session follows Monday Upper A, with restrained Wednesday effort retained and no added sets. Omit WE5 to satisfy the no-hard-run-after-direct-leg/calf rule. No direct triceps added. Bike stays easy after lifting; tomorrow is run-only. Other dates unchanged.",
       "source": "../history/adjustments.md#2026-12-08--swap-tuesday-run-and-wednesday-lift",
-      "last_review_decision_id": 537
+      "last_review_decision_id": 538,
+      "completed_on": "2026-12-09",
+      "completion_decision_id": 538
     }
   ],
   "manageable_week_history": [
@@ -2983,27 +3040,25 @@
     "compatibility_review": "Friday delts/arms B has no direct leg/calf work before Saturday running, and its triceps are not the day before incline. Running remains separate from lifting/bike. Sunday legs and Monday/Thursday incline remain in place."
   },
   "next_session_adjustment": {
-    "date": "2026-12-09",
-    "decision_id": 537,
+    "date": "2026-12-10",
+    "decision_id": 538,
     "status": "planned-next-session-not-performed",
-    "original_session": "Delts/arms A + bike",
-    "effective_session": "Tuesday intervals — moved to Wednesday",
-    "prescription_id": "hybrid-2026-10-26-wed-intervals-536",
-    "source": "../history/adjustments.md#2026-12-08--log-moved-lift-and-preview-wednesday-run",
+    "original_session": "Upper B",
+    "effective_session": "Upper B — preview",
+    "prescription_id": "hybrid-2026-10-26-thu-upper-b-538",
+    "source": "../history/adjustments.md#2026-12-09--log-moved-run-and-preview-thursday",
     "preview": true,
-    "work_minutes": 12,
-    "format": "3x4",
-    "pace_seconds_per_mile": 400,
+    "stage": "D",
+    "working_sets": 20,
     "recovery_basis": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 537,
-      "recorded_at": "2026-12-08T20:51:08-05:00",
+      "decision_id": 538,
+      "recorded_at": "2026-12-09T22:32:20-05:00",
       "observed": false,
-      "reason": "Standing default supplies ordinary post-session recovery and Wednesday run readiness. The completed lift/bike log reports no new adverse response; symptoms, bike RPE and observed next-day recovery remain unreported. This does not clear the separate Sunday longer-run return."
+      "reason": "Standing default supplies ordinary post-run recovery for classification and Thursday planning. Athlete confirms effort and pauses outside the work block; no adverse recovery or local symptom report is supplied. These answers do not establish observed next-day recovery or resolve the separate December6 longer-run return."
     },
-    "schedule_override_id": "2026-12-08-swap-run-and-delts-arms-a",
-    "reason": "After completed moved lift/bike, keep the already-prescribed Wednesday run. No duplicate lift, extra run or dose increase."
+    "reason": "Normal Thursday schedule resumes after the completed swap. Apply independent December3 Thursday results and existing local restrictions; no new load increases."
   },
   "next_session_adjustment_history": [
     {
@@ -3713,6 +3768,29 @@
         "reason": "Athlete requests a one-time swap because not in the mood to run. This reports a scheduling preference, not poor recovery, illness or new symptoms. Ordinary readiness remains assumed good; no observed next-day recovery or local clearance is inferred."
       },
       "reason": "Athlete-requested two-day swap; retain Wednesday loads/effort, omit calves before tomorrow’s hard run, and preserve all actuals."
+    },
+    {
+      "date": "2026-12-09",
+      "decision_id": 537,
+      "status": "planned-next-session-not-performed",
+      "original_session": "Delts/arms A + bike",
+      "effective_session": "Tuesday intervals — moved to Wednesday",
+      "prescription_id": "hybrid-2026-10-26-wed-intervals-536",
+      "source": "../history/adjustments.md#2026-12-08--log-moved-lift-and-preview-wednesday-run",
+      "preview": true,
+      "work_minutes": 12,
+      "format": "3x4",
+      "pace_seconds_per_mile": 400,
+      "recovery_basis": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 537,
+        "recorded_at": "2026-12-08T20:51:08-05:00",
+        "observed": false,
+        "reason": "Standing default supplies ordinary post-session recovery and Wednesday run readiness. The completed lift/bike log reports no new adverse response; symptoms, bike RPE and observed next-day recovery remain unreported. This does not clear the separate Sunday longer-run return."
+      },
+      "schedule_override_id": "2026-12-08-swap-run-and-delts-arms-a",
+      "reason": "After completed moved lift/bike, keep the already-prescribed Wednesday run. No duplicate lift, extra run or dose increase."
     }
   ],
   "assessment_boundary_review": {
