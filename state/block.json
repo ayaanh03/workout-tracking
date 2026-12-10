@@ -6,7 +6,7 @@
   "start_date": "2026-10-25",
   "end_date": "2027-01-03",
   "timezone": "America/New_York",
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "activation_status": "active",
   "calendar_week": "W7",
   "calendar_phase": "Build",
@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 538,
+  "last_adjustment_id": 539,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -1953,12 +1953,12 @@
     "last_generated_prescription_id": "hybrid-2026-10-26-thu-upper-b-538",
     "last_generated_from_session_id": "hybrid-2026-10-26-w7-wed-2026-12-09",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
-    "last_generation_trigger": "automatic-next-workout-after-log",
-    "last_generation_decision_id": 538,
-    "last_review_decision_id": 538,
-    "last_review_reason": "Log completed moved run with confirmed effort and pause placement, save earned pending pace step, and publish Thursday Upper B preview.",
-    "last_activation_date": "2026-12-08",
-    "last_activation_decision_id": 536
+    "last_generation_trigger": "explicit-current-day-activation",
+    "last_generation_decision_id": 539,
+    "last_review_decision_id": 539,
+    "last_review_reason": "Activate unchanged Thursday Upper B from preview; no dose change or new performance/recovery observation.",
+    "last_activation_date": "2026-12-10",
+    "last_activation_decision_id": 539
   },
   "session_freeze_history": [
     {
@@ -3042,23 +3042,26 @@
   "next_session_adjustment": {
     "date": "2026-12-10",
     "decision_id": 538,
-    "status": "planned-next-session-not-performed",
+    "status": "prescribed-today-not-performed",
     "original_session": "Upper B",
-    "effective_session": "Upper B — preview",
+    "effective_session": "Upper B",
     "prescription_id": "hybrid-2026-10-26-thu-upper-b-538",
     "source": "../history/adjustments.md#2026-12-09--log-moved-run-and-preview-thursday",
-    "preview": true,
+    "preview": false,
     "stage": "D",
     "working_sets": 20,
     "recovery_basis": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 538,
-      "recorded_at": "2026-12-09T22:32:20-05:00",
+      "decision_id": 539,
+      "recorded_at": "2026-12-10T13:16:12-05:00",
       "observed": false,
-      "reason": "Standing default supplies ordinary post-run recovery for classification and Thursday planning. Athlete confirms effort and pauses outside the work block; no adverse recovery or local symptom report is supplied. These answers do not establish observed next-day recovery or resolve the separate December6 longer-run return."
+      "reason": "Athlete asks to generate today if needed and reports no adverse change. Standing default supplies ordinary current readiness; this is not an observed recovery or symptom-clearance report."
     },
-    "reason": "Normal Thursday schedule resumes after the completed swap. Apply independent December3 Thursday results and existing local restrictions; no new load increases."
+    "reason": "Normal Thursday schedule resumes after the completed swap. Apply independent December3 Thursday results and existing local restrictions; no new load increases.",
+    "activation_decision_id": 539,
+    "activated_at": "2026-12-10T13:16:12-05:00",
+    "activation_source": "../history/adjustments.md#2026-12-10--activate-thursday-upper-b"
   },
   "next_session_adjustment_history": [
     {
@@ -3791,6 +3794,27 @@
       },
       "schedule_override_id": "2026-12-08-swap-run-and-delts-arms-a",
       "reason": "After completed moved lift/bike, keep the already-prescribed Wednesday run. No duplicate lift, extra run or dose increase."
+    },
+    {
+      "date": "2026-12-10",
+      "decision_id": 538,
+      "status": "planned-next-session-not-performed",
+      "original_session": "Upper B",
+      "effective_session": "Upper B — preview",
+      "prescription_id": "hybrid-2026-10-26-thu-upper-b-538",
+      "source": "../history/adjustments.md#2026-12-09--log-moved-run-and-preview-thursday",
+      "preview": true,
+      "stage": "D",
+      "working_sets": 20,
+      "recovery_basis": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 538,
+        "recorded_at": "2026-12-09T22:32:20-05:00",
+        "observed": false,
+        "reason": "Standing default supplies ordinary post-run recovery for classification and Thursday planning. Athlete confirms effort and pauses outside the work block; no adverse recovery or local symptom report is supplied. These answers do not establish observed next-day recovery or resolve the separate December6 longer-run return."
+      },
+      "reason": "Normal Thursday schedule resumes after the completed swap. Apply independent December3 Thursday results and existing local restrictions; no new load increases."
     }
   ],
   "assessment_boundary_review": {
