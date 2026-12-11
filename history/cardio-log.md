@@ -604,3 +604,21 @@ Athlete first confirms **RPE 7/8/8**, then answers the pause follow-up: **“Onl
 **Hit2** at the unchanged original6:40 target, using the standing good-recovery assumption; observed next-day recovery and site-specific responses remain unknown. All three pace checks pass, finalRPE8 meets the cap, and interval continuity is confirmed. Slowest rep6:34 gives6seconds/mile headroom: the first applicable pace route earns **one5-second step to6:35/mi**, holding **3×4 /12work minutes**. The two-hit route also qualifies but is not stacked. This is an earned candidate for the next matching prescription; current normal target remains6:40, counters remain2/0, and the source is not consumed until application. Cancelled W5 credit stays cancelled.
 
 Add **4.23 mi once** to the sole current Evo SL pair: **39.89→44.12 tracked miles**. W7 actual running is4.23mi/12work minutes. December8 bike’s subsequent running criterion is now supported by this completed run; December10 lifting remains unperformed, so no new bike-duration award. The independent Sunday longer-run return remains unchanged and pending. Decision #538.
+
+## 2026-12-11 — Hybrid v11 W7 Friday bike
+
+- **Actual:**25 minutes after lifting,115 W average, reported Z2. Numeric RPE, heart rate, distance and cadence are unreported.
+- **Prescribed:**25 minutes easy bike after delts/arms B, target RPE3 (acceptable2–4), under `hybrid-2026-10-26-fri-delts-arms-b-540`.
+- Saved settings remain **seat+4, handle+3, height11**. They are prior references, not reconfirmed by today’s log. Height11 was reported December8; seat/handle were reported November20.
+- Ordinary recovery is assumed good under the standing directive; no observed next-day or local response is supplied. Review subsequent Saturday running and Sunday lifting before any duration increase. Preserve the previously validated25-minute normal dose; no automatic30-minute award or makeup from last week’s time omission.
+- Session:`hybrid-2026-10-26-w7-fri-2026-12-11-bike`. Decision #541.
+
+## 2026-12-11 — Preview W7 Saturday longer run
+
+- Decision **541** previews **Saturday December 12** after logging Friday. Ordinary recovery is assumed good under the standing policy; no new poor recovery or symptoms are reported.
+- **10-minute easy warmup → 2 × 6 minutes at 7:10/mi, with one 2-minute easy recovery → 10-minute easy cooldown. Total 34 minutes.** Start no faster than 7:10 and slow as needed to keep RPE at or below 7. Optional five extra warmup minutes remain available. Watch alerts are 7:05–7:15/mi guidance.
+- This holds the reduced dose while the December 6 return review remains incomplete. Follow-up questions asked December 11 about pause placement and reported normal next-day leg/Achilles response are awaiting answers. Neither missing answer means poor recovery. December 6 remains the single completed reduced exposure; this preview adds no completed exposure and does not establish a rule requiring two reduced runs.
+- Preserve the original November 21 reference and 15-day December 6 return trigger. Saved normal dose remains **3 × 6 at 7:10**, with no ordinary progression credit during return/restoration. Validating the reduced dose permits at most one restored level; controlled normal-dose work plus reported normal next-day recovery is still needed before subsequent ordinary sessions count.
+- W7 mileage: confirmed Wednesday **4.23 mi** plus the full Saturday plan gives **8.492653898768811 mi expected / 9.100588235294119 mi upper allowance**, below the 15-mile ceiling. The upper allowance includes five extra warmup minutes and the fast work-alert edge. No future run or shoe mileage is logged.
+- Friday’s bike remains 25 minutes completed; Saturday running and Sunday lifting are still pending before considering more bike duration. Tuesday short-track state, its two earned hits and pending 6:35 award remain unchanged; no cancelled longer-track credit is reused.
+- Prescription: `hybrid-2026-10-26-sat-intervals-541`. Watch export: `runs/2026-12-12.workout`. Source: [decision 541](adjustments.md#2026-12-11--log-friday-and-preview-saturday).

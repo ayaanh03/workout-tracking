@@ -1908,3 +1908,27 @@ Use December4 Friday core actuals independently: lateral35×15/15/15/15, curl30�
 Follow lifting with **25 minutes easy bike**, targetRPE3 (acceptable2–4), comfortable full sentences. Saved settings: **seat+4, handle+3, height11**. Resume Friday’s independently validated25-minute dose after December4’s time-only omission, with no makeup minutes or increase to the W7 ceiling. No new bike actual, shoe mileage or Watch export.
 
 Preserve both run tracks, the unapplied earned6:35 short-run award, and the unresolved longer-run return. Thursday is logged; Friday remains a dated preview. Save state, exact actual history, next-session tables/rests and adaptations; verify and publish.
+
+## 2026-12-11 — log Friday and preview Saturday
+
+541. Log W7 Friday against **`hybrid-2026-10-26-fri-delts-arms-b-540`**: **11 performed core sets of15 prescribed total**, with both cable reverse curls and wrist curls explicitly skipped. The completed incline DB curl is not part of that skip. Preserve all exact sets, including mixed reverse-pec-deck loads.
+
+| Slot | Actual load × reps, RIR | Next matching-slot decision |
+|---|---|---|
+| S1 | 35×18/15/15/15, 2/2/2/0 | Hold35. First set improves15→18 at matchedRIR2; all four have not reached20. |
+| S2 | 30×10/10, 1/0 | Hold30. Final set improves9→10 at matching reserve; both remain below12. |
+| S3 | 30×15/15/15, 3/3/3 | Retain explicit30lbhold and≥3RIR. No banked increase or symptom clearance. |
+| S4 | 150×12,145×14; RIR1/1 | Keep145 for the next full two-set dose. The lower second-set load disqualifies a full150 qualification; no reason for reducing load is invented. |
+| S5/S6 | Explicitly skipped | No performed sets or exposure increments. Preserve prior actuals and the authorized, still-unperformed two-set forearm dose. |
+
+Maintain independent references. S4 changed load/first-set effort prevents an ordinary matched comparison with its old first-set anchor; retain history and establish a new full-dose comparison only after appropriate actuals. No progression award or persistent decline diagnosis. Four performed core slots gain one exposure each; the two skipped forearm slots do not.
+
+Bike actual: **25 minutes at115W average, reportedZ2**. NumericRPE andHR remain unknown. Prior saved settings remain seat+4,handle+3,height11 without treating them as newly confirmed. Save subsequent Saturday-run/Sunday-lift review as pending; no new30-minute bike award from the ride alone.
+
+W7 totals: **five reported sessions,59lifting sets,50bike minutes,12run work minutes and4.23miles**. No shoe mileage or future workout completion is added. Ordinary recovery uses the athlete’s standing default; no new tendon, ab or general-recovery observation is inferred.
+
+Automatically prescribe **Saturday December12 — return preview**, **`hybrid-2026-10-26-sat-intervals-541`**: **10 min easy warmup →2×6 min at7:10/mi, one2-minute easy jog/walk recovery between →10 min easy cooldown**. Final-rep **RPE≤7**, **34 min total**, up to five extra warmup minutes if needed. Start at7:10 and slow as necessary for the cap. New Watch export: `runs/2026-12-12.workout`; work alerts7:05–7:15 guide pacing.
+
+The December6 attempt completed both six-minute reps at6:45/6:44 andRPE7/7, but its interval-pause placement and required reported normal next-day recovery remain unconfirmed. Two targeted follow-ups were asked December11 before generation and remain unanswered. Under the [saved return rule](../program/run-return.md#missed-work-illness-and-return), repeat the reduced dose while the review stays pending. This is not a new15-day gap, failed attempt, poor-recovery diagnosis, or added two-exposure requirement. Preserve the original November21 reference, initial15-day gap, normal3×6 at7:10, and the single performed December6 reduced exposure. Confirmed tolerance may permit one restored level at a fresh review; no restoration or ordinary progression credit is issued here. The separate short-track earned6:35 target remains unapplied and unchanged.
+
+Whole-week budget uses confirmed4.23 miles plus Saturday’s prescribed2×6: **8.492653898768811 miles expected,9.100588235294119 upper**, below15 under saved easy-running/optional-warmup assumptions. No hypothetical3×6 is presented as prescribed and no planned mileage enters the shoe ledger. Preserve all old Watch exports and completed actuals. Verify the log, return state, current settings, next-workout view and new export; publish.

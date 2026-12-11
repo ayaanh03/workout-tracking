@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T19:50:16-05:00",
+  "generatedAt": "2026-12-11T17:35:50-05:00",
   "blockId": "hybrid-2026-10-26",
   "preview": true,
   "week": "W7",
   "phase": "Hybrid v11 — Stage D / normal build",
   "rangeStart": "2026-12-07",
   "rangeEnd": "2026-12-13",
-  "summary": "W7: four sessions complete, with 48 lifting sets, 25 bike minutes and 4.23 run miles. Friday is ready with 15 lifting sets plus a 25-minute bike. Thursday incline and row increases are saved for their next matching session; the explicit 30 lb pushdown hold remains.",
+  "summary": "W7: five sessions reported, with 59 lifting sets, 50 bike minutes and 4.23 run miles. Friday forearms were skipped. Saturday’s 2×6 return run is ready; restoring 3×6 still depends on the December 6 return check.",
   "days": [
     {
       "date": "2026-12-07",
@@ -43,17 +43,18 @@
     {
       "date": "2026-12-11",
       "day": "Fri",
-      "session": "Delts/arms B + bike — preview",
-      "note": "15 sets: 11 core plus authorized 2×15 for each forearm exercise at 27.5 lb and ≥4 RIR. Pushdowns remain 30 lb at ≥3 RIR. Resume 25 min easy bike; seat +4, handle +3, height 11.",
-      "status": "upcoming",
+      "session": "Delts/arms B + bike",
+      "note": "Completed 11 core sets and 25 min bike at 115 W, reported Z2. Reverse and wrist curls skipped. Reverse pec deck recorded at 150/145 lb.",
+      "status": "done",
       "prescriptionId": "hybrid-2026-10-26-fri-delts-arms-b-540"
     },
     {
       "date": "2026-12-12",
       "day": "Sat",
-      "session": "Longer intervals — return review pending",
-      "note": "Review December 6 interval continuity and reported next-day recovery before choosing the return dose. The normal 3×6 at 7:10/mi remains saved; no future run issued yet.",
-      "status": "upcoming"
+      "session": "Longer intervals — return dose — preview",
+      "note": "10 min easy → 2×6 min at 7:10/mi with one 2 min easy recovery → 10 min easy. Final RPE ≤7; 34 min total. Reduced dose repeated pending the saved return check.",
+      "status": "upcoming",
+      "prescriptionId": "hybrid-2026-10-26-sat-intervals-541"
     },
     {
       "date": "2026-12-13",
@@ -65,17 +66,17 @@
   ],
   "normalScheduleResumes": "2026-12-10",
   "runningMileageCheck": {
-    "decision_id": 538,
+    "decision_id": 541,
     "week": "W7",
     "range_start": "2026-12-07",
     "range_end": "2026-12-13",
     "confirmed_running_miles": 4.23,
-    "estimated_complete_week_miles": 9.565157318741448,
-    "upper_complete_week_miles": 10.182941176470589,
+    "estimated_complete_week_miles": 8.492653898768811,
+    "upper_complete_week_miles": 9.100588235294119,
     "limit_miles": 15,
-    "status": "completed-short-track-plus-conditional-saturday-budget",
-    "source": "../program/endurance.md#running-mileage-ceiling",
-    "assumptions": "Completed Wednesday short-track run contributes exact4.23mi. Saturday is unprescribed: conditional scenarios retain2×6 reduced or at most separately cleared3×6 restoration at7:10 with two-minute recoveries and10-minute warmup/cooldown. Easy-running budget8:30/mi; upper includes Saturday’s optional5-minute extra warmup and fast alert edge7:05. This budget is not a Saturday prescription or clearance. Recalculate when actuals or the Saturday prescription change; no planned shoe mileage.",
+    "status": "completed-short-track-plus-issued-saturday-reduced-hold",
+    "source": "../history/cardio-log.md#2026-12-11--preview-w7-saturday-longer-run",
+    "assumptions": "Completed Wednesday run contributes exact4.23mi. Saturday preview is2×6 at7:10, one2-minute recovery,10-minute warmup and10-minute cooldown. Easy sections budgeted at8:30/mi; upper allowance includes five optional extra warmup minutes and the7:05 fast alert edge. The whole-week upper budget is under15mi; planned mileage is not added to shoes.",
     "tuesday": {
       "date": "2026-12-09",
       "prescription_id": "hybrid-2026-10-26-wed-intervals-536",
@@ -90,16 +91,13 @@
     },
     "saturday": {
       "date": "2026-12-12",
-      "prescription_id": null,
-      "status": "unprescribed-return-review-pending",
-      "scenario_repeated_reduced_2x6": {
-        "estimated_complete_week_miles": 8.492653898768811,
-        "upper_complete_week_miles": 9.100588235294119
-      },
-      "scenario_restored_3x6_if_cleared": {
-        "estimated_complete_week_miles": 9.565157318741448,
-        "upper_complete_week_miles": 10.182941176470589
-      },
+      "prescription_id": "hybrid-2026-10-26-sat-intervals-541",
+      "status": "preview-unperformed",
+      "work_minutes": 12,
+      "format": "2x6",
+      "pace_seconds_per_mile": 430,
+      "estimated_session_miles": 4.262653898768811,
+      "upper_session_miles": 4.870588235294118,
       "restoration_approved": false,
       "pending": [
         "Pause placement in December 6 work block",

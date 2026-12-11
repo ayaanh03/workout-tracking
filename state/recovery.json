@@ -1067,15 +1067,10 @@
         "source": "../history/injury-log.md#2026-11-27--pushdown-rebuild-at-30-lb"
       },
       "last_exposure": {
-        "date": "2026-12-10",
-        "session_id": "hybrid-2026-10-26-w7-thu-2026-12-10",
-        "slot": "T5",
-        "load_lb": null,
-        "loads_lb": [
-          30,
-          30,
-          32.5
-        ],
+        "date": "2026-12-11",
+        "session_id": "hybrid-2026-10-26-w7-fri-2026-12-11",
+        "slot": "S3",
+        "load_lb": 30,
         "reported_sets": [
           {
             "load": 30,
@@ -1088,7 +1083,7 @@
             "rir": 3
           },
           {
-            "load": 32.5,
+            "load": 30,
             "reps": 15,
             "rir": 3
           }
@@ -1097,9 +1092,9 @@
         "prescribed_load_lb": 30,
         "symptom_response": null,
         "next_morning_response": null,
-        "source": "../history/lifting-log.md#2026-12-10--hybrid-v11-w7-thursday-upper-b",
+        "source": "../history/lifting-log.md#2026-12-11--hybrid-v11-w7-friday-deltsarms-b",
         "full_dose_performance_established": true,
-        "note": "Exact mixed-load performance: final32.5 set exceeds explicit30lbhold. This does not release the hold or bank an increase. Tendon-response follow-up pending."
+        "note": "Allthree sets at30 reach15 at3RIR. Explicit30lbhold remains; no banked award or symptom-clearance inference."
       },
       "starting_load_lb": 30,
       "minimum_rir": 3,
@@ -1161,8 +1156,8 @@
       "progression_rule": "November 30 athlete-directed hold supersedes automatic increases: keep M4/T5/S3 at 30 lb, normal achieved-stage sets, 10–15 reps and ≥3 RIR. Record performance independently; no banked award while held. Review symptoms and fresh appropriate evidence when the hold is explicitly released.",
       "symptom_action": "Reduce or stop aggravating work if discomfort worsens or changes execution; adjust before progressing.",
       "scope": "Local pushdown reset only. Does not reinstate the resolved broad biceps hold, change other exercise loads, lower achieved stage, freeze running or clear any existing restriction.",
-      "reviewed_on": "2026-12-10",
-      "review_decision_id": 540,
+      "reviewed_on": "2026-12-11",
+      "review_decision_id": 541,
       "last_exposure_history": [
         {
           "date": "2026-11-27",
@@ -1281,6 +1276,41 @@
           "source": "../history/lifting-log.md#2026-12-07--hybrid-v11-w7-monday-upper-a",
           "full_dose_performance_established": true,
           "note": "All three sets reached15 at3RIR. The athlete’s explicit30lb hold remains; no banked award or symptom clearance."
+        },
+        {
+          "date": "2026-12-10",
+          "session_id": "hybrid-2026-10-26-w7-thu-2026-12-10",
+          "slot": "T5",
+          "load_lb": null,
+          "loads_lb": [
+            30,
+            30,
+            32.5
+          ],
+          "reported_sets": [
+            {
+              "load": 30,
+              "reps": 15,
+              "rir": 3
+            },
+            {
+              "load": 30,
+              "reps": 15,
+              "rir": 3
+            },
+            {
+              "load": 32.5,
+              "reps": 15,
+              "rir": 3
+            }
+          ],
+          "prescribed_sets": 3,
+          "prescribed_load_lb": 30,
+          "symptom_response": null,
+          "next_morning_response": null,
+          "source": "../history/lifting-log.md#2026-12-10--hybrid-v11-w7-thursday-upper-b",
+          "full_dose_performance_established": true,
+          "note": "Exact mixed-load performance: final32.5 set exceeds explicit30lbhold. This does not release the hold or bank an increase. Tendon-response follow-up pending."
         }
       ],
       "load_hold": {
@@ -1317,7 +1347,7 @@
       "id": "friday-track-gap-return-2026-12-06",
       "status": "reduced-work-completed-pause-and-next-day-review-pending",
       "decision_id": 532,
-      "reviewed_on": "2026-12-06",
+      "reviewed_on": "2026-12-11",
       "for_date": "2026-12-06",
       "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
       "source": "../history/adjustments.md#2026-12-05--swap-weekend-legs-and-run",
@@ -1339,7 +1369,7 @@
       "normal_validation_requirement": "Controlled full intended normal dose plus reported normal next-day recovery; keep pending if evidence is missing.",
       "pace_note": "Start no faster than7:10/mi and slow to respectRPE≤7. Appropriate slowing alone is not failure of dose tolerance; save a slower target if needed.",
       "reason": "Sunday is15days since the last completed longer run. No new illness, global fatigue or isolatedpoor-postrun two-exposure pathway inferred.",
-      "review_decision_id": 534,
+      "review_decision_id": 541,
       "source_session_id": "hybrid-2026-10-26-w6-sun-2026-12-06",
       "actual_source": "../history/cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run",
       "completed_work_minutes": 12,
@@ -1352,7 +1382,17 @@
       ],
       "next_day_recovery": null,
       "pause_placement": null,
-      "note": "Workduration and effortcap satisfied; warmup/cooldown were shortened fortime. Needreportednormalnextdayrecovery andintervalpauseclarification before restoration; missingevidence isnotpoor recovery or automaticfailure."
+      "note": "December6 work duration and effort are known; pause placement and reported next-day recovery remain unconfirmed. Targeted follow-up asked December11 and unanswered at generation. The Saturday repeat is a new unperformed prescription, not a new completed or failed exposure.",
+      "next_prescription": {
+        "date": "2026-12-12",
+        "prescription_id": "hybrid-2026-10-26-sat-intervals-541",
+        "status": "prescribed-not-performed",
+        "format": "2x6",
+        "work_minutes": 12,
+        "pace_seconds_per_mile": 430,
+        "rpe_cap": 7,
+        "reason": "Prior return evidence remains missing; repeat reduced dose without diagnosing poor recovery. No two-exposure rule added."
+      }
     }
   ],
   "global_fatigue": null,
@@ -1361,10 +1401,10 @@
   "general_readiness": {
     "status": "assumed-good",
     "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-    "decision_id": 540,
-    "recorded_at": "2026-12-10T19:48:53-05:00",
+    "decision_id": 541,
+    "recorded_at": "2026-12-11T17:32:43-05:00",
     "observed": false,
-    "reason": "Standing directive supplies ordinary post-session recovery and Friday readiness. No adverse recovery or symptoms accompany the lift log; site-specific responses and observed next-day recovery remain unknown. The explicit pushdown hold and separate longer-run return are not cleared by performance."
+    "reason": "Standing directive supplies ordinary post-session recovery and next-workout planning. No adverse recovery or symptoms accompany this log; site-specific responses, numeric bike RPE and observed next-day recovery remain unknown. Existing return and local restrictions retain their evidence requirements."
   },
   "resolved_gates": [
     {
@@ -1495,12 +1535,21 @@
     }
   ],
   "post_session": {
-    "date": "2026-12-10",
-    "session_id": "hybrid-2026-10-26-w7-thu-2026-12-10",
+    "date": "2026-12-11",
+    "session_id": "hybrid-2026-10-26-w7-fri-2026-12-11",
     "completion": "reported",
-    "decision_id": 540,
-    "status": "ordinary-recovery-assumed-local-response-pending",
-    "working_sets": 20,
+    "decision_id": 541,
+    "status": "ordinary-recovery-assumed-local-responses-unreported",
+    "working_sets": 11,
+    "prescribed_working_sets": 15,
+    "skipped_slots": [
+      "S5",
+      "S6"
+    ],
+    "cycling_minutes": 25,
+    "bike_average_power_watts": 115,
+    "bike_reported_zone": "Z2",
+    "bike_rpe": null,
     "lower_ab_response": null,
     "achilles_response": null,
     "elbow_response": null,
@@ -1509,12 +1558,12 @@
     "recovery_decision": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 540,
-      "recorded_at": "2026-12-10T19:48:53-05:00",
+      "decision_id": 541,
+      "recorded_at": "2026-12-11T17:32:43-05:00",
       "observed": false,
-      "reason": "Standing directive supplies ordinary post-session recovery and Friday readiness. No adverse recovery or symptoms accompany the lift log; site-specific responses and observed next-day recovery remain unknown. The explicit pushdown hold and separate longer-run return are not cleared by performance."
+      "reason": "Standing directive supplies ordinary post-session recovery and next-workout planning. No adverse recovery or symptoms accompany this log; site-specific responses, numeric bike RPE and observed next-day recovery remain unknown. Existing return and local restrictions retain their evidence requirements."
     },
-    "note": "All20 prescribed sets logged. One pushdown set at32.5 exceeded the30hold; exact performance retained, targeted tendon response asked and pending. Row at122.5 completed both rep ceilings. No symptom inference."
+    "note": "Eleven core sets and25min bike completed; forearms explicitly skipped. No symptom response supplied. Preserved mixed150/145 reverse-pec-deck loads without inferring why load changed."
   },
   "prior_pending_post_sessions": [
     {
@@ -2548,6 +2597,28 @@
         "reason": "Standing default supplies ordinary post-run recovery for classification and Thursday planning. Athlete confirms effort and pauses outside the work block; no adverse recovery or local symptom report is supplied. These answers do not establish observed next-day recovery or resolve the separate December6 longer-run return."
       },
       "note": "Full3×4 work and two3-minute recoveries completed. Athlete confirms all pauses outside the interval block. Cooldown7:46 remains within allowed5–10min; no new symptoms reported."
+    },
+    {
+      "date": "2026-12-10",
+      "session_id": "hybrid-2026-10-26-w7-thu-2026-12-10",
+      "completion": "reported",
+      "decision_id": 540,
+      "status": "ordinary-recovery-assumed-local-response-pending",
+      "working_sets": 20,
+      "lower_ab_response": null,
+      "achilles_response": null,
+      "elbow_response": null,
+      "triceps_pushdown_response": null,
+      "next_day_recovery": null,
+      "recovery_decision": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 540,
+        "recorded_at": "2026-12-10T19:48:53-05:00",
+        "observed": false,
+        "reason": "Standing directive supplies ordinary post-session recovery and Friday readiness. No adverse recovery or symptoms accompany the lift log; site-specific responses and observed next-day recovery remain unknown. The explicit pushdown hold and separate longer-run return are not cleared by performance."
+      },
+      "note": "All20 prescribed sets logged. One pushdown set at32.5 exceeded the30hold; exact performance retained, targeted tendon response asked and pending. Row at122.5 completed both rep ceilings. No symptom inference."
     }
   ],
   "resolved_post_sessions": [
@@ -2977,13 +3048,13 @@
   "planning_readiness": {
     "status": "assumed-good",
     "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-    "decision_id": 540,
-    "recorded_at": "2026-12-10T19:48:53-05:00",
+    "decision_id": 541,
+    "recorded_at": "2026-12-11T17:32:43-05:00",
     "observed": false,
-    "reason": "Standing directive supplies ordinary post-session recovery and Friday readiness. No adverse recovery or symptoms accompany the lift log; site-specific responses and observed next-day recovery remain unknown. The explicit pushdown hold and separate longer-run return are not cleared by performance.",
-    "for_date": "2026-12-11",
+    "reason": "Standing directive supplies ordinary post-session recovery and next-workout planning. No adverse recovery or symptoms accompany this log; site-specific responses, numeric bike RPE and observed next-day recovery remain unknown. Existing return and local restrictions retain their evidence requirements.",
+    "for_date": "2026-12-12",
     "preview": true,
-    "validation_scope": "Ordinary Friday readiness; no implied clearance of the explicit pushdown hold, local symptoms or December6 return."
+    "validation_scope": "Ordinary planning only; no inferred December6 return recovery or symptom clearance."
   },
   "general_readiness_history": [
     {
@@ -3221,6 +3292,14 @@
       "recorded_at": "2026-12-10T13:16:12-05:00",
       "observed": false,
       "reason": "Athlete asks to generate today if needed and reports no adverse change. Standing default supplies ordinary current readiness; this is not an observed recovery or symptom-clearance report."
+    },
+    {
+      "status": "assumed-good",
+      "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+      "decision_id": 540,
+      "recorded_at": "2026-12-10T19:48:53-05:00",
+      "observed": false,
+      "reason": "Standing directive supplies ordinary post-session recovery and Friday readiness. No adverse recovery or symptoms accompany the lift log; site-specific responses and observed next-day recovery remain unknown. The explicit pushdown hold and separate longer-run return are not cleared by performance."
     }
   ],
   "exercise_caution_reports": [
@@ -3357,11 +3436,23 @@
       ],
       "scope": "RPE is resolved. Pause location is unknown; do not infer extra interval rest or an uninterrupted block from silence. Return review remains pending; Monday generation proceeds.",
       "followup": {
-        "question": "One remaining detail: were any pauses during or between the two work reps, or only outside that interval block?",
-        "answer": null,
-        "status": "unanswered",
-        "decision_id": 534
-      }
+        "decision_id": 541,
+        "asked_on": "2026-12-11",
+        "questions": [
+          "For Sunday December6’s two six-minute reps, were pauses only outside the interval block?",
+          "Did you recover normally the next day after the December6 run, with no worsening leg or Achilles symptoms?"
+        ],
+        "answers": null,
+        "status": "awaiting-response-for-next-longer-run-review"
+      },
+      "followup_history": [
+        {
+          "question": "One remaining detail: were any pauses during or between the two work reps, or only outside that interval block?",
+          "answer": null,
+          "status": "unanswered",
+          "decision_id": 534
+        }
+      ]
     },
     {
       "date": "2026-12-10",
@@ -3983,6 +4074,17 @@
       "for_date": "2026-12-10",
       "preview": false,
       "validation_scope": "Ordinary current-day lifting readiness only. Existing local limits and the separate longer-run return are unchanged."
+    },
+    {
+      "status": "assumed-good",
+      "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+      "decision_id": 540,
+      "recorded_at": "2026-12-10T19:48:53-05:00",
+      "observed": false,
+      "reason": "Standing directive supplies ordinary post-session recovery and Friday readiness. No adverse recovery or symptoms accompany the lift log; site-specific responses and observed next-day recovery remain unknown. The explicit pushdown hold and separate longer-run return are not cleared by performance.",
+      "for_date": "2026-12-11",
+      "preview": true,
+      "validation_scope": "Ordinary Friday readiness; no implied clearance of the explicit pushdown hold, local symptoms or December6 return."
     }
   ],
   "recovery_override_history": [

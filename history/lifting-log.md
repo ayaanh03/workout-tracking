@@ -702,3 +702,27 @@ Prescription: `hybrid-2026-10-26-thu-upper-b-538` ([#538](adjustments.md#2026-12
 T1 reaches8/8/8 at RIR3/3/2: earns the next smallest increment, preferably142.5 lb, without applying it yet. T6 actual122.5 lb establishes the full normal two-set dose and reaches12/12 at RIR2: earns the smallest further increment,125 lb if +2.5 is available; neither125 nor a future exposure is recorded. Other loads hold.
 
 T5’s 32.5 lb final set is retained literally despite the prescribed30 lb hold. That single set does not release the hold, validate a full32.5 lb dose or bank automatic progression. T1/T3/T8 first-set RIR changes and T6 load change establish new comparison anchors; preserve prior windows. T2’s one-rep drop is below the persistent-decline threshold. Temporary BW abs remain separate from baseline cable crunch. No cardio reported. Decision #540.
+
+
+## 2026-12-11 — Hybrid v11 W7 Friday Delts/arms B
+
+Session `hybrid-2026-10-26-w7-fri-2026-12-11`, effective prescription `hybrid-2026-10-26-fri-delts-arms-b-540`. **Eleven core working sets performed of 15 prescribed; all four forearm sets explicitly skipped.** “Skipped the curls” applies to the two n/r forearm exercises; the two incline DB curl sets were completed as reported.
+
+| Slot | Exercise | Effective prescription | Actual sets: load × reps, RIR |
+|---|---|---|---|
+| S1 | DB lateral raise | 35 lb · 4×12–20 · first three RIR 1–2, final 0–1 · rest 2 min | 35×18, RIR 2 / 35×15, RIR 2 / 35×15, RIR 2 / 35×15, RIR 0 |
+| S2 | Incline DB curl | 30 lb · 2×8–12 · first RIR 1–2, final 0–1 · rest 2 min | 30×10, RIR 1 / 30×10, RIR 0 |
+| S3 | Cable pushdown | 30 lb · 3×10–15 · RIR ≥3 each · rest 2 min | 30×15, RIR 3 / 30×15, RIR 3 / 30×15, RIR 3 |
+| S4 | Reverse pec deck | 145 lb · 2×12–20 · RIR 1–2 · rest 2 min | 150×12, RIR 1 / 145×14, RIR 1 |
+| S5 | Cable reverse curl | 27.5 lb · 2×15 · RIR ≥4 · rest 2 min | Explicitly skipped; zero sets |
+| S6 | Cable wrist curl | 27.5 lb · 2×15 · RIR ≥4 · rest 2 min | Explicitly skipped; zero sets |
+
+Lateral first-set reps improve 15→18 at matching RIR 2; total reps rise 60→63 with more reserve in the middle sets. Incline curl final set improves nine→ten at RIR 0. Hold 35 lb and 30 lb respectively because their full set ceilings are not reached. Preserve their fixed same-slot first-set references; no plateau or persistent decline is established.
+
+Pushdowns now reach 30×15/15/15 at RIR 3. Keep the explicit 30 lb hold and ≥3 RIR floor despite reaching the ceiling; no automatic increase or banked qualification. Preserve the December 4 reference. No new triceps response is reported, and Thursday’s separate 32.5 lb set does not release the hold.
+
+Reverse pec deck used 150 lb for one set, then 145 lb. The reduced second-set load does not validate two sets at 150 or earn a load increase. Use **145 lb for both next matching sets**. Archive the old first-set comparison window because load and RIR changed; a new ordinary 145 lb first-set reference remains pending. The second set alone cannot establish that reference, and unmatched conditions do not establish a decline or plateau.
+
+Forearm skips add no actual exposure, qualification or tolerance evidence. Preserve November 20 actuals and anchors plus December 3 no-worsening eligibility. The authorized next matching dose remains 27.5 lb, 2×15 each at ≥4 RIR, still unperformed; no makeup or permanent omission is introduced.
+
+Increment only S1–S4 actual exposure counts once: S1/S2/S4 6→7; S3 5→6. S5/S6 remain at three actual exposures. No new load award, added set, current symptom clearance or observed next-day recovery. Ordinary recovery is assumed good under the standing directive. Bike 25 minutes, Z2, 115 W average is logged separately; numeric bike RPE is unreported. Decision **#541**.
