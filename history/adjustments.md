@@ -1870,3 +1870,41 @@ Refresh exact prescriptions, same-slot references, rest times and adaptations. P
 539. Athlete asks to generate today if needed. The December 10 Upper B preview is already correct, so activate **`hybrid-2026-10-26-thu-upper-b-538`** unchanged: **20 working sets**, with the exact table, dated references and adaptation evidence in [decision #538](#2026-12-09--log-moved-run-and-preview-thursday). Incline 140 lb; preacher 75 lb at ≥3 RIR; lateral 35 lb; pull-up BW+10 lb; pushdown 30 lb at ≥3 RIR; seated row 120 lb; bodyweight abs, maximum two sets at ≥3 RIR; straight-arm pulldown 50 lb.
 
 Use the standing good-recovery assumption: this request supplies no observed recovery, symptoms or completed work. Advance the live date to December 10, remove preview labels, mark Thursday today, and refresh prospective readiness. Preserve all actuals, exposure counts, anchors, qualification, weekly completion totals and local limits. No new prescription ID, load award, set change, cardio session or Watch export. The earned 6:35/mi short-run step remains pending application; the separate longer-run return remains unresolved. Verify and publish.
+
+## 2026-12-10 — log Upper B and preview Friday
+
+540. Log all **20 sets** of Thursday Upper B against **`hybrid-2026-10-26-thu-upper-b-538`**, activated by #539. Preserve exact load deviations rather than replacing them with prescribed values. Ordinary recovery is assumed good; no observed next-day or new local response accompanies the log.
+
+| Slot | Actual load × reps, RIR | Next matching-slot decision |
+|---|---|---|
+| T1 | 140×8/8/8, 3/3/2 | Earn the smallest next increment, preferably142.5 lb. Hold the award pending next Thursday’s generation; current performed load remains140. |
+| T2 | 75×8/8, 3/3 | Hold75. First set nine→eight is one rep lower, not persistent decline or a reason to add sets. |
+| T3 | 35×13/13/13/13, 2/2/2/1 | Hold35. First-set RIR1→2 changes comparison conditions; final set improved with more reserve. No all-set20 qualification. |
+| T4 | BW+10×12/9, 2/2 | Hold added10; first set reaches12 but second remains below12. |
+| T5 | 30×15,30×15,32.5×15; RIR3 each | Record the32.5 actual but retain explicit30lb hold and≥3RIR for every slot. No implied release or banked award. |
+| T6 | 122.5×12/12, 2/2 | Establish actual122.5 and earn its next smallest increment,125 if a2.5lb step is available. No future125 actual invented. |
+| T7 BW decline | BW×15/15, 3/3 | Keep bodyweight only, maximum two sets,≥3RIR. No new loading clearance. |
+| T8 | 50×12/10, 2/1 | Hold50. Neither all-set15 qualification nor persistent decline; first-set RIR3→2 needs a new reference. |
+
+[Ordinary independent-slot progression](../program/lift-progression.md) allows T6’s full normal two-set performance at a higher actual load to qualify; it is not a shortened, return or equipment-change session. Do not discard demonstrated122.5 or reuse old120 credit. T1 andT6 source awards remain unapplied until their next generated prescriptions. Reset matched-effort/load references where required while preserving prior evidence. Add exactly one exposure to each performed Thursday slot; Friday slots gain no actuals or credit.
+
+The third pushdown set exceeded the athlete’s saved30lbhold. A targeted question asks whether32.5 was comfortable during and after; retain unknown response until answered. Performance at that weight alone does not release the hold, and missing response is not a pain report or global fatigue diagnosis.
+
+W7 totals are **four completed sessions,48lifting sets,25bike minutes,12running work minutes and4.23miles**. The December8 moved Wednesday bike now has acceptable subsequent December9 running and December10 lifting; resolve the obsolete awaiting-Thursday review while preserving its unknown numericRPE and previously validated25-minute dose. Its next duration remains a generation review, not an automatic30-minute prescription.
+
+Automatically issue **Friday December11 — preview**, **`hybrid-2026-10-26-fri-delts-arms-b-540`**, **15 lifting sets**:
+
+| Slot | Exercise | Load | Sets × reps | RIR | Rest |
+|---|---|---|---|---|---|
+| S1 | DB lateral raise | 35 lb | 4×12–20 | Sets 1–3: 1–2; final: 0–1 | 2 min |
+| S2 | Incline DB curl | 30 lb | 2×8–12 | First: 1–2; final: 0–1 | 2 min |
+| S3 | Cable pushdown | 30 lb | 3×10–15 | ≥3 | 2 min |
+| S4 | Reverse pec deck | 145 lb | 2×12–20 | 1–2 | 2 min |
+| S5 | Cable reverse curl | 27.5 lb | 2×15 | ≥4 | 2 min |
+| S6 | Cable wrist curl | 27.5 lb | 2×15 | ≥4 | 2 min |
+
+Use December4 Friday core actuals independently: lateral35×15/15/15/15, curl30×10/9, pushdown30×15/15/13, reversepec145×14/14. Hold all four loads. The forearm two-set dose was authorized after the December3 no-worsening answer but skipped December4; retain27.5lb,2×15 each,≥4RIR and no simultaneous load/effort increase. No permanently omitted work, adopted extra sets or credit from skips.
+
+Follow lifting with **25 minutes easy bike**, targetRPE3 (acceptable2–4), comfortable full sentences. Saved settings: **seat+4, handle+3, height11**. Resume Friday’s independently validated25-minute dose after December4’s time-only omission, with no makeup minutes or increase to the W7 ceiling. No new bike actual, shoe mileage or Watch export.
+
+Preserve both run tracks, the unapplied earned6:35 short-run award, and the unresolved longer-run return. Thursday is logged; Friday remains a dated preview. Save state, exact actual history, next-session tables/rests and adaptations; verify and publish.

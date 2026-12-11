@@ -683,3 +683,22 @@ Lateral totals rise 56→60 with more reserve on the first three sets. First-set
 **Hold all four loads.** No exercise reaches every required set’s ceiling, no load award or extra-set trial is earned, and no plateau/decline is inferred. Increment WE1–WE4 reported exposure counts 5→6 once each. WE5 actuals, exposure count, qualification and fixed reference remain unchanged; close only its one-time omission and retain the saved normal 380 lb/four-set recommendation for the next regular Wednesday.
 
 The athlete reports 25 minutes of bike at 110 W average in Z2 and seat height 11; cardio/settings are logged separately. No site-specific symptom response, actual rest/setup change, bike RPE or observed next-day recovery is supplied. Ordinary post-session recovery uses the standing good-recovery assumption; this does not clear the separate Sunday run-return requirements. Decision **#537**.
+
+## 2026-12-10 — Hybrid v11 W7 Thursday Upper B
+
+Prescription: `hybrid-2026-10-26-thu-upper-b-538` ([#538](adjustments.md#2026-12-09--log-moved-run-and-preview-thursday), activated #539). **All20 prescribed working sets completed.** Ordinary recovery assumed good; local responses and observed next-day recovery unreported.
+
+| Slot | Exercise | Actual load × reps | RIR |
+|---|---|---|---|
+| T1 | Incline barbell bench | 140 lb ×8 / 140 lb ×8 / 140 lb ×8 | 3 / 3 / 2 |
+| T2 | Unilateral machine preacher curl | 75 lb ×8 / 75 lb ×8 | 3 / 3 |
+| T3 | DB lateral raise | 35 lb ×13 / 35 lb ×13 / 35 lb ×13 / 35 lb ×13 | 2 / 2 / 2 / 1 |
+| T4 | Pull-up | BW + 10 lb ×12 / BW + 10 lb ×9 | 2 / 2 |
+| T5 | Cable pushdown | 30 lb ×15 / 30 lb ×15 / 32.5 lb ×15 | 3 / 3 / 3 |
+| T6 | Seated cable row | 122.5 lb ×12 / 122.5 lb ×12 | 2 / 2 |
+| T7 | Decline crunch — bodyweight | BW ×15 / BW ×15 | 3 / 3 |
+| T8 | Straight-arm cable pulldown | 50 lb ×12 / 50 lb ×10 | 2 / 1 |
+
+T1 reaches8/8/8 at RIR3/3/2: earns the next smallest increment, preferably142.5 lb, without applying it yet. T6 actual122.5 lb establishes the full normal two-set dose and reaches12/12 at RIR2: earns the smallest further increment,125 lb if +2.5 is available; neither125 nor a future exposure is recorded. Other loads hold.
+
+T5’s 32.5 lb final set is retained literally despite the prescribed30 lb hold. That single set does not release the hold, validate a full32.5 lb dose or bank automatic progression. T1/T3/T8 first-set RIR changes and T6 load change establish new comparison anchors; preserve prior windows. T2’s one-rep drop is below the persistent-decline threshold. Temporary BW abs remain separate from baseline cable crunch. No cardio reported. Decision #540.

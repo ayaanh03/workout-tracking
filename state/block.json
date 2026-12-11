@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 539,
+  "last_adjustment_id": 540,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -1577,6 +1577,54 @@
       "schedule_override_id": "2026-12-08-swap-run-and-delts-arms-a",
       "original_scheduled_date": "2026-12-08",
       "review_note": "Second fresh hit at6:40/3×4. Slowest6:34 gives6s headroom; measured route earns5s faster next normal target6:35, at held12minutes. Award pending application at next run generation; no cancelled credit reused."
+    },
+    "2026-12-10": {
+      "calendar_week": "W7",
+      "session": "Upper B",
+      "session_id": "hybrid-2026-10-26-w7-thu-2026-12-10",
+      "status": "completed",
+      "stage": "D",
+      "working_sets": 20,
+      "reported_working_sets": 20,
+      "prescribed_working_sets": 20,
+      "unresolved_slots": [],
+      "prescription_id": "hybrid-2026-10-26-thu-upper-b-538",
+      "activation_decision_id": 539,
+      "decision_id": 540,
+      "reported_at": "2026-12-10T19:48:53-05:00",
+      "actual_ref": "../history/lifting-log.md#2026-12-10--hybrid-v11-w7-thursday-upper-b",
+      "recovery_status": "ordinary-recovery-assumed-local-response-pending",
+      "recovery_decision": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 540,
+        "recorded_at": "2026-12-10T19:48:53-05:00",
+        "observed": false,
+        "reason": "Standing directive supplies ordinary post-session recovery and Friday readiness. No adverse recovery or symptoms accompany the lift log; site-specific responses and observed next-day recovery remain unknown. The explicit pushdown hold and separate longer-run return are not cleared by performance."
+      },
+      "next_day_recovery": null,
+      "load_deviations": [
+        {
+          "slot_id": "T5",
+          "prescribed_load_lb": 30,
+          "reported_loads_lb": [
+            30,
+            30,
+            32.5
+          ],
+          "note": "Third set exceeds explicit hold; retain exact actual, do not infer release."
+        },
+        {
+          "slot_id": "T6",
+          "prescribed_load_lb": 120,
+          "reported_loads_lb": [
+            122.5,
+            122.5
+          ],
+          "note": "Full normal two-set performance dose at122.5 reaches both rep ceilings; eligible fresh same-slot progression."
+        }
+      ],
+      "review_note": "All20 sets logged. T1 andT6 earn new pending increments; otherloads hold. No future actuals or hold releases."
     }
   },
   "planned_start_date": "2026-10-26",
@@ -1833,16 +1881,16 @@
       "range_end": "2026-12-13",
       "stage": "D",
       "completion": "in-progress",
-      "completed_sessions": 3,
-      "known_lifting_sets": 28,
+      "completed_sessions": 4,
+      "known_lifting_sets": 48,
       "known_running_work_minutes": 12,
       "confirmed_running_miles": 4.23,
       "known_cycling_minutes": 25,
       "manageable": null,
       "status": "partial-week",
-      "decision_id": 538,
-      "source": "../history/adjustments.md#2026-12-09--log-moved-run-and-preview-thursday",
-      "note": "Three sessions completed:28lifting sets,25bike minutes,12run work minutes and4.23miles. No future workout or observed next-day recovery is inferred.",
+      "decision_id": 540,
+      "source": "../history/adjustments.md#2026-12-10--log-upper-b-and-preview-friday",
+      "note": "Four completed sessions:48lifting sets,25bike minutes,12run work minutes and4.23miles. Thursday load deviations recorded literally; no future sessions completed.",
       "known_cycling_seconds": 1500
     }
   },
@@ -1949,14 +1997,14 @@
     "publish_next_workout": true,
     "default_recovery": "assumed-good-unless-reported-otherwise",
     "source": "../program/readiness.md",
-    "last_generated_date": "2026-12-10",
-    "last_generated_prescription_id": "hybrid-2026-10-26-thu-upper-b-538",
-    "last_generated_from_session_id": "hybrid-2026-10-26-w7-wed-2026-12-09",
+    "last_generated_date": "2026-12-11",
+    "last_generated_prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-540",
+    "last_generated_from_session_id": "hybrid-2026-10-26-w7-thu-2026-12-10",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
-    "last_generation_trigger": "explicit-current-day-activation",
-    "last_generation_decision_id": 539,
-    "last_review_decision_id": 539,
-    "last_review_reason": "Activate unchanged Thursday Upper B from preview; no dose change or new performance/recovery observation.",
+    "last_generation_trigger": "automatic-next-workout-after-log",
+    "last_generation_decision_id": 540,
+    "last_review_decision_id": 540,
+    "last_review_reason": "LogThursday20sets, preserve exactmixedloads andhold, saveearnedbench/rowsteps, andpublishFriday15setsplus25minbike preview.",
     "last_activation_date": "2026-12-10",
     "last_activation_decision_id": 539
   },
@@ -3040,28 +3088,26 @@
     "compatibility_review": "Friday delts/arms B has no direct leg/calf work before Saturday running, and its triceps are not the day before incline. Running remains separate from lifting/bike. Sunday legs and Monday/Thursday incline remain in place."
   },
   "next_session_adjustment": {
-    "date": "2026-12-10",
-    "decision_id": 538,
-    "status": "prescribed-today-not-performed",
-    "original_session": "Upper B",
-    "effective_session": "Upper B",
-    "prescription_id": "hybrid-2026-10-26-thu-upper-b-538",
-    "source": "../history/adjustments.md#2026-12-09--log-moved-run-and-preview-thursday",
-    "preview": false,
+    "date": "2026-12-11",
+    "decision_id": 540,
+    "status": "planned-next-session-not-performed",
+    "original_session": "Delts/arms B + bike",
+    "effective_session": "Delts/arms B + bike — preview",
+    "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-540",
+    "source": "../history/adjustments.md#2026-12-10--log-upper-b-and-preview-friday",
+    "preview": true,
     "stage": "D",
-    "working_sets": 20,
+    "working_sets": 15,
+    "bike_minutes": 25,
     "recovery_basis": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 539,
-      "recorded_at": "2026-12-10T13:16:12-05:00",
+      "decision_id": 540,
+      "recorded_at": "2026-12-10T19:48:53-05:00",
       "observed": false,
-      "reason": "Athlete asks to generate today if needed and reports no adverse change. Standing default supplies ordinary current readiness; this is not an observed recovery or symptom-clearance report."
+      "reason": "Standing directive supplies ordinary post-session recovery and Friday readiness. No adverse recovery or symptoms accompany the lift log; site-specific responses and observed next-day recovery remain unknown. The explicit pushdown hold and separate longer-run return are not cleared by performance."
     },
-    "reason": "Normal Thursday schedule resumes after the completed swap. Apply independent December3 Thursday results and existing local restrictions; no new load increases.",
-    "activation_decision_id": 539,
-    "activated_at": "2026-12-10T13:16:12-05:00",
-    "activation_source": "../history/adjustments.md#2026-12-10--activate-thursday-upper-b"
+    "reason": "Normal Friday session; use December4 independent core results and authorized, unperformed two-set forearm dose. Resume previously validated25-minute bike after the prior time omission."
   },
   "next_session_adjustment_history": [
     {
@@ -3815,6 +3861,30 @@
         "reason": "Standing default supplies ordinary post-run recovery for classification and Thursday planning. Athlete confirms effort and pauses outside the work block; no adverse recovery or local symptom report is supplied. These answers do not establish observed next-day recovery or resolve the separate December6 longer-run return."
       },
       "reason": "Normal Thursday schedule resumes after the completed swap. Apply independent December3 Thursday results and existing local restrictions; no new load increases."
+    },
+    {
+      "date": "2026-12-10",
+      "decision_id": 538,
+      "status": "prescribed-today-not-performed",
+      "original_session": "Upper B",
+      "effective_session": "Upper B",
+      "prescription_id": "hybrid-2026-10-26-thu-upper-b-538",
+      "source": "../history/adjustments.md#2026-12-09--log-moved-run-and-preview-thursday",
+      "preview": false,
+      "stage": "D",
+      "working_sets": 20,
+      "recovery_basis": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 539,
+        "recorded_at": "2026-12-10T13:16:12-05:00",
+        "observed": false,
+        "reason": "Athlete asks to generate today if needed and reports no adverse change. Standing default supplies ordinary current readiness; this is not an observed recovery or symptom-clearance report."
+      },
+      "reason": "Normal Thursday schedule resumes after the completed swap. Apply independent December3 Thursday results and existing local restrictions; no new load increases.",
+      "activation_decision_id": 539,
+      "activated_at": "2026-12-10T13:16:12-05:00",
+      "activation_source": "../history/adjustments.md#2026-12-10--activate-thursday-upper-b"
     }
   ],
   "assessment_boundary_review": {
