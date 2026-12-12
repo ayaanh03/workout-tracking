@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T17:35:50-05:00",
+  "generatedAt": "2026-12-12T09:21:34-05:00",
   "blockId": "hybrid-2026-10-26",
-  "preview": true,
+  "preview": false,
   "week": "W7",
   "phase": "Hybrid v11 — Stage D / normal build",
   "rangeStart": "2026-12-07",
   "rangeEnd": "2026-12-13",
-  "summary": "W7: five sessions reported, with 59 lifting sets, 50 bike minutes and 4.23 run miles. Friday forearms were skipped. Saturday’s 2×6 return run is ready; restoring 3×6 still depends on the December 6 return check.",
+  "summary": "W7: five sessions reported, with 59 lifting sets, 50 bike minutes and 4.23 run miles. One-time weekend swap: full legs today; Sunday restores 3×6 at 7:10 after the confirmed December 6 return check. Normal schedule resumes Monday.",
   "days": [
     {
       "date": "2026-12-07",
@@ -51,32 +51,34 @@
     {
       "date": "2026-12-12",
       "day": "Sat",
-      "session": "Longer intervals — return dose — preview",
-      "note": "10 min easy → 2×6 min at 7:10/mi with one 2 min easy recovery → 10 min easy. Final RPE ≤7; 34 min total. Reduced dose repeated pending the saved return check.",
-      "status": "upcoming",
-      "prescriptionId": "hybrid-2026-10-26-sat-intervals-541"
+      "session": "Legs, bodyweight abs + calves — moved from Sunday",
+      "note": "17 sets: BW abs; calves 380 lb; hack 135 lb; leg curl 115 lb; leg extension 140 lb starting; back extension smallest available increase above 30.8 lb. Existing local limits remain.",
+      "status": "today",
+      "prescriptionId": "hybrid-2026-10-26-sat-legs-542"
     },
     {
       "date": "2026-12-13",
       "day": "Sun",
-      "session": "Legs, bodyweight abs + calves",
-      "note": "Use December 5 results: leg extension starts at 140 lb; back extension earned the smallest available increase. Preserve other loads and local limits.",
-      "status": "upcoming"
+      "session": "Longer intervals — restoration — moved from Saturday",
+      "note": "10 min easy → 3×6 min at 7:10/mi, two 2 min easy recoveries → 10 min easy. RPE ≤7; 42 min total. No progression credit. Shorten or omit if Saturday’s leg work leaves interfering fatigue or Achilles symptoms.",
+      "status": "upcoming",
+      "prescriptionId": "hybrid-2026-10-26-sun-intervals-542",
+      "workoutFile": "runs/2026-12-13.workout"
     }
   ],
-  "normalScheduleResumes": "2026-12-10",
+  "normalScheduleResumes": "2026-12-14",
   "runningMileageCheck": {
-    "decision_id": 541,
+    "decision_id": 542,
     "week": "W7",
     "range_start": "2026-12-07",
     "range_end": "2026-12-13",
     "confirmed_running_miles": 4.23,
-    "estimated_complete_week_miles": 8.492653898768811,
-    "upper_complete_week_miles": 9.100588235294119,
+    "estimated_complete_week_miles": 9.565157318741448,
+    "upper_complete_week_miles": 10.182941176470589,
     "limit_miles": 15,
-    "status": "completed-short-track-plus-issued-saturday-reduced-hold",
-    "source": "history/cardio-log.md#2026-12-11--preview-w7-saturday-longer-run",
-    "assumptions": "Completed Wednesday run contributes exact4.23mi. Saturday preview is2×6 at7:10, one2-minute recovery,10-minute warmup and10-minute cooldown. Easy sections budgeted at8:30/mi; upper allowance includes five optional extra warmup minutes and the7:05 fast alert edge. The whole-week upper budget is under15mi; planned mileage is not added to shoes.",
+    "status": "completed-short-track-plus-issued-sunday-normal-restoration",
+    "source": "history/adjustments.md#2026-12-12--weekend-swap-and-return-check",
+    "assumptions": "Completed Wednesday contributes exact 4.23 mi. Sunday restored 3×6 at 7:10 uses two 2-minute recoveries, 10-minute warmup and 10-minute cooldown. Easy sections are budgeted at 8:30/mi; upper allowance includes five optional extra warmup minutes and the 7:05 fast work-alert edge. Both estimates are below 15 mi. These are planning estimates, not measured totals; planned mileage is not added to shoes.",
     "tuesday": {
       "date": "2026-12-09",
       "prescription_id": "hybrid-2026-10-26-wed-intervals-536",
@@ -90,18 +92,23 @@
       "source": "history/cardio-log.md#2026-12-09--hybrid-v11-w7-wednesday-intervals-moved-from-tuesday"
     },
     "saturday": {
-      "date": "2026-12-12",
-      "prescription_id": "hybrid-2026-10-26-sat-intervals-541",
+      "date": "2026-12-13",
+      "scheduled_day": "Sunday",
+      "template_day": "Saturday",
+      "legacy_track": "friday",
+      "rescheduled_from": "2026-12-12",
+      "schedule_override_id": "2026-12-12-swap-legs-and-run",
+      "prescription_id": "hybrid-2026-10-26-sun-intervals-542",
       "status": "preview-unperformed",
-      "work_minutes": 12,
-      "format": "2x6",
+      "work_minutes": 18,
+      "format": "3x6",
       "pace_seconds_per_mile": 430,
-      "estimated_session_miles": 4.262653898768811,
-      "upper_session_miles": 4.870588235294118,
-      "restoration_approved": false,
+      "estimated_session_miles": 5.335157318741448,
+      "upper_session_miles": 5.952941176470588,
+      "restoration_approved": true,
+      "normal_dose_validated": false,
       "pending": [
-        "Pause placement in December 6 work block",
-        "Reported normal next-day recovery after December 6"
+        "Controlled completed 3×6 and reported normal next-day recovery before subsequent ordinary counting."
       ]
     },
     "confirmed_running_work_minutes": 12

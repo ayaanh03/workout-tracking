@@ -1932,3 +1932,28 @@ Automatically prescribe **Saturday December12 — return preview**, **`hybrid-20
 The December6 attempt completed both six-minute reps at6:45/6:44 andRPE7/7, but its interval-pause placement and required reported normal next-day recovery remain unconfirmed. Two targeted follow-ups were asked December11 before generation and remain unanswered. Under the [saved return rule](../program/run-return.md#missed-work-illness-and-return), repeat the reduced dose while the review stays pending. This is not a new15-day gap, failed attempt, poor-recovery diagnosis, or added two-exposure requirement. Preserve the original November21 reference, initial15-day gap, normal3×6 at7:10, and the single performed December6 reduced exposure. Confirmed tolerance may permit one restored level at a fresh review; no restoration or ordinary progression credit is issued here. The separate short-track earned6:35 target remains unapplied and unchanged.
 
 Whole-week budget uses confirmed4.23 miles plus Saturday’s prescribed2×6: **8.492653898768811 miles expected,9.100588235294119 upper**, below15 under saved easy-running/optional-warmup assumptions. No hypothetical3×6 is presented as prescribed and no planned mileage enters the shoe ledger. Preserve all old Watch exports and completed actuals. Verify the log, return state, current settings, next-workout view and new export; publish.
+
+## 2026-12-12 — weekend swap and return check
+
+542. Athlete asks to swap today’s run with tomorrow’s lift. Issue a **one-time December 12–13 override**: full Sunday legs on **Saturday December 12**, longer intervals on **Sunday December 13**; the recurring schedule resumes **Monday December 14**. The unperformed December 12 run from #541 is superseded, not skipped or completed. Preserve its original Watch files. No new completed session, lift exposure, run mileage or bike tolerance is recorded.
+
+The athlete also resolves both December 6 return checks: pauses were **only outside the interval block**, and **normal next-day recovery**, answering the question that included no worsening leg/Achilles symptoms. This is December 7 recovery reported retrospectively today, not current universal symptom clearance. Keep the December 6 actual **2×6 at 6:45/6:44, RPE7/7, 3.72 miles**, shortened easy sections and original 15-day-gap reason. It remains **no-count** for ordinary progression. Under [gap return](../program/run-return.md#missed-work-illness-and-return), one controlled, normally recovered reduced exposure permits **one restored level** toward the saved normal dose; the separate two-exposure poor-recovery rule does not apply.
+
+**Today — `hybrid-2026-10-26-sat-legs-542`, 17 working sets:**
+
+| Slot | Exercise | Load | Sets × reps | RIR | Rest |
+|---|---|---|---|---|---|
+| L1 | Decline crunch — bodyweight | BW | 2×10–15 | ≥3 | 2 min |
+| L2 | Leg-press calf raise | 380 lb | 4×10–15 | 1–2 | 2 min |
+| L3 | Hack squat | 135 lb | 3×6–10 | 2 | 2–3 min |
+| L4 | Seated leg curl | 115 lb | 3×8–12 | 2 | 2 min |
+| L5 | Leg extension | 140 lb starting | 3×10–15 | 1–2 | 2 min |
+| L6 | 45-degree back extension | Smallest available increment above30.8 lb | 2×8–12 | 2 | 2 min |
+
+Use [December 5 same-slot results](lifting-log.md#2026-12-05--hybrid-v11-w6-saturday-legs-moved-from-sunday) with [independent lift progression](../program/lift-progression.md). Calves380×12/13/12/12, hack135×8/8/8 and leg curl115×12/12/10 do not meet their all-set ceilings, so hold. Leg extension’s final140×15 atRIR2 supports140 as the next starting load; only one set is established there, so do not award another increase. Back extension30.8×12/12 atRIR4 qualifies the smallest available increase: consume that source once prospectively, keeping actual30.8 and the exact future load unknown. If the increment cannot produce eight atRIR2, use a smaller step if available or hold30.8 and review. Bodyweight abs stay maximumtwo sets at≥3RIR; no added-load clearance. Existing Achilles and pushdown restrictions remain. Ordinary current readiness is assumed good under the standing directive.
+
+**Sunday preview — `hybrid-2026-10-26-sun-intervals-542`: 10 minutes easy warmup →3×6 minutes at7:10/mi with two2-minute easy jog/walk recoveries between reps →10 minutes easy cooldown. Total42minutes; RPE≤7.** Up to five extra warmup minutes if needed. Start no faster than7:10 and slow to respect the cap; Watch guides7:05–7:15. New export: `runs/2026-12-13.workout`. This restores minutes only, earns no hit or pace award, and awaits controlled full-dose completion plus reported normal next-day recovery before subsequent ordinary counting. Keep the separate short-run pending6:35 award unchanged and unapplied.
+
+The explicit requested weekend swap is a **one-time exception to the usual no-hard-run-after-leg/calf spacing rule**, not a change to the recurring template. Retain the requested full leg workout and controlled Sunday restoration; shorten/omit the run if residual leg fatigue, gait-changing pain or worsening Achilles symptoms interfere. No future tolerance is presumed. Move Friday bike’s subsequent-work review to Saturday legs and Sunday run without granting a duration increase.
+
+W7 actual totals remain **five sessions,59lifting sets,50bike minutes,12running work minutes and4.23miles**. The full-week budget with Sunday’s3×6 is **9.565157318741448 miles expected,10.182941176470589 upper**, below15; these are estimates, not shoe additions. Preserve EvoSL44.12 tracked miles and all completed histories. Refresh current leg logging/rests/last-time references, weekend schedule and the new Watch file; verify and publish.

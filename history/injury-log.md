@@ -399,3 +399,9 @@ The4:51elapsed-time gap’slocation remainsunanswered after thecombinedRPE/pause
 All 18 prescribed sets reported. M6 decline crunch: BW×15 at RIR5 and BW×15 at RIR3. M4 pushdown: 30 lb×15 at RIR3 for all three sets. The log supplies no new symptom or next-day recovery report. Ordinary readiness is assumed good under the standing directive; preserve bodyweight-only abs (maximum two sets, ≥3 RIR), the explicit pushdown hold at30 lb (≥3 RIR), and prior exercise replacements. Completing the ceiling does not release the hold or bank a load award.
 
 Sunday December6’s longer-run return still awaits pause placement and reported normal next-day recovery. Monday lifting completion is not that recovery report and does not create a global fatigue restriction. Tuesday running remains independent. Decision #535.
+
+## 2026-12-12 — December 6 return response confirmed
+
+Decision #542. Athlete confirms pauses during the December 6 return session were **only outside the interval block**, and **normal next-day recovery**, answering a question that explicitly included no worsening leg or Achilles symptoms. This refers to December 7 after the December 6 run, reported retrospectively today. The controlled 2×6 at RPE7/7 satisfies the single well-recovered reduced exposure required by the gap-return path. Restore at most one level next time; full normal-dose validation remains pending. No ordinary running credit or new shoe mileage.
+
+Today’s requested weekend swap uses assumed-good ordinary readiness. The retrospective answer does not clear current ab loading, the pushdown hold or all local symptoms. Retain the full leg workout today and controlled longer run tomorrow as an explicit one-time schedule exception; shorten or omit running if the leg/Achilles response interferes.
