@@ -726,3 +726,26 @@ Reverse pec deck used 150 lb for one set, then 145 lb. The reduced second-set lo
 Forearm skips add no actual exposure, qualification or tolerance evidence. Preserve November 20 actuals and anchors plus December 3 no-worsening eligibility. The authorized next matching dose remains 27.5 lb, 2×15 each at ≥4 RIR, still unperformed; no makeup or permanent omission is introduced.
 
 Increment only S1–S4 actual exposure counts once: S1/S2/S4 6→7; S3 5→6. S5/S6 remain at three actual exposures. No new load award, added set, current symptom clearance or observed next-day recovery. Ordinary recovery is assumed good under the standing directive. Bike 25 minutes, Z2, 115 W average is logged separately; numeric bike RPE is unreported. Decision **#541**.
+
+## 2026-12-12 — Hybrid v11 W7 Saturday legs moved from Sunday
+
+Session `hybrid-2026-10-26-w7-sat-2026-12-12`, original prescription `hybrid-2026-10-26-sat-legs-542`, one-time weekend swap from Sunday. Logged December 13 at 14:40:28 America/New_York. **11 of 17 prescribed Stage D working sets performed; six sets explicitly skipped.** The original 17-set prescription remains intact. The athlete’s “skipped extensions and curls” resolves to seated leg curls and leg extensions, whose rows were unreported; the two explicitly reported back-extension sets were performed.
+
+| Slot | Exercise | Original prescription | Actual sets — load × reps, RIR |
+|---|---|---|---|
+| L1 | Decline crunch — bodyweight | BW · 2×10–15 · ≥3 RIR · rest 2 min | BW×15, RIR 5 / BW×15, RIR 5 |
+| L2 | Leg-press calf raise | 380 lb · 4×10–15 · RIR 1–2 · rest 2 min | 380×12, RIR 2 / 380×10, RIR 1 / 380×10, RIR 1 / 380×11, RIR 1 |
+| L3 | Hack squat | 135 lb · 3×6–10 · RIR 2 · rest 2–3 min | 135×10, RIR 2 / 135×9, RIR 2 / 135×8, RIR 2 |
+| L4 | Seated leg curl | 115 lb · 3×8–12 · RIR 2 · rest 2 min | Explicitly skipped — zero performed sets |
+| L5 | Leg extension | 140 lb starting · 3×10–15 · RIR 1–2 · rest 2 min | Explicitly skipped — zero performed sets |
+| L6 | 45-degree back extension | Smallest available increment above 30.8 lb · 2×8–12 · RIR 2 · rest 2 min | 35×12, RIR 4 / 35×12, RIR 4 |
+
+**Back extension establishes 35 lb and earns one fresh increase.** Both prescribed normal-D sets reached 12 with more than the intended 2 RIR. Under [ordinary lift progression](../program/lift-progression.md#ordinary-progression), the unchanged full L6 slot dose qualifies independently of the unrelated skipped curls/extensions. Preserve 35 as the performed load and queue the smallest available increment for the next matching generation; the exact next load is unreported and this new December 12 source remains unused. The December 5 award was already consumed once in #542 and is not reused. Archive the 30.8 lb reference and establish a new 35×12 at RIR 4 anchor; a load change does not support an old-load plateau comparison. If the next increment prevents eight at 2 RIR, use a smaller step if available or hold 35 and review.
+
+**Hold calves at 380 lb and hack squat at 135 lb.** Compared with December 5, the calf first set remains 12 at RIR 2 and matches the fixed November 23 reference. Total reps fall 49→43, with later-set reductions and the second set using less reserve; this does not meet the persistent first-set decline rule. Keep the fixed anchor and Achilles-comfort condition. Hack improves its first set 8→10 and total reps 24→27 at the same 2 RIR, but the final two sets remain below ten. Retain its fixed November 23 anchor and build reps without an increase.
+
+**Skipped work creates no exposure or progression credit.** L4 retains December 5 actuals 115×12/12/10 at RIR 3/2/2, its anchor and the 115 lb next starting load. L5 retains December 5 actuals 130×20 at RIR 3, 135×15 at RIR 3 and 140×15 at RIR 2; 140 remains a starting calibration, with only one set demonstrated there. Neither slot is permanently omitted, validated at a new full dose or assigned makeup sets.
+
+Bodyweight abs remain maximum two sets at ≥3 RIR. The first-set RIR changes 3→5 versus December 5, so establish a new restricted-substitute performance reference without a matched-effort comparison or ordinary loading credit. No baseline hanging-leg-raise exposure or added-load clearance. Actual rest/setup changes, local ab/Achilles response and observed next-day recovery remain unreported. Use **assumed good ordinary recovery — athlete default** for planning; this does not clear site-specific or run-return restrictions.
+
+Increment only performed L1 bodyweight substitute, L2, L3 and L6 raw exposure counts **7→8** once. L4/L5 stay **7**; qualification is **one fresh unused L6 exposure and zero for the other five slots**. Baseline hanging leg raise remains uninitialized. Decision [#543](adjustments.md#2026-12-13--log-saturday-legs-and-activate-sunday-run).

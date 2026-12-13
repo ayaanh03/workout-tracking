@@ -1957,3 +1957,26 @@ Use [December 5 same-slot results](lifting-log.md#2026-12-05--hybrid-v11-w6-satu
 The explicit requested weekend swap is a **one-time exception to the usual no-hard-run-after-leg/calf spacing rule**, not a change to the recurring template. Retain the requested full leg workout and controlled Sunday restoration; shorten/omit the run if residual leg fatigue, gait-changing pain or worsening Achilles symptoms interfere. No future tolerance is presumed. Move Friday bike’s subsequent-work review to Saturday legs and Sunday run without granting a duration increase.
 
 W7 actual totals remain **five sessions,59lifting sets,50bike minutes,12running work minutes and4.23miles**. The full-week budget with Sunday’s3×6 is **9.565157318741448 miles expected,10.182941176470589 upper**, below15; these are estimates, not shoe additions. Preserve EvoSL44.12 tracked miles and all completed histories. Refresh current leg logging/rests/last-time references, weekend schedule and the new Watch file; verify and publish.
+
+## 2026-12-13 — log Saturday legs and activate Sunday run
+
+543. Log the athlete’s **Saturday December12** session against **`hybrid-2026-10-26-sat-legs-542`**, with report received Sunday December13 in America/New_York. **11 working sets completed of17 prescribed.** “Skipped the extensions and curls” is resolved by the individual rows: **seated leg curl and leg extension skipped**; both back-extension sets were completed. Skip reason is unreported, not evidence of fatigue or injury.
+
+| Slot | Actual load × reps, RIR | Next matching-slot decision |
+|---|---|---|
+| L1 | BW×15/15, 5/5 | Keep BW, maximumtwo sets, ≥3RIR. No loading clearance. |
+| L2 | 380×12/10/10/11, 2/1/1/1 | Hold380; not all four sets reach15. |
+| L3 | 135×10/9/8, 2/2/2 | Hold135; first set improves8→10 at matched effort, but final two sets remain below10. |
+| L4 | Explicitly skipped | No exposure or qualification; retain115lb recommendation and December5 actuals. |
+| L5 | Explicitly skipped | No exposure or full-dose validation; retain140lb starting recommendation from the prior mixed-load actuals. |
+| L6 | 35×12/12, 4/4 | Establish35 and earn the smallest next increment, pending next matching generation. |
+
+Under [independent lift progression](../program/lift-progression.md), L6 completes its full normal two-set prescription at the rep ceiling with more reserve than required. This supplies fresh qualification at35; unrelated skipped slots do not convert it into programmed reduced/return work. The December5 award was consumed by #542 and is not reused. Preserve actual35, archive its old30.8 reference, establish the new load anchor, and leave the new source unapplied. L1’s first-set RIR changes3→5: establish the appropriate restricted-substitute comparison without inferring loading clearance. L2’s first set remains12 atRIR2; total reps fall49→43, but no persistent first-set decline or new pain is established. L3 gains three matched-effort reps,24→27total. No added sets or cross-day credit.
+
+Save exact results and explicit skips in lifting history; increment only L1’s substitute exposure and L2/L3/L6 exposures once. Preserve all other actuals, counters and established working weights. W7 now has **six reported sessions,70lifting sets,50bike minutes,12run work minutes and4.23miles**. Sunday is still unperformed, so the week remains in progress. No new shoe mileage; EvoSL stays44.12tracked miles.
+
+Automatically activate **today, Sunday December13**, the existing **`hybrid-2026-10-26-sun-intervals-542`** unchanged: **10min easy warmup →3×6min at7:10/mi, with two2-minute easy jog/walk recoveries between reps →10min easy cooldown;42min total, RPE≤7**. Up to five extra warmup minutes if needed. Start no faster than7:10 and slow for the cap; retain work-only Watch guides7:05–7:15 and the byte-identical `runs/2026-12-13.workout`.
+
+The December6 reduced return was validated in #542 and authorized this one-level restoration. Today’s activation is not another increase, hit or dose validation. Full normal work plus reported normal next-day recovery remains required before subsequent sessions can earn ordinary credit. Use assumed-good ordinary readiness, retain the explicit one-time legs-before-run schedule exception, and shorten or omit if actual residual leg fatigue, gait-changing pain or worsening Achilles symptoms interfere. No new symptom clearance is inferred. Recurring schedule resumes Monday December14.
+
+Friday’s bike now has a subsequent partial lifting report,11/17sets, with skip reason unknown and ordinary recovery assumed. The Sunday run remains pending; no new30-minute cycling award. Preserve Tuesday’s pending6:35 pace award unchanged. Expected/upper full-week run estimates remain **9.565157318741448 /10.182941176470589 miles**, below15; no planned distance becomes an actual. Refresh current run, historical sets, independent working-load references and week statuses; verify and publish.

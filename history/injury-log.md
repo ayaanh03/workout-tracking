@@ -405,3 +405,9 @@ Sunday December6’s longer-run return still awaits pause placement and reported
 Decision #542. Athlete confirms pauses during the December 6 return session were **only outside the interval block**, and **normal next-day recovery**, answering a question that explicitly included no worsening leg or Achilles symptoms. This refers to December 7 after the December 6 run, reported retrospectively today. The controlled 2×6 at RPE7/7 satisfies the single well-recovered reduced exposure required by the gap-return path. Restore at most one level next time; full normal-dose validation remains pending. No ordinary running credit or new shoe mileage.
 
 Today’s requested weekend swap uses assumed-good ordinary readiness. The retrospective answer does not clear current ab loading, the pushdown hold or all local symptoms. Retain the full leg workout today and controlled longer run tomorrow as an explicit one-time schedule exception; shorten or omit running if the leg/Achilles response interferes.
+
+## 2026-12-13 — Saturday leg log and Sunday readiness
+
+Decision #543. Saturday December12 includes BW decline15/15 atRIR5 and calf380×12/10/10/11 atRIR2/1/1/1. No original-site ab, Achilles or other symptom response is reported. Keep the bodyweight-only/max-two-set/≥3RIR ab limits and conditional Achilles-comfort rule; the earlier December6 normal-recovery report does not clear these later exposures.
+
+Seated leg curls and leg extensions were explicitly skipped; back extensions were completed. The reason is unknown, so do not diagnose fatigue or injury from the skips. Ordinary post-leg recovery and Sunday readiness use the standing assumed-good directive. Activate the already-prescribed controlled3×6 run under the requested one-time weekend swap; shorten or omit if actual residual leg fatigue or worsening Achilles symptoms interfere. Full normal-dose return validation still needs the completed run and reported normal next-day recovery.
