@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 544,
+  "last_adjustment_id": 545,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -1743,6 +1743,32 @@
       "classification": "no-count-skipped",
       "recovery_status": "not-reported-no-fatigue-inferred",
       "review_note": "Athlete explicitly skipped the prescribed run; no actual workout, pace miss, failed return, recovery observation or shoe mileage. Preserve confirmed December 6 reduced tolerance and pending normal-dose validation. No makeup."
+    },
+    "2026-12-14": {
+      "calendar_week": "W8",
+      "session": "Upper A",
+      "session_id": "hybrid-2026-10-26-w8-mon-2026-12-14",
+      "status": "completed",
+      "stage": "D",
+      "working_sets": 18,
+      "reported_working_sets": 18,
+      "prescribed_working_sets": 18,
+      "unresolved_slots": [],
+      "prescription_id": "hybrid-2026-10-26-mon-upper-a-544",
+      "decision_id": 545,
+      "reported_at": "2026-12-14T18:10:13-05:00",
+      "actual_ref": "../history/lifting-log.md#2026-12-14--hybrid-v11-w8-monday-upper-a",
+      "recovery_status": "ordinary-recovery-assumed-local-responses-unreported",
+      "recovery_decision": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 545,
+        "recorded_at": "2026-12-14T18:10:13-05:00",
+        "observed": false,
+        "reason": "Ordinary recovery is assumed good under the standing instruction. Monday’s log includes no new symptom or next-day recovery report."
+      },
+      "next_day_recovery": null,
+      "review_note": "Top set 155×6, back-offs 140×8/8 and rows 80×12/12 all reached their ceilings at RIR 2. The row was prescribed at 75 lb. Keep 30 lb pushdowns and bodyweight abs."
     }
   },
   "planned_start_date": "2026-10-26",
@@ -2024,18 +2050,18 @@
       "range_start": "2026-12-14",
       "range_end": "2026-12-20",
       "stage": "D",
-      "completion": "not-started",
-      "completed_sessions": 0,
-      "known_lifting_sets": 0,
+      "completion": "in-progress",
+      "completed_sessions": 1,
+      "known_lifting_sets": 18,
       "known_running_work_minutes": 0,
       "confirmed_running_miles": 0,
       "known_cycling_minutes": 0,
       "known_cycling_seconds": 0,
       "manageable": null,
-      "status": "no-completed-sessions-yet",
-      "decision_id": 544,
-      "source": "../history/adjustments.md#2026-12-14--skip-sunday-run-and-generate-monday",
-      "note": "Monday Upper A is prescribed, not performed. Recurring schedule resumes; no makeup run, automatic weekly load/volume increase or observed recovery inferred."
+      "status": "partial-week",
+      "decision_id": 545,
+      "source": "../history/adjustments.md#2026-12-14--log-upper-a-and-preview-tuesday",
+      "note": "Monday Upper A complete with 18 sets. Tuesday’s short intervals are scheduled. No W8 running or cycling has been logged."
     }
   },
   "program_amendments": [
@@ -3299,24 +3325,29 @@
     "compatibility_review": "Friday delts/arms B has no direct leg/calf work before Saturday running, and its triceps are not the day before incline. Running remains separate from lifting/bike. Sunday legs and Monday/Thursday incline remain in place."
   },
   "next_session_adjustment": {
-    "date": "2026-12-14",
-    "decision_id": 544,
-    "effective_session": "Upper A",
-    "original_session": "Upper A",
-    "prescription_id": "hybrid-2026-10-26-mon-upper-a-544",
-    "preview": false,
-    "status": "planned-current-session-not-performed",
-    "working_sets": 18,
-    "reason": "Normal Monday schedule resumes after the one-time weekend swap. Retain achieved D and independent same-slot loads using December 7 actuals; no W8 single or makeup running.",
+    "date": "2026-12-15",
+    "decision_id": 545,
+    "effective_session": "Short intervals — preview",
+    "original_session": "Short intervals",
+    "prescription_id": "hybrid-2026-10-26-tue-intervals-545",
+    "preview": true,
+    "status": "planned-next-session-not-performed",
+    "format": "3x4",
+    "work_minutes": 12,
+    "pace_seconds_per_mile": 395,
+    "rpe_cap": 8,
+    "recovery_seconds": 180,
+    "recovery_count": 2,
     "recovery_basis": {
       "status": "assumed-good",
-      "observed": false,
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 544,
-      "recorded_at": "2026-12-14T09:11:31-05:00",
-      "reason": "Standing athlete default supplies ordinary Monday readiness. Sunday run was skipped without a stated reason; no fatigue, illness or new symptoms are inferred. Retain all local limits and the independent longer-run return review."
+      "decision_id": 545,
+      "recorded_at": "2026-12-14T18:10:13-05:00",
+      "observed": false,
+      "reason": "Ordinary recovery is assumed good under the standing instruction. Monday’s log includes no new symptom or next-day recovery report."
     },
-    "source": "../history/adjustments.md#2026-12-14--skip-sunday-run-and-generate-monday"
+    "reason": "The slowest December 9 rep beat 6:40/mi by six seconds with final RPE 8. Apply one five-second pace increase, keeping 12 work minutes. Sunday’s skip concerned the separate longer run.",
+    "source": "../history/adjustments.md#2026-12-14--log-upper-a-and-preview-tuesday"
   },
   "next_session_adjustment_history": [
     {
@@ -4198,6 +4229,29 @@
       "outcome_source": "../history/cardio-log.md#2026-12-13--hybrid-v11-w7-sunday-run-skipped",
       "reported_on": "2026-12-14",
       "skip_reason": null
+    },
+    {
+      "date": "2026-12-14",
+      "decision_id": 544,
+      "effective_session": "Upper A",
+      "original_session": "Upper A",
+      "prescription_id": "hybrid-2026-10-26-mon-upper-a-544",
+      "preview": false,
+      "status": "completed",
+      "working_sets": 18,
+      "reason": "Normal Monday schedule resumes after the one-time weekend swap. Retain achieved D and independent same-slot loads using December 7 actuals; no W8 single or makeup running.",
+      "recovery_basis": {
+        "status": "assumed-good",
+        "observed": false,
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 544,
+        "recorded_at": "2026-12-14T09:11:31-05:00",
+        "reason": "Standing athlete default supplies ordinary Monday readiness. Sunday run was skipped without a stated reason; no fatigue, illness or new symptoms are inferred. Retain all local limits and the independent longer-run return review."
+      },
+      "source": "../history/adjustments.md#2026-12-14--skip-sunday-run-and-generate-monday",
+      "completion_session_id": "hybrid-2026-10-26-w8-mon-2026-12-14",
+      "completion_decision_id": 545,
+      "reported_working_sets": 18
     }
   ],
   "assessment_boundary_review": {

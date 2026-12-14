@@ -2007,3 +2007,26 @@ The longer-run path remains separate from Monday lifting. December6’s controll
 Friday’s25-minute bike has Saturday’s partial lifting report but no subsequent Sunday running. Keep its last validated25minutes; no30-minute award or invented intolerance. W7’s running budget closes at actual4.23miles. W8’s conditional two-run planning budget is **10.216765658279797miles expected /11.446153846153846upper**, below15, using Tuesday3×4 at candidate6:35 and Saturday3×6 at7:10, each10-minute warmup/cooldown and prescribed recoveries. Upper estimates include optionalfive extra warmup minutes for each and fast alert edges6:30/7:05. These are unissued planning estimates, not completed mileage or consumed pace credit.
 
 Refresh today’s exact lifting/rest/last-time tables and the seven-day W8 schedule. Preserve all completed histories, skipped-slot actuals, shoes, prior Watch files and local restrictions. Verify and publish.
+
+## 2026-12-14 — log Upper A and preview Tuesday
+
+545. [Monday’s log](lifting-log.md#2026-12-14--hybrid-v11-w8-monday-upper-a) completes all 18 sets of `hybrid-2026-10-26-mon-upper-a-544` in normal Stage D. Compare with [December 7](lifting-log.md#2026-12-07--hybrid-v11-w7-monday-upper-a) under [lift progression](../program/lift-progression.md#ordinary-progression). Ordinary recovery is assumed good. No new symptoms or measured recovery were reported.
+
+| Exercise | December 14 result | Next decision |
+|---|---|---|
+| Incline bench top set | 155×6 at RIR 2, up from five reps | Earn 157.5 lb on the next ordinary top set, or 160 if the 2.5 lb step is unavailable. Review the W9 single separately. |
+| Incline back-offs | 140×8/8 at RIR 2/2, up from 6/8 | Both sets qualify for the smallest available increase, 142.5 lb if possible. |
+| Incline DB curl | 30×12/10 at RIR 1/0 | Hold 30 until the second set also reaches 12. |
+| Lateral raise | 35×15/15/15/15 at RIR 2/1/1/0 | The last set gained two reps at the same effort. Hold 35 until all four sets reach 20 twice. |
+| Pushdown | 30×15/15/15 at RIR 5/5/5 | Keep the athlete’s 30 lb hold and at least 3 RIR. No automatic increase accrues during the hold. |
+| Lat pulldown | 160×12/9 at RIR 2/2, up from 9/9 | Hold 160 until both sets reach 12. |
+| Decline crunch | BW×15/15 at RIR 3/3 | Retain bodyweight only, two sets maximum and at least 3 RIR pending loading review. |
+| Chest-supported row | 80×12/12 at RIR 2/2, up from 75×12/10 | Establish 80 lb as performed. Both sets at 80 qualify for the smallest available increase above 80. |
+
+Keep the original 75 lb row prescription. The athlete completed the full dose at a higher weight. Establish a new comparison at 80. Changes in first-set reserve also require fresh comparisons for back-offs, curls, pushdowns and decline crunches. Keep bodyweight results separate from the baseline ab exercise. All three earned load changes await the next applicable prescription. If the [W9 single](../program/lift-progression.md#heavy-single) replaces the ordinary top set, preserve that top-set increase for its next eligible use.
+
+Issue [Tuesday December 15’s preview](cardio-log.md#2026-12-14--preview-w8-tuesday-intervals), `hybrid-2026-10-26-tue-intervals-545`. Run 10 easy minutes, then **3 × 4 minutes at 6:35/mi** with two 3-minute easy jog or walk recoveries between reps, then 10 easy minutes. The planned total is **38 minutes**. Allow up to five extra warmup minutes if needed. Cap the final rep at RPE 8. [Watch file](../runs/2026-12-15.workout) with current pace guidance of 6:30–6:40/mi during work only.
+
+[December 9](cardio-log.md#2026-12-09--hybrid-v11-w7-wednesday-intervals-moved-from-tuesday) yielded 6:34, 6:21 and 6:24/mi at RPE 7, 8 and 8 with no extra interval rest. The slowest rep beat 6:40 by six seconds. Apply the [five-second increase](../program/run-progression.md#choose-the-next-normal-prescription) once and keep 12 work minutes. The overlapping two-hit route adds no further step. Clear the prior counts before this new target and preserve actual results at their original pace. The cancelled W5 change stays cancelled.
+
+The December 13 skip belongs to the separate longer run. Saturday remains conditional on review of the 3×6 restoration at 7:10/mi. Including that run, both warmups, recoveries and cooldowns, the week projects to 10.22 miles and an upper estimate of 11.45, below 15. W8 has one completed workout, 18 lifting sets and no logged cardio yet. Shoe mileage is unchanged.

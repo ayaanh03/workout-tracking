@@ -749,3 +749,20 @@ Session `hybrid-2026-10-26-w7-sat-2026-12-12`, original prescription `hybrid-202
 Bodyweight abs remain maximum two sets at ≥3 RIR. The first-set RIR changes 3→5 versus December 5, so establish a new restricted-substitute performance reference without a matched-effort comparison or ordinary loading credit. No baseline hanging-leg-raise exposure or added-load clearance. Actual rest/setup changes, local ab/Achilles response and observed next-day recovery remain unreported. Use **assumed good ordinary recovery — athlete default** for planning; this does not clear site-specific or run-return restrictions.
 
 Increment only performed L1 bodyweight substitute, L2, L3 and L6 raw exposure counts **7→8** once. L4/L5 stay **7**; qualification is **one fresh unused L6 exposure and zero for the other five slots**. Baseline hanging leg raise remains uninitialized. Decision [#543](adjustments.md#2026-12-13--log-saturday-legs-and-activate-sunday-run).
+
+## 2026-12-14 — Hybrid v11 W8 Monday Upper A
+
+Completed all **18 sets** of [Monday’s prescription](adjustments.md#2026-12-14--skip-sunday-run-and-generate-monday). Session `hybrid-2026-10-26-w8-mon-2026-12-14` used prescription `hybrid-2026-10-26-mon-upper-a-544`.
+
+| Slot | Exercise | Actual load | Reps in order | RIR in order |
+|---|---|---|---|---|
+| M1a | Incline barbell bench, top set | 155 lb | 6 | 2 |
+| M1b | Incline barbell bench, back-offs | 140 lb | 8 / 8 | 2 / 2 |
+| M2 | Incline DB curl | 30 lb | 12 / 10 | 1 / 0 |
+| M3 | DB lateral raise | 35 lb | 15 / 15 / 15 / 15 | 2 / 1 / 1 / 0 |
+| M4 | Cable pushdown | 30 lb | 15 / 15 / 15 | 5 / 5 / 5 |
+| M5 | Lat pulldown | 160 lb | 12 / 9 | 2 / 2 |
+| M6 | Decline crunch | BW | 15 / 15 | 3 / 3 |
+| M7 | Chest-supported row | 80 lb | 12 / 12 | 2 / 2 |
+
+Both rows used 80 lb against a 75 lb prescription. The top set, back-offs and rows each reached the top of their rep ranges at RIR 2. [Decision #545](adjustments.md#2026-12-14--log-upper-a-and-preview-tuesday) records the next loads and holds.

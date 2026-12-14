@@ -2,7 +2,7 @@
   "schema_version": 1,
   "block_id": "hybrid-2026-10-26",
   "tuesday": {
-    "pace_seconds_per_mile": 400,
+    "pace_seconds_per_mile": 395,
     "normal_work_minutes": 12,
     "normal_format": "3x4",
     "rpe_cap": 8,
@@ -251,7 +251,7 @@
       }
     },
     "classification": "hit",
-    "hits": 2,
+    "hits": 0,
     "misses": 0,
     "comfortable_pair": [],
     "next_day_recovery": null,
@@ -458,42 +458,60 @@
       "reason": "All three four-minute work bouts pass the original6:40 target, both three-minute recoveries match, RPE7/8/8 meets the cap, and pauses are confirmed outside the interval block. Ordinary good recovery is assumed. Count the second fresh comparable hit; shorter but allowed7:46 cooldown is not shortened hard work or adverse recovery."
     },
     "next_action": {
-      "decision_id": 538,
-      "action": "apply-earned-five-second-pace-step-at-next-eligible-generation",
-      "status": "earned-candidate-not-prescribed",
+      "decision_id": 545,
+      "action": "apply-earned-pace-step-hold-minutes",
+      "status": "prescribed-preview",
       "for_date": "2026-12-15",
       "scheduled_day": "Tuesday",
-      "prescription_id": null,
+      "template_day": "Tuesday",
+      "preview": true,
+      "recorded_at": "2026-12-14T18:10:13-05:00",
+      "prescription_id": "hybrid-2026-10-26-tue-intervals-545",
+      "policy_id": "2026-11-03-pace-first",
+      "source": "../history/cardio-log.md#2026-12-14--preview-w8-tuesday-intervals",
+      "decision_source": "../history/adjustments.md#2026-12-14--log-upper-a-and-preview-tuesday",
+      "source_actual": "../history/cardio-log.md#2026-12-09--hybrid-v11-w7-wednesday-intervals-moved-from-tuesday",
+      "source_session_id": "hybrid-2026-10-26-w7-wed-2026-12-09",
+      "source_prescription_id": "hybrid-2026-10-26-wed-intervals-536",
+      "route": "all-rep-measured-pace-headroom",
+      "applied": true,
+      "source_consumed": true,
+      "ordinary_progression_eligible": true,
+      "from_pace_seconds_per_mile": 400,
       "pace_seconds_per_mile": 395,
-      "current_normal_pace_seconds_per_mile": 400,
+      "pace_step_seconds_per_mile": 5,
       "work_minutes": 12,
       "format": "3x4",
       "rpe_cap": 8,
       "recovery_seconds": 180,
       "recovery_count": 2,
-      "source": "../history/cardio-log.md#2026-12-09--hybrid-v11-w7-wednesday-intervals-moved-from-tuesday",
-      "source_session_id": "hybrid-2026-10-26-w7-wed-2026-12-09",
-      "source_prescription_id": "hybrid-2026-10-26-wed-intervals-536",
-      "pace_step_seconds_per_mile": 5,
-      "route": "all-rep-measured-pace-headroom",
-      "applied": false,
-      "source_consumed": false,
-      "ordinary_progression_eligible": true,
-      "remaining_gates": [
-        "Recheck current symptoms/recovery and restrictions at the next matching generation.",
-        "Recalculate that future complete week against15miles.",
-        "At application record the source used once and clear counters before the changed exposure."
+      "warmup_seconds": 600,
+      "optional_extra_warmup_seconds": 300,
+      "cooldown_seconds": 600,
+      "total_planned_seconds": 2280,
+      "workout_file": "runs/2026-12-15.workout",
+      "work_pace_alert_seconds_per_mile": [
+        390,
+        400
       ],
       "recovery_basis": {
         "status": "assumed-good",
         "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-        "decision_id": 538,
-        "recorded_at": "2026-12-09T22:33:34-05:00",
+        "decision_id": 545,
+        "recorded_at": "2026-12-14T18:10:13-05:00",
         "observed": false,
-        "reason": "Standing athlete default supplies ordinary post-run recovery for classification, progression and Thursday planning. RPE and pause placement are confirmed, but observed next-day recovery and site-specific responses remain unreported. No adverse report accompanies this normal short-track run; the separate longer-track return is unchanged."
+        "reason": "Ordinary recovery is assumed good under the standing instruction. Monday’s log includes no new symptom or next-day recovery report."
       },
-      "reason": "Original target400 minus slowest actual394 gives6seconds/mile headroom. min(15,5×floor(6/5)) =5: next candidate395s/mi (6:35) with12work minutes held. The ordinary-pair route also yields5 but is not added. No new target, source consumption or future workout is issued while Thursday lifting is generated.",
-      "workout_file": null
+      "mileage_check": {
+        "week": "W8",
+        "estimated_complete_week_miles": 10.216765658279797,
+        "upper_complete_week_miles": 11.446153846153846,
+        "limit_miles": 15,
+        "status": "below-limit",
+        "decision_id": 545
+      },
+      "remaining_gates": [],
+      "reason": "December 9 earned 6:35/mi with 3×4 unchanged. Six days since that run, W8 has no Tuesday return, assessment or fatigue restriction. The skipped December 13 longer run remains separate. Slow to respect RPE 8 and shorten or skip for worsening symptoms."
     },
     "pace_adjustment_history": [
       {
@@ -550,6 +568,58 @@
           "assumptions": "Tuesday 3×4 at 6:40 plus 26 easy minutes; Saturday 3×6 at 7:10 plus 24 easy minutes. Easy estimate 8:30/mi. Upper estimate includes 5 extra warmup minutes per run and work at the fast alert boundary. Saturday remains earned but not formally prescribed; no planned mileage added to shoes."
         },
         "reason": "410 − max(388,397,391) = 13 seconds of headroom; the bounded rule awards 10 seconds. Use this route once without stacking the separate ordinary two-hit award or adding a fourth rep."
+      },
+      {
+        "decision_id": 545,
+        "policy_id": "2026-11-03-pace-first",
+        "recorded_at": "2026-12-14T18:10:13-05:00",
+        "applied_on": "2026-12-14",
+        "for_date": "2026-12-15",
+        "prescription_id": "hybrid-2026-10-26-tue-intervals-545",
+        "source_session_id": "hybrid-2026-10-26-w7-wed-2026-12-09",
+        "source_prescription_id": "hybrid-2026-10-26-wed-intervals-536",
+        "source_target_seconds_per_mile": 400,
+        "source_rep_paces_seconds_per_mile": [
+          394,
+          381,
+          384
+        ],
+        "source_final_rep_rpe": 8,
+        "slowest_rep_seconds_per_mile": 394,
+        "minimum_headroom_seconds_per_mile": 6,
+        "route": "all-rep-measured-pace-headroom",
+        "pace_step_seconds_per_mile": 5,
+        "from_pace_seconds_per_mile": 400,
+        "to_pace_seconds_per_mile": 395,
+        "work_minutes_held": 12,
+        "format": "3x4",
+        "recovery_seconds": 180,
+        "source_consumed": true,
+        "status": "applied-to-prescription-not-performed",
+        "source_use_order": "Use December 9 once before updating the target and clearing counts for the first changed exposure.",
+        "prior_counters": {
+          "hits": 2,
+          "misses": 0,
+          "comfortable_pair": []
+        },
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 545,
+          "recorded_at": "2026-12-14T18:10:13-05:00",
+          "observed": false,
+          "reason": "Ordinary recovery is assumed good under the standing instruction. Monday’s log includes no new symptom or next-day recovery report."
+        },
+        "mileage_check": {
+          "week": "W8",
+          "estimated_complete_week_miles": 10.216765658279797,
+          "upper_complete_week_miles": 11.446153846153846,
+          "limit_miles": 15,
+          "status": "below-limit",
+          "decision_id": 545
+        },
+        "source": "../history/adjustments.md#2026-12-14--log-upper-a-and-preview-tuesday",
+        "reason": "The slowest December 9 rep was 6:34/mi against 6:40. Six seconds of headroom earns one five-second step under the pace-first rule. Keep 12 work minutes. The December 1 and 9 pair adds no second step and the W5 award stays cancelled."
       }
     ],
     "pace_progression_review": {
@@ -585,10 +655,10 @@
       "candidate_pace_seconds_per_mile": 395,
       "work_minutes_held": 12,
       "route": "all-rep-measured-pace-headroom",
-      "status": "earned-pending-next-prescription",
-      "applied": false,
-      "source_consumed": false,
-      "new_award_available": true,
+      "status": "applied-to-december-15-prescription",
+      "applied": true,
+      "source_consumed": true,
+      "new_award_available": false,
       "secondary_route_not_stacked": {
         "route": "two-consecutive-ordinary-hits",
         "source_session_ids": [
@@ -606,12 +676,14 @@
         "observed": false,
         "reason": "Standing athlete default supplies ordinary post-run recovery for classification, progression and Thursday planning. RPE and pause placement are confirmed, but observed next-day recovery and site-specific responses remain unreported. No adverse report accompanies this normal short-track run; the separate longer-track return is unchanged."
       },
-      "remaining_gates": [
-        "Recheck current symptoms/recovery and restrictions at the next matching generation.",
-        "Recalculate that future complete week against15miles.",
-        "At application record the source used once and clear counters before the changed exposure."
-      ],
-      "reason": "Original target400 minus slowest actual394 gives6seconds/mile headroom. min(15,5×floor(6/5)) =5: next candidate395s/mi (6:35) with12work minutes held. The ordinary-pair route also yields5 but is not added. No new target, source consumption or future workout is issued while Thursday lifting is generated."
+      "remaining_gates": [],
+      "reason": "The slowest December 9 rep was 6:34/mi against 6:40. Six seconds of headroom earns one five-second step under the pace-first rule. Keep 12 work minutes. The December 1 and 9 pair adds no second step and the W5 award stays cancelled.",
+      "applied_decision_id": 545,
+      "applied_on": "2026-12-14",
+      "recorded_at": "2026-12-14T18:10:13-05:00",
+      "applied_prescription_id": "hybrid-2026-10-26-tue-intervals-545",
+      "for_date": "2026-12-15",
+      "decision_source": "../history/adjustments.md#2026-12-14--log-upper-a-and-preview-tuesday"
     },
     "classification_review_history": [
       {
@@ -1505,6 +1577,67 @@
           "reason": "Good current Wednesday general recovery also confirms next-day general recovery after the December 1 run. No numeric metrics or new site-specific symptom clearance supplied.",
           "numeric_metrics": null
         }
+      },
+      {
+        "decision_id": 538,
+        "policy_id": "2026-11-03-pace-first",
+        "reviewed_on": "2026-12-09",
+        "source_session_id": "hybrid-2026-10-26-w7-wed-2026-12-09",
+        "source_prescription_id": "hybrid-2026-10-26-wed-intervals-536",
+        "source_date": "2026-12-09",
+        "source_session_ids": [
+          "hybrid-2026-10-26-w7-wed-2026-12-09"
+        ],
+        "source_prescription_ids": [
+          "hybrid-2026-10-26-wed-intervals-536"
+        ],
+        "source_target_seconds_per_mile": 400,
+        "source_work_minutes": 12,
+        "source_format": "3x4",
+        "source_recovery_seconds": 180,
+        "source_recovery_count": 2,
+        "rep_paces_seconds_per_mile": [
+          394,
+          381,
+          384
+        ],
+        "slowest_rep_seconds_per_mile": 394,
+        "minimum_headroom_seconds_per_mile": 6,
+        "final_rep_rpe": 8,
+        "rpe_cap": 8,
+        "comfortable_effort_threshold": 6,
+        "ordinary_hits_confirmed": 2,
+        "pace_step_seconds_per_mile": 5,
+        "candidate_pace_seconds_per_mile": 395,
+        "work_minutes_held": 12,
+        "route": "all-rep-measured-pace-headroom",
+        "status": "earned-pending-next-prescription",
+        "applied": false,
+        "source_consumed": false,
+        "new_award_available": true,
+        "secondary_route_not_stacked": {
+          "route": "two-consecutive-ordinary-hits",
+          "source_session_ids": [
+            "hybrid-2026-10-26-w6-tue-2026-12-01",
+            "hybrid-2026-10-26-w7-wed-2026-12-09"
+          ],
+          "pace_step_seconds_per_mile": 5,
+          "note": "Also satisfied, but the first applicable measured-headroom route supplies one5-second step; do not stack awards."
+        },
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 538,
+          "recorded_at": "2026-12-09T22:33:34-05:00",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary post-run recovery for classification, progression and Thursday planning. RPE and pause placement are confirmed, but observed next-day recovery and site-specific responses remain unreported. No adverse report accompanies this normal short-track run; the separate longer-track return is unchanged."
+        },
+        "remaining_gates": [
+          "Recheck current symptoms/recovery and restrictions at the next matching generation.",
+          "Recalculate that future complete week against15miles.",
+          "At application record the source used once and clear counters before the changed exposure."
+        ],
+        "reason": "Original target400 minus slowest actual394 gives6seconds/mile headroom. min(15,5×floor(6/5)) =5: next candidate395s/mi (6:35) with12work minutes held. The ordinary-pair route also yields5 but is not added. No new target, source consumption or future workout is issued while Thursday lifting is generated."
       }
     ],
     "next_action_history": [
@@ -2538,17 +2671,58 @@
         "reviewed_on": "2026-12-08",
         "review_source": "../history/adjustments.md#2026-12-08--log-moved-lift-and-preview-wednesday-run",
         "review_note": "December 8 moved lift and 25-minute bike are complete; no adverse response is supplied. Retain the already-issued December 9 preview, its 3×4 at 6:40/mi, two 3-minute recoveries, 10-minute warmup/cooldown, cap 8 and unchanged Watch file. No new run result, source consumption, pace/minute award or return clearance."
+      },
+      {
+        "decision_id": 538,
+        "action": "apply-earned-five-second-pace-step-at-next-eligible-generation",
+        "status": "earned-candidate-not-prescribed",
+        "for_date": "2026-12-15",
+        "scheduled_day": "Tuesday",
+        "prescription_id": null,
+        "pace_seconds_per_mile": 395,
+        "current_normal_pace_seconds_per_mile": 400,
+        "work_minutes": 12,
+        "format": "3x4",
+        "rpe_cap": 8,
+        "recovery_seconds": 180,
+        "recovery_count": 2,
+        "source": "../history/cardio-log.md#2026-12-09--hybrid-v11-w7-wednesday-intervals-moved-from-tuesday",
+        "source_session_id": "hybrid-2026-10-26-w7-wed-2026-12-09",
+        "source_prescription_id": "hybrid-2026-10-26-wed-intervals-536",
+        "pace_step_seconds_per_mile": 5,
+        "route": "all-rep-measured-pace-headroom",
+        "applied": false,
+        "source_consumed": false,
+        "ordinary_progression_eligible": true,
+        "remaining_gates": [
+          "Recheck current symptoms/recovery and restrictions at the next matching generation.",
+          "Recalculate that future complete week against15miles.",
+          "At application record the source used once and clear counters before the changed exposure."
+        ],
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 538,
+          "recorded_at": "2026-12-09T22:33:34-05:00",
+          "observed": false,
+          "reason": "Standing athlete default supplies ordinary post-run recovery for classification, progression and Thursday planning. RPE and pause placement are confirmed, but observed next-day recovery and site-specific responses remain unreported. No adverse report accompanies this normal short-track run; the separate longer-track return is unchanged."
+        },
+        "reason": "Original target400 minus slowest actual394 gives6seconds/mile headroom. min(15,5×floor(6/5)) =5: next candidate395s/mi (6:35) with12work minutes held. The ordinary-pair route also yields5 but is not added. No new target, source consumption or future workout is issued while Thursday lifting is generated.",
+        "workout_file": null
       }
     ],
     "counter_reset": {
-      "decision_id": 518,
-      "date": "2026-11-29",
-      "recorded_at": "2026-11-29T20:18:20-05:00",
+      "decision_id": 545,
+      "date": "2026-12-14",
+      "recorded_at": "2026-12-14T18:10:13-05:00",
+      "before_prescription_id": "hybrid-2026-10-26-tue-intervals-545",
       "previous_hits": 2,
       "previous_misses": 0,
       "previous_comfortable_pair": [],
-      "reason": "W5 outcomes closed with final run skipped and current tiredness. Clear prospective counts/comfortable credit; preserve all actuals and latest normal classification.",
-      "source": "../history/adjustments.md#2026-11-29--skip-run-for-tiredness"
+      "current_target_seconds_per_mile": 395,
+      "awaiting_first_exposure": true,
+      "source": "../history/adjustments.md#2026-12-14--log-upper-a-and-preview-tuesday",
+      "reason": "Clear counts before the first 6:35/mi exposure. December 9 remains a hit at 6:40/mi. Count the new exposure normally if eligible."
     },
     "actual_history": [
       {
@@ -4803,6 +4977,16 @@
         "first_exposure_date": "2026-11-10",
         "first_exposure_result": "hit",
         "review_decision_id": 484
+      },
+      {
+        "decision_id": 518,
+        "date": "2026-11-29",
+        "recorded_at": "2026-11-29T20:18:20-05:00",
+        "previous_hits": 2,
+        "previous_misses": 0,
+        "previous_comfortable_pair": [],
+        "reason": "W5 outcomes closed with final run skipped and current tiredness. Clear prospective counts/comfortable credit; preserve all actuals and latest normal classification.",
+        "source": "../history/adjustments.md#2026-11-29--skip-run-for-tiredness"
       }
     ],
     "current_readiness_issue_history": [
@@ -17436,7 +17620,7 @@
     "scope": "Tuesday and Friday independently. Pace-first progression replaces calendar speed waits and automatic minutes-first priority. Normal recovery, effort caps, return/assessment, mileage and relevant symptom/tolerance checks remain."
   },
   "current_week_mileage_review": {
-    "decision_id": 544,
+    "decision_id": 545,
     "week": "W8",
     "range_start": "2026-12-14",
     "range_end": "2026-12-20",
@@ -17445,20 +17629,20 @@
     "estimated_complete_week_miles": 10.216765658279797,
     "upper_complete_week_miles": 11.446153846153846,
     "limit_miles": 15,
-    "status": "conditional-whole-week-planning-budget-no-runs-issued",
-    "source": "../history/cardio-log.md#2026-12-13--hybrid-v11-w7-sunday-run-skipped",
-    "assumptions": "Conditional Tuesday 3×4 at the earned but unapplied 6:35 candidate and Saturday 3×6 restoration at saved 7:10, subject to generation reviews. Each has 10-minute warmup and cooldown; Tuesday has two 3-minute recoveries, Saturday two 2-minute recoveries. Easy sections budget at 8:30/mi. Upper allowance uses five optional extra warmup minutes per run and fast alert edges 6:30/7:05. These are conditional estimates, not completed mileage, new prescriptions, speed guarantees or award consumption. Recalculate from actuals and effective prescriptions; no planned shoe mileage.",
+    "status": "prescribed-tuesday-plus-conditional-saturday-budget",
+    "source": "../history/cardio-log.md#2026-12-14--preview-w8-tuesday-intervals",
+    "assumptions": "Tuesday is prescribed at 6:35/mi for 3×4. Saturday is budgeted for a possible 3×6 restoration at 7:10/mi, pending review. Both include 10 minutes each for warmup and cooldown. Count two 3-minute recoveries Tuesday and two 2-minute recoveries Saturday. Estimate easy running at 8:30/mi. The upper estimate adds five warmup minutes to each run and uses the faster alert edges of 6:30 and 7:05. Recheck actual mileage before Saturday. Planning adds no shoe mileage.",
     "tuesday": {
       "date": "2026-12-15",
       "scheduled_day": "Tuesday",
       "template_day": "Tuesday",
-      "prescription_id": null,
-      "workout_file": null,
-      "status": "earned-pace-candidate-unapplied-not-prescribed",
+      "prescription_id": "hybrid-2026-10-26-tue-intervals-545",
+      "workout_file": "runs/2026-12-15.workout",
+      "status": "prescribed-preview",
       "format": "3x4",
       "work_minutes": 12,
       "pace_seconds_per_mile": 395,
-      "current_normal_pace_seconds_per_mile": 400,
+      "current_normal_pace_seconds_per_mile": 395,
       "rpe_cap": 8,
       "recovery_seconds": 180,
       "recovery_count": 2,
@@ -17467,9 +17651,17 @@
       "cooldown_seconds": 600,
       "estimated_session_miles": 4.881608339538347,
       "upper_session_miles": 5.493212669683258,
-      "source_consumed": false,
-      "applied": false,
-      "source": "../history/cardio-log.md#2026-12-09--hybrid-v11-w7-wednesday-intervals-moved-from-tuesday"
+      "source_consumed": true,
+      "applied": true,
+      "source": "../history/cardio-log.md#2026-12-14--preview-w8-tuesday-intervals",
+      "source_actual": "../history/cardio-log.md#2026-12-09--hybrid-v11-w7-wednesday-intervals-moved-from-tuesday",
+      "source_session_id": "hybrid-2026-10-26-w7-wed-2026-12-09",
+      "preview": true,
+      "total_planned_seconds": 2280,
+      "work_pace_alert_seconds_per_mile": [
+        390,
+        400
+      ]
     },
     "saturday": {
       "date": "2026-12-19",
@@ -17500,7 +17692,7 @@
         "Controlled restored normal work and reported normal next-day response before subsequent ordinary counting."
       ]
     },
-    "decision_source": "../history/adjustments.md#2026-12-14--skip-sunday-run-and-generate-monday"
+    "decision_source": "../history/adjustments.md#2026-12-14--log-upper-a-and-preview-tuesday"
   },
   "current_week_mileage_review_history": [
     {
@@ -17924,6 +18116,73 @@
         "session_id": "hybrid-2026-10-26-w7-sun-2026-12-13"
       },
       "confirmed_running_work_minutes": 12
+    },
+    {
+      "decision_id": 544,
+      "week": "W8",
+      "range_start": "2026-12-14",
+      "range_end": "2026-12-20",
+      "confirmed_running_miles": 0,
+      "confirmed_running_work_minutes": 0,
+      "estimated_complete_week_miles": 10.216765658279797,
+      "upper_complete_week_miles": 11.446153846153846,
+      "limit_miles": 15,
+      "status": "conditional-whole-week-planning-budget-no-runs-issued",
+      "source": "../history/cardio-log.md#2026-12-13--hybrid-v11-w7-sunday-run-skipped",
+      "assumptions": "Conditional Tuesday 3×4 at the earned but unapplied 6:35 candidate and Saturday 3×6 restoration at saved 7:10, subject to generation reviews. Each has 10-minute warmup and cooldown; Tuesday has two 3-minute recoveries, Saturday two 2-minute recoveries. Easy sections budget at 8:30/mi. Upper allowance uses five optional extra warmup minutes per run and fast alert edges 6:30/7:05. These are conditional estimates, not completed mileage, new prescriptions, speed guarantees or award consumption. Recalculate from actuals and effective prescriptions; no planned shoe mileage.",
+      "tuesday": {
+        "date": "2026-12-15",
+        "scheduled_day": "Tuesday",
+        "template_day": "Tuesday",
+        "prescription_id": null,
+        "workout_file": null,
+        "status": "earned-pace-candidate-unapplied-not-prescribed",
+        "format": "3x4",
+        "work_minutes": 12,
+        "pace_seconds_per_mile": 395,
+        "current_normal_pace_seconds_per_mile": 400,
+        "rpe_cap": 8,
+        "recovery_seconds": 180,
+        "recovery_count": 2,
+        "warmup_seconds": 600,
+        "optional_extra_warmup_seconds": 300,
+        "cooldown_seconds": 600,
+        "estimated_session_miles": 4.881608339538347,
+        "upper_session_miles": 5.493212669683258,
+        "source_consumed": false,
+        "applied": false,
+        "source": "../history/cardio-log.md#2026-12-09--hybrid-v11-w7-wednesday-intervals-moved-from-tuesday"
+      },
+      "saturday": {
+        "date": "2026-12-19",
+        "scheduled_day": "Saturday",
+        "template_day": "Saturday",
+        "legacy_track": "friday",
+        "prescription_id": null,
+        "workout_file": null,
+        "status": "conditional-normal-restoration-review-not-prescribed",
+        "format": "3x6",
+        "work_minutes": 18,
+        "pace_seconds_per_mile": 430,
+        "rpe_cap": 7,
+        "recovery_seconds": 120,
+        "recovery_count": 2,
+        "warmup_seconds": 600,
+        "optional_extra_warmup_seconds": 300,
+        "cooldown_seconds": 600,
+        "estimated_session_miles": 5.33515731874145,
+        "upper_session_miles": 5.952941176470588,
+        "last_completed_longer_run": "2026-12-06",
+        "gap_days": 13,
+        "reduced_dose_tolerance_validated": true,
+        "normal_dose_validated": false,
+        "ordinary_progression_eligible": false,
+        "pending": [
+          "Current date, recovery/symptoms and complete-week mileage review at generation.",
+          "Controlled restored normal work and reported normal next-day response before subsequent ordinary counting."
+        ]
+      },
+      "decision_source": "../history/adjustments.md#2026-12-14--skip-sunday-run-and-generate-monday"
     }
   ]
 }

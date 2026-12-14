@@ -652,3 +652,11 @@ The next regular longer-run opportunity is **Saturday December 19, 13 days after
 W8 December 14–20 has **zero logged running**. A conditional full-week budget of Tuesday **3×4 at 6:35** plus Saturday **3×6 at 7:10** gives **10.216765658279797 mi expected / 11.446153846153846 mi upper allowance**, both under 15. Each includes 10-minute warmup/cooldown; Tuesday has two 3-minute recoveries and Saturday two 2-minute recoveries. Easy sections use 8:30/mi; the upper allowance includes five optional extra warmup minutes per run and fast alert edges 6:30/7:05. These are conditional estimates only, with generation reviews pending; no future prescription, completed mileage or pace-award consumption is created.
 
 Friday December 11's **25-minute bike** now has partial Saturday lifting (11/17 sets, curl/extension skipped for unknown reasons) and a skipped Sunday run. Full subsequent validation is unavailable, so **no new 30-minute award**; retain the independently validated 25-minute reference. No cycling intolerance or poor recovery is inferred. Wednesday cycling's independent prior validation remains unchanged.
+
+## 2026-12-14 — preview W8 Tuesday intervals
+
+[Decision #545](adjustments.md#2026-12-14--log-upper-a-and-preview-tuesday) schedules `hybrid-2026-10-26-tue-intervals-545` for **Tuesday, December 15**. Start with 10 easy minutes. Run **3 × 4 minutes at 6:35/mi**, with 3 minutes of easy jogging or walking between reps. Finish with 10 easy minutes. Total 38 minutes, including 12 minutes of work. Allow up to five extra warmup minutes if needed. Keep the last rep at RPE 8 or below. [Apple Watch workout](../runs/2026-12-15.workout) with current pace alerts of 6:30–6:40/mi on work reps only.
+
+On [December 9](#2026-12-09--hybrid-v11-w7-wednesday-intervals-moved-from-tuesday), all three four-minute reps beat 6:40/mi. The slowest was 6:34, with final RPE 8 and no extra rest. Using assumed good ordinary recovery, the six-second margin earns one five-second step. The two consecutive successful sessions do not add another step. The new target starts with zero hits and misses. December 13’s skip stays on the separate longer-run record.
+
+This is a preview. The W8 estimate includes Tuesday and a conditional Saturday restoration, with 10.22 miles expected and 11.45 miles at the upper estimate. No completed run or shoe mileage was added.

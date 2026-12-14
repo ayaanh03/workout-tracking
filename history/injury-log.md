@@ -417,3 +417,7 @@ Seated leg curls and leg extensions were explicitly skipped; back extensions wer
 Decision #544. Athlete reports “Skipped the run. Generate Monday,” referring to Sunday December13. No reason, fatigue, illness or new symptom report accompanies the skip. Record nonperformance without converting it into adverse recovery or a failed return. Use the standing assumed-good ordinary recovery directive for Monday Upper A; retain current bodyweight-ab and30lb pushdown limits.
 
 December6 reduced-return tolerance remains confirmed, but the skipped Sunday run cannot validate the full normal dose or provide a next-day response. Retain the independent longer-run restoration review. No new exposure, shoe mileage, global fatigue or makeup session.
+
+## 2026-12-14 — Upper A and local limits
+
+Decision #545. Monday’s [completed Upper A](lifting-log.md#2026-12-14--hybrid-v11-w8-monday-upper-a) included three sets of 15 pushdowns at 30 lb and RIR 5, plus two sets of 15 bodyweight decline crunches at RIR 3. The athlete gave no new symptom or next-morning report. Keep the 30 lb pushdown hold and bodyweight-only ab limit, with at least 3 RIR for both. Ordinary recovery is assumed good for Tuesday under the standing instruction.
