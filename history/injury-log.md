@@ -411,3 +411,9 @@ Today’s requested weekend swap uses assumed-good ordinary readiness. The retro
 Decision #543. Saturday December12 includes BW decline15/15 atRIR5 and calf380×12/10/10/11 atRIR2/1/1/1. No original-site ab, Achilles or other symptom response is reported. Keep the bodyweight-only/max-two-set/≥3RIR ab limits and conditional Achilles-comfort rule; the earlier December6 normal-recovery report does not clear these later exposures.
 
 Seated leg curls and leg extensions were explicitly skipped; back extensions were completed. The reason is unknown, so do not diagnose fatigue or injury from the skips. Ordinary post-leg recovery and Sunday readiness use the standing assumed-good directive. Activate the already-prescribed controlled3×6 run under the requested one-time weekend swap; shorten or omit if actual residual leg fatigue or worsening Achilles symptoms interfere. Full normal-dose return validation still needs the completed run and reported normal next-day recovery.
+
+## 2026-12-14 — skipped run without recovery complaint
+
+Decision #544. Athlete reports “Skipped the run. Generate Monday,” referring to Sunday December13. No reason, fatigue, illness or new symptom report accompanies the skip. Record nonperformance without converting it into adverse recovery or a failed return. Use the standing assumed-good ordinary recovery directive for Monday Upper A; retain current bodyweight-ab and30lb pushdown limits.
+
+December6 reduced-return tolerance remains confirmed, but the skipped Sunday run cannot validate the full normal dose or provide a next-day response. Retain the independent longer-run restoration review. No new exposure, shoe mileage, global fatigue or makeup session.

@@ -90,3 +90,14 @@ Decision #534. November30–December6,achievedStageD: **allseven scheduledsessio
 - **EvoSL39.89trackedmi** afterSunday’sconfirmed3.72mi addition.
 
 Prioritylifting performance supports continuedachievedD andearned independentload decisions. Recordweek outcomeswithout inventing a fullyvalidatedrunreturn orsite-specificsymptomclearance; globalfatigue isnotestablished. Generalordinaryrecovery uses theathlete’sstandingdefault, while explicitreturnrequirements remainpending. MondayW7preview has18sets andtheearned152.5lb incline top-set target(155onlyif+2.5totalunavailable),withpushdown30hold andBWabs retained. Nofuturecompletion orcalendar-stageadvance.
+
+## 2026-12-13 — W7 outcomes
+
+Decision #544, reported December14. December7–13 closes with **six completed sessions and the Sunday longer run explicitly skipped**. The one-time Tuesday/Wednesday and Saturday/Sunday swaps stay as dated outcomes; normal schedule resumes Monday December14.
+
+- **Lifting70sets:** Monday18; Tuesday moved delts/arms A10 (calves omitted as prescribed); Thursday20; Friday11 (reverse/wrist curls skipped); Saturday moved legs11 (seated leg curls and leg extensions skipped).
+- **Running12workminutes,4.23confirmedmiles:** Wednesday’s moved short run3×4 at6:34/6:21/6:24, RPE7/8/8, pauses outside the interval block. Sunday’s prescribed3×6 restoration was not performed. No additional run or distance.
+- **Cycling50minutes:** Tuesday25min110WZ2; Friday25min115WZ2. Numeric efforts unreported. Friday’s next-run tolerance remains unsupported because Sunday was skipped; no duration increase is awarded.
+- **EvoSL44.12trackedmiles**, unchanged by the skipped run.
+
+The user provides no reason for skipping Sunday, so no fatigue, illness or adverse response is inferred. Ordinary readiness remains assumed good, achieved StageD unchanged. Record outcomes without certifying full normal longer-run validation or a globally manageable completed week. December6 reduced tolerance remains confirmed; saved normal3×6 at7:10 still awaits performed restoration and reported normal next-day recovery. Tuesday’s independent earned6:35 pace candidate remains unused and eligible for its next generation. No W7→W8 assessment reset, automatic load/volume increase, makeup running or heavy single is applied; W8 begins with the current18-set Monday prescription.

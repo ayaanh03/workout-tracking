@@ -1980,3 +1980,30 @@ Automatically activate **today, Sunday December13**, the existing **`hybrid-2026
 The December6 reduced return was validated in #542 and authorized this one-level restoration. Today’s activation is not another increase, hit or dose validation. Full normal work plus reported normal next-day recovery remains required before subsequent sessions can earn ordinary credit. Use assumed-good ordinary readiness, retain the explicit one-time legs-before-run schedule exception, and shorten or omit if actual residual leg fatigue, gait-changing pain or worsening Achilles symptoms interfere. No new symptom clearance is inferred. Recurring schedule resumes Monday December14.
 
 Friday’s bike now has a subsequent partial lifting report,11/17sets, with skip reason unknown and ordinary recovery assumed. The Sunday run remains pending; no new30-minute cycling award. Preserve Tuesday’s pending6:35 pace award unchanged. Expected/upper full-week run estimates remain **9.565157318741448 /10.182941176470589 miles**, below15; no planned distance becomes an actual. Refresh current run, historical sets, independent working-load references and week statuses; verify and publish.
+
+## 2026-12-14 — skip Sunday run and generate Monday
+
+544. Athlete reports **“Skipped the run. Generate Monday.”** Record Sunday December13’s **`hybrid-2026-10-26-sun-intervals-542`** as explicitly skipped, reason unknown. No performed work, mileage, pace miss, failed tolerance attempt, new symptoms or fatigue is inferred. Preserve its original prescription and Watch files. Close the one-time weekend override with Saturday’s11/17legsets and Sunday’s skip; resume the recurring schedule today, with no makeup run.
+
+Close [W7 outcomes](weekly-summary.md#2026-12-13--w7-outcomes): **six completed sessions,one skipped run,70lifting sets,50bike minutes,12running work minutes and4.23miles**. EvoSL remains44.12tracked miles. Start calendar **W8/Build**, keeping achievedStageD; no W8 actuals or automatic stage/volume advancement. Ordinary readiness is assumed good under the athlete’s standing directive; skip reason and current site-specific responses remain unknown.
+
+Generate **Monday December14 — Upper A**, **`hybrid-2026-10-26-mon-upper-a-544`**, **18 working sets**:
+
+| Slot | Exercise | Load | Sets × reps | RIR | Rest |
+|---|---|---|---|---|---|
+| M1a | Incline barbell bench — top set | 155 lb | 1×4–6 | 2 | 3–4 min |
+| M1b | Incline barbell bench — back-offs | 140 lb | 2×6–8 | 2–3 | 3–4 min |
+| M2 | Incline DB curl | 30 lb | 2×8–12 | First1–2; final0–1 | 2 min |
+| M3 | DB lateral raise | 35 lb | 4×12–20 | Firstthree1–2; final0–1 | 2 min |
+| M4 | Cable pushdown | 30 lb | 3×10–15 | ≥3 | 2 min |
+| M5 | Lat pulldown | 160 lb | 2×8–12 | 2 | 2–3 min |
+| M6 | Decline crunch — bodyweight | BW | 2×10–15 | ≥3 | 2 min |
+| M7 | Chest-supported row | 75 lb | 2×8–12 | 2 | 2–3 min |
+
+Use [December7 same-slot actuals](lifting-log.md#2026-12-07--hybrid-v11-w7-monday-upper-a) and [independent lift progression](../program/lift-progression.md). Top155×5 atRIR2 stays155 until six; back-offs140×6/8 atRIR3/2 stay140 until both eight. Curl30×12/10 atRIR2/0 stays30 until both twelve. Lateral35×15/15/15/13 atRIR2/2/1/0 does not earn the two all-set20 exposures. Pulldown160×9/9 and row75×12/10 atRIR2 stay below their all-set12 thresholds. Pushdowns30×15/15/15 atRIR3 remain explicitly held at30 without banking credit. BWabs15/15 atRIR5/3 do not clear added weight. **No heavy single in W8**; eligible single weeks areW4/W9. No actual exposure or pending source is consumed by holding these loads.
+
+The longer-run path remains separate from Monday lifting. December6’s controlled reduced2×6 and reported normal December7 recovery were confirmed in #542; retain that evidence and the original November21→December6 fifteen-day trigger. Sunday’s skipped normal restoration cannot validate3×6 or create a second reduced-dose requirement. Next regular SaturdayDecember19 is13days after actualDecember6; review the existing3×6 at7:10/RPE≤7 restoration then, with no new exact run or Watch file issued today. Normal-dose completion and reported normal next-day recovery still precede later ordinary credit. Preserve Tuesday’s entire independent state, including its unapplied earned6:35 candidate.
+
+Friday’s25-minute bike has Saturday’s partial lifting report but no subsequent Sunday running. Keep its last validated25minutes; no30-minute award or invented intolerance. W7’s running budget closes at actual4.23miles. W8’s conditional two-run planning budget is **10.216765658279797miles expected /11.446153846153846upper**, below15, using Tuesday3×4 at candidate6:35 and Saturday3×6 at7:10, each10-minute warmup/cooldown and prescribed recoveries. Upper estimates include optionalfive extra warmup minutes for each and fast alert edges6:30/7:05. These are unissued planning estimates, not completed mileage or consumed pace credit.
+
+Refresh today’s exact lifting/rest/last-time tables and the seven-day W8 schedule. Preserve all completed histories, skipped-slot actuals, shoes, prior Watch files and local restrictions. Verify and publish.
