@@ -1,62 +1,140 @@
 {
-  "generatedAt": "2026-12-14T18:10:13-05:00",
+  "generatedAt": "2026-12-15T09:35:21-05:00",
   "blockId": "hybrid-2026-10-26",
-  "prescriptionId": "hybrid-2026-10-26-tue-intervals-545",
+  "prescriptionId": "hybrid-2026-10-26-tue-delts-arms-a-546",
   "date": "2026-12-15",
   "day": "Tue",
   "week": "W8",
   "phase": "Hybrid v11 — Stage D / normal build",
-  "preview": true,
-  "sessionName": "Short intervals — preview",
+  "preview": false,
+  "sessionName": "Delts/arms A + bike — moved from Wednesday",
   "why": [
-    "Monday’s 18 sets are logged. Tuesday is the next scheduled run, assuming normal recovery.",
-    "All three reps on December 9 beat 6:40/mi. The new target is 6:35/mi for the same 12 minutes of work. Sunday’s skipped longer run has its own progression."
+    "Rain moves the run to Wednesday. Today is delts and arms A, followed by an easy ride. Normal recovery is assumed after Monday’s Upper A.",
+    "Leave out calf raises today so they don’t fall the day before intervals. Sunday’s calf work stays on the schedule."
   ],
-  "intro": [],
-  "lift": null,
-  "cardio": {
-    "workout": "3 × 4 min at 6:35/mi. Jog or walk easily for 3 min between reps only (two recoveries). Total time is 38 min before any extra warmup.",
-    "warmup": "10 min easy running at conversational effort. Add up to 5 min if needed.",
-    "cooldown": "10 min easy jog or walk.",
-    "targets": {
-      "pace": "6:35/mi. Watch alerts for current pace at 6:30–6:40/mi on work reps only.",
-      "rpe": "Final work rep ≤8/10. Slow down if needed."
-    },
-    "flags": [
-      "Shorten or skip for worsening tendon pain, a change in gait, illness or unusual fatigue."
+  "intro": [
+    "10 working sets. Rest 2 minutes between sets."
+  ],
+  "lift": {
+    "table": [
+      {
+        "slotId": "WE1",
+        "exercise": "DB lateral raise",
+        "load": "35 lb",
+        "setsReps": "4×12–20",
+        "rir": "2–3",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "WE2",
+        "exercise": "Unilateral machine preacher curl",
+        "load": "75 lb",
+        "setsReps": "2×8–12 per arm",
+        "rir": "≥3",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "WE3",
+        "exercise": "Reverse pec deck",
+        "load": "145 lb",
+        "setsReps": "2×12–20",
+        "rir": "1–2",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "WE4",
+        "exercise": "Rope cable hammer curl",
+        "load": "57.5 lb",
+        "setsReps": "2×10–15",
+        "rir": "3",
+        "rest": "2 min"
+      }
     ],
-    "workoutFile": "runs/2026-12-15.workout"
+    "lastWeek": {
+      "label": "Last delts/arms A — December 8",
+      "table": [
+        {
+          "slotId": "WE1",
+          "exercise": "DB lateral raise",
+          "load": "35 lb",
+          "reps": "15/15/15/15",
+          "rir": "3/3/3/2"
+        },
+        {
+          "slotId": "WE2",
+          "exercise": "Unilateral machine preacher curl",
+          "load": "75 lb",
+          "reps": "12/9",
+          "rir": "3/3"
+        },
+        {
+          "slotId": "WE3",
+          "exercise": "Reverse pec deck",
+          "load": "145 lb",
+          "reps": "20/15",
+          "rir": "2/1"
+        },
+        {
+          "slotId": "WE4",
+          "exercise": "Rope cable hammer curl",
+          "load": "57.5 lb",
+          "reps": "12/12",
+          "rir": "3/3"
+        }
+      ]
+    }
+  },
+  "cardio": {
+    "workout": "After lifting, ride easily for 30 minutes. Seat +4, handle +3, height 11.",
+    "targets": {
+      "rpe": "Aim for 3/10, with 2–4 acceptable. Keep a conversational effort."
+    },
+    "warmup": "",
+    "cooldown": "",
+    "workoutFile": null
   },
   "adaptation": [
     {
-      "exercise": "Tuesday intervals",
-      "previous": "December 9, moved from Tuesday. All three 4-minute reps at 6:34, 6:21 and 6:24/mi against 6:40. RPE 7/8/8 with both 3-minute recoveries and no extra rest.",
-      "decision": "Move to 6:35/mi for the same 3 × 4 min. Start a new count at this pace.",
-      "reason": "The slowest rep beat the target by 6 seconds per mile, earning one 5-second increase. The second hit adds no extra increase. Ordinary recovery is assumed good."
+      "exercise": "DB lateral raise",
+      "previous": "Dec 8 · 35 lb × 15/15/15/15, RIR 3/3/3/2.",
+      "decision": "Hold 35 lb.",
+      "reason": "Increase only after two sessions with all four sets at 20 reps and the prescribed reserve."
     },
     {
-      "exercise": "Incline bench",
-      "previous": "December 14 · 155×6 and 140×8/8, all at RIR 2.",
-      "decision": "Next regular top set 157.5 lb. Move back-offs to 142.5 lb if available.",
-      "reason": "The top set and both back-offs reached their rep ceilings. If a heavy single replaces the Week 9 top set, save the increase for the next regular top set."
+      "exercise": "Unilateral machine preacher curl",
+      "previous": "Dec 8 · 75 lb × 12/9, RIR 3/3.",
+      "decision": "Hold 75 lb.",
+      "reason": "Both sets must reach 12 per arm at ≥3 RIR. Match the weaker arm."
     },
     {
-      "exercise": "Chest-supported row",
-      "previous": "December 14 · 80×12/12 at RIR 2, above the planned 75 lb.",
-      "decision": "Take the smallest available increase above 80 lb next time.",
-      "reason": "Both sets reached 12 with two reps left at the higher load."
+      "exercise": "Reverse pec deck",
+      "previous": "Dec 8 · 145 lb × 20/15, RIR 2/1.",
+      "decision": "Hold 145 lb.",
+      "reason": "The second set was five reps short of 20. Both sets must reach 20."
     },
     {
-      "exercise": "Curls, lateral raises and pulldowns",
-      "previous": "December 14 · Curls 30×12/10, laterals 35×15/15/15/15, pulldowns 160×12/9.",
-      "decision": "Keep all three loads and build reps.",
-      "reason": "Curls and pulldowns need 12 on both sets. Laterals need all four sets at 20 on two Mondays."
+      "exercise": "Rope cable hammer curl",
+      "previous": "Dec 8 · 57.5 lb × 12/12, RIR 3/3.",
+      "decision": "Hold 57.5 lb.",
+      "reason": "Build both sets to 15 reps at 3 RIR before increasing."
     },
     {
-      "exercise": "Pushdowns and abs",
-      "previous": "December 14 · 30×15/15/15 at RIR 5 and BW×15/15 at RIR 3.",
-      "decision": "Keep pushdowns at 30 lb and decline crunches at bodyweight.",
-      "reason": "The 30 lb hold and two-set ab limit still apply. Keep at least three reps in reserve on both exercises."
+      "exercise": "Leg-press calf raise",
+      "previous": "Dec 2 · 380 lb × 10/12/10/10, RIR 1/1/1/1. Omitted December 8 for run spacing.",
+      "decision": "Omit today only. Keep 380 lb on file.",
+      "reason": "Avoid direct calf work the day before the December 16 intervals. Skip all four sets without making them up."
+    },
+    {
+      "exercise": "Easy bike",
+      "previous": "December 8 · 25 min in Zone 2 at 110 W. You completed the next day’s intervals and all 20 Upper B sets on December 10.",
+      "decision": "Try 30 minutes at RPE 3 after lifting.",
+      "reason": "The previous ride left enough recovery for both sessions. Keep the extra five minutes easy before tomorrow’s run."
+    },
+    {
+      "exercise": "Short intervals",
+      "previous": "December 9 · 6:34, 6:21 and 6:24/mi at RPE 7, 8 and 8.",
+      "decision": "Move the same 3 × 4 minutes at 6:35/mi to Wednesday.",
+      "reason": "The slowest rep beat 6:40 by six seconds. That earned the five-second pace increase already in the plan. The rain only changes the date."
     }
   ],
   "currentLoads": [
@@ -121,35 +199,35 @@
       "exercise": "DB lateral raise",
       "load": "35 lb",
       "lastVerified": "2026-12-08",
-      "note": "December 8: 35×15/15/15/15 at RIR 3/3/3/2. Four more total reps than December 2 with more reserve in the first three sets. Hold 35 lb; all four sets have not reached 20 on two qualifying exposures. First-set RIR changed 2→3, so archive the prior reference and establish the new matched-effort anchor without inferring decline."
+      "note": "Dec 8 · 35 lb × 15/15/15/15, RIR 3/3/3/2. Increase only after two sessions with all four sets at 20 reps and the prescribed reserve."
     },
     {
       "slotId": "WE2",
       "exercise": "Unilateral machine preacher curl",
       "load": "75 lb",
       "lastVerified": "2026-12-08",
-      "note": "December 8: 75×12/9 at RIR 3/3. First set improves 11→12 at matching effort; second remains nine. Hold 75 lb for two sets per arm at ≥3 RIR until both reach 12. Retain the fixed November 18 first-set anchor; no plateau or new load award."
+      "note": "Dec 8 · 75 lb × 12/9, RIR 3/3. Both sets must reach 12 per arm at ≥3 RIR. Match the weaker arm."
     },
     {
       "slotId": "WE3",
       "exercise": "Reverse pec deck",
       "load": "145 lb",
       "lastVerified": "2026-12-08",
-      "note": "December 8: 145×20/15 at RIR 2/1. Reps match December 2 with more reserve in the first set. Hold 145 lb until both sets reach 20. First-set RIR changed 1→2; archive the old reference and establish the new matched-effort anchor."
+      "note": "Dec 8 · 145 lb × 20/15, RIR 2/1. The second set was five reps short of 20. Both sets must reach 20."
     },
     {
       "slotId": "WE4",
       "exercise": "Rope cable hammer curl",
       "load": "57.5 lb",
       "lastVerified": "2026-12-08",
-      "note": "December 8: 57.5×12/12 at RIR 3/3. Exactly the normal two prescribed sets were performed, establishing the first ordinary two-set reference at this load. Hold 57.5 lb until both reach 15. December 2’s extra third set remains historical and is not an adopted trial."
+      "note": "Dec 8 · 57.5 lb × 12/12, RIR 3/3. Build both sets to 15 reps at 3 RIR before increasing."
     },
     {
       "slotId": "WE5",
       "exercise": "Leg-press calf raise",
       "load": "380 lb",
       "lastVerified": "2026-12-02",
-      "note": "Omitted as prescribed on December 8 for run spacing; no calf exposure added. Saved normal four-set dose remains for the next regular Wednesday, subject to usual review."
+      "note": "December 2 was the last comparable calf session. Omit the four sets on December 15 to leave a day free of direct calf work before intervals. Keep the regular 380 lb dose on file."
     },
     {
       "slotId": "T1",

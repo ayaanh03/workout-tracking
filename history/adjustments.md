@@ -2030,3 +2030,24 @@ Issue [Tuesday December 15’s preview](cardio-log.md#2026-12-14--preview-w8-tue
 [December 9](cardio-log.md#2026-12-09--hybrid-v11-w7-wednesday-intervals-moved-from-tuesday) yielded 6:34, 6:21 and 6:24/mi at RPE 7, 8 and 8 with no extra interval rest. The slowest rep beat 6:40 by six seconds. Apply the [five-second increase](../program/run-progression.md#choose-the-next-normal-prescription) once and keep 12 work minutes. The overlapping two-hit route adds no further step. Clear the prior counts before this new target and preserve actual results at their original pace. The cancelled W5 change stays cancelled.
 
 The December 13 skip belongs to the separate longer run. Saturday remains conditional on review of the 3×6 restoration at 7:10/mi. Including that run, both warmups, recoveries and cooldowns, the week projects to 10.22 miles and an upper estimate of 11.45, below 15. W8 has one completed workout, 18 lifting sets and no logged cardio yet. Shoe mileage is unchanged.
+
+## 2026-12-15 — rain swap for Tuesday and Wednesday
+
+546. The athlete expects rain all day Tuesday. Move delts/arms A and its bike to **Tuesday, December 15**, and the short run to **Wednesday, December 16**. Resume the regular schedule Thursday, December 17 with Upper B. Ordinary readiness is assumed good. No new symptoms were reported. Both sessions remain unperformed.
+
+**Tuesday · `hybrid-2026-10-26-tue-delts-arms-a-546` · 10 working sets** with 2 minutes between sets. Keep [Wednesday’s effort targets](../program/wednesday.md) after Monday Upper A. The [December 8 results](lifting-log.md#2026-12-08--hybrid-v11-w7-tuesday-deltsarms-a-moved-from-wednesday) support the same weights under [ordinary progression](../program/lift-progression.md#ordinary-progression).
+
+| Exercise | Dec 8 reps | Today | RIR | Reason to hold |
+|---|---|---|---|---|
+| DB lateral raise | 15/15/15/15 | 35 lb × 4×12–20 | 2–3 | Requires four sets of 20 twice |
+| Unilateral machine preacher curl | 12/9 | 75 lb × 2×8–12 per arm | ≥3 | Second set below 12 |
+| Reverse pec deck | 20/15 | 145 lb × 2×12–20 | 1–2 | Second set below 20 |
+| Rope cable hammer curl | 12/12 | 57.5 lb × 2×10–15 | 3 | Both sets below 15 |
+
+Omit the four WE5 calf sets today under the [run spacing rule](../program/schedule.md#constraints-that-affect-selection). Keep 380 lb and four sets for the next regular Wednesday, subject to review. No redistribution or makeup. Sunday’s leg session remains scheduled.
+
+**Cycle for 30 easy minutes after lifting**, target RPE 3, acceptable 2–4. Seat +4, handle +3, height 11. The [December 8 ride](cardio-log.md#2026-12-08--hybrid-v11-w7-tuesday-bike-moved-from-wednesday) was 25 minutes in Zone 2 at 110 W. The [December 9 run](cardio-log.md#2026-12-09--hybrid-v11-w7-wednesday-intervals-moved-from-tuesday) met its targets and the athlete completed [all 20 Upper B sets](lifting-log.md#2026-12-10--hybrid-v11-w7-thursday-upper-b) the next day. Under [cycling progression](../program/endurance.md#cycling), try five more minutes within the 35-minute ceiling. The last validated duration remains 25 minutes until the subsequent run and lift support 30.
+
+**Wednesday preview · `hybrid-2026-10-26-wed-intervals-546`**. Run 10 easy minutes, **3 × 4 minutes at 6:35/mi** with 3 minutes of easy jogging or walking between reps, then 10 easy minutes. Final rep RPE ≤8. Total 38 minutes, with up to five additional warmup minutes if needed. The [Wednesday Watch workout](../runs/2026-12-16.workout) guides current pace at 6:30–6:40/mi on work reps only.
+
+This replaces the unperformed December 15 prescription from [#545](#2026-12-14--log-upper-a-and-preview-tuesday). Retain the old export. The December 9 pace improvement was applied once in #545. Seven days between short sessions leaves the target, 12 work minutes and counters unchanged. Neither a missed run nor a new pace increase follows from the date change. The longer-run restoration remains conditional. W8 estimates stay at 10.22 miles expected and 11.45 upper, below 15. Only Monday’s 18 sets are logged in W8. No completed cycling, running, shoe mileage or lifting exposures are added.

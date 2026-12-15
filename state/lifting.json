@@ -10366,21 +10366,31 @@
         "minimum_rir": 2,
         "rest_seconds": 120,
         "load_lb": 35,
-        "decision_id": 537,
+        "decision_id": 546,
         "action": "hold-load-build-reps",
-        "status": "recommendation-for-next-generation",
-        "next_eligible_scheduled_date": "2026-12-16",
-        "source": "../history/lifting-log.md#2026-12-08--hybrid-v11-w7-tuesday-deltsarms-a-moved-from-wednesday",
+        "status": "prescribed",
         "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08",
-        "reason": "December 8: 35×15/15/15/15 at RIR 3/3/3/2. Four more total reps than December 2 with more reserve in the first three sets. Hold 35 lb; all four sets have not reached 20 on two qualifying exposures. First-set RIR changed 2→3, so archive the prior reference and establish the new matched-effort anchor without inferring decline.",
+        "reason": "Dec 8 · 35 lb × 15/15/15/15, RIR 3/3/3/2. Hold 35 lb. Increase only after two sessions with all four sets at 20 reps and the prescribed reserve.",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 537,
-          "recorded_at": "2026-12-08T20:52:12-05:00",
+          "decision_id": 546,
+          "recorded_at": "2026-12-15T09:35:21-05:00",
           "observed": false,
-          "reason": "Standing default supplies ordinary post-session recovery and Wednesday planning. This log supplies completed performance but no adverse symptom, observed next-day recovery or clearance of the separate longer-run return."
-        }
+          "reason": "Rain prompted the swap. Use the standing recovery assumption. No new symptom or recovery report was supplied.",
+          "for_date": "2026-12-15",
+          "preview": false,
+          "validation_scope": "Ordinary planning for the rain swap only. Existing local limits and the longer-run return review remain in place."
+        },
+        "for_date": "2026-12-15",
+        "scheduled_day": "Tuesday",
+        "template_day": "Wednesday",
+        "original_scheduled_date": "2026-12-16",
+        "preview": false,
+        "prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-546",
+        "source": "../history/adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday",
+        "source_actual": "../history/lifting-log.md#2026-12-08--hybrid-v11-w7-tuesday-deltsarms-a-moved-from-wednesday",
+        "schedule_override_id": "2026-12-15-rain-swap-run-and-delts-arms-a"
       },
       "actual_history": [
         {
@@ -10852,6 +10862,36 @@
             "reason": "Standing recovery default applies. Not being in the mood to run is a scheduling preference, not a report of poor recovery, injury or global fatigue. No new site-specific response or longer-run return clearance is inferred."
           },
           "schedule_override_id": "2026-12-08-swap-run-and-delts-arms-a"
+        },
+        {
+          "stage": "D",
+          "sets": 4,
+          "rep_range": [
+            12,
+            20
+          ],
+          "target_rir_range": [
+            2,
+            3
+          ],
+          "minimum_rir": 2,
+          "rest_seconds": 120,
+          "load_lb": 35,
+          "decision_id": 537,
+          "action": "hold-load-build-reps",
+          "status": "recommendation-for-next-generation",
+          "next_eligible_scheduled_date": "2026-12-16",
+          "source": "../history/lifting-log.md#2026-12-08--hybrid-v11-w7-tuesday-deltsarms-a-moved-from-wednesday",
+          "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08",
+          "reason": "December 8: 35×15/15/15/15 at RIR 3/3/3/2. Four more total reps than December 2 with more reserve in the first three sets. Hold 35 lb; all four sets have not reached 20 on two qualifying exposures. First-set RIR changed 2→3, so archive the prior reference and establish the new matched-effort anchor without inferring decline.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 537,
+            "recorded_at": "2026-12-08T20:52:12-05:00",
+            "observed": false,
+            "reason": "Standing default supplies ordinary post-session recovery and Wednesday planning. This log supplies completed performance but no adverse symptom, observed next-day recovery or clearance of the separate longer-run return."
+          }
         }
       ],
       "qualifying_exposures": 0,
@@ -11315,22 +11355,32 @@
         "rest_seconds": 120,
         "load_lb": 75,
         "symptom_action": "Adjust or omit aggravating work if elbow symptoms return.",
-        "decision_id": 537,
+        "decision_id": 546,
         "action": "hold-load-build-reps",
-        "status": "recommendation-for-next-generation",
-        "next_eligible_scheduled_date": "2026-12-16",
-        "source": "../history/lifting-log.md#2026-12-08--hybrid-v11-w7-tuesday-deltsarms-a-moved-from-wednesday",
+        "status": "prescribed",
         "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08",
-        "reason": "December 8: 75×12/9 at RIR 3/3. First set improves 11→12 at matching effort; second remains nine. Hold 75 lb for two sets per arm at ≥3 RIR until both reach 12. Retain the fixed November 18 first-set anchor; no plateau or new load award.",
+        "reason": "Dec 8 · 75 lb × 12/9, RIR 3/3. Hold 75 lb. Both sets must reach 12 per arm at ≥3 RIR. Match the weaker arm.",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 537,
-          "recorded_at": "2026-12-08T20:52:12-05:00",
+          "decision_id": 546,
+          "recorded_at": "2026-12-15T09:35:21-05:00",
           "observed": false,
-          "reason": "Standing default supplies ordinary post-session recovery and Wednesday planning. This log supplies completed performance but no adverse symptom, observed next-day recovery or clearance of the separate longer-run return."
+          "reason": "Rain prompted the swap. Use the standing recovery assumption. No new symptom or recovery report was supplied.",
+          "for_date": "2026-12-15",
+          "preview": false,
+          "validation_scope": "Ordinary planning for the rain swap only. Existing local limits and the longer-run return review remain in place."
         },
-        "per_arm": true
+        "per_arm": true,
+        "for_date": "2026-12-15",
+        "scheduled_day": "Tuesday",
+        "template_day": "Wednesday",
+        "original_scheduled_date": "2026-12-16",
+        "preview": false,
+        "prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-546",
+        "source": "../history/adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday",
+        "source_actual": "../history/lifting-log.md#2026-12-08--hybrid-v11-w7-tuesday-deltsarms-a-moved-from-wednesday",
+        "schedule_override_id": "2026-12-15-rain-swap-run-and-delts-arms-a"
       },
       "actual_history": [
         {
@@ -11805,6 +11855,38 @@
             "reason": "Standing recovery default applies. Not being in the mood to run is a scheduling preference, not a report of poor recovery, injury or global fatigue. No new site-specific response or longer-run return clearance is inferred."
           },
           "schedule_override_id": "2026-12-08-swap-run-and-delts-arms-a"
+        },
+        {
+          "stage": "D",
+          "sets": 2,
+          "rep_range": [
+            8,
+            12
+          ],
+          "target_rir_range": [
+            3,
+            3
+          ],
+          "minimum_rir": 3,
+          "rest_seconds": 120,
+          "load_lb": 75,
+          "symptom_action": "Adjust or omit aggravating work if elbow symptoms return.",
+          "decision_id": 537,
+          "action": "hold-load-build-reps",
+          "status": "recommendation-for-next-generation",
+          "next_eligible_scheduled_date": "2026-12-16",
+          "source": "../history/lifting-log.md#2026-12-08--hybrid-v11-w7-tuesday-deltsarms-a-moved-from-wednesday",
+          "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08",
+          "reason": "December 8: 75×12/9 at RIR 3/3. First set improves 11→12 at matching effort; second remains nine. Hold 75 lb for two sets per arm at ≥3 RIR until both reach 12. Retain the fixed November 18 first-set anchor; no plateau or new load award.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 537,
+            "recorded_at": "2026-12-08T20:52:12-05:00",
+            "observed": false,
+            "reason": "Standing default supplies ordinary post-session recovery and Wednesday planning. This log supplies completed performance but no adverse symptom, observed next-day recovery or clearance of the separate longer-run return."
+          },
+          "per_arm": true
         }
       ],
       "qualifying_exposures": 0,
@@ -12180,21 +12262,31 @@
         "minimum_rir": 1,
         "rest_seconds": 120,
         "load_lb": 145,
-        "decision_id": 537,
+        "decision_id": 546,
         "action": "hold-load-build-reps",
-        "status": "recommendation-for-next-generation",
-        "next_eligible_scheduled_date": "2026-12-16",
-        "source": "../history/lifting-log.md#2026-12-08--hybrid-v11-w7-tuesday-deltsarms-a-moved-from-wednesday",
+        "status": "prescribed",
         "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08",
-        "reason": "December 8: 145×20/15 at RIR 2/1. Reps match December 2 with more reserve in the first set. Hold 145 lb until both sets reach 20. First-set RIR changed 1→2; archive the old reference and establish the new matched-effort anchor.",
+        "reason": "Dec 8 · 145 lb × 20/15, RIR 2/1. Hold 145 lb. The second set was five reps short of 20. Both sets must reach 20.",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 537,
-          "recorded_at": "2026-12-08T20:52:12-05:00",
+          "decision_id": 546,
+          "recorded_at": "2026-12-15T09:35:21-05:00",
           "observed": false,
-          "reason": "Standing default supplies ordinary post-session recovery and Wednesday planning. This log supplies completed performance but no adverse symptom, observed next-day recovery or clearance of the separate longer-run return."
-        }
+          "reason": "Rain prompted the swap. Use the standing recovery assumption. No new symptom or recovery report was supplied.",
+          "for_date": "2026-12-15",
+          "preview": false,
+          "validation_scope": "Ordinary planning for the rain swap only. Existing local limits and the longer-run return review remain in place."
+        },
+        "for_date": "2026-12-15",
+        "scheduled_day": "Tuesday",
+        "template_day": "Wednesday",
+        "original_scheduled_date": "2026-12-16",
+        "preview": false,
+        "prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-546",
+        "source": "../history/adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday",
+        "source_actual": "../history/lifting-log.md#2026-12-08--hybrid-v11-w7-tuesday-deltsarms-a-moved-from-wednesday",
+        "schedule_override_id": "2026-12-15-rain-swap-run-and-delts-arms-a"
       },
       "report_history": [
         {
@@ -12678,6 +12770,36 @@
             "reason": "Standing recovery default applies. Not being in the mood to run is a scheduling preference, not a report of poor recovery, injury or global fatigue. No new site-specific response or longer-run return clearance is inferred."
           },
           "schedule_override_id": "2026-12-08-swap-run-and-delts-arms-a"
+        },
+        {
+          "stage": "D",
+          "sets": 2,
+          "rep_range": [
+            12,
+            20
+          ],
+          "target_rir_range": [
+            1,
+            2
+          ],
+          "minimum_rir": 1,
+          "rest_seconds": 120,
+          "load_lb": 145,
+          "decision_id": 537,
+          "action": "hold-load-build-reps",
+          "status": "recommendation-for-next-generation",
+          "next_eligible_scheduled_date": "2026-12-16",
+          "source": "../history/lifting-log.md#2026-12-08--hybrid-v11-w7-tuesday-deltsarms-a-moved-from-wednesday",
+          "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08",
+          "reason": "December 8: 145×20/15 at RIR 2/1. Reps match December 2 with more reserve in the first set. Hold 145 lb until both sets reach 20. First-set RIR changed 1→2; archive the old reference and establish the new matched-effort anchor.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 537,
+            "recorded_at": "2026-12-08T20:52:12-05:00",
+            "observed": false,
+            "reason": "Standing default supplies ordinary post-session recovery and Wednesday planning. This log supplies completed performance but no adverse symptom, observed next-day recovery or clearance of the separate longer-run return."
+          }
         }
       ],
       "qualifying_exposures": 0,
@@ -13101,21 +13223,31 @@
         "rest_seconds": 120,
         "load_lb": 57.5,
         "symptom_action": "Adjust or omit aggravating work if elbow symptoms return.",
-        "decision_id": 537,
+        "decision_id": 546,
         "action": "hold-load-build-reps",
-        "status": "recommendation-for-next-generation",
-        "next_eligible_scheduled_date": "2026-12-16",
-        "source": "../history/lifting-log.md#2026-12-08--hybrid-v11-w7-tuesday-deltsarms-a-moved-from-wednesday",
+        "status": "prescribed",
         "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08",
-        "reason": "December 8: 57.5×12/12 at RIR 3/3. Exactly the normal two prescribed sets were performed, establishing the first ordinary two-set reference at this load. Hold 57.5 lb until both reach 15. December 2’s extra third set remains historical and is not an adopted trial.",
+        "reason": "Dec 8 · 57.5 lb × 12/12, RIR 3/3. Hold 57.5 lb. Build both sets to 15 reps at 3 RIR before increasing.",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 537,
-          "recorded_at": "2026-12-08T20:52:12-05:00",
+          "decision_id": 546,
+          "recorded_at": "2026-12-15T09:35:21-05:00",
           "observed": false,
-          "reason": "Standing default supplies ordinary post-session recovery and Wednesday planning. This log supplies completed performance but no adverse symptom, observed next-day recovery or clearance of the separate longer-run return."
-        }
+          "reason": "Rain prompted the swap. Use the standing recovery assumption. No new symptom or recovery report was supplied.",
+          "for_date": "2026-12-15",
+          "preview": false,
+          "validation_scope": "Ordinary planning for the rain swap only. Existing local limits and the longer-run return review remain in place."
+        },
+        "for_date": "2026-12-15",
+        "scheduled_day": "Tuesday",
+        "template_day": "Wednesday",
+        "original_scheduled_date": "2026-12-16",
+        "preview": false,
+        "prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-546",
+        "source": "../history/adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday",
+        "source_actual": "../history/lifting-log.md#2026-12-08--hybrid-v11-w7-tuesday-deltsarms-a-moved-from-wednesday",
+        "schedule_override_id": "2026-12-15-rain-swap-run-and-delts-arms-a"
       },
       "actual_history": [
         {
@@ -13598,6 +13730,37 @@
             "reason": "Standing recovery default applies. Not being in the mood to run is a scheduling preference, not a report of poor recovery, injury or global fatigue. No new site-specific response or longer-run return clearance is inferred."
           },
           "schedule_override_id": "2026-12-08-swap-run-and-delts-arms-a"
+        },
+        {
+          "stage": "D",
+          "sets": 2,
+          "rep_range": [
+            10,
+            15
+          ],
+          "target_rir_range": [
+            3,
+            3
+          ],
+          "minimum_rir": 3,
+          "rest_seconds": 120,
+          "load_lb": 57.5,
+          "symptom_action": "Adjust or omit aggravating work if elbow symptoms return.",
+          "decision_id": 537,
+          "action": "hold-load-build-reps",
+          "status": "recommendation-for-next-generation",
+          "next_eligible_scheduled_date": "2026-12-16",
+          "source": "../history/lifting-log.md#2026-12-08--hybrid-v11-w7-tuesday-deltsarms-a-moved-from-wednesday",
+          "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08",
+          "reason": "December 8: 57.5×12/12 at RIR 3/3. Exactly the normal two prescribed sets were performed, establishing the first ordinary two-set reference at this load. Hold 57.5 lb until both reach 15. December 2’s extra third set remains historical and is not an adopted trial.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 537,
+            "recorded_at": "2026-12-08T20:52:12-05:00",
+            "observed": false,
+            "reason": "Standing default supplies ordinary post-session recovery and Wednesday planning. This log supplies completed performance but no adverse symptom, observed next-day recovery or clearance of the separate longer-run return."
+          }
         }
       ],
       "qualifying_exposures": 0,
@@ -14036,34 +14199,48 @@
       },
       "new_exposure_count": 5,
       "next_action": {
-        "stage": "D",
-        "load_lb": 380,
-        "sets": 4,
-        "rep_range": [
-          10,
-          15
-        ],
-        "target_rir_range": [
-          1,
-          2
-        ],
-        "rest_seconds": 120,
-        "minimum_rir": 1,
-        "decision_id": 537,
-        "action": "hold-normal-load-for-next-regular-slot",
-        "status": "recommendation-for-next-generation",
-        "next_eligible_scheduled_date": "2026-12-16",
-        "source": "../history/lifting-log.md#2026-12-02--hybrid-v11-w6-wednesday-deltsarms-a",
+        "decision_id": 546,
+        "for_date": "2026-12-15",
+        "scheduled_day": "Tuesday",
+        "template_day": "Wednesday",
+        "original_scheduled_date": "2026-12-16",
+        "preview": false,
+        "prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-546",
+        "source": "../history/adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday",
+        "source_actual": "../history/lifting-log.md#2026-12-02--hybrid-v11-w6-wednesday-deltsarms-a",
         "source_session_id": "hybrid-2026-10-26-w6-wed-2026-12-02",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 537,
-          "recorded_at": "2026-12-08T20:52:12-05:00",
+          "decision_id": 546,
+          "recorded_at": "2026-12-15T09:35:21-05:00",
           "observed": false,
-          "reason": "Standing default supplies ordinary post-session recovery and Wednesday planning. This log supplies completed performance but no adverse symptom, observed next-day recovery or clearance of the separate longer-run return."
+          "reason": "Rain prompted the swap. Use the standing recovery assumption. No new symptom or recovery report was supplied.",
+          "for_date": "2026-12-15",
+          "preview": false,
+          "validation_scope": "Ordinary planning for the rain swap only. Existing local limits and the longer-run return review remain in place."
         },
-        "reason": "December 8 omission was followed as prescribed to protect the December 9 run. No calf sets or exposure were performed. Preserve December 2 actuals and the saved 380 lb/four-set normal dose for the next regular Wednesday; no makeup or extra qualification."
+        "schedule_override_id": "2026-12-15-rain-swap-run-and-delts-arms-a",
+        "action": "omit-for-one-time-schedule-compatibility",
+        "status": "prescribed-omission-not-performed",
+        "sets": 0,
+        "normal_prescription_preserved": {
+          "stage": "D",
+          "load_lb": 380,
+          "sets": 4,
+          "rep_range": [
+            10,
+            15
+          ],
+          "target_rir_range": [
+            1,
+            2
+          ],
+          "rest_seconds": 120,
+          "minimum_rir": 1
+        },
+        "reason": "Avoid direct calf work the day before the December 16 intervals. Skip all four sets without making them up. Keep the regular 380 lb dose and Achilles comfort limit.",
+        "normal_next_scheduled_date": "2026-12-23"
       },
       "actual_history": [
         {
@@ -14474,6 +14651,36 @@
           },
           "reason": "The requested swap puts the hard run on December 9. Omit today’s direct calf sets to honor the saved rule against a hard run the day after direct leg/calf lifting. This is a one-time scheduling omission, not an actual skipped set, load reduction, symptom diagnosis or calf progression reset. Do not make the sets up elsewhere.",
           "normal_next_scheduled_date": "2026-12-16"
+        },
+        {
+          "stage": "D",
+          "load_lb": 380,
+          "sets": 4,
+          "rep_range": [
+            10,
+            15
+          ],
+          "target_rir_range": [
+            1,
+            2
+          ],
+          "rest_seconds": 120,
+          "minimum_rir": 1,
+          "decision_id": 537,
+          "action": "hold-normal-load-for-next-regular-slot",
+          "status": "recommendation-for-next-generation",
+          "next_eligible_scheduled_date": "2026-12-16",
+          "source": "../history/lifting-log.md#2026-12-02--hybrid-v11-w6-wednesday-deltsarms-a",
+          "source_session_id": "hybrid-2026-10-26-w6-wed-2026-12-02",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 537,
+            "recorded_at": "2026-12-08T20:52:12-05:00",
+            "observed": false,
+            "reason": "Standing default supplies ordinary post-session recovery and Wednesday planning. This log supplies completed performance but no adverse symptom, observed next-day recovery or clearance of the separate longer-run return."
+          },
+          "reason": "December 8 omission was followed as prescribed to protect the December 9 run. No calf sets or exposure were performed. Preserve December 2 actuals and the saved 380 lb/four-set normal dose for the next regular Wednesday; no makeup or extra qualification."
         }
       ],
       "qualifying_exposures": 0,
@@ -14597,6 +14804,17 @@
           "completed_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08",
           "reviewed_on": "2026-12-08",
           "actual_exposure_recorded": false
+        },
+        {
+          "decision_id": 546,
+          "date": "2026-12-15",
+          "original_scheduled_date": "2026-12-16",
+          "prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-546",
+          "schedule_override_id": "2026-12-15-rain-swap-run-and-delts-arms-a",
+          "status": "planned-omission-not-performed",
+          "sets_omitted": 4,
+          "reason": "Avoid direct calf work the day before the December 16 intervals. Skip all four sets without making them up.",
+          "source": "../history/adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday"
         }
       ],
       "progression_review_history": [

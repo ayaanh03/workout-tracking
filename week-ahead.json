@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-14T18:10:13-05:00",
+  "generatedAt": "2026-12-15T09:35:21-05:00",
   "blockId": "hybrid-2026-10-26",
-  "preview": true,
+  "preview": false,
   "week": "W8",
   "phase": "Hybrid v11 — Stage D / normal build",
   "rangeStart": "2026-12-14",
   "rangeEnd": "2026-12-20",
-  "normalScheduleResumes": "2026-12-14",
-  "summary": "Monday Upper A is complete with 18 sets. Tuesday’s run moves to 6:35/mi for 3 × 4 minutes. Saturday’s longer run is still subject to review.",
+  "normalScheduleResumes": "2026-12-17",
+  "summary": "Rain swap this week only. Tuesday has 10 lifting sets and a 30-minute bike ride. Wednesday has the short intervals. The usual schedule resumes Thursday with Upper B.",
   "days": [
     {
       "date": "2026-12-14",
@@ -20,18 +20,19 @@
     {
       "date": "2026-12-15",
       "day": "Tue",
-      "session": "Short intervals — preview",
-      "note": "10 min easy, 3 × 4 min at 6:35/mi with 3 min easy between reps, then 10 min easy. Final RPE ≤8. Total 38 min.",
-      "status": "upcoming",
-      "prescriptionId": "hybrid-2026-10-26-tue-intervals-545",
-      "workoutFile": "runs/2026-12-15.workout"
+      "session": "Delts/arms A + bike — moved from Wednesday",
+      "status": "today",
+      "prescriptionId": "hybrid-2026-10-26-tue-delts-arms-a-546",
+      "note": "10 sets, then 30 min easy cycling at RPE 3. Leave out calf raises before Wednesday’s run."
     },
     {
       "date": "2026-12-16",
       "day": "Wed",
-      "session": "Delts/arms A + bike",
-      "note": "Use independent Wednesday lift results and restore the usual calf slot after last week’s one-time omission. Bike duration review starts from the validated 25 minutes.",
-      "status": "upcoming"
+      "session": "Short intervals — moved from Tuesday",
+      "status": "upcoming",
+      "prescriptionId": "hybrid-2026-10-26-wed-intervals-546",
+      "workoutFile": "runs/2026-12-16.workout",
+      "note": "10 min easy, 3 × 4 min at 6:35/mi with 3 min easy between reps, then 10 min easy. Final RPE ≤8. Total 38 min."
     },
     {
       "date": "2026-12-17",
@@ -63,7 +64,7 @@
     }
   ],
   "runningMileageCheck": {
-    "decision_id": 545,
+    "decision_id": 546,
     "week": "W8",
     "range_start": "2026-12-14",
     "range_end": "2026-12-20",
@@ -72,15 +73,15 @@
     "estimated_complete_week_miles": 10.216765658279797,
     "upper_complete_week_miles": 11.446153846153846,
     "limit_miles": 15,
-    "status": "prescribed-tuesday-plus-conditional-saturday-budget",
-    "source": "history/cardio-log.md#2026-12-14--preview-w8-tuesday-intervals",
-    "assumptions": "Tuesday is prescribed at 6:35/mi for 3×4. Saturday is budgeted for a possible 3×6 restoration at 7:10/mi, pending review. Both include 10 minutes each for warmup and cooldown. Count two 3-minute recoveries Tuesday and two 2-minute recoveries Saturday. Estimate easy running at 8:30/mi. The upper estimate adds five warmup minutes to each run and uses the faster alert edges of 6:30 and 7:05. Recheck actual mileage before Saturday. Planning adds no shoe mileage.",
+    "status": "moved-short-intervals-plus-conditional-saturday-budget",
+    "source": "history/adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday",
+    "assumptions": "Wednesday is prescribed at 6:35/mi for 3×4. Saturday is budgeted for a possible 3×6 restoration at 7:10/mi, pending review. Both include 10 minutes each for warmup and cooldown. Count two 3-minute recoveries Wednesday and two 2-minute recoveries Saturday. Estimate easy running at 8:30/mi. The upper estimate adds five warmup minutes to each run and uses the faster alert edges of 6:30 and 7:05. Recheck actual mileage before Saturday. Planning adds no shoe mileage.",
     "tuesday": {
-      "date": "2026-12-15",
-      "scheduled_day": "Tuesday",
+      "date": "2026-12-16",
+      "scheduled_day": "Wednesday",
       "template_day": "Tuesday",
-      "prescription_id": "hybrid-2026-10-26-tue-intervals-545",
-      "workout_file": "runs/2026-12-15.workout",
+      "prescription_id": "hybrid-2026-10-26-wed-intervals-546",
+      "workout_file": "runs/2026-12-16.workout",
       "status": "prescribed-preview",
       "format": "3x4",
       "work_minutes": 12,
@@ -96,7 +97,7 @@
       "upper_session_miles": 5.493212669683258,
       "source_consumed": true,
       "applied": true,
-      "source": "history/cardio-log.md#2026-12-14--preview-w8-tuesday-intervals",
+      "source": "history/adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday",
       "source_actual": "history/cardio-log.md#2026-12-09--hybrid-v11-w7-wednesday-intervals-moved-from-tuesday",
       "source_session_id": "hybrid-2026-10-26-w7-wed-2026-12-09",
       "preview": true,
@@ -104,7 +105,9 @@
       "work_pace_alert_seconds_per_mile": [
         390,
         400
-      ]
+      ],
+      "rescheduled_from": "2026-12-15",
+      "original_application_decision_id": 545
     },
     "saturday": {
       "date": "2026-12-19",
@@ -135,6 +138,6 @@
         "Controlled restored normal work and reported normal next-day response before subsequent ordinary counting."
       ]
     },
-    "decision_source": "history/adjustments.md#2026-12-14--log-upper-a-and-preview-tuesday"
+    "decision_source": "history/adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday"
   }
 }

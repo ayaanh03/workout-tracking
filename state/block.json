@@ -6,7 +6,7 @@
   "start_date": "2026-10-25",
   "end_date": "2027-01-03",
   "timezone": "America/New_York",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "activation_status": "active",
   "calendar_week": "W8",
   "calendar_phase": "Build",
@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 545,
+  "last_adjustment_id": 546,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -2059,9 +2059,9 @@
       "known_cycling_seconds": 0,
       "manageable": null,
       "status": "partial-week",
-      "decision_id": 545,
-      "source": "../history/adjustments.md#2026-12-14--log-upper-a-and-preview-tuesday",
-      "note": "Monday Upper A complete with 18 sets. Tuesday’s short intervals are scheduled. No W8 running or cycling has been logged."
+      "decision_id": 546,
+      "source": "../history/adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday",
+      "note": "Monday Upper A complete with 18 sets. Delts/arms A and bike are scheduled Tuesday, short intervals Wednesday. Neither moved session has been logged."
     }
   },
   "program_amendments": [
@@ -3154,6 +3154,70 @@
       "closed_on": "2026-12-14",
       "resolution_decision_id": 544,
       "outcome_note": "Saturday lifting logged: 11/17 sets. Sunday run explicitly skipped; no replacement or makeup. Recurring schedule resumes December 14."
+    },
+    {
+      "id": "2026-12-15-rain-swap-run-and-delts-arms-a",
+      "type": "one-time-session-swap",
+      "status": "active",
+      "decision_id": 546,
+      "requested_on": "2026-12-15",
+      "recorded_at": "2026-12-15T09:35:21-05:00",
+      "instruction": "Can’t run today it’s raining all day. Shall we swap with tomorrow?",
+      "dates": [
+        "2026-12-15",
+        "2026-12-16"
+      ],
+      "range_start": "2026-12-15",
+      "range_end": "2026-12-16",
+      "normal_schedule_resumes": "2026-12-17",
+      "sessions": [
+        {
+          "scheduled_date": "2026-12-15",
+          "original_date": "2026-12-16",
+          "template_day": "Wednesday",
+          "session": "Delts/arms A + bike — moved from Wednesday",
+          "lifting_slots": [
+            "WE1",
+            "WE2",
+            "WE3",
+            "WE4"
+          ],
+          "omitted_slots": [
+            "WE5"
+          ],
+          "status": "prescribed-not-performed",
+          "preview": false,
+          "prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-546",
+          "working_sets": 10,
+          "cycling_track": "wednesday",
+          "bike_minutes": 30
+        },
+        {
+          "scheduled_date": "2026-12-16",
+          "original_date": "2026-12-15",
+          "template_day": "Tuesday",
+          "session": "Short intervals — moved from Tuesday",
+          "running_track": "tuesday",
+          "status": "prescribed-not-performed",
+          "preview": true,
+          "prescription_id": "hybrid-2026-10-26-wed-intervals-546",
+          "work_minutes": 12,
+          "format": "3x4",
+          "pace_seconds_per_mile": 395,
+          "rpe_cap": 8
+        }
+      ],
+      "one_time_omissions": [
+        {
+          "slot_id": "WE5",
+          "sets": 4,
+          "reason": "Omit the four leg-press calf sets today to keep direct calf work off the day before intervals. No makeup sets. Sunday calves stay scheduled.",
+          "status": "prescribed-omission"
+        }
+      ],
+      "selection_rule": "Follow the lift and bike with the already prescribed Wednesday intervals. Resume Upper B on Thursday, December 17.",
+      "compatibility_review": "Keep the delts and curls shy of failure following Monday Upper A. Omit the four leg-press calf sets today to keep direct calf work off the day before intervals. No makeup sets. Sunday calves stay scheduled.",
+      "source": "../history/adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday"
     }
   ],
   "manageable_week_history": [
@@ -3326,28 +3390,29 @@
   },
   "next_session_adjustment": {
     "date": "2026-12-15",
-    "decision_id": 545,
-    "effective_session": "Short intervals — preview",
-    "original_session": "Short intervals",
-    "prescription_id": "hybrid-2026-10-26-tue-intervals-545",
-    "preview": true,
-    "status": "planned-next-session-not-performed",
-    "format": "3x4",
-    "work_minutes": 12,
-    "pace_seconds_per_mile": 395,
-    "rpe_cap": 8,
-    "recovery_seconds": 180,
-    "recovery_count": 2,
+    "decision_id": 546,
+    "status": "prescribed-today-not-performed",
+    "original_session": "Tuesday intervals",
+    "effective_session": "Delts/arms A + bike — moved from Wednesday",
+    "prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-546",
+    "source": "../history/adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday",
+    "preview": false,
+    "stage": "D",
+    "working_sets": 10,
+    "omitted_slots": [
+      "WE5"
+    ],
+    "bike_minutes": 30,
+    "schedule_override_id": "2026-12-15-rain-swap-run-and-delts-arms-a",
     "recovery_basis": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 545,
-      "recorded_at": "2026-12-14T18:10:13-05:00",
+      "decision_id": 546,
+      "recorded_at": "2026-12-15T09:35:21-05:00",
       "observed": false,
-      "reason": "Ordinary recovery is assumed good under the standing instruction. Monday’s log includes no new symptom or next-day recovery report."
+      "reason": "Rain prompted the swap. Use the standing recovery assumption. No new symptom or recovery report was supplied."
     },
-    "reason": "The slowest December 9 rep beat 6:40/mi by six seconds with final RPE 8. Apply one five-second pace increase, keeping 12 work minutes. Sunday’s skip concerned the separate longer run.",
-    "source": "../history/adjustments.md#2026-12-14--log-upper-a-and-preview-tuesday"
+    "reason": "Move Wednesday lifting and cycling to Tuesday for rain. Omit the four leg-press calf sets today to keep direct calf work off the day before intervals. No makeup sets. Sunday calves stay scheduled."
   },
   "next_session_adjustment_history": [
     {
@@ -4252,6 +4317,35 @@
       "completion_session_id": "hybrid-2026-10-26-w8-mon-2026-12-14",
       "completion_decision_id": 545,
       "reported_working_sets": 18
+    },
+    {
+      "date": "2026-12-15",
+      "decision_id": 545,
+      "effective_session": "Short intervals — preview",
+      "original_session": "Short intervals",
+      "prescription_id": "hybrid-2026-10-26-tue-intervals-545",
+      "preview": true,
+      "status": "superseded-unperformed",
+      "format": "3x4",
+      "work_minutes": 12,
+      "pace_seconds_per_mile": 395,
+      "rpe_cap": 8,
+      "recovery_seconds": 180,
+      "recovery_count": 2,
+      "recovery_basis": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 545,
+        "recorded_at": "2026-12-14T18:10:13-05:00",
+        "observed": false,
+        "reason": "Ordinary recovery is assumed good under the standing instruction. Monday’s log includes no new symptom or next-day recovery report."
+      },
+      "reason": "The slowest December 9 rep beat 6:40/mi by six seconds with final RPE 8. Apply one five-second pace increase, keeping 12 work minutes. Sunday’s skip concerned the separate longer run.",
+      "source": "../history/adjustments.md#2026-12-14--log-upper-a-and-preview-tuesday",
+      "superseded_on": "2026-12-15",
+      "superseded_by": "hybrid-2026-10-26-wed-intervals-546",
+      "supersession_decision_id": 546,
+      "supersession_reason": "Move the short run one day for rain. Keep the 6:35/mi target already earned and applied in #545. Seven days since December 9, with no missed short run or additional progression."
     }
   ],
   "assessment_boundary_review": {
