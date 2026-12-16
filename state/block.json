@@ -6,7 +6,7 @@
   "start_date": "2026-10-25",
   "end_date": "2027-01-03",
   "timezone": "America/New_York",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "activation_status": "active",
   "calendar_week": "W8",
   "calendar_phase": "Build",
@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 547,
+  "last_adjustment_id": 548,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -2215,16 +2215,16 @@
     "publish_next_workout": true,
     "default_recovery": "assumed-good-unless-reported-otherwise",
     "source": "../program/readiness.md",
-    "last_generated_date": "2026-12-12",
-    "last_generated_prescription_id": "hybrid-2026-10-26-sat-intervals-541",
-    "last_generated_from_session_id": "hybrid-2026-10-26-w7-fri-2026-12-11",
+    "last_generated_date": "2026-12-16",
+    "last_generated_prescription_id": "hybrid-2026-10-26-wed-intervals-546",
+    "last_generated_from_session_id": "hybrid-2026-10-26-w8-tue-2026-12-15",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
-    "last_generation_trigger": "automatic-next-workout-after-log",
-    "last_generation_decision_id": 541,
-    "last_review_decision_id": 541,
-    "last_review_reason": "Log Friday11core sets/skippedforearms and25minbike; publish Saturday2×6return preview under the unresolved saved return review.",
-    "last_activation_date": "2026-12-10",
-    "last_activation_decision_id": 539
+    "last_generation_trigger": "explicit-current-day-activation",
+    "last_generation_decision_id": 548,
+    "last_review_decision_id": 548,
+    "last_review_reason": "Activate the Wednesday run after Tuesday’s delts, arms and rowing. Keep the December 16 prescription and Watch file unchanged.",
+    "last_activation_date": "2026-12-16",
+    "last_activation_decision_id": 548
   },
   "session_freeze_history": [
     {
@@ -3266,12 +3266,15 @@
           "session": "Short intervals — moved from Tuesday",
           "running_track": "tuesday",
           "status": "prescribed-not-performed",
-          "preview": true,
+          "preview": false,
           "prescription_id": "hybrid-2026-10-26-wed-intervals-546",
           "work_minutes": 12,
           "format": "3x4",
           "pace_seconds_per_mile": 395,
-          "rpe_cap": 8
+          "rpe_cap": 8,
+          "activation_decision_id": 548,
+          "activated_at": "2026-12-16T08:49:56-05:00",
+          "activation_source": "../history/adjustments.md#2026-12-16--activate-wednesday-intervals"
         }
       ],
       "one_time_omissions": [
@@ -3287,7 +3290,7 @@
       "selection_rule": "Follow the lift and bike with the already prescribed Wednesday intervals. Resume Upper B on Thursday, December 17.",
       "compatibility_review": "Keep the delts and curls shy of failure following Monday Upper A. Omit the four leg-press calf sets today to keep direct calf work off the day before intervals. No makeup sets. Sunday calves stay scheduled.",
       "source": "../history/adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday",
-      "last_review_decision_id": 547
+      "last_review_decision_id": 548
     }
   ],
   "manageable_week_history": [
@@ -3462,12 +3465,12 @@
     "date": "2026-12-16",
     "decision_id": 547,
     "original_decision_id": 546,
-    "status": "planned-next-session-not-performed",
+    "status": "prescribed-today-not-performed",
     "original_session": "Delts/arms A + bike",
-    "effective_session": "Short intervals — moved from Tuesday — preview",
+    "effective_session": "Short intervals — moved from Tuesday",
     "prescription_id": "hybrid-2026-10-26-wed-intervals-546",
     "source": "../history/adjustments.md#2026-12-15--log-delts-arms-and-rowing-and-preview-wednesday",
-    "preview": true,
+    "preview": false,
     "work_minutes": 12,
     "format": "3x4",
     "pace_seconds_per_mile": 395,
@@ -3478,12 +3481,15 @@
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
       "observed": false,
-      "decision_id": 547,
-      "recorded_at": "2026-12-15T19:08:19-05:00",
-      "reason": "Use the ordinary recovery assumption for Wednesday. The lifting and rowing report included no new symptom or next-day recovery observations."
+      "decision_id": 548,
+      "recorded_at": "2026-12-16T08:49:56-05:00",
+      "reason": "Assume normal recovery for today’s short intervals under the standing directive. No new symptoms or recovery data were reported."
     },
     "schedule_override_id": "2026-12-15-rain-swap-run-and-delts-arms-a",
-    "reason": "The rain swap puts the short run on Wednesday. Keep the 6:35/mi target already applied in #545 and the December 16 Watch workout issued in #546."
+    "reason": "The rain swap puts the short run on Wednesday. Keep the 6:35/mi target already applied in #545 and the December 16 Watch workout issued in #546.",
+    "activation_decision_id": 548,
+    "activated_at": "2026-12-16T08:49:56-05:00",
+    "activation_source": "../history/adjustments.md#2026-12-16--activate-wednesday-intervals"
   },
   "next_session_adjustment_history": [
     {
@@ -4460,6 +4466,33 @@
       "rowing_rpe": null,
       "cardio_actual_ref": "../history/cardio-log.md#2026-12-15--hybrid-v11-w8-tuesday-rowing-in-place-of-bike",
       "cardio_session_id": "hybrid-2026-10-26-w8-tue-2026-12-15-rowing"
+    },
+    {
+      "date": "2026-12-16",
+      "decision_id": 547,
+      "original_decision_id": 546,
+      "status": "planned-next-session-not-performed",
+      "original_session": "Delts/arms A + bike",
+      "effective_session": "Short intervals — moved from Tuesday — preview",
+      "prescription_id": "hybrid-2026-10-26-wed-intervals-546",
+      "source": "../history/adjustments.md#2026-12-15--log-delts-arms-and-rowing-and-preview-wednesday",
+      "preview": true,
+      "work_minutes": 12,
+      "format": "3x4",
+      "pace_seconds_per_mile": 395,
+      "rpe_cap": 8,
+      "recovery_seconds": 180,
+      "recovery_count": 2,
+      "recovery_basis": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "observed": false,
+        "decision_id": 547,
+        "recorded_at": "2026-12-15T19:08:19-05:00",
+        "reason": "Use the ordinary recovery assumption for Wednesday. The lifting and rowing report included no new symptom or next-day recovery observations."
+      },
+      "schedule_override_id": "2026-12-15-rain-swap-run-and-delts-arms-a",
+      "reason": "The rain swap puts the short run on Wednesday. Keep the 6:35/mi target already applied in #545 and the December 16 Watch workout issued in #546."
     }
   ],
   "assessment_boundary_review": {

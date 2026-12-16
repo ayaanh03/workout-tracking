@@ -460,11 +460,11 @@
     "next_action": {
       "decision_id": 546,
       "action": "move-unchanged-short-track-run-to-wednesday",
-      "status": "prescribed-preview",
+      "status": "prescribed-not-performed",
       "for_date": "2026-12-16",
       "scheduled_day": "Wednesday",
       "template_day": "Tuesday",
-      "preview": true,
+      "preview": false,
       "recorded_at": "2026-12-15T09:35:21-05:00",
       "prescription_id": "hybrid-2026-10-26-wed-intervals-546",
       "policy_id": "2026-11-03-pace-first",
@@ -497,10 +497,10 @@
       "recovery_basis": {
         "status": "assumed-good",
         "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-        "decision_id": 546,
-        "recorded_at": "2026-12-15T09:35:21-05:00",
         "observed": false,
-        "reason": "Rain prompted the swap. Use the standing recovery assumption. No new symptom or recovery report was supplied."
+        "decision_id": 548,
+        "recorded_at": "2026-12-16T08:49:56-05:00",
+        "reason": "Assume normal recovery for today’s short intervals under the standing directive. No new symptoms or recovery data were reported."
       },
       "mileage_check": {
         "week": "W8",
@@ -517,7 +517,10 @@
       "schedule_override_id": "2026-12-15-rain-swap-run-and-delts-arms-a",
       "new_pace_award": false,
       "new_minutes_award": false,
-      "original_application_decision_id": 545
+      "original_application_decision_id": 545,
+      "activation_decision_id": 548,
+      "activated_at": "2026-12-16T08:49:56-05:00",
+      "activation_source": "../history/adjustments.md#2026-12-16--activate-wednesday-intervals"
     },
     "pace_adjustment_history": [
       {
@@ -2775,6 +2778,68 @@
         "superseded_by": "hybrid-2026-10-26-wed-intervals-546",
         "supersession_decision_id": 546,
         "supersession_reason": "Move the short run one day for rain. Keep the 6:35/mi target already earned and applied in #545. Seven days since December 9, with no missed short run or additional progression."
+      },
+      {
+        "decision_id": 546,
+        "action": "move-unchanged-short-track-run-to-wednesday",
+        "status": "prescribed-preview",
+        "for_date": "2026-12-16",
+        "scheduled_day": "Wednesday",
+        "template_day": "Tuesday",
+        "preview": true,
+        "recorded_at": "2026-12-15T09:35:21-05:00",
+        "prescription_id": "hybrid-2026-10-26-wed-intervals-546",
+        "policy_id": "2026-11-03-pace-first",
+        "source": "../history/adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday",
+        "decision_source": "../history/adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday",
+        "source_actual": "../history/cardio-log.md#2026-12-09--hybrid-v11-w7-wednesday-intervals-moved-from-tuesday",
+        "source_session_id": "hybrid-2026-10-26-w7-wed-2026-12-09",
+        "source_prescription_id": "hybrid-2026-10-26-wed-intervals-536",
+        "route": "all-rep-measured-pace-headroom",
+        "applied": true,
+        "source_consumed": true,
+        "ordinary_progression_eligible": true,
+        "from_pace_seconds_per_mile": 400,
+        "pace_seconds_per_mile": 395,
+        "pace_step_seconds_per_mile": 5,
+        "work_minutes": 12,
+        "format": "3x4",
+        "rpe_cap": 8,
+        "recovery_seconds": 180,
+        "recovery_count": 2,
+        "warmup_seconds": 600,
+        "optional_extra_warmup_seconds": 300,
+        "cooldown_seconds": 600,
+        "total_planned_seconds": 2280,
+        "workout_file": "runs/2026-12-16.workout",
+        "work_pace_alert_seconds_per_mile": [
+          390,
+          400
+        ],
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 546,
+          "recorded_at": "2026-12-15T09:35:21-05:00",
+          "observed": false,
+          "reason": "Rain prompted the swap. Use the standing recovery assumption. No new symptom or recovery report was supplied."
+        },
+        "mileage_check": {
+          "week": "W8",
+          "estimated_complete_week_miles": 10.216765658279797,
+          "upper_complete_week_miles": 11.446153846153846,
+          "limit_miles": 15,
+          "status": "below-limit",
+          "decision_id": 546
+        },
+        "remaining_gates": [],
+        "reason": "Move the short run one day for rain. Keep the 6:35/mi target already earned and applied in #545. Seven days since December 9, with no missed short run or additional progression.",
+        "rescheduled_from": "2026-12-15",
+        "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-tue-intervals-545",
+        "schedule_override_id": "2026-12-15-rain-swap-run-and-delts-arms-a",
+        "new_pace_award": false,
+        "new_minutes_award": false,
+        "original_application_decision_id": 545
       }
     ],
     "counter_reset": {
@@ -17939,7 +18004,7 @@
       "template_day": "Tuesday",
       "prescription_id": "hybrid-2026-10-26-wed-intervals-546",
       "workout_file": "runs/2026-12-16.workout",
-      "status": "prescribed-preview",
+      "status": "prescribed-not-performed",
       "format": "3x4",
       "work_minutes": 12,
       "pace_seconds_per_mile": 395,
@@ -17957,14 +18022,17 @@
       "source": "../history/adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday",
       "source_actual": "../history/cardio-log.md#2026-12-09--hybrid-v11-w7-wednesday-intervals-moved-from-tuesday",
       "source_session_id": "hybrid-2026-10-26-w7-wed-2026-12-09",
-      "preview": true,
+      "preview": false,
       "total_planned_seconds": 2280,
       "work_pace_alert_seconds_per_mile": [
         390,
         400
       ],
       "rescheduled_from": "2026-12-15",
-      "original_application_decision_id": 545
+      "original_application_decision_id": 545,
+      "activation_decision_id": 548,
+      "activated_at": "2026-12-16T08:49:56-05:00",
+      "activation_source": "../history/adjustments.md#2026-12-16--activate-wednesday-intervals"
     },
     "saturday": {
       "date": "2026-12-19",
@@ -18561,6 +18629,83 @@
         ]
       },
       "decision_source": "../history/adjustments.md#2026-12-14--log-upper-a-and-preview-tuesday"
+    },
+    {
+      "decision_id": 546,
+      "week": "W8",
+      "range_start": "2026-12-14",
+      "range_end": "2026-12-20",
+      "confirmed_running_miles": 0,
+      "confirmed_running_work_minutes": 0,
+      "estimated_complete_week_miles": 10.216765658279797,
+      "upper_complete_week_miles": 11.446153846153846,
+      "limit_miles": 15,
+      "status": "moved-short-intervals-plus-conditional-saturday-budget",
+      "source": "../history/adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday",
+      "assumptions": "Wednesday is prescribed at 6:35/mi for 3×4. Saturday is budgeted for a possible 3×6 restoration at 7:10/mi, pending review. Both include 10 minutes each for warmup and cooldown. Count two 3-minute recoveries Wednesday and two 2-minute recoveries Saturday. Estimate easy running at 8:30/mi. The upper estimate adds five warmup minutes to each run and uses the faster alert edges of 6:30 and 7:05. Recheck actual mileage before Saturday. Planning adds no shoe mileage.",
+      "tuesday": {
+        "date": "2026-12-16",
+        "scheduled_day": "Wednesday",
+        "template_day": "Tuesday",
+        "prescription_id": "hybrid-2026-10-26-wed-intervals-546",
+        "workout_file": "runs/2026-12-16.workout",
+        "status": "prescribed-preview",
+        "format": "3x4",
+        "work_minutes": 12,
+        "pace_seconds_per_mile": 395,
+        "current_normal_pace_seconds_per_mile": 395,
+        "rpe_cap": 8,
+        "recovery_seconds": 180,
+        "recovery_count": 2,
+        "warmup_seconds": 600,
+        "optional_extra_warmup_seconds": 300,
+        "cooldown_seconds": 600,
+        "estimated_session_miles": 4.881608339538347,
+        "upper_session_miles": 5.493212669683258,
+        "source_consumed": true,
+        "applied": true,
+        "source": "../history/adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday",
+        "source_actual": "../history/cardio-log.md#2026-12-09--hybrid-v11-w7-wednesday-intervals-moved-from-tuesday",
+        "source_session_id": "hybrid-2026-10-26-w7-wed-2026-12-09",
+        "preview": true,
+        "total_planned_seconds": 2280,
+        "work_pace_alert_seconds_per_mile": [
+          390,
+          400
+        ],
+        "rescheduled_from": "2026-12-15",
+        "original_application_decision_id": 545
+      },
+      "saturday": {
+        "date": "2026-12-19",
+        "scheduled_day": "Saturday",
+        "template_day": "Saturday",
+        "legacy_track": "friday",
+        "prescription_id": null,
+        "workout_file": null,
+        "status": "conditional-normal-restoration-review-not-prescribed",
+        "format": "3x6",
+        "work_minutes": 18,
+        "pace_seconds_per_mile": 430,
+        "rpe_cap": 7,
+        "recovery_seconds": 120,
+        "recovery_count": 2,
+        "warmup_seconds": 600,
+        "optional_extra_warmup_seconds": 300,
+        "cooldown_seconds": 600,
+        "estimated_session_miles": 5.33515731874145,
+        "upper_session_miles": 5.952941176470588,
+        "last_completed_longer_run": "2026-12-06",
+        "gap_days": 13,
+        "reduced_dose_tolerance_validated": true,
+        "normal_dose_validated": false,
+        "ordinary_progression_eligible": false,
+        "pending": [
+          "Current date, recovery/symptoms and complete-week mileage review at generation.",
+          "Controlled restored normal work and reported normal next-day response before subsequent ordinary counting."
+        ]
+      },
+      "decision_source": "../history/adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday"
     }
   ]
 }
