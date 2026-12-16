@@ -766,3 +766,16 @@ Completed all **18 sets** of [Monday’s prescription](adjustments.md#2026-12-14
 | M7 | Chest-supported row | 80 lb | 12 / 12 | 2 / 2 |
 
 Both rows used 80 lb against a 75 lb prescription. The top set, back-offs and rows each reached the top of their rep ranges at RIR 2. [Decision #545](adjustments.md#2026-12-14--log-upper-a-and-preview-tuesday) records the next loads and holds.
+
+## 2026-12-15 — Hybrid v11 W8 Tuesday Delts/arms A moved from Wednesday
+
+Session `hybrid-2026-10-26-w8-tue-2026-12-15` completed all **10 sets** of [prescription #546](adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday) (`hybrid-2026-10-26-tue-delts-arms-a-546`).
+
+| Slot | Exercise | Actual load | Reps in order | RIR in order |
+|---|---|---|---|---|
+| WE1 | DB lateral raise | 35 lb | 20 / 17 / 15 / 15 | 3 / 3 / 3 / 2 |
+| WE2 | Unilateral machine preacher curl | 75 lb | 12 / 12 | 3 / 3 |
+| WE3 | Reverse pec deck | 145 lb | 20 / 20 | 3 / 2 |
+| WE4 | Rope cable hammer curl | 57.5 lb | 15 / 15 | 3 / 3 |
+
+Calves were omitted as planned before Wednesday’s intervals. The athlete [rowed for 30 minutes in Zone 2](cardio-log.md#2026-12-15--hybrid-v11-w8-tuesday-rowing-in-place-of-bike) at a 2:27 average split in place of the bike. [Decision #547](adjustments.md#2026-12-15--log-delts-arms-and-rowing-and-preview-wednesday) records three earned increases.

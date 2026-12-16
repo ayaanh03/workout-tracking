@@ -11881,25 +11881,31 @@
       },
       "pending_validation": null,
       "next_action": {
-        "decision_id": 546,
-        "action": "increase-easy-bike-by-five-minutes",
-        "status": "prescribed",
-        "for_date": "2026-12-15",
-        "scheduled_day": "Tuesday",
-        "template_day": "Wednesday",
-        "rescheduled_from": "2026-12-16",
-        "preview": false,
-        "prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-546",
-        "schedule_override_id": "2026-12-15-rain-swap-run-and-delts-arms-a",
-        "minutes": 30,
-        "calendar_ceiling_minutes": 35,
-        "last_tolerated_minutes": 25,
+        "decision_id": 547,
+        "action": "review-next-duration-from-validated-dose",
+        "status": "ready-for-next-generation-review-not-prescribed",
+        "for_date": "2026-12-23",
+        "scheduled_day": "Wednesday",
+        "minutes": 25,
+        "minutes_role": "validated-reference-not-future-prescription",
+        "calendar_ceiling_minutes": 40,
         "rpe_target": 3,
         "rpe_acceptable_range": [
           2,
           4
         ],
         "after_lifting": true,
+        "last_tolerated_minutes": 25,
+        "source": "../history/adjustments.md#2026-12-15--log-delts-arms-and-rowing-and-preview-wednesday",
+        "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08-bike",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 547,
+          "recorded_at": "2026-12-15T19:08:19-05:00",
+          "observed": false,
+          "reason": "Assume good ordinary recovery under the standing policy. Symptoms and next-day recovery were unreported."
+        },
         "equipment_settings": {
           "recorded_on": "2026-12-08",
           "recorded_at": "2026-12-08T20:51:53-05:00",
@@ -11927,24 +11933,8 @@
           },
           "note": "Seat height 11 is reported in the completed December 8 bike log, replacing 10.5. Seat position +4 and handle +3 remain the last reported values from November 20; they were not reconfirmed by this log. Seat position and height are separate labels. No units or machine identity supplied."
         },
-        "recovery_basis": {
-          "status": "assumed-good",
-          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 546,
-          "recorded_at": "2026-12-15T09:35:21-05:00",
-          "observed": false,
-          "reason": "Rain prompted the swap. Use the standing recovery assumption. No new symptom or recovery report was supplied."
-        },
-        "source": "../history/adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday",
-        "source_actual": "../history/cardio-log.md#2026-12-08--hybrid-v11-w7-tuesday-bike-moved-from-wednesday",
-        "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08-bike",
-        "reason": "The 25-minute December 8 ride was followed by successful intervals on December 9 and all 20 Upper B sets on December 10. Try five extra easy minutes in the same sequence. Review Wednesday running and Thursday lifting before treating 30 minutes as tolerated.",
-        "planned_followup": {
-          "running_date": "2026-12-16",
-          "running_prescription_id": "hybrid-2026-10-26-wed-intervals-546",
-          "lifting_date": "2026-12-17",
-          "note": "Review subsequent running and lifting after the new duration."
-        }
+        "reason": "The December 8 ride supports 25 minutes. The athlete rowed on December 15 instead of cycling. To validate 30 minutes, review running and lifting after a completed ride of that duration.",
+        "source_actual": "../history/cardio-log.md#2026-12-08--hybrid-v11-w7-tuesday-bike-moved-from-wednesday"
       },
       "validation_review": {
         "decision_id": 540,
@@ -13791,6 +13781,75 @@
             "note": "Seat height 11 is reported in the completed December 8 bike log, replacing 10.5. Seat position +4 and handle +3 remain the last reported values from November 20; they were not reconfirmed by this log. Seat position and height are separate labels. No units or machine identity supplied."
           },
           "reason": "The December8 ride now has acceptable subsequent run and lift evidence. Retain25 as the validated reference and review the next duration when Wednesday is generated; do not preserve an obsolete awaiting-Thursday gate, invent ride RPE, or automatically prescribe the35-minute calendar ceiling. No next Wednesday ride is issued here."
+        },
+        {
+          "decision_id": 546,
+          "action": "increase-easy-bike-by-five-minutes",
+          "status": "prescribed-bike-replaced-by-rowing",
+          "for_date": "2026-12-15",
+          "scheduled_day": "Tuesday",
+          "template_day": "Wednesday",
+          "rescheduled_from": "2026-12-16",
+          "preview": false,
+          "prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-546",
+          "schedule_override_id": "2026-12-15-rain-swap-run-and-delts-arms-a",
+          "minutes": 30,
+          "calendar_ceiling_minutes": 35,
+          "last_tolerated_minutes": 25,
+          "rpe_target": 3,
+          "rpe_acceptable_range": [
+            2,
+            4
+          ],
+          "after_lifting": true,
+          "equipment_settings": {
+            "recorded_on": "2026-12-08",
+            "recorded_at": "2026-12-08T20:51:53-05:00",
+            "decision_id": 537,
+            "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08-bike",
+            "equipment": null,
+            "raw_report": "Seat height 11",
+            "seat": {
+              "value": 4,
+              "confirmed": true,
+              "status": "reported-used"
+            },
+            "handle": {
+              "value": 3,
+              "confirmed": true,
+              "status": "reported-used"
+            },
+            "height": {
+              "value": 11,
+              "approximate": false,
+              "confirmed": true,
+              "status": "reported-used",
+              "reported_on": "2026-12-08",
+              "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08-bike"
+            },
+            "note": "Seat height 11 is reported in the completed December 8 bike log, replacing 10.5. Seat position +4 and handle +3 remain the last reported values from November 20; they were not reconfirmed by this log. Seat position and height are separate labels. No units or machine identity supplied."
+          },
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 546,
+            "recorded_at": "2026-12-15T09:35:21-05:00",
+            "observed": false,
+            "reason": "Rain prompted the swap. Use the standing recovery assumption. No new symptom or recovery report was supplied."
+          },
+          "source": "../history/adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday",
+          "source_actual": "../history/cardio-log.md#2026-12-08--hybrid-v11-w7-tuesday-bike-moved-from-wednesday",
+          "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08-bike",
+          "reason": "The 25-minute December 8 ride was followed by successful intervals on December 9 and all 20 Upper B sets on December 10. Try five extra easy minutes in the same sequence. Review Wednesday running and Thursday lifting before treating 30 minutes as tolerated.",
+          "planned_followup": {
+            "running_date": "2026-12-16",
+            "running_prescription_id": "hybrid-2026-10-26-wed-intervals-546",
+            "lifting_date": "2026-12-17",
+            "note": "Review subsequent running and lifting after the new duration."
+          },
+          "completion_decision_id": 547,
+          "substitution_session_id": "hybrid-2026-10-26-w8-tue-2026-12-15-rowing",
+          "substitution_source": "../history/cardio-log.md#2026-12-15--hybrid-v11-w8-tuesday-rowing-in-place-of-bike"
         }
       ],
       "pending_validation_history": [
@@ -14881,7 +14940,45 @@
           "actual_session_id": "hybrid-2026-10-26-w6-wed-2026-12-02-bike",
           "actual_source": "../history/cardio-log.md#2026-12-02--hybrid-v11-w6-wednesday-bike"
         }
-      ]
+      ],
+      "latest_endurance_substitution": {
+        "date": "2026-12-15",
+        "session_id": "hybrid-2026-10-26-w8-tue-2026-12-15-rowing",
+        "parent_lifting_session_id": "hybrid-2026-10-26-w8-tue-2026-12-15",
+        "prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-546",
+        "decision_id": 547,
+        "reported_at": "2026-12-15T19:08:19-05:00",
+        "source": "../history/cardio-log.md#2026-12-15--hybrid-v11-w8-tuesday-rowing-in-place-of-bike",
+        "scheduled_day": "Tuesday",
+        "template_day": "Wednesday",
+        "schedule_override_id": "2026-12-15-rain-swap-run-and-delts-arms-a",
+        "moved_from": "2026-12-16",
+        "prescribed_modality": "cycling",
+        "prescribed_duration_seconds": 1800,
+        "performed_modality": "rowing",
+        "raw_report": "Row 30 min Z2 2:27 avg split",
+        "duration_seconds": 1800,
+        "reported_zone": "Z2",
+        "average_pace_display": "2:27",
+        "average_pace_seconds": 147,
+        "pace_per_metres": null,
+        "rpe": null,
+        "average_heart_rate_bpm": null,
+        "distance_metres": null,
+        "elbow_response": null,
+        "lower_ab_response": null,
+        "achilles_response": null,
+        "next_day_recovery": null,
+        "recovery_decision": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 547,
+          "recorded_at": "2026-12-15T19:08:19-05:00",
+          "observed": false,
+          "reason": "Assume good ordinary recovery under the standing policy. Symptoms and next-day recovery were unreported."
+        },
+        "note": "One-time substitution after lifting. The athlete gave the average split without its reference distance. This row adds no cycling tolerance or running mileage."
+      }
     },
     "saturday": {
       "last_completed": "2026-12-11",

@@ -2051,3 +2051,22 @@ Omit the four WE5 calf sets today under the [run spacing rule](../program/schedu
 **Wednesday preview · `hybrid-2026-10-26-wed-intervals-546`**. Run 10 easy minutes, **3 × 4 minutes at 6:35/mi** with 3 minutes of easy jogging or walking between reps, then 10 easy minutes. Final rep RPE ≤8. Total 38 minutes, with up to five additional warmup minutes if needed. The [Wednesday Watch workout](../runs/2026-12-16.workout) guides current pace at 6:30–6:40/mi on work reps only.
 
 This replaces the unperformed December 15 prescription from [#545](#2026-12-14--log-upper-a-and-preview-tuesday). Retain the old export. The December 9 pace improvement was applied once in #545. Seven days between short sessions leaves the target, 12 work minutes and counters unchanged. Neither a missed run nor a new pace increase follows from the date change. The longer-run restoration remains conditional. W8 estimates stay at 10.22 miles expected and 11.45 upper, below 15. Only Monday’s 18 sets are logged in W8. No completed cycling, running, shoe mileage or lifting exposures are added.
+
+## 2026-12-15 — log delts, arms and rowing, and preview Wednesday
+
+547. [Tuesday’s lift](lifting-log.md#2026-12-15--hybrid-v11-w8-tuesday-deltsarms-a-moved-from-wednesday) completed all 10 sets in the [rain swap](#2026-12-15--rain-swap-for-tuesday-and-wednesday). Each of the four exercises received its full Stage D prescription. Compare with [December 8](lifting-log.md#2026-12-08--hybrid-v11-w7-tuesday-deltsarms-a-moved-from-wednesday) under [ordinary progression](../program/lift-progression.md#ordinary-progression).
+
+| Slot | Dec 8 reps | Dec 15 load × reps, RIR | Next delts/arms A |
+|---|---|---|---|
+| WE1 lateral raise | 15/15/15/15 | 35 × 20/17/15/15, 3/3/3/2 | Hold 35 lb. Total reps rose from 60 to 67 at the same reserve. Progression requires all four sets at 20 twice. |
+| WE2 preacher curl | 12/9 | 75 × 12/12, 3/3 | Increase from 75 lb. Both sets reached 12. Keep ≥3 RIR on the weaker arm. |
+| WE3 reverse pec deck | 20/15 | 145 × 20/20, 3/2 | Increase from 145 lb. Both sets reached 20 with reserve. First-set RIR changed from 2 to 3, so start a new comparison. |
+| WE4 hammer curl | 12/12 | 57.5 × 15/15, 3/3 | Increase from 57.5 lb. Both sets reached 15 at 3 RIR. |
+
+Each increase is the smallest available step that preserves the rep floor and prescribed RIR, subject to elbow comfort on curls. The three increases remain unused and apply only to delts/arms A. WE5 remains at four sets of 380 lb when next scheduled if comfortable. The planned omission before intervals adds no calf exposure or makeup work.
+
+[Rowing](cardio-log.md#2026-12-15--hybrid-v11-w8-tuesday-rowing-in-place-of-bike) replaced cycling for this session. W8 now has two completed sessions, 28 lifting sets, 30 minutes of Zone 2 rowing at a 2:27 average split, and no cycling or running. The [validated bike duration](../program/endurance.md#cycling) stays at 25 minutes.
+
+**Wednesday, December 16 preview** · `hybrid-2026-10-26-wed-intervals-546`. Assume normal recovery under the [standing directive](../program/readiness.md). No new local symptom or recovery observations were reported. Keep the [Watch workout](../runs/2026-12-16.workout) from #546. Run 10 minutes easy, **3 × 4 minutes at 6:35/mi** with 3 minutes of easy jogging or walking between reps, then 10 minutes easy. Final rep RPE ≤8. Total 38 minutes plus up to 5 optional warmup minutes.
+
+[December 9](cardio-log.md#2026-12-09--hybrid-v11-w7-wednesday-intervals-moved-from-tuesday) earned one [5 s/mi increase](../program/run-progression.md#choose-the-next-normal-prescription) from 6:40 at unchanged volume. [Decision #545](#2026-12-14--log-upper-a-and-preview-tuesday) already applied it. The W8 mileage forecast remains 10.22 miles expected and 11.45 upper, including Saturday’s conditional longer run. No running or shoe mileage is added.

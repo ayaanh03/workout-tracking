@@ -660,3 +660,11 @@ Friday December 11's **25-minute bike** now has partial Saturday lifting (11/17 
 On [December 9](#2026-12-09--hybrid-v11-w7-wednesday-intervals-moved-from-tuesday), all three four-minute reps beat 6:40/mi. The slowest was 6:34, with final RPE 8 and no extra rest. Using assumed good ordinary recovery, the six-second margin earns one five-second step. The two consecutive successful sessions do not add another step. The new target starts with zero hits and misses. December 13’s skip stays on the separate longer-run record.
 
 This is a preview. The W8 estimate includes Tuesday and a conditional Saturday restoration, with 10.22 miles expected and 11.45 miles at the upper estimate. No completed run or shoe mileage was added.
+
+## 2026-12-15 — Hybrid v11 W8 Tuesday rowing in place of bike
+
+After all 10 sets of delts/arms A, the athlete reported **“Row 30 min Z2 2:27 avg split”**. The split’s reference distance, total distance, numeric RPE and heart rate were unreported. Rowing session `hybrid-2026-10-26-w8-tue-2026-12-15-rowing` belongs to `hybrid-2026-10-26-w8-tue-2026-12-15`.
+
+[Decision #546](adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday) prescribed 30 minutes of cycling at RPE 3 (acceptable 2–4) after the moved Wednesday lift under `hybrid-2026-10-26-tue-delts-arms-a-546`. This one-time substitution leaves the [December 8 ride](#2026-12-08--hybrid-v11-w7-tuesday-bike-moved-from-wednesday) as the last ride on this track. Under [cycling progression](../program/endurance.md#cycling), **25 minutes remains validated**. The 30-minute bike trial was unperformed.
+
+[Decision #547](adjustments.md#2026-12-15--log-delts-arms-and-rowing-and-preview-wednesday) keeps the December 16 intervals as a preview. Ordinary recovery is assumed good. Symptoms and next-day recovery were unreported. Rowing adds no running or shoe mileage.
