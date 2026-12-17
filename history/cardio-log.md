@@ -668,3 +668,23 @@ After all 10 sets of delts/arms A, the athlete reported **“Row 30 min Z2 2:27 
 [Decision #546](adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday) prescribed 30 minutes of cycling at RPE 3 (acceptable 2–4) after the moved Wednesday lift under `hybrid-2026-10-26-tue-delts-arms-a-546`. This one-time substitution leaves the [December 8 ride](#2026-12-08--hybrid-v11-w7-tuesday-bike-moved-from-wednesday) as the last ride on this track. Under [cycling progression](../program/endurance.md#cycling), **25 minutes remains validated**. The 30-minute bike trial was unperformed.
 
 [Decision #547](adjustments.md#2026-12-15--log-delts-arms-and-rowing-and-preview-wednesday) keeps the December 16 intervals as a preview. Ordinary recovery is assumed good. Symptoms and next-day recovery were unreported. Rowing adds no running or shoe mileage.
+
+## 2026-12-16 — Hybrid v11 W8 Wednesday intervals moved from Tuesday
+
+Session `hybrid-2026-10-26-w8-wed-2026-12-16` completed [prescription #546](adjustments.md#2026-12-15--rain-swap-for-tuesday-and-wednesday) under the [Wednesday activation](adjustments.md#2026-12-16--activate-wednesday-intervals). The [Watch workout](../runs/2026-12-16.workout) for `hybrid-2026-10-26-wed-intervals-546` prescribed 10 minutes easy, **3 × 4 minutes at 6:35/mi** with 3 minutes easy between reps, then 10 minutes easy. Final RPE cap 8.
+
+| Segment | Time | Watch distance | Logged pace/mi | RPE | Avg HR | Avg W | Cadence |
+|---|---|---|---|---|---|---|---|
+| Warmup | 10:00 | 1.04 mi | 9:34 | — | 150 | 200 | 174 |
+| Work 1 | 4:00 | 0.60 mi | 6:35 | 8 | 179 | 295 | 190 |
+| Recovery 1 | 3:00 | 0.25 mi | 11:34 | — | 171 | 172 | 167 |
+| Work 2 | 4:00 | 0.60 mi | 6:35 | 8 | 179 | 297 | 189 |
+| Recovery 2 | 3:00 | 0.24 mi | 12:01 | — | 173 | 162 | 165 |
+| Work 3 | 4:00 | 0.60 mi | 6:35 | 8 | 181 | 290 | 191 |
+| Cooldown | 5:03 | 0.37 mi | 13:37 | — | 170 | 151 | 160 |
+
+The athlete corrected all three work paces to **6:35/mi** due to GPS tracking issues. The original Watch readings of 6:40, 6:35 and 6:38/mi also fell within the allowed pace range. The athlete reported **RPE 8/8/8** for the reps. The Watch showed 7 for the session overall.
+
+The Watch recorded **3.73 miles** in 33:03 of workout time and 34:38 elapsed. The athlete confirmed all 1:35 of pauses occurred outside the interval block. All 12 work minutes and both recoveries were complete. The athlete shortened the cooldown to 5:03, within the [5–10 minute allowance](../program/endurance.md). The summary gives 8:51/mi, 167 bpm, 220 W and 176 spm on average. The rounded segment distances sum to 3.70 miles. The [Evo SL](../state/shoes.json) total uses the summary distance once, bringing 44.12 to **47.85 tracked miles**.
+
+[Decision #549](adjustments.md#2026-12-16--log-wednesday-intervals-and-preview-thursday) records the **first hit at 6:35/mi** under the [ordinary recovery assumption](../program/readiness.md). Hold 3 × 4 minutes at 6:35/mi. The corrected paces establish no faster margin, final RPE 8 leaves no room to add work, and a second matching hit is still needed for a [pace increase](../program/run-progression.md#choose-the-next-normal-prescription) by that route.

@@ -2078,3 +2078,26 @@ Each increase is the smallest available step that preserves the rep floor and pr
 **Today** · 10 minutes easy, **3 × 4 minutes at 6:35/mi** with 3 minutes of easy jogging or walking between reps only, then 10 minutes easy. Final rep RPE ≤8. Total 38 minutes, plus up to 5 optional warmup minutes. Work alerts cover 6:30–6:40/mi.
 
 [December 9](cardio-log.md#2026-12-09--hybrid-v11-w7-wednesday-intervals-moved-from-tuesday) was 6:34, 6:21 and 6:24/mi at RPE 7/8/8 with both planned recoveries. The slowest rep beat 6:40 by 6 seconds per mile. [Decision #545](#2026-12-14--log-upper-a-and-preview-tuesday) already applied the [5 s/mi increase](../program/run-progression.md#choose-the-next-normal-prescription) at unchanged volume. Seven days since the last short run leaves the normal dose in place. The longer run still has its own return review. Including Saturday’s conditional run, W8 projects 10.22 miles with an upper estimate of 11.45, below 15. No completion, mileage or further progression recorded.
+
+## 2026-12-16 — log Wednesday intervals and preview Thursday
+
+549. [Wednesday’s run](cardio-log.md#2026-12-16--hybrid-v11-w8-wednesday-intervals-moved-from-tuesday) completed the [rain swap](#2026-12-16--activate-wednesday-intervals) under `hybrid-2026-10-26-wed-intervals-546`. The athlete corrected all three 4-minute reps to **6:35/mi** due to GPS issues, with **RPE 8/8/8**. The Watch readings of 6:40, 6:35 and 6:38 also pass the 6:40 cutoff. Both 3-minute recoveries were complete. The athlete confirmed all 1:35 of pauses occurred outside the interval block. The 5:03 cooldown falls within the [5–10 minute range](../program/endurance.md).
+
+**First hit at 6:35/mi** under the [standing recovery assumption](../program/readiness.md). The previous increase from 6:40 was applied once in [#545](#2026-12-14--log-upper-a-and-preview-tuesday). The corrected paces show no faster margin. Final RPE 8 meets the cap but exceeds the thresholds for a comfortable hit (6) and an extra rep (7). [Hold 3 × 4 at 6:35/mi](../program/run-progression.md#choose-the-next-normal-prescription) for the next short run, pending weekly review. A second comparable hit can earn 6:30/mi.
+
+The summary’s 3.73 miles bring the Evo SL to 47.85 miles. W8 now projects 9.07 miles, up to 9.68 including Saturday’s conditional longer run. That run still needs its separate [return review](../program/run-return.md).
+
+**Thursday December 17 · [Upper B](../program/thursday.md) preview · 20 working sets** · `hybrid-2026-10-26-thu-upper-b-549`. Resume the regular schedule. Apply [December 10 results](lifting-log.md#2026-12-10--hybrid-v11-w7-thursday-upper-b) under [independent progression](../program/lift-progression.md#ordinary-progression).
+
+| Exercise | Load | Sets × reps | RIR | Rest | December 10 evidence and decision |
+|---|---|---|---|---|---|
+| Incline barbell bench | 142.5 lb | 3×6–8 | 2–3 | 3 min | 140 × 8/8/8 at 3/3/2 earned an increase |
+| Unilateral machine preacher curl | 75 lb | 2×8–12 per arm | ≥3 | 2 min | 8/8 at 3/3. Tuesday’s increase applies only to delts/arms A |
+| DB lateral raise | 35 lb | 4×12–20 | 1–2, final 0–1 | 2 min | 13/13/13/13 at 2/2/2/1. Need 4×20 twice |
+| Pull-up | BW + 10 lb | 2×6–12 | 2 | 2–3 min | 12/9 at 2/2. Second set below 12 |
+| Cable pushdown | 30 lb | 3×10–15 | ≥3 | 2 min | 30/30/32.5 × 15 at 3 RIR. Keep the [30 lb hold](../program/lift-progression.md#pushdown-rebuild-from-november-27) |
+| Seated cable row | 125 lb | 2×8–12 | 2 | 2–3 min | 122.5 × 12/12 at 2/2 earned an increase |
+| Decline crunch | BW | 2×10–15 | ≥3 | 2 min | 15/15 at 3/3. Added weight still requires an ab review |
+| Straight-arm cable pulldown | 50 lb | 2×10–15 | 1–2 | 2 min | 12/10 at 2/1. Neither set reached 15 |
+
+Use the smallest available increase for incline and seated row. If it prevents reaching the rep floor at the target RIR, keep the previous load. No new symptom clearance or Thursday completion is inferred.
