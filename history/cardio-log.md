@@ -688,3 +688,13 @@ The athlete corrected all three work paces to **6:35/mi** due to GPS tracking is
 The Watch recorded **3.73 miles** in 33:03 of workout time and 34:38 elapsed. The athlete confirmed all 1:35 of pauses occurred outside the interval block. All 12 work minutes and both recoveries were complete. The athlete shortened the cooldown to 5:03, within the [5–10 minute allowance](../program/endurance.md). The summary gives 8:51/mi, 167 bpm, 220 W and 176 spm on average. The rounded segment distances sum to 3.70 miles. The [Evo SL](../state/shoes.json) total uses the summary distance once, bringing 44.12 to **47.85 tracked miles**.
 
 [Decision #549](adjustments.md#2026-12-16--log-wednesday-intervals-and-preview-thursday) records the **first hit at 6:35/mi** under the [ordinary recovery assumption](../program/readiness.md). Hold 3 × 4 minutes at 6:35/mi. The corrected paces establish no faster margin, final RPE 8 leaves no room to add work, and a second matching hit is still needed for a [pace increase](../program/run-progression.md#choose-the-next-normal-prescription) by that route.
+
+## 2026-12-18 — Hybrid v11 W8 Friday bike skipped
+
+The athlete had no time for the 30-minute bike trial after [Friday’s lift](lifting-log.md#2026-12-18--hybrid-v11-w8-friday-deltsarms-b). [Friday’s prescription](adjustments.md#2026-12-18--activate-friday-delts-and-arms-b) called for RPE 3. No ride occurred. The [December 11 ride](#2026-12-11--hybrid-v11-w7-friday-bike) remains the last completed Friday ride at 25 minutes. No makeup minutes.
+
+## 2026-12-19 — preview W8 Saturday longer intervals
+
+[Decision #553](adjustments.md#2026-12-18--log-friday-and-preview-saturday) issues `hybrid-2026-10-26-sat-intervals-553`. Run 10 easy minutes, **3 × 6 minutes at 7:10/mi** with two 2-minute easy jog or walk recoveries between reps, then 10 easy minutes. Total 42 minutes, plus up to five optional warmup minutes. Start no faster than 7:10/mi and slow as needed for final RPE ≤7. [Watch workout](../runs/2026-12-19.workout) with work-only alerts at 7:05–7:15/mi.
+
+This restores the normal dose after the [December 6 reduced run](#2026-12-06--hybrid-v11-w6-sunday-return-run), [confirmed recovery](#2026-12-12--december-6-return-check-and-sunday-restoration-preview) and [December 13 skip](#2026-12-13--hybrid-v11-w7-sunday-run-skipped). The session checks tolerance. Controlled completion and reported normal next-day recovery are required before later runs can earn progression.

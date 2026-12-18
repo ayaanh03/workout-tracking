@@ -796,3 +796,18 @@ Completed all **20 working sets** of [prescription #549](adjustments.md#2026-12-
 | T8 | Straight-arm cable pulldown | 50 lb | 50 lb | 13 / 13 | 2 / 1 |
 
 Both heavier loads met the rep and RIR targets on every set. Preacher curls reached the top of the range on both sets. See [decision #551](adjustments.md#2026-12-17--log-upper-b-and-preview-friday) for the next weights.
+
+## 2026-12-18 — Hybrid v11 W8 Friday Delts/arms B
+
+Session `hybrid-2026-10-26-w8-fri-2026-12-18` completed **13 of 15 sets** from [prescription #551](adjustments.md#2026-12-17--log-upper-b-and-preview-friday), [activated Friday](adjustments.md#2026-12-18--activate-friday-delts-and-arms-b) as `hybrid-2026-10-26-fri-delts-arms-b-551`.
+
+| Slot | Exercise | Prescribed | Actual | Reps in order | RIR in order |
+|---|---|---|---|---|---|
+| S1 | DB lateral raise | 35 lb | 35 lb | 16 / 16 / 16 / 18 | 2 / 2 / 2 / 0 |
+| S2 | Incline DB curl | 30 lb | 30 lb | 10 / 11 | 1 / 0 |
+| S3 | Cable pushdown | 30 lb | 30 lb | 15 / 15 / 15 | 3 / 3 / 3 |
+| S4 | Reverse pec deck | 145 lb | Skipped, machine unavailable | — | — |
+| S5 | Cable reverse curl | 27.5 lb | 27.5 / 35 lb | 15 / 15 | 6 / 4 |
+| S6 | Cable wrist curl | 27.5 lb | 35 / 35 lb | 15 / 15 | 4 / 4 |
+
+Both forearm exercises had two completed sets for the first time. Elbow response was unreported. [Cycling was skipped for time](cardio-log.md#2026-12-18--hybrid-v11-w8-friday-bike-skipped). [Decision #553](adjustments.md#2026-12-18--log-friday-and-preview-saturday) records the next targets.
