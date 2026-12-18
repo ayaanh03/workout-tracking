@@ -2101,3 +2101,9 @@ The summary’s 3.73 miles bring the Evo SL to 47.85 miles. W8 now projects 9.07
 | Straight-arm cable pulldown | 50 lb | 2×10–15 | 1–2 | 2 min | 12/10 at 2/1. Neither set reached 15 |
 
 Use the smallest available increase for incline and seated row. If it prevents reaching the rep floor at the target RIR, keep the previous load. No new symptom clearance or Thursday completion is inferred.
+
+## 2026-12-17 — activate Thursday Upper B
+
+550. The rain swap is complete. Resume the regular Thursday schedule and activate the [20-set Upper B prescription from #549](#2026-12-16--log-wednesday-intervals-and-preview-thursday) unchanged under `hybrid-2026-10-26-thu-upper-b-549`. Assume normal recovery under the [standing directive](../program/readiness.md). No new symptoms or performance were reported.
+
+On [December 10](lifting-log.md#2026-12-10--hybrid-v11-w7-thursday-upper-b), incline bench reached 140 lb × 8/8/8 at 3/3/2 RIR and seated row reached 122.5 lb × 12/12 at 2/2 RIR. Both [earned increases](../program/lift-progression.md#ordinary-progression) are already in the preview at 142.5 and 125 lb respectively. Keep Thursday preacher curls at 75 lb, pushdowns at 30 lb and crunches at bodyweight for at most two sets, all with at least 3 RIR. No additional progression or completion recorded.

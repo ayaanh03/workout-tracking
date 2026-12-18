@@ -6,7 +6,7 @@
   "start_date": "2026-10-25",
   "end_date": "2027-01-03",
   "timezone": "America/New_York",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "activation_status": "active",
   "calendar_week": "W8",
   "calendar_phase": "Build",
@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 549,
+  "last_adjustment_id": 550,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -2163,9 +2163,9 @@
       "known_cycling_seconds": 0,
       "manageable": null,
       "status": "partial-week",
-      "decision_id": 549,
-      "source": "../history/adjustments.md#2026-12-16--log-wednesday-intervals-and-preview-thursday",
-      "note": "Monday and Tuesday totaled 28 lifting sets and 30 minutes of rowing. Wednesday added 3.73 miles with 12 work minutes. First short run hit at 6:35/mi. Thursday Upper B is a preview.",
+      "decision_id": 550,
+      "source": "../history/adjustments.md#2026-12-17--activate-thursday-upper-b",
+      "note": "Monday and Tuesday totaled 28 lifting sets and 30 minutes of rowing. Wednesday added 3.73 miles with 12 work minutes. First short run hit at 6:35/mi. Thursday Upper B is scheduled for today.",
       "known_rowing_minutes": 30,
       "known_rowing_seconds": 1800
     }
@@ -2277,12 +2277,12 @@
     "last_generated_prescription_id": "hybrid-2026-10-26-thu-upper-b-549",
     "last_generated_from_session_id": "hybrid-2026-10-26-w8-wed-2026-12-16",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
-    "last_generation_trigger": "automatic-next-workout-after-log",
-    "last_generation_decision_id": 549,
-    "last_review_decision_id": 549,
-    "last_review_reason": "Log all three December 16 reps at the athlete-corrected 6:35/mi and prepare Upper B after the rain swap.",
-    "last_activation_date": "2026-12-16",
-    "last_activation_decision_id": 548
+    "last_generation_trigger": "explicit-current-day-activation",
+    "last_generation_decision_id": 550,
+    "last_review_decision_id": 550,
+    "last_review_reason": "Activate the 20-set Upper B preview with the two increases already applied from December 10.",
+    "last_activation_date": "2026-12-17",
+    "last_activation_decision_id": 550
   },
   "session_freeze_history": [
     {
@@ -3528,23 +3528,26 @@
   "next_session_adjustment": {
     "date": "2026-12-17",
     "decision_id": 549,
-    "status": "planned-next-session-not-performed",
+    "status": "prescribed-today-not-performed",
     "original_session": "Upper B",
-    "effective_session": "Upper B — preview",
+    "effective_session": "Upper B",
     "prescription_id": "hybrid-2026-10-26-thu-upper-b-549",
     "source": "../history/adjustments.md#2026-12-16--log-wednesday-intervals-and-preview-thursday",
-    "preview": true,
+    "preview": false,
     "stage": "D",
     "working_sets": 20,
     "recovery_basis": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 549,
-      "recorded_at": "2026-12-16T22:08:38-05:00",
+      "decision_id": 550,
+      "recorded_at": "2026-12-17T19:14:24-05:00",
       "observed": false,
-      "reason": "Assume good ordinary recovery for run classification and Thursday planning. No next-day or local symptom response was reported."
+      "reason": "Use the standing assumption of normal recovery for Thursday. No change in recovery or local symptoms was reported."
     },
-    "reason": "After the rain swap, resume Thursday Upper B. The December 10 incline bench and seated row reached the top of their ranges across all sets. Keep the other loads and the elbow, triceps and ab limits."
+    "reason": "After the rain swap, resume Thursday Upper B. The December 10 incline bench and seated row reached the top of their ranges across all sets. Keep the other loads and the elbow, triceps and ab limits.",
+    "activation_decision_id": 550,
+    "activated_at": "2026-12-17T19:14:24-05:00",
+    "activation_source": "../history/adjustments.md#2026-12-17--activate-thursday-upper-b"
   },
   "next_session_adjustment_history": [
     {
@@ -4582,6 +4585,27 @@
       "completion_session_id": "hybrid-2026-10-26-w8-wed-2026-12-16",
       "actual_ref": "../history/cardio-log.md#2026-12-16--hybrid-v11-w8-wednesday-intervals-moved-from-tuesday",
       "distance_miles": 3.73
+    },
+    {
+      "date": "2026-12-17",
+      "decision_id": 549,
+      "status": "planned-next-session-not-performed",
+      "original_session": "Upper B",
+      "effective_session": "Upper B — preview",
+      "prescription_id": "hybrid-2026-10-26-thu-upper-b-549",
+      "source": "../history/adjustments.md#2026-12-16--log-wednesday-intervals-and-preview-thursday",
+      "preview": true,
+      "stage": "D",
+      "working_sets": 20,
+      "recovery_basis": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 549,
+        "recorded_at": "2026-12-16T22:08:38-05:00",
+        "observed": false,
+        "reason": "Assume good ordinary recovery for run classification and Thursday planning. No next-day or local symptom response was reported."
+      },
+      "reason": "After the rain swap, resume Thursday Upper B. The December 10 incline bench and seated row reached the top of their ranges across all sets. Keep the other loads and the elbow, triceps and ab limits."
     }
   ],
   "assessment_boundary_review": {
