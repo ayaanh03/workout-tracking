@@ -779,3 +779,20 @@ Session `hybrid-2026-10-26-w8-tue-2026-12-15` completed all **10 sets** of [pres
 | WE4 | Rope cable hammer curl | 57.5 lb | 15 / 15 | 3 / 3 |
 
 Calves were omitted as planned before Wednesday’s intervals. The athlete [rowed for 30 minutes in Zone 2](cardio-log.md#2026-12-15--hybrid-v11-w8-tuesday-rowing-in-place-of-bike) at a 2:27 average split in place of the bike. [Decision #547](adjustments.md#2026-12-15--log-delts-arms-and-rowing-and-preview-wednesday) records three earned increases.
+
+## 2026-12-17 — Hybrid v11 W8 Thursday Upper B
+
+Completed all **20 working sets** of [prescription #549](adjustments.md#2026-12-16--log-wednesday-intervals-and-preview-thursday), [activated today](adjustments.md#2026-12-17--activate-thursday-upper-b). Session `hybrid-2026-10-26-w8-thu-2026-12-17` used prescription `hybrid-2026-10-26-thu-upper-b-549`.
+
+| Slot | Exercise | Prescribed | Actual | Reps in order | RIR in order |
+|---|---|---|---|---|---|
+| T1 | Incline barbell bench | 142.5 lb | 145 lb | 6 / 6 / 6 | 3 / 2 / 2 |
+| T2 | Unilateral machine preacher curl | 75 lb | 75 lb | 12 / 12 | 3 / 3 |
+| T3 | DB lateral raise | 35 lb | 35 lb | 15 / 15 / 14 / 14 | 2 / 2 / 2 / 1 |
+| T4 | Pull-up | BW + 10 lb | BW + 10 lb | 12 / 10 | 2 / 2 |
+| T5 | Cable pushdown | 30 lb | 30 lb | 15 / 15 / 15 | 3 / 3 / 3 |
+| T6 | Seated cable row | 125 lb | 140 lb | 10 / 8 | 2 / 2 |
+| T7 | Decline crunch | BW | BW | 15 / 15 | 3 / 3 |
+| T8 | Straight-arm cable pulldown | 50 lb | 50 lb | 13 / 13 | 2 / 1 |
+
+Both heavier loads met the rep and RIR targets on every set. Preacher curls reached the top of the range on both sets. See [decision #551](adjustments.md#2026-12-17--log-upper-b-and-preview-friday) for the next weights.

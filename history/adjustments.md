@@ -2107,3 +2107,29 @@ Use the smallest available increase for incline and seated row. If it prevents r
 550. The rain swap is complete. Resume the regular Thursday schedule and activate the [20-set Upper B prescription from #549](#2026-12-16--log-wednesday-intervals-and-preview-thursday) unchanged under `hybrid-2026-10-26-thu-upper-b-549`. Assume normal recovery under the [standing directive](../program/readiness.md). No new symptoms or performance were reported.
 
 On [December 10](lifting-log.md#2026-12-10--hybrid-v11-w7-thursday-upper-b), incline bench reached 140 lb × 8/8/8 at 3/3/2 RIR and seated row reached 122.5 lb × 12/12 at 2/2 RIR. Both [earned increases](../program/lift-progression.md#ordinary-progression) are already in the preview at 142.5 and 125 lb respectively. Keep Thursday preacher curls at 75 lb, pushdowns at 30 lb and crunches at bodyweight for at most two sets, all with at least 3 RIR. No additional progression or completion recorded.
+
+## 2026-12-17 — log Upper B and preview Friday
+
+551. [Thursday Upper B](lifting-log.md#2026-12-17--hybrid-v11-w8-thursday-upper-b) completed all 20 sets. Compare with [December 10](lifting-log.md#2026-12-10--hybrid-v11-w7-thursday-upper-b) using [independent lift progression](../program/lift-progression.md#ordinary-progression). [Normal recovery is assumed](../program/readiness.md). No site-specific response was reported.
+
+- **Incline bench and seated row** both exceeded their prescribed loads. Hold bench at 145 lb after 6/6/6 at 3/2/2 RIR and rows at 140 lb after 10/8 at 2 RIR. Build toward 8/8/8 and 12/12 at the new loads. The December 10 increases were applied in #549.
+- **Thursday preacher curls** improved from 8/8 to 12/12 at 75 lb and 3 RIR. Use the smallest available increase that permits at least 8 per arm with ≥3 RIR and comfortable elbows. This is independent of Tuesday’s increase.
+- Laterals rose from 52 to 58 reps at 35 lb, pull-ups from 21 to 22 at BW + 10 lb and straight-arm pulldowns from 22 to 26 at 50 lb. Each still has sets below the rep ceiling. Hold all three loads.
+- Pushdowns reached 3×15 at 30 lb and crunches reached 2×15 at bodyweight, all at 3 RIR. Keep the [30 lb hold](../program/lift-progression.md#pushdown-rebuild-from-november-27) and two-set bodyweight restriction. Neither earns a load increase.
+
+**Friday, December 18 · [Delts/arms B](../program/saturday.md) + bike · preview** · `hybrid-2026-10-26-fri-delts-arms-b-551`. Complete 15 lifting sets with 2 minutes between sets. Use [December 11 results](lifting-log.md#2026-12-11--hybrid-v11-w7-friday-deltsarms-b) and the [saved forearm review](#2026-12-03--forearm-review-and-two-set-prescription).
+
+| Exercise | Load | Sets × reps | RIR | Reason |
+|---|---|---|---|---|
+| DB lateral raise | 35 lb | 4×12–20 | 1–2, final 0–1 | 18/15/15/15. Need 4×20 twice |
+| Incline DB curl | 30 lb | 2×8–12 | 1–2, final 0–1 | 10/10. Build toward 12/12 |
+| Cable pushdown | 30 lb | 3×10–15 | ≥3 | 15/15/15 at 3 RIR. Hold remains active |
+| Reverse pec deck | 145 lb | 2×12–20 | 1–2 | 150×12 then 145×14. Build both sets at 145 |
+| Cable reverse curl | 27.5 lb | 2×15 | ≥4 | Last performed as one set of 15 |
+| Cable wrist curl | 27.5 lb | 2×15 | ≥4 | Last performed as one set of 20 |
+
+Both forearm exercises were last performed [November 20](lifting-log.md#2026-11-20--hybrid-v11-w4-friday-deltsarms-b) and skipped the last three Fridays. The December 3 elbow review permits two sets each. Keep the conservative effort limit for the first two-set session and omit aggravating work.
+
+**Bike after lifting** for 30 easy minutes, target RPE 3 (acceptable 2–4). Seat +4, handle +3, height 11. After the [December 11 ride](cardio-log.md#2026-12-11--hybrid-v11-w7-friday-bike) of 25 minutes at 115 W in Zone 2, Saturday legs were partial and Sunday’s run was skipped. The [next completed run](cardio-log.md#2026-12-16--hybrid-v11-w8-wednesday-intervals-moved-from-tuesday) met the targets and Thursday’s full lift met every rep and effort floor. That supports a five-minute trial under [cycling progression](../program/endurance.md#cycling). Keep 25 minutes as the validated duration until the subsequent run and lift support 30.
+
+W8 now has four completed sessions, 48 lifting sets, 30 minutes of rowing and 3.73 running miles. No Friday work is logged. Saturday’s longer run remains subject to its separate return review.
