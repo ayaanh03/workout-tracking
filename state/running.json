@@ -15727,12 +15727,12 @@
       "next_action": {
         "decision_id": 551,
         "action": "increase-duration-by-five-minutes",
-        "status": "prescribed-preview",
+        "status": "prescribed-not-performed",
         "for_date": "2026-12-18",
         "scheduled_day": "Friday",
         "template_day": "Saturday",
         "legacy_track": "saturday",
-        "preview": true,
+        "preview": false,
         "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-551",
         "minutes": 30,
         "calendar_ceiling_minutes": 35,
@@ -15773,10 +15773,10 @@
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 551,
-          "recorded_at": "2026-12-17T20:30:59-05:00",
+          "decision_id": 552,
+          "recorded_at": "2026-12-18T09:54:41-05:00",
           "observed": false,
-          "reason": "Assume normal recovery for ordinary progression and Friday planning. The athlete reported no new recovery or local symptom observations."
+          "reason": "Assume normal recovery for Friday under the standing directive. No new symptom or recovery report was supplied."
         },
         "source": "../history/adjustments.md#2026-12-17--log-upper-b-and-preview-friday",
         "decision_source": "../history/adjustments.md#2026-12-17--log-upper-b-and-preview-friday",
@@ -15787,7 +15787,10 @@
           "running_date": "2026-12-19",
           "lifting_date": "2026-12-20",
           "note": "Review actual subsequent running and lifting after the 30-minute trial. Saturday remains conditional."
-        }
+        },
+        "activation_decision_id": 552,
+        "activated_at": "2026-12-18T09:54:41-05:00",
+        "activation_source": "../history/adjustments.md#2026-12-18--activate-friday-delts-and-arms-b"
       },
       "validation_review": {
         "decision_id": 551,
@@ -17536,6 +17539,71 @@
             }
           ],
           "duration_increase_earned": false
+        },
+        {
+          "decision_id": 551,
+          "action": "increase-duration-by-five-minutes",
+          "status": "prescribed-preview",
+          "for_date": "2026-12-18",
+          "scheduled_day": "Friday",
+          "template_day": "Saturday",
+          "legacy_track": "saturday",
+          "preview": true,
+          "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-551",
+          "minutes": 30,
+          "calendar_ceiling_minutes": 35,
+          "last_tolerated_minutes": 25,
+          "rpe_target": 3,
+          "rpe_acceptable_range": [
+            2,
+            4
+          ],
+          "after_lifting": true,
+          "equipment_settings": {
+            "recorded_on": "2026-12-08",
+            "recorded_at": "2026-12-08T20:51:53-05:00",
+            "decision_id": 537,
+            "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08-bike",
+            "equipment": null,
+            "raw_report": "Seat height 11",
+            "seat": {
+              "value": 4,
+              "confirmed": true,
+              "status": "reported-used"
+            },
+            "handle": {
+              "value": 3,
+              "confirmed": true,
+              "status": "reported-used"
+            },
+            "height": {
+              "value": 11,
+              "approximate": false,
+              "confirmed": true,
+              "status": "reported-used",
+              "reported_on": "2026-12-08",
+              "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08-bike"
+            },
+            "note": "Seat height 11 is reported in the completed December 8 bike log, replacing 10.5. Seat position +4 and handle +3 remain the last reported values from November 20; they were not reconfirmed by this log. Seat position and height are separate labels. No units or machine identity supplied."
+          },
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 551,
+            "recorded_at": "2026-12-17T20:30:59-05:00",
+            "observed": false,
+            "reason": "Assume normal recovery for ordinary progression and Friday planning. The athlete reported no new recovery or local symptom observations."
+          },
+          "source": "../history/adjustments.md#2026-12-17--log-upper-b-and-preview-friday",
+          "decision_source": "../history/adjustments.md#2026-12-17--log-upper-b-and-preview-friday",
+          "source_actual": "../history/cardio-log.md#2026-12-11--hybrid-v11-w7-friday-bike",
+          "source_session_id": "hybrid-2026-10-26-w7-fri-2026-12-11-bike",
+          "reason": "The December 12 lift was partial and the December 13 run was skipped. The next completed intervals on December 16 met the pace and effort limits, and all 20 Upper B sets on December 17 met their rep and RIR floors. That supports trying 30 easy minutes after the December 11 ride of 25 minutes. Recheck the following run and lift before treating 30 minutes as tolerated.",
+          "planned_followup": {
+            "running_date": "2026-12-19",
+            "lifting_date": "2026-12-20",
+            "note": "Review actual subsequent running and lifting after the 30-minute trial. Saturday remains conditional."
+          }
         }
       ],
       "latest_endurance_substitution": {

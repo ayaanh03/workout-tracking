@@ -6,7 +6,7 @@
   "start_date": "2026-10-25",
   "end_date": "2027-01-03",
   "timezone": "America/New_York",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "activation_status": "active",
   "calendar_week": "W8",
   "calendar_phase": "Build",
@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 551,
+  "last_adjustment_id": 552,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -2191,9 +2191,9 @@
       "known_cycling_seconds": 0,
       "manageable": null,
       "status": "partial-week",
-      "decision_id": 551,
-      "source": "../history/adjustments.md#2026-12-17--log-upper-b-and-preview-friday",
-      "note": "Monday 18 sets, Tuesday 10 plus 30 minutes of rowing, Wednesday 3.73 miles with 12 work minutes, Thursday 20 sets. Friday’s lift and cycling are a preview.",
+      "decision_id": 552,
+      "source": "../history/adjustments.md#2026-12-18--activate-friday-delts-and-arms-b",
+      "note": "Through Thursday, 48 lifting sets, 30 minutes of rowing and 3.73 running miles are logged. Friday’s 15 sets and 30-minute ride are scheduled today.",
       "known_rowing_minutes": 30,
       "known_rowing_seconds": 1800
     }
@@ -2305,12 +2305,12 @@
     "last_generated_prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-551",
     "last_generated_from_session_id": "hybrid-2026-10-26-w8-thu-2026-12-17",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
-    "last_generation_trigger": "automatic-next-workout-after-log",
-    "last_generation_decision_id": 551,
-    "last_review_decision_id": 551,
-    "last_review_reason": "Thursday Upper B completed. Resume the regular Friday lift with 11 core sets and four forearm sets. The December 11 ride was followed by a completed short run and full Upper B session this week. Try 30 easy minutes after lifting.",
-    "last_activation_date": "2026-12-17",
-    "last_activation_decision_id": 550
+    "last_generation_trigger": "explicit-current-day-activation",
+    "last_generation_decision_id": 552,
+    "last_review_decision_id": 552,
+    "last_review_reason": "Activate Friday’s 15 lifting sets and 30-minute bike trial unchanged.",
+    "last_activation_date": "2026-12-18",
+    "last_activation_decision_id": 552
   },
   "session_freeze_history": [
     {
@@ -3556,24 +3556,27 @@
   "next_session_adjustment": {
     "date": "2026-12-18",
     "decision_id": 551,
-    "status": "planned-next-session-not-performed",
+    "status": "prescribed-today-not-performed",
     "original_session": "Delts/arms B + bike",
-    "effective_session": "Delts/arms B + bike — preview",
+    "effective_session": "Delts/arms B + bike",
     "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-551",
     "source": "../history/adjustments.md#2026-12-17--log-upper-b-and-preview-friday",
-    "preview": true,
+    "preview": false,
     "stage": "D",
     "working_sets": 15,
     "bike_minutes": 30,
     "recovery_basis": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 551,
-      "recorded_at": "2026-12-17T20:30:59-05:00",
+      "decision_id": 552,
+      "recorded_at": "2026-12-18T09:54:41-05:00",
       "observed": false,
-      "reason": "Assume normal recovery for ordinary progression and Friday planning. The athlete reported no new recovery or local symptom observations."
+      "reason": "Assume normal recovery for Friday under the standing directive. No new symptom or recovery report was supplied."
     },
-    "reason": "Resume the regular Friday lift with 11 core sets and four forearm sets. The December 11 ride was followed by a completed short run and full Upper B session this week. Try 30 easy minutes after lifting."
+    "reason": "Resume the regular Friday lift with 11 core sets and four forearm sets. The December 11 ride was followed by a completed short run and full Upper B session this week. Try 30 easy minutes after lifting.",
+    "activation_decision_id": 552,
+    "activated_at": "2026-12-18T09:54:41-05:00",
+    "activation_source": "../history/adjustments.md#2026-12-18--activate-friday-delts-and-arms-b"
   },
   "next_session_adjustment_history": [
     {
@@ -4660,6 +4663,28 @@
       "completion_decision_id": 551,
       "reported_working_sets": 20,
       "actual_ref": "../history/lifting-log.md#2026-12-17--hybrid-v11-w8-thursday-upper-b"
+    },
+    {
+      "date": "2026-12-18",
+      "decision_id": 551,
+      "status": "planned-next-session-not-performed",
+      "original_session": "Delts/arms B + bike",
+      "effective_session": "Delts/arms B + bike — preview",
+      "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-551",
+      "source": "../history/adjustments.md#2026-12-17--log-upper-b-and-preview-friday",
+      "preview": true,
+      "stage": "D",
+      "working_sets": 15,
+      "bike_minutes": 30,
+      "recovery_basis": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 551,
+        "recorded_at": "2026-12-17T20:30:59-05:00",
+        "observed": false,
+        "reason": "Assume normal recovery for ordinary progression and Friday planning. The athlete reported no new recovery or local symptom observations."
+      },
+      "reason": "Resume the regular Friday lift with 11 core sets and four forearm sets. The December 11 ride was followed by a completed short run and full Upper B session this week. Try 30 easy minutes after lifting."
     }
   ],
   "assessment_boundary_review": {

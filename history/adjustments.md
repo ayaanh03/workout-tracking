@@ -2133,3 +2133,9 @@ Both forearm exercises were last performed [November 20](lifting-log.md#2026-11-
 **Bike after lifting** for 30 easy minutes, target RPE 3 (acceptable 2–4). Seat +4, handle +3, height 11. After the [December 11 ride](cardio-log.md#2026-12-11--hybrid-v11-w7-friday-bike) of 25 minutes at 115 W in Zone 2, Saturday legs were partial and Sunday’s run was skipped. The [next completed run](cardio-log.md#2026-12-16--hybrid-v11-w8-wednesday-intervals-moved-from-tuesday) met the targets and Thursday’s full lift met every rep and effort floor. That supports a five-minute trial under [cycling progression](../program/endurance.md#cycling). Keep 25 minutes as the validated duration until the subsequent run and lift support 30.
 
 W8 now has four completed sessions, 48 lifting sets, 30 minutes of rowing and 3.73 running miles. No Friday work is logged. Saturday’s longer run remains subject to its separate return review.
+
+## 2026-12-18 — activate Friday delts and arms B
+
+552. Activate [Friday’s prescription from #551](#2026-12-17--log-upper-b-and-preview-friday) unchanged under `hybrid-2026-10-26-fri-delts-arms-b-551`. Assume [normal recovery](../program/readiness.md). Complete 15 sets with two minutes of rest. Keep pushdowns at 30 lb with ≥3 RIR. The [forearm review](#2026-12-03--forearm-review-and-two-set-prescription) allows two sets of 15 each at 27.5 lb with ≥4 RIR.
+
+After lifting, try 30 easy minutes on the bike at RPE 3 (acceptable 2–4), seat +4, handle +3, height 11. The [December 16 intervals](cardio-log.md#2026-12-16--hybrid-v11-w8-wednesday-intervals-moved-from-tuesday) and [December 17 Upper B](lifting-log.md#2026-12-17--hybrid-v11-w8-thursday-upper-b) support this [five-minute increase](../program/endurance.md#cycling). Keep 25 minutes as the validated duration pending the ride and subsequent run and lift. Today’s work remains unperformed.
