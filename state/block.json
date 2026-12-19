@@ -6,7 +6,7 @@
   "start_date": "2026-10-25",
   "end_date": "2027-01-03",
   "timezone": "America/New_York",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "activation_status": "active",
   "calendar_week": "W8",
   "calendar_phase": "Build",
@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 553,
+  "last_adjustment_id": 554,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -2263,9 +2263,9 @@
       "known_cycling_seconds": 0,
       "manageable": null,
       "status": "partial-week",
-      "decision_id": 553,
-      "source": "../history/adjustments.md#2026-12-18--log-friday-and-preview-saturday",
-      "note": "Through Friday, 61 lifting sets, 30 minutes of rowing and 3.73 miles of running. Friday’s 13 sets include four forearm sets. The pec deck was unavailable and cycling was skipped for time. Saturday is a preview.",
+      "decision_id": 554,
+      "source": "../history/adjustments.md#2026-12-19--swap-legs-and-longer-intervals",
+      "note": "Through Friday, 61 lifting sets, 30 minutes of rowing and 3.73 running miles. Legs are scheduled Saturday and the longer intervals Sunday. Both remain unperformed.",
       "known_rowing_minutes": 30,
       "known_rowing_seconds": 1800
     }
@@ -2374,15 +2374,15 @@
     "default_recovery": "assumed-good-unless-reported-otherwise",
     "source": "../program/readiness.md",
     "last_generated_date": "2026-12-19",
-    "last_generated_prescription_id": "hybrid-2026-10-26-sat-intervals-553",
+    "last_generated_prescription_id": "hybrid-2026-10-26-sat-legs-554",
     "last_generated_from_session_id": "hybrid-2026-10-26-w8-fri-2026-12-18",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
-    "last_generation_trigger": "automatic-next-workout-after-log",
-    "last_generation_decision_id": 553,
-    "last_review_decision_id": 553,
-    "last_review_reason": "Log Friday delts and arms, record the two omissions and preview Saturday’s longer run.",
-    "last_activation_date": "2026-12-18",
-    "last_activation_decision_id": 552
+    "last_generation_trigger": "explicit-one-time-schedule-swap",
+    "last_generation_decision_id": 554,
+    "last_review_decision_id": 554,
+    "last_review_reason": "Train legs Saturday, then show the Sunday run after logging. Resume Upper A Monday, December 21.",
+    "last_activation_date": "2026-12-19",
+    "last_activation_decision_id": 554
   },
   "session_freeze_history": [
     {
@@ -3455,6 +3455,52 @@
       "last_review_decision_id": 549,
       "completion_decision_id": 549,
       "completed_on": "2026-12-16"
+    },
+    {
+      "id": "2026-12-19-swap-legs-and-run",
+      "type": "one-time-session-swap",
+      "status": "active",
+      "decision_id": 554,
+      "requested_on": "2026-12-19",
+      "recorded_at": "2026-12-19T11:42:04-05:00",
+      "instruction": "I’ll run tomorrow. Swap leg day to today",
+      "dates": [
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "range_start": "2026-12-19",
+      "range_end": "2026-12-20",
+      "normal_schedule_resumes": "2026-12-21",
+      "source": "../history/adjustments.md#2026-12-19--swap-legs-and-longer-intervals",
+      "one_time_omissions": [],
+      "sessions": [
+        {
+          "scheduled_date": "2026-12-19",
+          "original_date": "2026-12-20",
+          "template_day": "Sunday",
+          "session": "Legs, bodyweight abs + calves — moved from Sunday",
+          "prescription_id": "hybrid-2026-10-26-sat-legs-554",
+          "working_sets": 17,
+          "preview": false,
+          "status": "prescribed-not-performed"
+        },
+        {
+          "scheduled_date": "2026-12-20",
+          "original_date": "2026-12-19",
+          "template_day": "Saturday",
+          "session": "Longer intervals — return to 3 × 6 — moved from Saturday",
+          "prescription_id": "hybrid-2026-10-26-sun-intervals-554",
+          "running_track": "friday",
+          "format": "3x6",
+          "work_minutes": 18,
+          "pace_seconds_per_mile": 430,
+          "rpe_cap": 7,
+          "preview": true,
+          "status": "prescribed-not-performed"
+        }
+      ],
+      "selection_rule": "Train legs Saturday, then show the Sunday run after logging. Resume Upper A Monday, December 21.",
+      "compatibility_review": "This one-time swap puts the longer run the day after legs and calves. Shorten or skip the hard work if leg fatigue interferes, Achilles symptoms worsen or pain changes your gait."
     }
   ],
   "manageable_week_history": [
@@ -3627,30 +3673,25 @@
   },
   "next_session_adjustment": {
     "date": "2026-12-19",
-    "decision_id": 553,
-    "status": "planned-next-session-not-performed",
+    "decision_id": 554,
+    "effective_session": "Legs, bodyweight abs + calves — moved from Sunday",
     "original_session": "Longer intervals",
-    "effective_session": "Longer intervals — return to 3 × 6 — preview",
-    "prescription_id": "hybrid-2026-10-26-sat-intervals-553",
-    "source": "../history/adjustments.md#2026-12-18--log-friday-and-preview-saturday",
-    "preview": true,
-    "work_minutes": 18,
-    "format": "3x6",
-    "pace_seconds_per_mile": 430,
-    "rpe_cap": 7,
-    "recovery_seconds": 120,
-    "recovery_count": 2,
-    "ordinary_progression_eligible": false,
-    "workout_file": "runs/2026-12-19.workout",
+    "prescription_id": "hybrid-2026-10-26-sat-legs-554",
+    "preview": false,
+    "status": "planned-current-session-not-performed",
+    "working_sets": 17,
+    "schedule_override_id": "2026-12-19-swap-legs-and-run",
+    "reason": "Train legs Saturday, then show the Sunday run after logging. Resume Upper A Monday, December 21.",
     "recovery_basis": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 553,
-      "recorded_at": "2026-12-18T18:27:32-05:00",
+      "decision_id": 554,
+      "recorded_at": "2026-12-19T11:42:04-05:00",
       "observed": false,
-      "reason": "Assume normal recovery for Saturday planning. The pec deck was unavailable and time prevented cycling. No local response or next-day recovery was reported."
+      "for_date": "2026-12-19",
+      "reason": "Assume normal recovery for the requested swap. No new symptom response was reported. Keep the current ab, calf and run limits."
     },
-    "reason": "December 6’s reduced 2 × 6 run was controlled at RPE 7/7 with normal recovery reported. December 13 was skipped. The 13-day gap to December 19 permits the saved 3 × 6 at 7:10/mi with no pace increase."
+    "source": "../history/adjustments.md#2026-12-19--swap-legs-and-longer-intervals"
   },
   "next_session_adjustment_history": [
     {
@@ -4819,6 +4860,37 @@
       "cycling_duration_seconds": 0,
       "completion_session_id": "hybrid-2026-10-26-w8-fri-2026-12-18",
       "completion_decision_id": 553
+    },
+    {
+      "date": "2026-12-19",
+      "decision_id": 553,
+      "status": "superseded-unperformed",
+      "original_session": "Longer intervals",
+      "effective_session": "Longer intervals — return to 3 × 6 — preview",
+      "prescription_id": "hybrid-2026-10-26-sat-intervals-553",
+      "source": "../history/adjustments.md#2026-12-18--log-friday-and-preview-saturday",
+      "preview": true,
+      "work_minutes": 18,
+      "format": "3x6",
+      "pace_seconds_per_mile": 430,
+      "rpe_cap": 7,
+      "recovery_seconds": 120,
+      "recovery_count": 2,
+      "ordinary_progression_eligible": false,
+      "workout_file": "runs/2026-12-19.workout",
+      "recovery_basis": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 553,
+        "recorded_at": "2026-12-18T18:27:32-05:00",
+        "observed": false,
+        "reason": "Assume normal recovery for Saturday planning. The pec deck was unavailable and time prevented cycling. No local response or next-day recovery was reported."
+      },
+      "reason": "December 6’s reduced 2 × 6 run was controlled at RPE 7/7 with normal recovery reported. December 13 was skipped. The 13-day gap to December 19 permits the saved 3 × 6 at 7:10/mi with no pace increase.",
+      "superseded_on": "2026-12-19",
+      "superseded_by_decision_id": 554,
+      "superseded_by_prescription_id": "hybrid-2026-10-26-sun-intervals-554",
+      "reason_superseded": "Moved to Sunday at the athlete’s request. Work and pace unchanged."
     }
   ],
   "assessment_boundary_review": {

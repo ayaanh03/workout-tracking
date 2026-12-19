@@ -698,3 +698,9 @@ The athlete had no time for the 30-minute bike trial after [Friday’s lift](lif
 [Decision #553](adjustments.md#2026-12-18--log-friday-and-preview-saturday) issues `hybrid-2026-10-26-sat-intervals-553`. Run 10 easy minutes, **3 × 6 minutes at 7:10/mi** with two 2-minute easy jog or walk recoveries between reps, then 10 easy minutes. Total 42 minutes, plus up to five optional warmup minutes. Start no faster than 7:10/mi and slow as needed for final RPE ≤7. [Watch workout](../runs/2026-12-19.workout) with work-only alerts at 7:05–7:15/mi.
 
 This restores the normal dose after the [December 6 reduced run](#2026-12-06--hybrid-v11-w6-sunday-return-run), [confirmed recovery](#2026-12-12--december-6-return-check-and-sunday-restoration-preview) and [December 13 skip](#2026-12-13--hybrid-v11-w7-sunday-run-skipped). The session checks tolerance. Controlled completion and reported normal next-day recovery are required before later runs can earn progression.
+
+## 2026-12-20 — preview W8 Sunday longer intervals moved from Saturday
+
+[Decision #554](adjustments.md#2026-12-19--swap-legs-and-longer-intervals) moves the [December 19 preview](#2026-12-19--preview-w8-saturday-longer-intervals) to December 20. Use `hybrid-2026-10-26-sun-intervals-554` and the [Sunday Watch file](../runs/2026-12-20.workout). The date change adds no missed run, mileage or progression credit.
+
+If legs and Achilles are comfortable, run 10 minutes easy, 3 × 6 minutes at 7:10/mi with 2 minutes easy between reps, then 10 easy minutes. Total 42 minutes. Start no faster than 7:10/mi and slow as needed for RPE ≤7. The 14-day gap from December 6 permits the planned return to three reps. Check full completion and reported normal recovery the next day.

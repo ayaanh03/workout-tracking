@@ -1,80 +1,162 @@
 {
-  "generatedAt": "2026-12-18T18:27:32-05:00",
+  "generatedAt": "2026-12-19T11:42:04-05:00",
   "blockId": "hybrid-2026-10-26",
-  "prescriptionId": "hybrid-2026-10-26-sat-intervals-553",
+  "prescriptionId": "hybrid-2026-10-26-sat-legs-554",
   "date": "2026-12-19",
   "day": "Sat",
   "week": "W8",
   "phase": "Hybrid v11 — Stage D / normal build",
-  "preview": true,
-  "sessionName": "Longer intervals — return to 3 × 6 — preview",
+  "preview": false,
+  "sessionName": "Legs, bodyweight abs + calves — moved from Sunday",
   "why": [
-    "You completed 2 × 6 minutes on December 6 and confirmed normal next-day recovery. After the December 13 skip, the 13-day gap still allows a return to three reps.",
-    "Assuming normal recovery, repeat your usual longer intervals at 7:10/mi. This run checks whether that workload is comfortable enough to resume progression."
+    "You moved legs to Saturday and the longer run to Sunday for this weekend. Normal recovery is assumed.",
+    "December 12 back extensions reached 12/12 at 4 RIR, earning a small increase. Leg curls and extensions use December 5 results because you skipped them last week."
   ],
-  "intro": [],
-  "lift": null,
-  "cardio": {
-    "workout": "3 × 6 min at 7:10/mi. Jog or walk easily for 2 min between reps only. Total 42 min before any extra warmup.",
-    "warmup": "10 min easy running. Add up to 5 min if needed.",
-    "cooldown": "10 min easy jog or walk.",
-    "targets": {
-      "pace": "Start no faster than 7:10/mi. Watch alerts at 7:05–7:15/mi on work reps only.",
-      "rpe": "Final rep ≤7/10. Slow down as needed."
-    },
-    "flags": [
-      "Shorten or skip if pain changes your gait, tendon symptoms worsen, or you feel ill or unusually fatigued."
+  "intro": [
+    "Keep crunches at bodyweight and calf raises comfortable. If leg fatigue or Achilles symptoms interfere tomorrow, shorten or skip the intervals."
+  ],
+  "lift": {
+    "table": [
+      {
+        "slotId": "L1",
+        "exercise": "Decline crunch — bodyweight",
+        "setsReps": "2×10–15",
+        "load": "BW",
+        "rir": "≥3",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "L2",
+        "exercise": "Leg-press calf raise",
+        "setsReps": "4×10–15",
+        "load": "380 lb",
+        "rir": "1–2",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "L3",
+        "exercise": "Hack squat",
+        "setsReps": "3×6–10",
+        "load": "135 lb",
+        "rir": "2",
+        "rest": "2–3 min"
+      },
+      {
+        "slotId": "L4",
+        "exercise": "Seated leg curl",
+        "setsReps": "3×8–12",
+        "load": "115 lb",
+        "rir": "2",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "L5",
+        "exercise": "Leg extension",
+        "setsReps": "3×10–15",
+        "load": "140 lb starting",
+        "rir": "1–2",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "L6",
+        "exercise": "45-degree back extension",
+        "setsReps": "2×8–12",
+        "load": "Smallest available increment above 35 lb",
+        "rir": "2",
+        "rest": "2 min"
+      }
     ],
-    "workoutFile": "runs/2026-12-19.workout"
+    "lastWeek": {
+      "label": "December 12 for abs, calves, hack squat and back extensions · December 5 for leg curls and extensions",
+      "table": [
+        {
+          "slotId": "L1",
+          "exercise": "Decline crunch — bodyweight",
+          "load": "BW",
+          "reps": "15/15",
+          "rir": "5/5"
+        },
+        {
+          "slotId": "L2",
+          "exercise": "Leg-press calf raise",
+          "load": "380 lb",
+          "reps": "12/10/10/11",
+          "rir": "2/1/1/1"
+        },
+        {
+          "slotId": "L3",
+          "exercise": "Hack squat",
+          "load": "135 lb",
+          "reps": "10/9/8",
+          "rir": "2/2/2"
+        },
+        {
+          "slotId": "L4",
+          "exercise": "Seated leg curl",
+          "load": "115 lb",
+          "reps": "12/12/10",
+          "rir": "3/2/2"
+        },
+        {
+          "slotId": "L5",
+          "exercise": "Leg extension",
+          "load": "130/135/140 lb",
+          "reps": "20/15/15",
+          "rir": "3/3/2"
+        },
+        {
+          "slotId": "L6",
+          "exercise": "45-degree back extension",
+          "load": "35 lb",
+          "reps": "12/12",
+          "rir": "4/4"
+        }
+      ]
+    }
   },
+  "cardio": null,
   "adaptation": [
     {
-      "exercise": "Saturday longer intervals",
-      "previous": "Dec 6 · 2 × 6 min at 6:45 and 6:44/mi, RPE 7/7. Pauses were outside the work block. Normal next-day recovery confirmed.",
-      "decision": "Restore 3 × 6 min at 7:10/mi. Keep RPE ≤7.",
-      "reason": "The shorter return run earned one more rep. This session earns no pace increase. Complete it under control and report normal next-day recovery before later runs can count."
+      "exercise": "Decline crunch — bodyweight",
+      "previous": "Dec 12 · BW × 15/15, RIR 5/5.",
+      "decision": "Keep two sets of bodyweight crunches.",
+      "reason": "Keep bodyweight only, at most two sets and at least 3 RIR until the ab loading review."
     },
     {
-      "exercise": "DB lateral raise",
-      "previous": "Dec 18 · 35 lb × 16/16/16/18, RIR 2/2/2/0.",
-      "decision": "Hold 35 lb for four sets.",
-      "reason": "Total reps increased from 63 to 66 at the same RIR. The first set fell from 18 to 16, still above the fixed 15-rep reference. Increase after two Friday sessions with all four sets at 20."
+      "exercise": "Leg-press calf raise",
+      "previous": "Dec 12 · 380 lb × 12/10/10/11, RIR 2/1/1/1.",
+      "decision": "Hold 380 lb for four sets.",
+      "reason": "The first set held at 12, but the four sets still need to reach 15. Use only if the Achilles is comfortable."
     },
     {
-      "exercise": "Incline DB curl",
-      "previous": "Dec 18 · 30 lb × 10/11, RIR 1/0.",
-      "decision": "Hold 30 lb for two sets.",
-      "reason": "The last set improved from 10 to 11 at the same RIR. Both sets must reach 12 before increasing."
+      "exercise": "Hack squat",
+      "previous": "Dec 12 · 135 lb × 10/9/8, RIR 2/2/2.",
+      "decision": "Hold 135 lb for three sets.",
+      "reason": "Total reps rose from 24 to 27 at 2 RIR. Build toward 10/10/10 before increasing."
     },
     {
-      "exercise": "Cable pushdown",
-      "previous": "Dec 18 · 30 lb × 15/15/15, RIR 3/3/3.",
-      "decision": "Keep 30 lb at ≥3 RIR.",
-      "reason": "All three sets reached 15 again. The November 30 hold remains active, so no increase is banked."
+      "exercise": "Seated leg curl",
+      "previous": "Dec 5 · 115 lb × 12/12/10, RIR 3/2/2.",
+      "decision": "Keep 115 lb.",
+      "reason": "Skipped December 12. The last set on December 5 was two reps short of 12. Do the usual three sets."
     },
     {
-      "exercise": "Reverse pec deck",
-      "previous": "Dec 18 · Skipped because the machine was unavailable.",
-      "decision": "Use 145 lb for two sets when available.",
-      "reason": "The last Friday attempt used 150 × 12 and 145 × 14 at 1 RIR each on December 11. No makeup sets."
+      "exercise": "Leg extension",
+      "previous": "Dec 5 · 130/135/140 lb × 20/15/15, RIR 3/3/2.",
+      "decision": "Start at 140 lb for three sets.",
+      "reason": "Skipped December 12. Only one set at 140 lb is established. Reduce if needed to get 10 reps at 1–2 RIR."
     },
     {
-      "exercise": "Cable reverse curl",
-      "previous": "Dec 18 · 27.5/35 lb × 15/15, RIR 6/4.",
-      "decision": "Repeat 27.5 then 35 lb for 15 each at ≥4 RIR if comfortable.",
-      "reason": "Both sets met the cautious target, but only the second used 35 lb. Keep the same loads while monitoring elbow response."
+      "exercise": "45-degree back extension",
+      "previous": "Dec 12 · 35 lb × 12/12, RIR 4/4.",
+      "decision": "Increase from 35 lb for two sets.",
+      "reason": "Both sets reached 12 with 4 RIR. Use the smallest available step above 35 lb. If it prevents 8 reps at 2 RIR, keep 35 lb."
     },
     {
-      "exercise": "Cable wrist curl",
-      "previous": "Dec 18 · 35 lb × 15/15, RIR 4/4.",
-      "decision": "Keep 35 lb for 2×15 at ≥4 RIR if comfortable.",
-      "reason": "Both sets met the cautious target at 35 lb. The ordinary increase requires two qualifying sessions at 20 reps per set."
-    },
-    {
-      "exercise": "Friday cycling",
-      "previous": "Dec 18 · Skipped the planned 30-minute ride for lack of time.",
-      "decision": "Keep 25 minutes as the last confirmed duration.",
-      "reason": "The 30-minute trial is still untested. No makeup ride."
+      "exercise": "Sunday longer intervals",
+      "previous": "Dec 6 · 2 × 6 min at 6:45 and 6:44/mi, RPE 7/7. Normal recovery confirmed. Dec 13 skipped.",
+      "decision": "Dec 20 · 3 × 6 min at 7:10/mi, RPE ≤7 if recovered.",
+      "reason": "A 14-day gap allows the planned return to three reps. Controlled completion and normal next-day recovery are required before future runs earn progression."
     }
   ],
   "currentLoads": [
@@ -272,42 +354,42 @@
       "exercise": "L1 — Decline crunch — bodyweight",
       "load": "BW",
       "lastVerified": "2026-12-12",
-      "note": "December 12: BW×15/15 at RIR 5/5 versus December 5 RIR 3/3. Both sets reach the ceiling with more reserve, but keep bodyweight only, maximum two sets and ≥3 RIR. First-set effort changed 3→5, so establish a new restricted-substitute performance reference rather than a matched-effort comparison. No added-load or baseline hanging-raise clearance; original-site response remains unreported."
+      "note": "Dec 12 · BW × 15/15, RIR 5/5. Keep two sets of bodyweight crunches. Keep bodyweight only, at most two sets and at least 3 RIR until the ab loading review."
     },
     {
       "slotId": "L2",
       "exercise": "L2 — Leg-press calf raise",
       "load": "380 lb",
       "lastVerified": "2026-12-12",
-      "note": "December 12: 380×12/10/10/11 at RIR 2/1/1/1. Hold 380 lb because not all four sets reach 15. First set remains 12 at RIR 2, matching December 5 and the fixed November 23 anchor. Total reps fall 49→43 and later sets decline, with set two also using less reserve; this does not meet the persistent first-set decline rule. Preserve the fixed reference and Achilles-comfort condition."
+      "note": "Dec 12 · 380 lb × 12/10/10/11, RIR 2/1/1/1. Hold 380 lb for four sets. The first set held at 12, but the four sets still need to reach 15. Use only if the Achilles is comfortable."
     },
     {
       "slotId": "L3",
       "exercise": "L3 — Hack squat",
       "load": "135 lb",
       "lastVerified": "2026-12-12",
-      "note": "December 12: 135×10/9/8 at RIR 2/2/2 versus December 5 8/8/8 at RIR 2. First set improves 8→10 and total reps 24→27 at matched reserve. Hold 135 lb until all three sets reach ten; retain the fixed November 23 first-set anchor. No load increase or plateau is established."
+      "note": "Dec 12 · 135 lb × 10/9/8, RIR 2/2/2. Hold 135 lb for three sets. Total reps rose from 24 to 27 at 2 RIR. Build toward 10/10/10 before increasing."
     },
     {
       "slotId": "L4",
       "exercise": "L4 — Seated leg curl",
       "load": "115 lb",
       "lastVerified": "2026-12-05",
-      "note": "December 12 seated leg curls were explicitly skipped: zero performed sets and no new exposure, qualification or anchor. Preserve December 5 actuals 115×12/12/10 at RIR 3/2/2 and the existing first-set reference. Keep 115 lb for the next matching 3×8–12 at 2 RIR; the final set has not reached 12. No makeup or permanent omission."
+      "note": "Dec 5 · 115 lb × 12/12/10, RIR 3/2/2. Keep 115 lb. Skipped December 12. The last set on December 5 was two reps short of 12. Do the usual three sets."
     },
     {
       "slotId": "L5",
       "exercise": "L5 — Leg extension",
       "load": "140 lb starting",
       "lastVerified": "2026-12-05",
-      "note": "December 12 leg extensions were explicitly skipped: zero performed sets and no new exposure, qualification or full-dose validation. Preserve December 5 mixed actuals 130×20 at RIR 3, 135×15 at RIR 3 and 140×15 at RIR 2. Keep 140 lb as the next starting calibration for 3×10–15 at 1–2 RIR; only one set is established there. Reduce if later sets cannot meet ten with intended reserve, stop at 15 even if easy, and do not reuse prior credit."
+      "note": "Dec 5 · 130/135/140 lb × 20/15/15, RIR 3/3/2. Start at 140 lb for three sets. Skipped December 12. Only one set at 140 lb is established. Reduce if needed to get 10 reps at 1–2 RIR."
     },
     {
       "slotId": "L6",
       "exercise": "L6 — 45-degree back extension",
-      "load": "35 lb completed; smallest available increase earned, not yet prescribed",
+      "load": "35 lb completed · smallest available increase prescribed",
       "lastVerified": "2026-12-12",
-      "note": "December 12: 35×12/12 at RIR 4/4 completes both prescribed normal-D sets at the ceiling with more than the intended 2 RIR. Establish 35 lb and earn one fresh smallest-available-increment award for the next matching generation. The unchanged full L6 dose qualifies independently of skipped curls/extensions. December 5 credit was consumed once by #542; this new December 12 source remains unused. Exact next increment is unreported. Changed load requires a new 35 lb first-set reference; no old-load plateau comparison."
+      "note": "Dec 12 · 35 lb × 12/12, RIR 4/4. Increase from 35 lb for two sets. Both sets reached 12 with 4 RIR. Use the smallest available step above 35 lb. If it prevents 8 reps at 2 RIR, keep 35 lb."
     }
   ]
 }

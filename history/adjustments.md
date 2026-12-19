@@ -2153,3 +2153,26 @@ After lifting, try 30 easy minutes on the bike at RPE 3 (acceptable 2–4), seat
 **Saturday, December 19 · longer intervals preview** · `hybrid-2026-10-26-sat-intervals-553`. [Normal recovery is assumed](../program/readiness.md) for planning. The [December 6 return check](cardio-log.md#2026-12-12--december-6-return-check-and-sunday-restoration-preview) confirmed 2 × 6 at 6:45 and 6:44/mi, RPE 7/7, uninterrupted work and normal next-day recovery. December 13 was skipped. The 13-day gap permits [restoring one level](../program/run-return.md#missed-work-illness-and-return) to the usual 3 × 6 at 7:10/mi. No pace increase or ordinary credit. Controlled completion and reported normal next-day recovery are required before later longer runs count.
 
 Run 10 minutes easy, **3 × 6 minutes at 7:10/mi**, with 2 minutes of easy jogging or walking between reps, then 10 minutes easy. Total 42 minutes plus up to 5 optional warmup minutes. Start no faster than 7:10 and slow as needed for final RPE ≤7. The [Watch file](../runs/2026-12-19.workout) uses 7:05–7:15/mi alerts during work only. Wednesday’s 3.73 miles and Saturday’s estimate bring the [week](../program/endurance.md#running-mileage-ceiling) to 9.07 miles expected and 9.68 upper, below 15. No planned mileage added to shoes.
+
+## 2026-12-19 — swap legs and longer intervals
+
+554. Move [Sunday’s leg session](../program/sunday.md) to Saturday, December 19 and the [planned longer run](#2026-12-18--log-friday-and-preview-saturday) to Sunday, December 20. This is a one-time exception to the [spacing rule](../program/schedule.md#constraints-that-affect-selection) at the athlete’s request. Resume the usual schedule Monday, December 21. Assume [normal recovery](../program/readiness.md) for planning. Check the response to legs before the run.
+
+**Saturday · 17 working sets** · `hybrid-2026-10-26-sat-legs-554`. Follow [independent progression](../program/lift-progression.md#ordinary-progression) using [December 12](lifting-log.md#2026-12-12--hybrid-v11-w7-saturday-legs-moved-from-sunday) and [December 5](lifting-log.md#2026-12-05--hybrid-v11-w6-saturday-legs-moved-from-sunday) for the two skipped lifts.
+
+| Exercise | Load | Sets × reps | RIR | Rest | Previous result and decision |
+|---|---|---|---|---|---|
+| Decline crunch | BW | 2×10–15 | ≥3 | 2 min | 15/15 at 5 RIR. Keep the two-set bodyweight limit |
+| Leg-press calf raise | 380 lb | 4×10–15 | 1–2 | 2 min | 12/10/10/11. Hold if comfortable |
+| Hack squat | 135 lb | 3×6–10 | 2 | 2–3 min | 10/9/8. Build toward 10/10/10 |
+| Seated leg curl | 115 lb | 3×8–12 | 2 | 2 min | Dec 5 · 12/12/10. Hold for three sets |
+| Leg extension | 140 lb starting | 3×10–15 | 1–2 | 2 min | Dec 5 · 130/135/140 × 20/15/15. Only one set at 140. Reduce if needed to reach 10 reps at 1–2 RIR |
+| 45-degree back extension | Smallest step above 35 lb | 2×8–12 | 2 | 2 min | 35 × 12/12 at 4 RIR earned one increase. Keep 35 if the next load prevents 8 reps at 2 RIR |
+
+Apply the December 12 back extension increase once. The exact increment remains unknown. No makeup sets or new actuals.
+
+**Sunday preview** · `hybrid-2026-10-26-sun-intervals-554`. The [December 6 return check](cardio-log.md#2026-12-12--december-6-return-check-and-sunday-restoration-preview) confirmed a controlled 2 × 6 and normal next-day recovery. The [December 13 skip](cardio-log.md#2026-12-13--hybrid-v11-w7-sunday-run-skipped) leaves a 14-day gap to December 20. [Restore the normal dose](../program/run-return.md#missed-work-illness-and-return) without a pace increase. The new [Sunday Watch workout](../runs/2026-12-20.workout) replaces the unperformed Saturday preview. Keep the earlier file for history.
+
+Run 10 minutes easy, **3 × 6 minutes at 7:10/mi** with 2 minutes of easy jogging or walking between reps, then 10 minutes easy. Total 42 minutes, plus up to 5 optional warmup minutes. Start no faster than 7:10 and slow as needed for final RPE ≤7. Work alerts cover 7:05–7:15/mi. Shorten or skip if residual leg fatigue interferes, Achilles symptoms worsen or pain changes gait. Controlled completion and reported normal next-day recovery are required before subsequent longer runs earn progression.
+
+Wednesday’s 3.73 miles and Sunday’s plan still give 9.07 miles expected and 9.68 upper for W8, below 15. No mileage or progression credit added.
