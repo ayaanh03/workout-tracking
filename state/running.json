@@ -5847,11 +5847,12 @@
       "recovery_basis": {
         "status": "assumed-good",
         "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-        "decision_id": 554,
-        "recorded_at": "2026-12-19T11:42:04-05:00",
+        "decision_id": 555,
+        "recorded_at": "2026-12-19T20:01:06-05:00",
         "observed": false,
         "for_date": "2026-12-20",
-        "reason": "Assume normal recovery for planning only. Review the leg and Achilles response before Sunday’s intervals. The longer run still needs controlled completion and reported normal next-day recovery."
+        "reason": "Assume normal readiness for Sunday planning. Leg and Achilles response after Saturday’s 17 sets is unreported. This assumption cannot validate the return run.",
+        "source": "../history/adjustments.md#2026-12-19--log-w8-legs-and-preview-sundays-longer-intervals"
       },
       "mileage_check": {
         "week": "W8",
@@ -5900,6 +5901,46 @@
         "rule": "../program/schedule.md#constraints-that-affect-selection",
         "scope": "December 19–20 only. Keep the regular schedule and spacing rule thereafter.",
         "guardrail": "This one-time swap puts the longer run the day after legs and calves. Shorten or skip the hard work if leg fatigue interferes, Achilles symptoms worsen or pain changes your gait."
+      },
+      "review_decision_id": 555,
+      "reviewed_on": "2026-12-19",
+      "review_source": "../history/adjustments.md#2026-12-19--log-w8-legs-and-preview-sundays-longer-intervals",
+      "recovery_basis_history": [
+        {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 554,
+          "recorded_at": "2026-12-19T11:42:04-05:00",
+          "observed": false,
+          "for_date": "2026-12-20",
+          "reason": "Assume normal recovery for planning only. Review the leg and Achilles response before Sunday’s intervals. The longer run still needs controlled completion and reported normal next-day recovery."
+        }
+      ],
+      "post_leg_review": {
+        "date": "2026-12-19",
+        "decision_id": 555,
+        "session_id": "hybrid-2026-10-26-w8-sat-2026-12-19",
+        "prescription_id": "hybrid-2026-10-26-sat-legs-554",
+        "source": "../history/lifting-log.md#2026-12-19--hybrid-v11-w8-saturday-legs-bodyweight-abs--calves-moved-from-sunday",
+        "completed_sets": 17,
+        "prescribed_sets": 17,
+        "status": "completed",
+        "skipped_slots": [],
+        "skip_reason": null,
+        "local_response": null,
+        "next_day_recovery": null,
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 555,
+          "recorded_at": "2026-12-19T20:01:06-05:00",
+          "observed": false,
+          "for_date": "2026-12-20",
+          "reason": "Assume normal readiness for Sunday planning. Leg and Achilles response after Saturday’s 17 sets is unreported. This assumption cannot validate the return run.",
+          "source": "../history/adjustments.md#2026-12-19--log-w8-legs-and-preview-sundays-longer-intervals"
+        },
+        "performance": "All 17 sets met the rep and RIR floors. At 380 lb the first calf set dropped from 12 to 10 at 2 RIR. All four sets reached 10. Hack squats reached 135 lb × 10/10/10 at 2 RIR.",
+        "decision": "Keep Sunday’s existing 3 × 6 preview at 7:10/mi, final RPE ≤7. Check legs and Achilles first. Shorten or skip if fatigue interferes, symptoms worsen or pain changes gait."
       }
     },
     "last_successful_normal": {
@@ -6264,7 +6305,7 @@
         "comfortable_pair": [],
         "action": "Counts already cleared; remain zero. No credit/source reused."
       },
-      "review_decision_id": 554,
+      "review_decision_id": 555,
       "last_return_attempt": "2026-12-06",
       "last_return_session_id": "hybrid-2026-10-26-w6-sun-2026-12-06",
       "last_return_actual_ref": "../history/cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run",
@@ -6308,7 +6349,7 @@
         "controlled_full_work_and_recovery_validated": true,
         "reported_normal_next_day_recovery": true
       },
-      "review_note": "December 6’s 2 × 6 was controlled at RPE 7/7 with normal recovery confirmed. After the December 13 skip, Sunday is 14 days from the last completed longer run. Keep the planned return to 3 × 6 at 7:10/mi with RPE ≤7. This one-time swap puts the longer run the day after legs and calves. Shorten or skip the hard work if leg fatigue interferes, Achilles symptoms worsen or pain changes your gait. Controlled full intended normal dose plus reported normal next-day recovery; keep pending if evidence is missing.",
+      "review_note": "December 6’s 2 × 6 was controlled at RPE 7/7 with normal recovery confirmed. After the December 13 skip, Sunday is 14 days from the last completed longer run. Keep the planned return to 3 × 6 at 7:10/mi with RPE ≤7. Saturday’s 17 leg sets included four calf sets. Check legs and Achilles first and shorten or skip for adverse symptoms or unusual fatigue. Complete all three 6-minute reps under control at RPE ≤7, then report normal next-day recovery before subsequent normal longer runs can earn progression.",
       "followup_review": {
         "decision_id": 542,
         "asked_on": "2026-12-11",
@@ -6437,7 +6478,8 @@
         "actual_work_minutes": 0,
         "actual_running_miles": 0,
         "skip_reason": null
-      }
+      },
+      "review_source": "../history/adjustments.md#2026-12-19--log-w8-legs-and-preview-sundays-longer-intervals"
     },
     "pending_validation": {
       "for_date": "2026-12-20",
@@ -6498,7 +6540,7 @@
         ]
       },
       "reviewed_on": "2026-12-19",
-      "review_decision_id": 554,
+      "review_decision_id": 555,
       "next_review": {
         "decision_id": 554,
         "reviewed_on": "2026-12-19",
@@ -6524,10 +6566,31 @@
       "rescheduled_from_prescription_id": "hybrid-2026-10-26-sat-intervals-553",
       "post_leg_review": {
         "date": "2026-12-19",
+        "decision_id": 555,
+        "session_id": "hybrid-2026-10-26-w8-sat-2026-12-19",
         "prescription_id": "hybrid-2026-10-26-sat-legs-554",
-        "status": "awaiting-leg-session",
-        "reason": "This one-time swap puts the longer run the day after legs and calves. Shorten or skip the hard work if leg fatigue interferes, Achilles symptoms worsen or pain changes your gait."
-      }
+        "source": "../history/lifting-log.md#2026-12-19--hybrid-v11-w8-saturday-legs-bodyweight-abs--calves-moved-from-sunday",
+        "completed_sets": 17,
+        "prescribed_sets": 17,
+        "status": "completed",
+        "skipped_slots": [],
+        "skip_reason": null,
+        "local_response": null,
+        "next_day_recovery": null,
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 555,
+          "recorded_at": "2026-12-19T20:01:06-05:00",
+          "observed": false,
+          "for_date": "2026-12-20",
+          "reason": "Assume normal readiness for Sunday planning. Leg and Achilles response after Saturday’s 17 sets is unreported. This assumption cannot validate the return run.",
+          "source": "../history/adjustments.md#2026-12-19--log-w8-legs-and-preview-sundays-longer-intervals"
+        },
+        "performance": "All 17 sets met the rep and RIR floors. At 380 lb the first calf set dropped from 12 to 10 at 2 RIR. All four sets reached 10. Hack squats reached 135 lb × 10/10/10 at 2 RIR.",
+        "decision": "Keep Sunday’s existing 3 × 6 preview at 7:10/mi, final RPE ≤7. Check legs and Achilles first. Shorten or skip if fatigue interferes, symptoms worsen or pain changes gait."
+      },
+      "review_source": "../history/adjustments.md#2026-12-19--log-w8-legs-and-preview-sundays-longer-intervals"
     },
     "carried_adjustment": null,
     "classification_review": {
@@ -6641,11 +6704,12 @@
       "recovery_basis": {
         "status": "assumed-good",
         "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-        "decision_id": 554,
-        "recorded_at": "2026-12-19T11:42:04-05:00",
+        "decision_id": 555,
+        "recorded_at": "2026-12-19T20:01:06-05:00",
         "observed": false,
         "for_date": "2026-12-20",
-        "reason": "Assume normal recovery for planning only. Review the leg and Achilles response before Sunday’s intervals. The longer run still needs controlled completion and reported normal next-day recovery."
+        "reason": "Assume normal readiness for Sunday planning. Leg and Achilles response after Saturday’s 17 sets is unreported. This assumption cannot validate the return run.",
+        "source": "../history/adjustments.md#2026-12-19--log-w8-legs-and-preview-sundays-longer-intervals"
       },
       "mileage_check": {
         "week": "W8",
@@ -6702,6 +6766,46 @@
         "rule": "../program/schedule.md#constraints-that-affect-selection",
         "scope": "December 19–20 only. Keep the regular schedule and spacing rule thereafter.",
         "guardrail": "This one-time swap puts the longer run the day after legs and calves. Shorten or skip the hard work if leg fatigue interferes, Achilles symptoms worsen or pain changes your gait."
+      },
+      "review_decision_id": 555,
+      "reviewed_on": "2026-12-19",
+      "review_source": "../history/adjustments.md#2026-12-19--log-w8-legs-and-preview-sundays-longer-intervals",
+      "recovery_basis_history": [
+        {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 554,
+          "recorded_at": "2026-12-19T11:42:04-05:00",
+          "observed": false,
+          "for_date": "2026-12-20",
+          "reason": "Assume normal recovery for planning only. Review the leg and Achilles response before Sunday’s intervals. The longer run still needs controlled completion and reported normal next-day recovery."
+        }
+      ],
+      "post_leg_review": {
+        "date": "2026-12-19",
+        "decision_id": 555,
+        "session_id": "hybrid-2026-10-26-w8-sat-2026-12-19",
+        "prescription_id": "hybrid-2026-10-26-sat-legs-554",
+        "source": "../history/lifting-log.md#2026-12-19--hybrid-v11-w8-saturday-legs-bodyweight-abs--calves-moved-from-sunday",
+        "completed_sets": 17,
+        "prescribed_sets": 17,
+        "status": "completed",
+        "skipped_slots": [],
+        "skip_reason": null,
+        "local_response": null,
+        "next_day_recovery": null,
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 555,
+          "recorded_at": "2026-12-19T20:01:06-05:00",
+          "observed": false,
+          "for_date": "2026-12-20",
+          "reason": "Assume normal readiness for Sunday planning. Leg and Achilles response after Saturday’s 17 sets is unreported. This assumption cannot validate the return run.",
+          "source": "../history/adjustments.md#2026-12-19--log-w8-legs-and-preview-sundays-longer-intervals"
+        },
+        "performance": "All 17 sets met the rep and RIR floors. At 380 lb the first calf set dropped from 12 to 10 at 2 RIR. All four sets reached 10. Hack squats reached 135 lb × 10/10/10 at 2 RIR.",
+        "decision": "Keep Sunday’s existing 3 × 6 preview at 7:10/mi, final RPE ≤7. Check legs and Achilles first. Shorten or skip if fatigue interferes, symptoms worsen or pain changes gait."
       }
     },
     "pace_adjustment_history": [

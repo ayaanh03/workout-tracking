@@ -811,3 +811,18 @@ Session `hybrid-2026-10-26-w8-fri-2026-12-18` completed **13 of 15 sets** from [
 | S6 | Cable wrist curl | 27.5 lb | 35 / 35 lb | 15 / 15 | 4 / 4 |
 
 Both forearm exercises had two completed sets for the first time. Elbow response was unreported. [Cycling was skipped for time](cardio-log.md#2026-12-18--hybrid-v11-w8-friday-bike-skipped). [Decision #553](adjustments.md#2026-12-18--log-friday-and-preview-saturday) records the next targets.
+
+## 2026-12-19 — Hybrid v11 W8 Saturday Legs, bodyweight abs + calves (moved from Sunday)
+
+Session `hybrid-2026-10-26-w8-sat-2026-12-19` completed **17 of 17 sets** from [prescription #554](adjustments.md#2026-12-19--swap-legs-and-longer-intervals), `hybrid-2026-10-26-sat-legs-554`.
+
+| Slot | Exercise | Prescribed | Actual | Reps in order | RIR in order |
+|---|---|---|---|---|---|
+| L1 | Decline crunch | BW | BW | 15 / 15 | 5 / 5 |
+| L2 | Leg-press calf raise | 380 lb | 380 lb | 10 / 10 / 10 / 10 | 2 / 1 / 1 / 1 |
+| L3 | Hack squat | 135 lb | 135 lb | 10 / 10 / 10 | 2 / 2 / 2 |
+| L4 | Seated leg curl | 115 lb | 115 lb | 12 / 12 / 10 | 2 / 2 / 2 |
+| L5 | Leg extension | 140 lb starting | 145 lb | 12 / 14 / 12 | 2 / 1 / 1 |
+| L6 | 45-degree back extension | Smallest step above 35 lb | 35 / 44 lb | 12 / 12 | 10 / 4 |
+
+Hack squats reached the top of the range on all three sets at 2 RIR. [Decision #555](adjustments.md#2026-12-19--log-w8-legs-and-preview-sundays-longer-intervals) records the next loads and the calf review.
