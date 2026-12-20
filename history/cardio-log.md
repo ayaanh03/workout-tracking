@@ -704,3 +704,9 @@ This restores the normal dose after the [December 6 reduced run](#2026-12-06--hy
 [Decision #554](adjustments.md#2026-12-19--swap-legs-and-longer-intervals) moves the [December 19 preview](#2026-12-19--preview-w8-saturday-longer-intervals) to December 20. Use `hybrid-2026-10-26-sun-intervals-554` and the [Sunday Watch file](../runs/2026-12-20.workout). The date change adds no missed run, mileage or progression credit.
 
 If legs and Achilles are comfortable, run 10 minutes easy, 3 × 6 minutes at 7:10/mi with 2 minutes easy between reps, then 10 easy minutes. Total 42 minutes. Start no faster than 7:10/mi and slow as needed for RPE ≤7. The 14-day gap from December 6 permits the planned return to three reps. Check full completion and reported normal recovery the next day.
+
+## 2026-12-20 — Hybrid v11 W8 Sunday run skipped
+
+The athlete [reported tiredness](injury-log.md#2026-12-20--tiredness-and-skipped-run) and skipped the [moved longer run](#2026-12-20--preview-w8-sunday-longer-intervals-moved-from-saturday). Scheduled session `hybrid-2026-10-26-w8-sun-2026-12-20` had **zero running miles and zero work minutes**. The original `hybrid-2026-10-26-sun-intervals-554` prescribed 3 × 6 minutes at 7:10/mi. Keep the [Watch file](../runs/2026-12-20.workout) for history only.
+
+No pace miss, return attempt, shoe mileage or makeup run. [Decision #556](adjustments.md#2026-12-20--skip-longer-intervals-and-preview-w9-upper-a) retains the December 16 short-interval result and reviews the separate gap since December 6.

@@ -1577,9 +1577,9 @@
     },
     {
       "id": "friday-track-gap-return-2026-12-06",
-      "status": "reduced-tolerance-confirmed-normal-restoration-prescribed",
+      "status": "reduced-return-review-pending-after-skipped-restoration",
       "decision_id": 532,
-      "reviewed_on": "2026-12-19",
+      "reviewed_on": "2026-12-20",
       "for_date": "2026-12-06",
       "prescription_id": "hybrid-2026-10-26-sun-intervals-532",
       "source": "../history/adjustments.md#2026-12-05--swap-weekend-legs-and-run",
@@ -1601,7 +1601,7 @@
       "normal_validation_requirement": "Controlled full intended normal dose plus reported normal next-day recovery; keep pending if evidence is missing.",
       "pace_note": "Start no faster than7:10/mi and slow to respectRPE≤7. Appropriate slowing alone is not failure of dose tolerance; save a slower target if needed.",
       "reason": "Sunday is15days since the last completed longer run. No new illness, global fatigue or isolatedpoor-postrun two-exposure pathway inferred.",
-      "review_decision_id": 555,
+      "review_decision_id": 556,
       "source_session_id": "hybrid-2026-10-26-w6-sun-2026-12-06",
       "actual_source": "../history/cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run",
       "completed_work_minutes": 12,
@@ -1614,26 +1614,8 @@
       ],
       "next_day_recovery": "normal",
       "pause_placement": "outside-interval-block",
-      "note": "December 6’s 2 × 6 at RPE 7/7 and normal next-day recovery support returning to 3 × 6. Sunday is 14 days after that run because December 13 was skipped. Run only if your legs and Achilles feel comfortable after Saturday’s 17 sets. Shorten or skip if fatigue interferes, tendon symptoms worsen or pain changes your stride. Confirm normal next-day recovery after the full run before later longer intervals can earn progression.",
-      "next_prescription": {
-        "for_date": "2026-12-20",
-        "prescription_id": "hybrid-2026-10-26-sun-intervals-554",
-        "ordinary_progression_eligible": false,
-        "preview": true,
-        "work_minutes": 18,
-        "format": "3x6",
-        "pace_seconds_per_mile": 430,
-        "rpe_cap": 7,
-        "status": "preview-unperformed",
-        "reason": "December 6’s 2 × 6 was controlled at RPE 7/7 with normal recovery confirmed. After the December 13 skip, Sunday is 14 days from the last completed longer run. Keep the planned return to 3 × 6 at 7:10/mi with RPE ≤7.",
-        "source": "../history/adjustments.md#2026-12-19--swap-legs-and-longer-intervals",
-        "decision_id": 554,
-        "schedule_override_id": "2026-12-19-swap-legs-and-run",
-        "rescheduled_from": "2026-12-19",
-        "rescheduled_from_prescription_id": "hybrid-2026-10-26-sat-intervals-553",
-        "review_decision_id": 555,
-        "review_source": "../history/adjustments.md#2026-12-19--log-w8-legs-and-preview-sundays-longer-intervals"
-      },
+      "note": "The December 20 restoration was skipped for tiredness. The completed December 6 reduced run and reported December 7 recovery remain historical evidence. A new 20-day gap on December 26 calls for a fresh reduced return once recovered. Neither skipped run counts as a failed attempt.",
+      "next_prescription": null,
       "review_history": [
         {
           "status": "reduced-work-completed-pause-and-next-day-review-pending",
@@ -1750,6 +1732,60 @@
             "required_evidence": "Complete all three 6-minute reps under control at RPE ≤7, then report normal next-day recovery before subsequent normal longer runs can earn progression.",
             "schedule_override_id": "2026-12-19-swap-legs-and-run"
           }
+        },
+        {
+          "status": "reduced-tolerance-confirmed-normal-restoration-prescribed",
+          "reviewed_on": "2026-12-19",
+          "review_decision_id": 555,
+          "note": "December 6’s 2 × 6 at RPE 7/7 and normal next-day recovery support returning to 3 × 6. Sunday is 14 days after that run because December 13 was skipped. Run only if your legs and Achilles feel comfortable after Saturday’s 17 sets. Shorten or skip if fatigue interferes, tendon symptoms worsen or pain changes your stride. Confirm normal next-day recovery after the full run before later longer intervals can earn progression.",
+          "next_prescription": {
+            "for_date": "2026-12-20",
+            "prescription_id": "hybrid-2026-10-26-sun-intervals-554",
+            "ordinary_progression_eligible": false,
+            "preview": true,
+            "work_minutes": 18,
+            "format": "3x6",
+            "pace_seconds_per_mile": 430,
+            "rpe_cap": 7,
+            "status": "preview-unperformed",
+            "reason": "December 6’s 2 × 6 was controlled at RPE 7/7 with normal recovery confirmed. After the December 13 skip, Sunday is 14 days from the last completed longer run. Keep the planned return to 3 × 6 at 7:10/mi with RPE ≤7.",
+            "source": "../history/adjustments.md#2026-12-19--swap-legs-and-longer-intervals",
+            "decision_id": 554,
+            "schedule_override_id": "2026-12-19-swap-legs-and-run",
+            "rescheduled_from": "2026-12-19",
+            "rescheduled_from_prescription_id": "hybrid-2026-10-26-sat-intervals-553",
+            "review_decision_id": 555,
+            "review_source": "../history/adjustments.md#2026-12-19--log-w8-legs-and-preview-sundays-longer-intervals"
+          },
+          "next_generation_review": {
+            "decision_id": 555,
+            "reviewed_on": "2026-12-19",
+            "status": "normal-restoration-prescribed-unperformed",
+            "next_regular_date": "2026-12-20",
+            "last_completed_longer_run": "2026-12-06",
+            "gap_days_at_next_regular_date": 14,
+            "reason": "December 6’s 2 × 6 was controlled at RPE 7/7 with normal recovery confirmed. After the December 13 skip, Sunday is 14 days from the last completed longer run. Keep the planned return to 3 × 6 at 7:10/mi with RPE ≤7.",
+            "rule": "../program/run-return.md#missed-work-illness-and-return",
+            "prescription_id": "hybrid-2026-10-26-sun-intervals-554",
+            "workout_file": "runs/2026-12-20.workout",
+            "normal_dose_validated": false,
+            "ordinary_progression_eligible": false,
+            "source": "../history/cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run",
+            "decision_source": "../history/adjustments.md#2026-12-19--log-w8-legs-and-preview-sundays-longer-intervals",
+            "reduced_dose_tolerance_preserved": true,
+            "required_evidence": "Complete all three 6-minute reps under control at RPE ≤7, then report normal next-day recovery before subsequent normal longer runs can earn progression.",
+            "schedule_override_id": "2026-12-19-swap-legs-and-run",
+            "post_leg_review": {
+              "date": "2026-12-19",
+              "session_id": "hybrid-2026-10-26-w8-sat-2026-12-19",
+              "working_sets": 17,
+              "calf_sets": 4,
+              "source": "../history/lifting-log.md#2026-12-19--hybrid-v11-w8-saturday-legs-bodyweight-abs--calves-moved-from-sunday",
+              "achilles_response": null,
+              "next_day_recovery": null,
+              "decision": "Run only if your legs and Achilles feel comfortable after Saturday’s 17 sets. Shorten or skip if fatigue interferes, tendon symptoms worsen or pain changes your stride."
+            }
+          }
         }
       ],
       "extra_interval_rest": false,
@@ -1788,49 +1824,87 @@
           "outcome_source": "../history/cardio-log.md#2026-12-13--hybrid-v11-w7-sunday-run-skipped",
           "reported_on": "2026-12-14",
           "skip_reason": null
+        },
+        {
+          "for_date": "2026-12-20",
+          "prescription_id": "hybrid-2026-10-26-sun-intervals-554",
+          "ordinary_progression_eligible": false,
+          "preview": false,
+          "work_minutes": 18,
+          "format": "3x6",
+          "pace_seconds_per_mile": 430,
+          "rpe_cap": 7,
+          "status": "skipped",
+          "reason": "December 6’s 2 × 6 was controlled at RPE 7/7 with normal recovery confirmed. After the December 13 skip, Sunday is 14 days from the last completed longer run. Keep the planned return to 3 × 6 at 7:10/mi with RPE ≤7.",
+          "source": "../history/adjustments.md#2026-12-19--swap-legs-and-longer-intervals",
+          "decision_id": 554,
+          "schedule_override_id": "2026-12-19-swap-legs-and-run",
+          "rescheduled_from": "2026-12-19",
+          "rescheduled_from_prescription_id": "hybrid-2026-10-26-sat-intervals-553",
+          "review_decision_id": 555,
+          "review_source": "../history/adjustments.md#2026-12-19--log-w8-legs-and-preview-sundays-longer-intervals",
+          "date": "2026-12-20",
+          "outcome_decision_id": 556,
+          "outcome_source": "../history/cardio-log.md#2026-12-20--hybrid-v11-w8-sunday-run-skipped",
+          "reported_on": "2026-12-20",
+          "skip_reason": "tiredness"
         }
       ],
       "next_generation_review": {
-        "decision_id": 555,
-        "reviewed_on": "2026-12-19",
-        "status": "normal-restoration-prescribed-unperformed",
-        "next_regular_date": "2026-12-20",
+        "decision_id": 556,
+        "reviewed_on": "2026-12-20",
+        "status": "reduced-dose-review-pending-not-prescribed",
+        "next_regular_date": "2026-12-26",
         "last_completed_longer_run": "2026-12-06",
-        "gap_days_at_next_regular_date": 14,
-        "reason": "December 6’s 2 × 6 was controlled at RPE 7/7 with normal recovery confirmed. After the December 13 skip, Sunday is 14 days from the last completed longer run. Keep the planned return to 3 × 6 at 7:10/mi with RPE ≤7.",
+        "gap_days_at_next_regular_date": 20,
         "rule": "../program/run-return.md#missed-work-illness-and-return",
-        "prescription_id": "hybrid-2026-10-26-sun-intervals-554",
-        "workout_file": "runs/2026-12-20.workout",
+        "source": "../history/cardio-log.md#2026-12-20--hybrid-v11-w8-sunday-run-skipped",
+        "decision_source": "../history/adjustments.md#2026-12-20--skip-longer-intervals-and-preview-w9-upper-a",
+        "reason": "Recheck readiness and the actual gap. At 20 days, the 15–28-day rule gives one level below the last successful normal 3 × 6. Start no faster than 7:10/mi and slow for the effort cap.",
         "normal_dose_validated": false,
         "ordinary_progression_eligible": false,
-        "source": "../history/cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run",
-        "decision_source": "../history/adjustments.md#2026-12-19--log-w8-legs-and-preview-sundays-longer-intervals",
-        "reduced_dose_tolerance_preserved": true,
-        "required_evidence": "Complete all three 6-minute reps under control at RPE ≤7, then report normal next-day recovery before subsequent normal longer runs can earn progression.",
-        "schedule_override_id": "2026-12-19-swap-legs-and-run",
-        "post_leg_review": {
-          "date": "2026-12-19",
-          "session_id": "hybrid-2026-10-26-w8-sat-2026-12-19",
-          "working_sets": 17,
-          "calf_sets": 4,
-          "source": "../history/lifting-log.md#2026-12-19--hybrid-v11-w8-saturday-legs-bodyweight-abs--calves-moved-from-sunday",
-          "achilles_response": null,
-          "next_day_recovery": null,
-          "decision": "Run only if your legs and Achilles feel comfortable after Saturday’s 17 sets. Shorten or skip if fatigue interferes, tendon symptoms worsen or pain changes your stride."
-        }
+        "required_evidence": "Controlled reduced work and reported normal next-day recovery before restoring one level. Then validate 3 × 6 and normal next-day recovery before subsequent longer runs can count.",
+        "candidate_reduced": {
+          "format": "2x6",
+          "work_minutes": 12,
+          "pace_seconds_per_mile": 430,
+          "rpe_cap": 7,
+          "recovery_seconds": 120,
+          "recovery_count": 1
+        },
+        "intended_normal": {
+          "pace_seconds_per_mile": 430,
+          "work_minutes": 18,
+          "format": "3x6"
+        },
+        "prescription_id": null,
+        "workout_file": null
       }
+    },
+    {
+      "id": "2026-12-20-acute-readiness",
+      "status": "pending",
+      "decision_id": 556,
+      "source": "../history/injury-log.md#2026-12-20--tiredness-and-skipped-run",
+      "gate": "Review recovery before resuming Upper A or applying progression.",
+      "next_review_date": "2026-12-21",
+      "scope": "Acute tiredness. Keep Stage D and all existing local restrictions."
     }
   ],
   "global_fatigue": null,
   "observation": null,
   "reduced_snapshot": null,
   "general_readiness": {
-    "status": "assumed-good",
-    "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-    "decision_id": 555,
-    "recorded_at": "2026-12-19T20:01:06-05:00",
-    "observed": false,
-    "reason": "Assume normal recovery for ordinary lifting decisions and Sunday planning. Next-day recovery and the response to the run remain unknown."
+    "status": "reported-tired",
+    "decision_id": 556,
+    "reported_on": "2026-12-20",
+    "recorded_at": "2026-12-20T13:02:44-05:00",
+    "report": "Skipping the run today I’m tired.",
+    "source": "../history/injury-log.md#2026-12-20--tiredness-and-skipped-run",
+    "observed": true,
+    "observation_type": "athlete-self-report",
+    "reason": "Sunday tiredness overrides the default for now. Cause, duration and local symptoms are unknown. One tired day alone does not establish persistent global fatigue.",
+    "numeric_metrics": null
   },
   "resolved_gates": [
     {
@@ -1966,7 +2040,7 @@
     "decision_id": 555,
     "reported_at": "2026-12-19T20:01:06-05:00",
     "completion": "reported",
-    "status": "ordinary-recovery-assumed-local-responses-unreported",
+    "status": "next-day-tiredness-reported",
     "working_sets": 17,
     "prescribed_working_sets": 17,
     "skipped_slots": [],
@@ -1974,7 +2048,18 @@
     "achilles_response": null,
     "elbow_response": null,
     "triceps_pushdown_response": null,
-    "next_day_recovery": null,
+    "next_day_recovery": {
+      "status": "reported-tired",
+      "decision_id": 556,
+      "reported_on": "2026-12-20",
+      "recorded_at": "2026-12-20T13:02:44-05:00",
+      "report": "Skipping the run today I’m tired.",
+      "source": "../history/injury-log.md#2026-12-20--tiredness-and-skipped-run",
+      "observed": true,
+      "observation_type": "athlete-self-report",
+      "reason": "Sunday tiredness overrides the default for now. Cause, duration and local symptoms are unknown. One tired day alone does not establish persistent global fatigue.",
+      "numeric_metrics": null
+    },
     "recovery_decision": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
@@ -1983,7 +2068,8 @@
       "observed": false,
       "reason": "Assume normal recovery for ordinary lifting decisions and Sunday planning. Next-day recovery and the response to the run remain unknown."
     },
-    "note": "Bodyweight crunches reached 15/15 at 5 RIR. At 380 lb and 2 RIR, first sets went 12 → 12 → 10 over December 5, 12 and 19. Check setup, range, rest and Achilles response before changing the calf dose."
+    "note": "Bodyweight crunches reached 15/15 at 5 RIR. At 380 lb and 2 RIR, first sets went 12 → 12 → 10 over December 5, 12 and 19. Check setup, range, rest and Achilles response before changing the calf dose. The athlete reported general tiredness on Sunday. No cause or specific Achilles or ab response was reported.",
+    "readiness_followup_decision_id": 556
   },
   "prior_pending_post_sessions": [
     {
@@ -3682,15 +3768,18 @@
     "source": "../program/readiness.md"
   },
   "planning_readiness": {
-    "status": "assumed-good",
-    "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-    "decision_id": 555,
-    "recorded_at": "2026-12-19T20:01:06-05:00",
-    "observed": false,
-    "reason": "Assume normal recovery for ordinary lifting decisions and Sunday planning. Next-day recovery and the response to the run remain unknown.",
-    "for_date": "2026-12-20",
+    "status": "readiness-review-before-training",
+    "decision_id": 556,
+    "reported_on": "2026-12-20",
+    "recorded_at": "2026-12-20T13:02:44-05:00",
+    "report": "Skipping the run today I’m tired.",
+    "source": "../history/injury-log.md#2026-12-20--tiredness-and-skipped-run",
+    "observed": true,
+    "observation_type": "athlete-self-report",
+    "reason": "Sunday tiredness prompted rest. Review Monday readiness before prescribing Upper A, the W9 single or earned increases. Rest if still tired.",
+    "for_date": "2026-12-21",
     "preview": true,
-    "validation_scope": "Sunday planning only. Keep the Achilles and ab limits. Full controlled intervals and a reported normal response on Monday are required to validate this return."
+    "validation_scope": "Only Sunday tiredness was reported. Monday readiness is unknown. Preserve local limits and the independent longer-run return review."
   },
   "general_readiness_history": [
     {
@@ -3993,6 +4082,14 @@
       "observed": false,
       "for_date": "2026-12-19",
       "reason": "Assume normal recovery for the requested swap. No new symptom response was reported. Keep the current ab, calf and run limits."
+    },
+    {
+      "status": "assumed-good",
+      "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+      "decision_id": 555,
+      "recorded_at": "2026-12-19T20:01:06-05:00",
+      "observed": false,
+      "reason": "Assume normal recovery for ordinary lifting decisions and Sunday planning. Next-day recovery and the response to the run remain unknown."
     }
   ],
   "exercise_caution_reports": [
@@ -4302,7 +4399,26 @@
       "resolution_decision_id": 542
     }
   ],
-  "active_recovery_override": null,
+  "active_recovery_override": {
+    "id": "2026-12-20-tiredness",
+    "status": "active-acute-readiness-review",
+    "decision_id": 556,
+    "reported_on": "2026-12-20",
+    "recorded_at": "2026-12-20T13:02:44-05:00",
+    "report": "Skipping the run today I’m tired.",
+    "source": "../history/injury-log.md#2026-12-20--tiredness-and-skipped-run",
+    "standing_default_overridden": true,
+    "scope": "Reported tiredness today. No illness, new injury or persistent global fatigue established.",
+    "today_action": "skip-run-and-rest",
+    "next_scheduled_date": "2026-12-21",
+    "original_next_session": "Upper A",
+    "next_prescription_id": "hybrid-2026-10-26-mon-recovery-556",
+    "next_action": "provisional-rest-pending-readiness-update",
+    "review": "Reassess readiness before resuming. Keep any W9 incline single conditional on normal recovery and all other eligibility criteria. Check the gap for each run separately at generation.",
+    "normal_stage_changed": false,
+    "global_fatigue_protocol_started": false,
+    "progression": "Defer increases while tired. Keep existing lifting and short-run evidence. Longer intervals require a separate return review."
+  },
   "planning_readiness_history": [
     {
       "status": "hold-based-on-reported-poor-recovery",
@@ -4951,6 +5067,17 @@
       "reason": "Assume normal recovery for the requested swap. No new symptom response was reported. Keep the current ab, calf and run limits.",
       "preview": false,
       "validation_scope": "Current leg session and Sunday run planning only. Maintain the ab and Achilles limits. Sunday still requires a review of the response to legs."
+    },
+    {
+      "status": "assumed-good",
+      "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+      "decision_id": 555,
+      "recorded_at": "2026-12-19T20:01:06-05:00",
+      "observed": false,
+      "reason": "Assume normal recovery for ordinary lifting decisions and Sunday planning. Next-day recovery and the response to the run remain unknown.",
+      "for_date": "2026-12-20",
+      "preview": true,
+      "validation_scope": "Sunday planning only. Keep the Achilles and ab limits. Full controlled intervals and a reported normal response on Monday are required to validate this return."
     }
   ],
   "recovery_override_history": [
@@ -5081,6 +5208,18 @@
       "decision_id": 544,
       "source": "../history/cardio-log.md#2026-12-13--hybrid-v11-w7-sunday-run-skipped",
       "note": "No performed work or mileage. Reason unknown; no fatigue, illness or symptoms inferred. No makeup."
+    },
+    {
+      "date": "2026-12-20",
+      "session_id": "hybrid-2026-10-26-w8-sun-2026-12-20",
+      "prescription_id": "hybrid-2026-10-26-sun-intervals-554",
+      "outcome": "skipped",
+      "reason": "tiredness",
+      "report": "Skipping the run today I’m tired.",
+      "recorded_at": "2026-12-20T13:02:44-05:00",
+      "decision_id": 556,
+      "source": "../history/cardio-log.md#2026-12-20--hybrid-v11-w8-sunday-run-skipped",
+      "note": "Rest today. No work, mileage, pace miss or makeup run."
     }
   ],
   "reduced_snapshot_history": [

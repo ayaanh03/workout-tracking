@@ -421,3 +421,9 @@ December6 reduced-return tolerance remains confirmed, but the skipped Sunday run
 ## 2026-12-14 — Upper A and local limits
 
 Decision #545. Monday’s [completed Upper A](lifting-log.md#2026-12-14--hybrid-v11-w8-monday-upper-a) included three sets of 15 pushdowns at 30 lb and RIR 5, plus two sets of 15 bodyweight decline crunches at RIR 3. The athlete gave no new symptom or next-morning report. Keep the 30 lb pushdown hold and bodyweight-only ab limit, with at least 3 RIR for both. Ordinary recovery is assumed good for Tuesday under the standing instruction.
+
+## 2026-12-20 — tiredness and skipped run
+
+The athlete reported “Skipping the run today I’m tired.” Record general tiredness the day after [Saturday’s 17 sets](lifting-log.md#2026-12-19--hybrid-v11-w8-saturday-legs-bodyweight-abs--calves-moved-from-sunday). The cause, duration and any local symptoms are unknown. The calf comparison and Achilles response remain open.
+
+[Decision #556](adjustments.md#2026-12-20--skip-longer-intervals-and-preview-w9-upper-a) overrides assumed readiness for now. Rest Sunday and reassess before Monday’s Upper A. This single report does not establish persistent global fatigue. Preserve Stage D and the current local limits.

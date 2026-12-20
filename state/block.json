@@ -6,7 +6,7 @@
   "start_date": "2026-10-25",
   "end_date": "2027-01-03",
   "timezone": "America/New_York",
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "activation_status": "active",
   "calendar_week": "W8",
   "calendar_phase": "Build",
@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 555,
+  "last_adjustment_id": 556,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -1985,7 +1985,7 @@
       "activation_decision_id": 554,
       "decision_id": 555,
       "reported_at": "2026-12-19T20:01:06-05:00",
-      "recovery_status": "ordinary-recovery-assumed-local-responses-unreported",
+      "recovery_status": "next-day-tiredness-reported",
       "recovery_decision": {
         "status": "assumed-good",
         "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
@@ -1994,7 +1994,18 @@
         "observed": false,
         "reason": "Assume normal recovery for ordinary lifting decisions and Sunday planning. Next-day recovery and the response to the run remain unknown."
       },
-      "next_day_recovery": null,
+      "next_day_recovery": {
+        "status": "reported-tired",
+        "decision_id": 556,
+        "reported_on": "2026-12-20",
+        "recorded_at": "2026-12-20T13:02:44-05:00",
+        "report": "Skipping the run today I’m tired.",
+        "source": "../history/injury-log.md#2026-12-20--tiredness-and-skipped-run",
+        "observed": true,
+        "observation_type": "athlete-self-report",
+        "reason": "Sunday tiredness overrides the default for now. Cause, duration and local symptoms are unknown. One tired day alone does not establish persistent global fatigue.",
+        "numeric_metrics": null
+      },
       "load_deviations": {
         "L5": {
           "prescribed_starting_lb": 140,
@@ -2020,6 +2031,26 @@
       "skipped_slots": [],
       "unresolved_slots": [],
       "actual_ref": "../history/lifting-log.md#2026-12-19--hybrid-v11-w8-saturday-legs-bodyweight-abs--calves-moved-from-sunday"
+    },
+    "2026-12-20": {
+      "calendar_week": "W8",
+      "status": "skipped",
+      "session": "Longer intervals — return to 3 × 6 — moved from Saturday",
+      "session_id": "hybrid-2026-10-26-w8-sun-2026-12-20",
+      "prescription_id": "hybrid-2026-10-26-sun-intervals-554",
+      "decision_id": 556,
+      "reported_at": "2026-12-20T13:02:44-05:00",
+      "report": "Skipping the run today I’m tired.",
+      "reason": "tiredness",
+      "actual_ref": "../history/cardio-log.md#2026-12-20--hybrid-v11-w8-sunday-run-skipped",
+      "original_scheduled_date": "2026-12-19",
+      "schedule_override_id": "2026-12-19-swap-legs-and-run",
+      "work_minutes": 0,
+      "distance_miles": 0,
+      "classification": "no-count-skipped",
+      "recovery_status": "reported-tired",
+      "recovery_source": "../history/injury-log.md#2026-12-20--tiredness-and-skipped-run",
+      "review_note": "Skipped before attempting the planned 3 × 6. No pace miss, return validation, shoe mileage or makeup work."
     }
   },
   "planned_start_date": "2026-10-26",
@@ -2301,20 +2332,23 @@
       "range_start": "2026-12-14",
       "range_end": "2026-12-20",
       "stage": "D",
-      "completion": "in-progress",
-      "completed_sessions": 5,
-      "known_lifting_sets": 61,
+      "completion": "all-scheduled-outcomes-reported",
+      "completed_sessions": 6,
+      "known_lifting_sets": 78,
       "known_running_work_minutes": 12,
       "confirmed_running_miles": 3.73,
       "known_cycling_minutes": 0,
       "known_cycling_seconds": 0,
       "manageable": null,
-      "status": "partial-week",
-      "decision_id": 554,
-      "source": "../history/adjustments.md#2026-12-19--swap-legs-and-longer-intervals",
-      "note": "Through Friday, 61 lifting sets, 30 minutes of rowing and 3.73 running miles. Legs are scheduled Saturday and the longer intervals Sunday. Both remain unperformed.",
+      "status": "outcomes-recorded-readiness-review-pending",
+      "decision_id": 556,
+      "source": "../history/weekly-summary.md#2026-12-20--w8-outcomes",
+      "note": "Six completed sessions. Friday’s pec deck was unavailable and the bike was skipped for time. Saturday legs completed. Sunday’s longer run was skipped for tiredness. Keep stage D and review readiness before training.",
       "known_rowing_minutes": 30,
-      "known_rowing_seconds": 1800
+      "known_rowing_seconds": 1800,
+      "skipped_sessions": 1,
+      "planned_lifting_sets": 80,
+      "closed_on": "2026-12-20"
     }
   },
   "program_amendments": [
@@ -2420,14 +2454,14 @@
     "publish_next_workout": true,
     "default_recovery": "assumed-good-unless-reported-otherwise",
     "source": "../program/readiness.md",
-    "last_generated_date": "2026-12-20",
-    "last_generated_prescription_id": "hybrid-2026-10-26-sun-intervals-554",
-    "last_generated_from_session_id": "hybrid-2026-10-26-w8-sat-2026-12-19",
+    "last_generated_date": "2026-12-21",
+    "last_generated_prescription_id": "hybrid-2026-10-26-mon-recovery-556",
+    "last_generated_from_session_id": "hybrid-2026-10-26-w8-sun-2026-12-20",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
-    "last_generation_trigger": "automatic-next-workout-after-log",
-    "last_generation_decision_id": 555,
-    "last_review_decision_id": 555,
-    "last_review_reason": "Log Saturday’s 17 sets and show the existing Sunday preview from the one-time swap. No extra run or pace increase.",
+    "last_generation_trigger": "skipped-run-and-acute-readiness-update",
+    "last_generation_decision_id": 556,
+    "last_review_decision_id": 556,
+    "last_review_reason": "Rest if still tired on Monday. Reassess Upper A and the W9 single when recovered. Preserve earned increases and skip any makeup run.",
     "last_activation_date": "2026-12-19",
     "last_activation_decision_id": 554
   },
@@ -3506,7 +3540,7 @@
     {
       "id": "2026-12-19-swap-legs-and-run",
       "type": "one-time-session-swap",
-      "status": "active",
+      "status": "closed-with-skipped-run",
       "decision_id": 554,
       "requested_on": "2026-12-19",
       "recorded_at": "2026-12-19T11:42:04-05:00",
@@ -3549,14 +3583,22 @@
           "work_minutes": 18,
           "pace_seconds_per_mile": 430,
           "rpe_cap": 7,
-          "preview": true,
-          "status": "prescribed-not-performed"
+          "preview": false,
+          "status": "skipped",
+          "outcome_decision_id": 556,
+          "outcome_source": "../history/cardio-log.md#2026-12-20--hybrid-v11-w8-sunday-run-skipped",
+          "reported_on": "2026-12-20",
+          "performed_work_minutes": 0,
+          "performed_distance_miles": 0,
+          "skip_reason": "tiredness"
         }
       ],
       "selection_rule": "Train legs Saturday, then show the Sunday run after logging. Resume Upper A Monday, December 21.",
       "compatibility_review": "This one-time swap puts the longer run the day after legs and calves. Shorten or skip the hard work if leg fatigue interferes, Achilles symptoms worsen or pain changes your gait.",
-      "last_review_decision_id": 555,
-      "outcome_note": "Saturday legs completed. Keep the December 20 run as a preview and resume the regular schedule on December 21."
+      "last_review_decision_id": 556,
+      "outcome_note": "All 17 Saturday sets completed. The athlete skipped Sunday’s run due to tiredness. The usual schedule resumes December 21.",
+      "closed_on": "2026-12-20",
+      "resolution_decision_id": 556
     }
   ],
   "manageable_week_history": [
@@ -3728,35 +3770,15 @@
     "compatibility_review": "Friday delts/arms B has no direct leg/calf work before Saturday running, and its triceps are not the day before incline. Running remains separate from lifting/bike. Sunday legs and Monday/Thursday incline remain in place."
   },
   "next_session_adjustment": {
-    "date": "2026-12-20",
-    "decision_id": 555,
-    "status": "planned-next-session-not-performed",
-    "original_session": "Legs, bodyweight abs + calves",
-    "effective_session": "Longer intervals — return to 3 × 6 — moved from Saturday — preview",
-    "prescription_id": "hybrid-2026-10-26-sun-intervals-554",
-    "source": "../history/adjustments.md#2026-12-19--log-w8-legs-and-preview-sundays-longer-intervals",
+    "date": "2026-12-21",
+    "decision_id": 556,
+    "status": "provisional-rest-pending-readiness-update",
+    "original_session": "Upper A",
+    "effective_session": "Upper A readiness review",
+    "prescription_id": "hybrid-2026-10-26-mon-recovery-556",
+    "source": "../history/adjustments.md#2026-12-20--skip-longer-intervals-and-preview-w9-upper-a",
     "preview": true,
-    "prescription_source": "../history/adjustments.md#2026-12-19--swap-legs-and-longer-intervals",
-    "prescription_decision_id": 554,
-    "schedule_override_id": "2026-12-19-swap-legs-and-run",
-    "rescheduled_from": "2026-12-19",
-    "work_minutes": 18,
-    "format": "3x6",
-    "pace_seconds_per_mile": 430,
-    "rpe_cap": 7,
-    "recovery_seconds": 120,
-    "recovery_count": 2,
-    "ordinary_progression_eligible": false,
-    "workout_file": "runs/2026-12-20.workout",
-    "recovery_basis": {
-      "status": "assumed-good",
-      "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 555,
-      "recorded_at": "2026-12-19T20:01:06-05:00",
-      "observed": false,
-      "reason": "Assume normal recovery for ordinary lifting decisions and Sunday planning. Next-day recovery and the response to the run remain unknown."
-    },
-    "reason": "December 6’s 2 × 6 at RPE 7/7 and normal next-day recovery support returning to 3 × 6. Sunday is 14 days after that run because December 13 was skipped. Run only if your legs and Achilles feel comfortable after Saturday’s 17 sets. Shorten or skip if fatigue interferes, tendon symptoms worsen or pain changes your stride."
+    "reason": "Rest if still tired on Monday. Reassess Upper A and the W9 single when recovered. Preserve earned increases and skip any makeup run."
   },
   "next_session_adjustment_history": [
     {
@@ -4985,6 +5007,43 @@
       "skipped_slots": [],
       "unresolved_slots": [],
       "actual_ref": "../history/lifting-log.md#2026-12-19--hybrid-v11-w8-saturday-legs-bodyweight-abs--calves-moved-from-sunday"
+    },
+    {
+      "date": "2026-12-20",
+      "decision_id": 555,
+      "status": "skipped",
+      "original_session": "Legs, bodyweight abs + calves",
+      "effective_session": "Longer intervals — return to 3 × 6 — moved from Saturday — preview",
+      "prescription_id": "hybrid-2026-10-26-sun-intervals-554",
+      "source": "../history/adjustments.md#2026-12-19--log-w8-legs-and-preview-sundays-longer-intervals",
+      "preview": true,
+      "prescription_source": "../history/adjustments.md#2026-12-19--swap-legs-and-longer-intervals",
+      "prescription_decision_id": 554,
+      "schedule_override_id": "2026-12-19-swap-legs-and-run",
+      "rescheduled_from": "2026-12-19",
+      "work_minutes": 18,
+      "format": "3x6",
+      "pace_seconds_per_mile": 430,
+      "rpe_cap": 7,
+      "recovery_seconds": 120,
+      "recovery_count": 2,
+      "ordinary_progression_eligible": false,
+      "workout_file": "runs/2026-12-20.workout",
+      "recovery_basis": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 555,
+        "recorded_at": "2026-12-19T20:01:06-05:00",
+        "observed": false,
+        "reason": "Assume normal recovery for ordinary lifting decisions and Sunday planning. Next-day recovery and the response to the run remain unknown."
+      },
+      "reason": "December 6’s 2 × 6 at RPE 7/7 and normal next-day recovery support returning to 3 × 6. Sunday is 14 days after that run because December 13 was skipped. Run only if your legs and Achilles feel comfortable after Saturday’s 17 sets. Shorten or skip if fatigue interferes, tendon symptoms worsen or pain changes your stride.",
+      "outcome_decision_id": 556,
+      "outcome_source": "../history/cardio-log.md#2026-12-20--hybrid-v11-w8-sunday-run-skipped",
+      "reported_on": "2026-12-20",
+      "performed_work_minutes": 0,
+      "performed_distance_miles": 0,
+      "skip_reason": "tiredness"
     }
   ],
   "assessment_boundary_review": {

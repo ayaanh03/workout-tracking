@@ -101,3 +101,13 @@ Decision #544, reported December14. December7–13 closes with **six completed s
 - **EvoSL44.12trackedmiles**, unchanged by the skipped run.
 
 The user provides no reason for skipping Sunday, so no fatigue, illness or adverse response is inferred. Ordinary readiness remains assumed good, achieved StageD unchanged. Record outcomes without certifying full normal longer-run validation or a globally manageable completed week. December6 reduced tolerance remains confirmed; saved normal3×6 at7:10 still awaits performed restoration and reported normal next-day recovery. Tuesday’s independent earned6:35 pace candidate remains unused and eligible for its next generation. No W7→W8 assessment reset, automatic load/volume increase, makeup running or heavy single is applied; W8 begins with the current18-set Monday prescription.
+
+## 2026-12-20 — W8 outcomes
+
+December 14–20 closed with six completed sessions and [Sunday’s longer run skipped](cardio-log.md#2026-12-20--hybrid-v11-w8-sunday-run-skipped) for tiredness.
+
+- **78 of 80 lifting sets** across Monday 18, Tuesday 10, Thursday 20, Friday 13 and Saturday 17. Tuesday calves were omitted as planned. Friday’s reverse pec deck was unavailable.
+- **3.73 running miles and 12 work minutes** from [Wednesday’s 3 × 4](cardio-log.md#2026-12-16--hybrid-v11-w8-wednesday-intervals-moved-from-tuesday) at the corrected 6:35/mi and RPE 8/8/8. One qualifying short run remains. Evo SL mileage stays at 47.85.
+- **30 minutes rowing** in Zone 2 on Tuesday at a 2:27 average split. Zero cycling minutes. Friday’s bike was skipped for time.
+
+[Decision #556](adjustments.md#2026-12-20--skip-longer-intervals-and-preview-w9-upper-a) keeps Stage D and leaves week tolerance unconfirmed. Both one-time swaps have ended. The regular schedule resumes December 21 with Upper A pending recovery.
