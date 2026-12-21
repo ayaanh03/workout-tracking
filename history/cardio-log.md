@@ -710,3 +710,9 @@ If legs and Achilles are comfortable, run 10 minutes easy, 3 × 6 minutes at 7:1
 The athlete [reported tiredness](injury-log.md#2026-12-20--tiredness-and-skipped-run) and skipped the [moved longer run](#2026-12-20--preview-w8-sunday-longer-intervals-moved-from-saturday). Scheduled session `hybrid-2026-10-26-w8-sun-2026-12-20` had **zero running miles and zero work minutes**. The original `hybrid-2026-10-26-sun-intervals-554` prescribed 3 × 6 minutes at 7:10/mi. Keep the [Watch file](../runs/2026-12-20.workout) for history only.
 
 No pace miss, return attempt, shoe mileage or makeup run. [Decision #556](adjustments.md#2026-12-20--skip-longer-intervals-and-preview-w9-upper-a) retains the December 16 short-interval result and reviews the separate gap since December 6.
+
+## 2026-12-22 — preview W9 Tuesday intervals
+
+[Decision #558](adjustments.md#2026-12-21--log-w9-upper-a-and-preview-tuesday) issues `hybrid-2026-10-26-tue-intervals-558` after [Monday Upper A](lifting-log.md#2026-12-21--hybrid-v11-w9-monday-upper-a-single). [December 16](#2026-12-16--hybrid-v11-w8-wednesday-intervals-moved-from-tuesday) remains the first qualifying result at 6:35/mi with RPE 8/8/8.
+
+Warm up for 10 easy minutes, run **3 × 4 minutes at 6:35/mi** with two 3-minute easy jog or walk recoveries between reps, then cool down for 10 easy minutes. Total 38 minutes plus up to five optional warmup minutes. [Apple Watch workout](../runs/2026-12-22.workout) uses 6:30–6:40/mi work alerts. Slow as needed to keep final RPE ≤8. Shorten or stop for worsening tendon symptoms, altered gait or unusual fatigue. No run completed or mileage added.

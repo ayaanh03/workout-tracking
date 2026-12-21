@@ -826,3 +826,20 @@ Session `hybrid-2026-10-26-w8-sat-2026-12-19` completed **17 of 17 sets** from [
 | L6 | 45-degree back extension | Smallest step above 35 lb | 35 / 44 lb | 12 / 12 | 10 / 4 |
 
 Hack squats reached the top of the range on all three sets at 2 RIR. [Decision #555](adjustments.md#2026-12-19--log-w8-legs-and-preview-sundays-longer-intervals) records the next loads and the calf review.
+
+## 2026-12-21 — Hybrid v11 W9 Monday Upper A single
+
+Completed **18 of 18 working sets** under [prescription #557](adjustments.md#2026-12-21--w9-monday-upper-a). Session `hybrid-2026-10-26-w9-mon-2026-12-21`, prescription `hybrid-2026-10-26-mon-upper-a-557`.
+
+| Slot | Exercise | Actual load | Reps in order | RIR in order |
+|---|---|---|---|---|
+| M1a | Incline barbell bench, heavy single | 175 lb | 1 | 1 |
+| M1b | Incline barbell bench, back-offs | 145 lb | 6 / 6 | 3 / 2 |
+| M2 | Incline DB curl | 30 lb | 12 / 12 | 2 / 1 |
+| M3 | DB lateral raise | 35 lb | 15 / 15 / 15 / 15 | 2 / 2 / 2 / 1 |
+| M4 | Cable pushdown | 30 lb | 15 / 15 / 15 | 3 / 3 / 3 |
+| M5 | Lat pulldown | 160 lb | 12 / 9 | 2 / 2 |
+| M6 | Decline crunch | BW | 15 / 15 | 3 / 3 |
+| M7 | Chest-supported row | 90 lb | 10 / 10 | 2 / 2 |
+
+The athlete confirmed “For incline bench 5 is the min increment”. The 145 lb back-offs match the prescribed alternative to 142.5 lb. Only one heavy single was reported. A second single required at least 3 RIR. See [decision #558](adjustments.md#2026-12-21--log-w9-upper-a-and-preview-tuesday).

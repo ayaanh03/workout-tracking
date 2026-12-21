@@ -24,9 +24,11 @@ Thirty pounds is a starting reset, not a permanent cap. Update only the qualifyi
 
 ## Incline slots
 
-- **M1a:** ordinary 4–6 at about 2 RIR. Six clean reps at that reserve qualifies +2.5 lb next Monday, or +5 if 2.5 is unavailable. Calibrate after an increase; never force the floor at excessive effort.
+[December 21 equipment update](../history/adjustments.md#2026-12-21--log-w9-upper-a-and-preview-tuesday) · The smallest available increase on the incline barbell bench is **5 lb total**. Apply this step independently to M1a, M1b and T1 when each qualifies. Keep other lifts on their own increments.
+
+- **M1a:** ordinary 4–6 at about 2 RIR. Six clean reps at that reserve earn 5 lb on the next eligible ordinary top set. Calibrate after an increase. Never force the floor at excessive effort.
 - **M1b:** normally 2×6–8 at 2–3 RIR; stage A has one set. A first calibration estimate is 5–10% below the top-set load; actual effort governs. All prescribed sets at eight qualify the smallest increment. No automatic rise with M1a; back-offs are unchanged on single days.
-- **T1:** normally 3×6–8 at 2–3 RIR; stage A has two sets. All prescribed sets at eight qualify the smallest increment, preferably +2.5 lb total. No automatic weekly increase or fourth set.
+- **T1:** normally 3×6–8 at 2–3 RIR. Stage A has two sets. All prescribed sets at eight qualify for the smallest increment. No automatic weekly increase or fourth set.
 
 ## Heavy single
 

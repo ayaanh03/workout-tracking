@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 557,
+  "last_adjustment_id": 558,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -2051,6 +2051,41 @@
       "recovery_status": "reported-tired",
       "recovery_source": "../history/injury-log.md#2026-12-20--tiredness-and-skipped-run",
       "review_note": "Skipped before attempting the planned 3 × 6. No pace miss, return validation, shoe mileage or makeup work."
+    },
+    "2026-12-21": {
+      "calendar_week": "W9",
+      "session": "Upper A + incline single",
+      "session_id": "hybrid-2026-10-26-w9-mon-2026-12-21",
+      "stage": "D",
+      "prescription_id": "hybrid-2026-10-26-mon-upper-a-557",
+      "prescription_decision_id": 557,
+      "decision_id": 558,
+      "reported_at": "2026-12-21T18:53:18-05:00",
+      "status": "completed",
+      "working_sets": 18,
+      "reported_working_sets": 18,
+      "prescribed_working_sets": 18,
+      "unresolved_slots": [],
+      "actual_ref": "../history/lifting-log.md#2026-12-21--hybrid-v11-w9-monday-upper-a-single",
+      "incline_single": {
+        "load_lb": 175,
+        "reps": 1,
+        "rir": 1,
+        "reported_exposures": 1,
+        "counted_working_sets": 1
+      },
+      "incline_minimum_increment_lb": 5,
+      "recovery_status": "ordinary-recovery-assumed-local-responses-unreported",
+      "recovery_decision": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 558,
+        "recorded_at": "2026-12-21T18:53:18-05:00",
+        "observed": false,
+        "reason": "Assume normal recovery for Tuesday planning. Monday’s good recovery was reported before lifting. Local symptoms and next-day recovery remain unreported."
+      },
+      "next_day_recovery": null,
+      "review_note": "One 175 lb incline single at 1 RIR. The 5 lb minimum made 145 lb the prescribed back-off alternative. Monday curls earned an increase. Rows reached 90 lb for 10/10 at 2 RIR."
     }
   },
   "planned_start_date": "2026-10-26",
@@ -2354,9 +2389,9 @@
       "range_start": "2026-12-21",
       "range_end": "2026-12-27",
       "stage": "D",
-      "completion": "not-started",
-      "completed_sessions": 0,
-      "known_lifting_sets": 0,
+      "completion": "in-progress",
+      "completed_sessions": 1,
+      "known_lifting_sets": 18,
       "known_running_work_minutes": 0,
       "confirmed_running_miles": 0,
       "known_cycling_minutes": 0,
@@ -2364,10 +2399,10 @@
       "known_rowing_minutes": 0,
       "known_rowing_seconds": 0,
       "manageable": null,
-      "status": "first-session-prescribed-not-performed",
-      "decision_id": 557,
-      "source": "../history/adjustments.md#2026-12-21--w9-monday-upper-a",
-      "note": "Upper A with the W9 single is scheduled today. No W9 results yet. Sunday’s skipped run stays in W8."
+      "status": "partial-week",
+      "decision_id": 558,
+      "source": "../history/adjustments.md#2026-12-21--log-w9-upper-a-and-preview-tuesday",
+      "note": "Upper A completed all 18 sets. Tuesday intervals are a preview. No running, cycling or rowing logged in W9 yet."
     }
   },
   "program_amendments": [
@@ -2464,6 +2499,20 @@
       "starting_load_lb": 30,
       "coaching_effort_limit": "Minimum 3 RIR on all sets while rebuilding; not a user-reported RIR target.",
       "source": "../history/adjustments.md#2026-11-27--log-friday-reset-pushdowns-and-preview-saturday"
+    },
+    {
+      "id": "2026-12-21-incline-minimum-increment",
+      "date": "2026-12-21",
+      "decision_id": 558,
+      "affected_slots": [
+        "M1a",
+        "M1b",
+        "T1"
+      ],
+      "report": "For incline bench 5 is the min increment",
+      "minimum_increment_lb": 5,
+      "change": "Use a 5 lb total minimum step for incline barbell bench. Keep each slot’s progression independent.",
+      "source": "../history/adjustments.md#2026-12-21--log-w9-upper-a-and-preview-tuesday"
     }
   ],
   "generation_preferences": {
@@ -2473,14 +2522,14 @@
     "publish_next_workout": true,
     "default_recovery": "assumed-good-unless-reported-otherwise",
     "source": "../program/readiness.md",
-    "last_generated_date": "2026-12-21",
-    "last_generated_prescription_id": "hybrid-2026-10-26-mon-upper-a-557",
-    "last_generated_from_session_id": "hybrid-2026-10-26-w8-sun-2026-12-20",
+    "last_generated_date": "2026-12-22",
+    "last_generated_prescription_id": "hybrid-2026-10-26-tue-intervals-558",
+    "last_generated_from_session_id": "hybrid-2026-10-26-w9-mon-2026-12-21",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
-    "last_generation_trigger": "explicit-good-recovery-and-workout-request",
-    "last_generation_decision_id": 557,
-    "last_review_decision_id": 557,
-    "last_review_reason": "Good recovery today resolves Sunday’s tiredness. Resume normal Stage D Upper A. The W9 single replaces the ordinary top set only.",
+    "last_generation_trigger": "automatic-next-workout-after-log",
+    "last_generation_decision_id": 558,
+    "last_review_decision_id": 558,
+    "last_review_reason": "Log Upper A, record the incline bench increment and preview Tuesday’s short intervals at the current target.",
     "last_activation_date": "2026-12-21",
     "last_activation_decision_id": 557
   },
@@ -3789,38 +3838,33 @@
     "compatibility_review": "Friday delts/arms B has no direct leg/calf work before Saturday running, and its triceps are not the day before incline. Running remains separate from lifting/bike. Sunday legs and Monday/Thursday incline remain in place."
   },
   "next_session_adjustment": {
-    "date": "2026-12-21",
-    "decision_id": 557,
-    "status": "planned-today-not-performed",
-    "original_session": "Upper A",
-    "effective_session": "Upper A + incline single",
-    "prescription_id": "hybrid-2026-10-26-mon-upper-a-557",
-    "source": "../history/adjustments.md#2026-12-21--w9-monday-upper-a",
-    "preview": false,
-    "stage": "D",
-    "working_sets": 18,
-    "supersedes_prescription_id": "hybrid-2026-10-26-mon-recovery-556",
-    "reason": "Good recovery today resolves Sunday’s tiredness. Resume normal Stage D Upper A. The W9 single replaces the ordinary top set only.",
+    "date": "2026-12-22",
+    "decision_id": 558,
+    "effective_session": "Short intervals — preview",
+    "original_session": "Short intervals",
+    "prescription_id": "hybrid-2026-10-26-tue-intervals-558",
+    "preview": true,
+    "status": "planned-next-session-not-performed",
+    "format": "3x4",
+    "work_minutes": 12,
+    "pace_seconds_per_mile": 395,
+    "rpe_cap": 8,
+    "recovery_seconds": 180,
+    "recovery_count": 2,
+    "warmup_seconds": 600,
+    "cooldown_seconds": 600,
+    "total_planned_seconds": 2280,
+    "workout_file": "runs/2026-12-22.workout",
     "recovery_basis": {
-      "status": "observed-good",
-      "decision_id": 557,
-      "reported_on": "2026-12-21",
-      "recorded_at": "2026-12-21T10:34:24-05:00",
-      "observed": true,
-      "observation_type": "athlete-self-report",
-      "report": "Recovery is good. Generate today",
-      "source": "../history/injury-log.md#2026-12-21--good-recovery-before-upper-a",
-      "reason": "The athlete reports good recovery today after Sunday’s tiredness. This supports normal Stage D Upper A. Separate injury limits and the longer-run return review remain in place.",
-      "numeric_metrics": null
+      "status": "assumed-good",
+      "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+      "decision_id": 558,
+      "recorded_at": "2026-12-21T18:53:18-05:00",
+      "observed": false,
+      "reason": "Assume normal recovery for Tuesday planning. Monday’s good recovery was reported before lifting. Local symptoms and next-day recovery remain unreported."
     },
-    "heavy_single": {
-      "initial_load_lb": 175,
-      "target_rir": "1–2",
-      "conditional_second_lb": 180,
-      "condition": "Only if 175 × 1 is clearly at least 3 RIR.",
-      "guard": "Skip the single if pressing aggravates a joint or tendon, or if any joint issue from the November 16 single is still unresolved.",
-      "counted_sets": 1
-    }
+    "reason": "December 16 was the first qualifying 3 × 4 at 6:35/mi. All corrected reps matched the target at RPE 8. Repeat the same pace and duration. Sunday’s longer-run skip is separate.",
+    "source": "../history/adjustments.md#2026-12-21--log-w9-upper-a-and-preview-tuesday"
   },
   "next_session_adjustment_history": [
     {
@@ -5101,6 +5145,53 @@
       "superseded_by_prescription_id": "hybrid-2026-10-26-mon-upper-a-557",
       "superseded_by_decision_id": 557,
       "reason_superseded": "Good recovery reported before Monday’s workout."
+    },
+    {
+      "date": "2026-12-21",
+      "decision_id": 557,
+      "status": "completed",
+      "original_session": "Upper A",
+      "effective_session": "Upper A + incline single",
+      "prescription_id": "hybrid-2026-10-26-mon-upper-a-557",
+      "source": "../history/adjustments.md#2026-12-21--w9-monday-upper-a",
+      "preview": false,
+      "stage": "D",
+      "working_sets": 18,
+      "supersedes_prescription_id": "hybrid-2026-10-26-mon-recovery-556",
+      "reason": "Good recovery today resolves Sunday’s tiredness. Resume normal Stage D Upper A. The W9 single replaces the ordinary top set only.",
+      "recovery_basis": {
+        "status": "observed-good",
+        "decision_id": 557,
+        "reported_on": "2026-12-21",
+        "recorded_at": "2026-12-21T10:34:24-05:00",
+        "observed": true,
+        "observation_type": "athlete-self-report",
+        "report": "Recovery is good. Generate today",
+        "source": "../history/injury-log.md#2026-12-21--good-recovery-before-upper-a",
+        "reason": "The athlete reports good recovery today after Sunday’s tiredness. This supports normal Stage D Upper A. Separate injury limits and the longer-run return review remain in place.",
+        "numeric_metrics": null
+      },
+      "heavy_single": {
+        "initial_load_lb": 175,
+        "target_rir": "1–2",
+        "conditional_second_lb": 180,
+        "condition": "Only if 175 × 1 is clearly at least 3 RIR.",
+        "guard": "Skip the single if pressing aggravates a joint or tendon, or if any joint issue from the November 16 single is still unresolved.",
+        "counted_sets": 1
+      },
+      "completion_session_id": "hybrid-2026-10-26-w9-mon-2026-12-21",
+      "completion_decision_id": 558,
+      "reported_working_sets": 18,
+      "prescribed_working_sets": 18,
+      "unresolved_slots": [],
+      "actual_ref": "../history/lifting-log.md#2026-12-21--hybrid-v11-w9-monday-upper-a-single",
+      "incline_single": {
+        "load_lb": 175,
+        "reps": 1,
+        "rir": 1,
+        "reported_exposures": 1,
+        "counted_working_sets": 1
+      }
     }
   ],
   "assessment_boundary_review": {
