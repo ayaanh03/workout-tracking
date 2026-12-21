@@ -427,3 +427,9 @@ Decision #545. Monday’s [completed Upper A](lifting-log.md#2026-12-14--hybrid-
 The athlete reported “Skipping the run today I’m tired.” Record general tiredness the day after [Saturday’s 17 sets](lifting-log.md#2026-12-19--hybrid-v11-w8-saturday-legs-bodyweight-abs--calves-moved-from-sunday). The cause, duration and any local symptoms are unknown. The calf comparison and Achilles response remain open.
 
 [Decision #556](adjustments.md#2026-12-20--skip-longer-intervals-and-preview-w9-upper-a) overrides assumed readiness for now. Rest Sunday and reassess before Monday’s Upper A. This single report does not establish persistent global fatigue. Preserve Stage D and the current local limits.
+
+## 2026-12-21 — good recovery before Upper A
+
+The athlete reported “Recovery is good. Generate today”. This resolves [Sunday’s tiredness](#2026-12-20--tiredness-and-skipped-run) for Monday training. Keep the skipped run, the calf review, the separate longer-run return, the 30 lb pushdown hold and the bodyweight ab restriction.
+
+The joint response to the November 16 single remains unknown. Skip the single if pressing aggravates a joint or tendon, or if any joint issue from the November 16 single is still unresolved. See [decision #557](adjustments.md#2026-12-21--w9-monday-upper-a).

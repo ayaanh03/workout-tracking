@@ -2198,3 +2198,28 @@ Run 10 minutes easy, **3 × 6 minutes at 7:10/mi** with 2 minutes of easy joggin
 **Monday, December 21 · Upper A readiness review** · `hybrid-2026-10-26-mon-recovery-556`. Rest if still tired. Review readiness before prescribing work, as in [#518](#2026-11-29--skip-run-for-tiredness). The [December 14 top set](lifting-log.md#2026-12-14--hybrid-v11-w8-monday-upper-a) of 155 × 6 at 2 RIR supports a possible 175 lb [W9 single](../program/lift-progression.md#heavy-single) only if recovered and otherwise eligible. No single or increases issued. Preserve the ordinary top-set, back-off and row increases earned in [#545](#2026-12-14--log-upper-a-and-preview-tuesday), the 30 lb pushdown hold and bodyweight-only abs.
 
 **Running** · Keep [December 16’s first qualifying short run](cardio-log.md#2026-12-16--hybrid-v11-w8-wednesday-intervals-moved-from-tuesday) at 3 × 4 minutes and 6:35/mi. December 26 would be 20 days after the [last completed longer run](cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run). The [15–28 day return rule](../program/run-return.md#missed-work-illness-and-return) calls for one level below the last successful 3 × 6. If recovered on that date, review 2 × 6 minutes starting no faster than 7:10/mi, with 2 minutes easy between and final RPE ≤7. Require controlled completion and reported normal next-day recovery before restoring the third rep. Validate the full dose and its recovery before subsequent longer runs earn credit. No W9 run issued yet.
+
+## 2026-12-21 — W9 Monday Upper A
+
+557. [Good recovery today](injury-log.md#2026-12-21--good-recovery-before-upper-a) replaces the [readiness preview](#2026-12-20--skip-longer-intervals-and-preview-w9-upper-a) with [Monday Upper A](../program/monday.md), `hybrid-2026-10-26-mon-upper-a-557`. Stage D, **18 working sets**. No cardio or makeup run. All work remains unperformed.
+
+| Slot | Exercise | Load | Sets × reps | RIR | Rest |
+|---|---|---|---|---|---|
+| M1a | Incline barbell bench — heavy single | 175 lb | 1×1 | 1–2 | 3–4 min |
+| M1b | Incline barbell bench — back-offs | 142.5 lb | 2×6–8 | 2–3 | 3–4 min |
+| M2 | Incline DB curl | 30 lb | 2×8–12 | 1–2 then 0–1 | 2 min |
+| M3 | DB lateral raise | 35 lb | 4×12–20 | 1–2 on sets 1–3, then 0–1 | 2 min |
+| M4 | Cable pushdown | 30 lb | 3×10–15 | ≥3 | 2 min |
+| M5 | Lat pulldown | 160 lb | 2×8–12 | 2 | 2–3 min |
+| M6 | Decline crunch — bodyweight | BW | 2×10–15 | ≥3 | 2 min |
+| M7 | Chest-supported row | Calibrate · smallest step above 80 lb | 2×8–12 | 2 | 2–3 min |
+
+**Incline single** · The [December 14 top set](lifting-log.md#2026-12-14--hybrid-v11-w8-monday-upper-a) gives an estimated max of 155 × (1 + 8/30) = 196.33 lb. The [W9 rule](../program/lift-progression.md#heavy-single) divides the unrounded result by 1.1 and rounds 178.48 down to **175 lb**. The [W4 single](lifting-log.md#2026-11-16--hybrid-v11-w4-monday-upper-a-single) was 170 × 1 at 1 RIR. There is no active lifting return or global fatigue restriction. The joint response to the November 16 single remains unknown. Skip the single if pressing aggravates a joint or tendon, or if any joint issue from the November 16 single is still unresolved.
+
+Use the same incline setup. Prepare with 45 × 10, 90 × 5, 125 × 3 and 150 × 1. Lower the single if needed. Only if 175 × 1 clearly leaves at least 3 reps, do one further 180 × 1 and stop. Record both if performed. Only the last counts. There is no regular top set today.
+
+**December 14 results and [independent increases](../program/lift-progression.md#incline-slots)** · Keep the [earned ordinary top set](#2026-12-14--log-upper-a-and-preview-tuesday) of 157.5 lb, or 160 if a 2.5 lb increase is unavailable, for the next eligible normal session. Reduced W10 work cannot use that credit. Keep the back-off plan already earned by 140 × 8/8 at 2 RIR. Use 142.5 lb, or 145 if 5 lb is the smallest step. Rows at 80 × 12/12 at 2 RIR earned the smallest available step on the same apparatus. Apply the back-off and row increases once. If the new weight prevents the rep floor at the target RIR, use a smaller step or return to 140 and 80 lb respectively.
+
+Curls at 30 × 12/10 and pulldowns at 160 × 12/9 still need 12 on both sets. Lateral raises at 35 × 15/15/15/15 need four sets of 20 on two Mondays. Keep the [pushdown hold](../program/lift-progression.md#pushdown-rebuild-from-november-27) despite 30 × 15/15/15 at 5 RIR. Bodyweight crunches reached 15/15 at 3 RIR. Keep them unweighted and comfortable with a two-set maximum.
+
+The [December 20 skip](cardio-log.md#2026-12-20--hybrid-v11-w8-sunday-run-skipped) stands. Tuesday’s short intervals and Saturday’s reduced return are conditional plans. Together they project 9.14 miles, up to 10.36 with both optional warmups and fast alert edges, under the 15-mile ceiling. No W9 run or shoe mileage recorded.

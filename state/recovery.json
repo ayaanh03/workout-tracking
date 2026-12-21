@@ -1880,30 +1880,21 @@
         "prescription_id": null,
         "workout_file": null
       }
-    },
-    {
-      "id": "2026-12-20-acute-readiness",
-      "status": "pending",
-      "decision_id": 556,
-      "source": "../history/injury-log.md#2026-12-20--tiredness-and-skipped-run",
-      "gate": "Review recovery before resuming Upper A or applying progression.",
-      "next_review_date": "2026-12-21",
-      "scope": "Acute tiredness. Keep Stage D and all existing local restrictions."
     }
   ],
   "global_fatigue": null,
   "observation": null,
   "reduced_snapshot": null,
   "general_readiness": {
-    "status": "reported-tired",
-    "decision_id": 556,
-    "reported_on": "2026-12-20",
-    "recorded_at": "2026-12-20T13:02:44-05:00",
-    "report": "Skipping the run today I’m tired.",
-    "source": "../history/injury-log.md#2026-12-20--tiredness-and-skipped-run",
+    "status": "observed-good",
+    "decision_id": 557,
+    "reported_on": "2026-12-21",
+    "recorded_at": "2026-12-21T10:34:24-05:00",
     "observed": true,
     "observation_type": "athlete-self-report",
-    "reason": "Sunday tiredness overrides the default for now. Cause, duration and local symptoms are unknown. One tired day alone does not establish persistent global fatigue.",
+    "report": "Recovery is good. Generate today",
+    "source": "../history/injury-log.md#2026-12-21--good-recovery-before-upper-a",
+    "reason": "The athlete reports good recovery today after Sunday’s tiredness. This supports normal Stage D Upper A. Separate injury limits and the longer-run return review remain in place.",
     "numeric_metrics": null
   },
   "resolved_gates": [
@@ -2032,6 +2023,29 @@
         "minimum_rir": 4,
         "reason": "First normal D forearm review on/after W6. Current specific cumulative response is unreported. Preserve cautious one-set dose while awaiting the answer; silence is not a no-worsening or adverse response and does not settle the review for the block."
       }
+    },
+    {
+      "id": "2026-12-20-acute-readiness",
+      "status": "resolved",
+      "decision_id": 556,
+      "source": "../history/injury-log.md#2026-12-20--tiredness-and-skipped-run",
+      "gate": "Review recovery before resuming Upper A or applying progression.",
+      "next_review_date": "2026-12-21",
+      "scope": "Acute tiredness. Keep Stage D and all existing local restrictions.",
+      "resolved_on": "2026-12-21",
+      "resolution_decision_id": 557,
+      "resolution": "Good recovery today resolves the December 20 readiness review. Prescribe normal Stage D Upper A.",
+      "evidence": {
+        "status": "observed-good",
+        "decision_id": 557,
+        "reported_on": "2026-12-21",
+        "recorded_at": "2026-12-21T10:34:24-05:00",
+        "observed": true,
+        "observation_type": "athlete-self-report",
+        "report": "Recovery is good. Generate today",
+        "source": "../history/injury-log.md#2026-12-21--good-recovery-before-upper-a",
+        "reason": "The athlete reports good recovery today after Sunday’s tiredness. This supports normal Stage D Upper A. Separate injury limits and the longer-run return review remain in place."
+      }
     }
   ],
   "post_session": {
@@ -2069,7 +2083,18 @@
       "reason": "Assume normal recovery for ordinary lifting decisions and Sunday planning. Next-day recovery and the response to the run remain unknown."
     },
     "note": "Bodyweight crunches reached 15/15 at 5 RIR. At 380 lb and 2 RIR, first sets went 12 → 12 → 10 over December 5, 12 and 19. Check setup, range, rest and Achilles response before changing the calf dose. The athlete reported general tiredness on Sunday. No cause or specific Achilles or ab response was reported.",
-    "readiness_followup_decision_id": 556
+    "readiness_followup_decision_id": 556,
+    "later_general_recovery_followup": {
+      "status": "observed-good",
+      "decision_id": 557,
+      "reported_on": "2026-12-21",
+      "recorded_at": "2026-12-21T10:34:24-05:00",
+      "observed": true,
+      "observation_type": "athlete-self-report",
+      "report": "Recovery is good. Generate today",
+      "source": "../history/injury-log.md#2026-12-21--good-recovery-before-upper-a",
+      "reason": "The athlete reports good recovery today after Sunday’s tiredness. This supports normal Stage D Upper A. Separate injury limits and the longer-run return review remain in place."
+    }
   },
   "prior_pending_post_sessions": [
     {
@@ -3768,18 +3793,18 @@
     "source": "../program/readiness.md"
   },
   "planning_readiness": {
-    "status": "readiness-review-before-training",
-    "decision_id": 556,
-    "reported_on": "2026-12-20",
-    "recorded_at": "2026-12-20T13:02:44-05:00",
-    "report": "Skipping the run today I’m tired.",
-    "source": "../history/injury-log.md#2026-12-20--tiredness-and-skipped-run",
+    "status": "observed-good",
+    "decision_id": 557,
+    "reported_on": "2026-12-21",
+    "recorded_at": "2026-12-21T10:34:24-05:00",
     "observed": true,
     "observation_type": "athlete-self-report",
-    "reason": "Sunday tiredness prompted rest. Review Monday readiness before prescribing Upper A, the W9 single or earned increases. Rest if still tired.",
+    "report": "Recovery is good. Generate today",
+    "source": "../history/injury-log.md#2026-12-21--good-recovery-before-upper-a",
+    "reason": "The athlete reports good recovery today after Sunday’s tiredness. This supports normal Stage D Upper A. Separate injury limits and the longer-run return review remain in place.",
     "for_date": "2026-12-21",
-    "preview": true,
-    "validation_scope": "Only Sunday tiredness was reported. Monday readiness is unknown. Preserve local limits and the independent longer-run return review."
+    "preview": false,
+    "validation_scope": "General readiness for Monday only. Sunday’s run remains skipped and no return work is validated."
   },
   "general_readiness_history": [
     {
@@ -4090,6 +4115,18 @@
       "recorded_at": "2026-12-19T20:01:06-05:00",
       "observed": false,
       "reason": "Assume normal recovery for ordinary lifting decisions and Sunday planning. Next-day recovery and the response to the run remain unknown."
+    },
+    {
+      "status": "reported-tired",
+      "decision_id": 556,
+      "reported_on": "2026-12-20",
+      "recorded_at": "2026-12-20T13:02:44-05:00",
+      "report": "Skipping the run today I’m tired.",
+      "source": "../history/injury-log.md#2026-12-20--tiredness-and-skipped-run",
+      "observed": true,
+      "observation_type": "athlete-self-report",
+      "reason": "Sunday tiredness overrides the default for now. Cause, duration and local symptoms are unknown. One tired day alone does not establish persistent global fatigue.",
+      "numeric_metrics": null
     }
   ],
   "exercise_caution_reports": [
@@ -4182,7 +4219,17 @@
       "decision_id": 496,
       "status": "first-single-and-stage-d-arm-response-unreported",
       "question": "Did your elbows and shoulders stay comfortable during and after the 170 lb single and the final curl/pushdown sets?",
-      "scope": "Targeted response to the first recorded W4single and near-failure arm work. Preserve any W9single/local-loading implications; missing response alone does not establish an injury, recreate the released biceps hold or block Tuesday running."
+      "scope": "Targeted response to the first recorded W4single and near-failure arm work. Preserve any W9single/local-loading implications; missing response alone does not establish an injury, recreate the released biceps hold or block Tuesday running.",
+      "w9_pressing_review": {
+        "decision_id": 557,
+        "asked_on": "2026-12-21",
+        "asked": true,
+        "question": "Today is your Week 9 heavy incline single. Any shoulder, elbow or triceps symptoms with pressing now, including anything unresolved from the November 16 single at 170 lb?",
+        "answer": null,
+        "status": "joint-response-unreported",
+        "source": "../history/injury-log.md#2026-12-21--good-recovery-before-upper-a",
+        "scope": "Skip the single if pressing aggravates a joint or tendon, or if any joint issue from the November 16 single is still unresolved. General readiness does not establish local clearance."
+      }
     },
     {
       "session_id": "hybrid-2026-10-26-w5-fri-2026-11-27",
@@ -4399,26 +4446,7 @@
       "resolution_decision_id": 542
     }
   ],
-  "active_recovery_override": {
-    "id": "2026-12-20-tiredness",
-    "status": "active-acute-readiness-review",
-    "decision_id": 556,
-    "reported_on": "2026-12-20",
-    "recorded_at": "2026-12-20T13:02:44-05:00",
-    "report": "Skipping the run today I’m tired.",
-    "source": "../history/injury-log.md#2026-12-20--tiredness-and-skipped-run",
-    "standing_default_overridden": true,
-    "scope": "Reported tiredness today. No illness, new injury or persistent global fatigue established.",
-    "today_action": "skip-run-and-rest",
-    "next_scheduled_date": "2026-12-21",
-    "original_next_session": "Upper A",
-    "next_prescription_id": "hybrid-2026-10-26-mon-recovery-556",
-    "next_action": "provisional-rest-pending-readiness-update",
-    "review": "Reassess readiness before resuming. Keep any W9 incline single conditional on normal recovery and all other eligibility criteria. Check the gap for each run separately at generation.",
-    "normal_stage_changed": false,
-    "global_fatigue_protocol_started": false,
-    "progression": "Defer increases while tired. Keep existing lifting and short-run evidence. Longer intervals require a separate return review."
-  },
+  "active_recovery_override": null,
   "planning_readiness_history": [
     {
       "status": "hold-based-on-reported-poor-recovery",
@@ -5078,6 +5106,20 @@
       "for_date": "2026-12-20",
       "preview": true,
       "validation_scope": "Sunday planning only. Keep the Achilles and ab limits. Full controlled intervals and a reported normal response on Monday are required to validate this return."
+    },
+    {
+      "status": "readiness-review-before-training",
+      "decision_id": 556,
+      "reported_on": "2026-12-20",
+      "recorded_at": "2026-12-20T13:02:44-05:00",
+      "report": "Skipping the run today I’m tired.",
+      "source": "../history/injury-log.md#2026-12-20--tiredness-and-skipped-run",
+      "observed": true,
+      "observation_type": "athlete-self-report",
+      "reason": "Sunday tiredness prompted rest. Review Monday readiness before prescribing Upper A, the W9 single or earned increases. Rest if still tired.",
+      "for_date": "2026-12-21",
+      "preview": true,
+      "validation_scope": "Only Sunday tiredness was reported. Monday readiness is unknown. Preserve local limits and the independent longer-run return review."
     }
   ],
   "recovery_override_history": [
@@ -5173,6 +5215,35 @@
         "reason": "Explicit good recovery supports normal training; no persistent fatigue or illness/gap-return restriction was established.",
         "replacement_prescription_id": "hybrid-2026-10-26-mon-upper-a-520",
         "superseded_prescription_id": "hybrid-2026-10-26-mon-upper-a-light-519"
+      }
+    },
+    {
+      "id": "2026-12-20-tiredness",
+      "status": "resolved",
+      "decision_id": 556,
+      "reported_on": "2026-12-20",
+      "recorded_at": "2026-12-20T13:02:44-05:00",
+      "report": "Skipping the run today I’m tired.",
+      "source": "../history/injury-log.md#2026-12-20--tiredness-and-skipped-run",
+      "standing_default_overridden": true,
+      "scope": "Reported tiredness today. No illness, new injury or persistent global fatigue established.",
+      "today_action": "skip-run-and-rest",
+      "next_scheduled_date": "2026-12-21",
+      "original_next_session": "Upper A",
+      "next_prescription_id": "hybrid-2026-10-26-mon-recovery-556",
+      "next_action": "provisional-rest-pending-readiness-update",
+      "review": "Reassess readiness before resuming. Keep any W9 incline single conditional on normal recovery and all other eligibility criteria. Check the gap for each run separately at generation.",
+      "normal_stage_changed": false,
+      "global_fatigue_protocol_started": false,
+      "progression": "Defer increases while tired. Keep existing lifting and short-run evidence. Longer intervals require a separate return review.",
+      "resolved_on": "2026-12-21",
+      "resolution_decision_id": 557,
+      "resolution": {
+        "report": "Recovery is good. Generate today",
+        "source": "../history/injury-log.md#2026-12-21--good-recovery-before-upper-a",
+        "reason": "The athlete reports good recovery today after Sunday’s tiredness. This supports normal Stage D Upper A. Separate injury limits and the longer-run return review remain in place.",
+        "replacement_prescription_id": "hybrid-2026-10-26-mon-upper-a-557",
+        "superseded_prescription_id": "hybrid-2026-10-26-mon-recovery-556"
       }
     }
   ],

@@ -6,9 +6,9 @@
   "start_date": "2026-10-25",
   "end_date": "2027-01-03",
   "timezone": "America/New_York",
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "activation_status": "active",
-  "calendar_week": "W8",
+  "calendar_week": "W9",
   "calendar_phase": "Build",
   "lifting_stage": "D",
   "last_tolerated_stage": "C",
@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 556,
+  "last_adjustment_id": 557,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -2349,6 +2349,25 @@
       "skipped_sessions": 1,
       "planned_lifting_sets": 80,
       "closed_on": "2026-12-20"
+    },
+    "W9": {
+      "range_start": "2026-12-21",
+      "range_end": "2026-12-27",
+      "stage": "D",
+      "completion": "not-started",
+      "completed_sessions": 0,
+      "known_lifting_sets": 0,
+      "known_running_work_minutes": 0,
+      "confirmed_running_miles": 0,
+      "known_cycling_minutes": 0,
+      "known_cycling_seconds": 0,
+      "known_rowing_minutes": 0,
+      "known_rowing_seconds": 0,
+      "manageable": null,
+      "status": "first-session-prescribed-not-performed",
+      "decision_id": 557,
+      "source": "../history/adjustments.md#2026-12-21--w9-monday-upper-a",
+      "note": "Upper A with the W9 single is scheduled today. No W9 results yet. Sunday’s skipped run stays in W8."
     }
   },
   "program_amendments": [
@@ -2455,15 +2474,15 @@
     "default_recovery": "assumed-good-unless-reported-otherwise",
     "source": "../program/readiness.md",
     "last_generated_date": "2026-12-21",
-    "last_generated_prescription_id": "hybrid-2026-10-26-mon-recovery-556",
+    "last_generated_prescription_id": "hybrid-2026-10-26-mon-upper-a-557",
     "last_generated_from_session_id": "hybrid-2026-10-26-w8-sun-2026-12-20",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
-    "last_generation_trigger": "skipped-run-and-acute-readiness-update",
-    "last_generation_decision_id": 556,
-    "last_review_decision_id": 556,
-    "last_review_reason": "Rest if still tired on Monday. Reassess Upper A and the W9 single when recovered. Preserve earned increases and skip any makeup run.",
-    "last_activation_date": "2026-12-19",
-    "last_activation_decision_id": 554
+    "last_generation_trigger": "explicit-good-recovery-and-workout-request",
+    "last_generation_decision_id": 557,
+    "last_review_decision_id": 557,
+    "last_review_reason": "Good recovery today resolves Sunday’s tiredness. Resume normal Stage D Upper A. The W9 single replaces the ordinary top set only.",
+    "last_activation_date": "2026-12-21",
+    "last_activation_decision_id": 557
   },
   "session_freeze_history": [
     {
@@ -3771,14 +3790,37 @@
   },
   "next_session_adjustment": {
     "date": "2026-12-21",
-    "decision_id": 556,
-    "status": "provisional-rest-pending-readiness-update",
+    "decision_id": 557,
+    "status": "planned-today-not-performed",
     "original_session": "Upper A",
-    "effective_session": "Upper A readiness review",
-    "prescription_id": "hybrid-2026-10-26-mon-recovery-556",
-    "source": "../history/adjustments.md#2026-12-20--skip-longer-intervals-and-preview-w9-upper-a",
-    "preview": true,
-    "reason": "Rest if still tired on Monday. Reassess Upper A and the W9 single when recovered. Preserve earned increases and skip any makeup run."
+    "effective_session": "Upper A + incline single",
+    "prescription_id": "hybrid-2026-10-26-mon-upper-a-557",
+    "source": "../history/adjustments.md#2026-12-21--w9-monday-upper-a",
+    "preview": false,
+    "stage": "D",
+    "working_sets": 18,
+    "supersedes_prescription_id": "hybrid-2026-10-26-mon-recovery-556",
+    "reason": "Good recovery today resolves Sunday’s tiredness. Resume normal Stage D Upper A. The W9 single replaces the ordinary top set only.",
+    "recovery_basis": {
+      "status": "observed-good",
+      "decision_id": 557,
+      "reported_on": "2026-12-21",
+      "recorded_at": "2026-12-21T10:34:24-05:00",
+      "observed": true,
+      "observation_type": "athlete-self-report",
+      "report": "Recovery is good. Generate today",
+      "source": "../history/injury-log.md#2026-12-21--good-recovery-before-upper-a",
+      "reason": "The athlete reports good recovery today after Sunday’s tiredness. This supports normal Stage D Upper A. Separate injury limits and the longer-run return review remain in place.",
+      "numeric_metrics": null
+    },
+    "heavy_single": {
+      "initial_load_lb": 175,
+      "target_rir": "1–2",
+      "conditional_second_lb": 180,
+      "condition": "Only if 175 × 1 is clearly at least 3 RIR.",
+      "guard": "Skip the single if pressing aggravates a joint or tendon, or if any joint issue from the November 16 single is still unresolved.",
+      "counted_sets": 1
+    }
   },
   "next_session_adjustment_history": [
     {
@@ -5044,6 +5086,21 @@
       "performed_work_minutes": 0,
       "performed_distance_miles": 0,
       "skip_reason": "tiredness"
+    },
+    {
+      "date": "2026-12-21",
+      "decision_id": 556,
+      "status": "superseded-unperformed",
+      "original_session": "Upper A",
+      "effective_session": "Upper A readiness review",
+      "prescription_id": "hybrid-2026-10-26-mon-recovery-556",
+      "source": "../history/adjustments.md#2026-12-20--skip-longer-intervals-and-preview-w9-upper-a",
+      "preview": true,
+      "reason": "Rest if still tired on Monday. Reassess Upper A and the W9 single when recovered. Preserve earned increases and skip any makeup run.",
+      "superseded_on": "2026-12-21",
+      "superseded_by_prescription_id": "hybrid-2026-10-26-mon-upper-a-557",
+      "superseded_by_decision_id": 557,
+      "reason_superseded": "Good recovery reported before Monday’s workout."
     }
   ],
   "assessment_boundary_review": {
