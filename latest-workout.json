@@ -1,86 +1,140 @@
 {
-  "generatedAt": "2026-12-21T18:53:18-05:00",
+  "generatedAt": "2026-12-22T16:57:35-05:00",
   "blockId": "hybrid-2026-10-26",
-  "prescriptionId": "hybrid-2026-10-26-tue-intervals-558",
+  "prescriptionId": "hybrid-2026-10-26-tue-delts-arms-a-559",
   "date": "2026-12-22",
   "day": "Tue",
   "week": "W9",
   "phase": "Hybrid v11 — Stage D / normal build",
-  "preview": true,
-  "sessionName": "Short intervals — preview",
+  "preview": false,
+  "sessionName": "Delts/arms A + bike — moved from Wednesday",
   "why": [
-    "You completed all 18 Upper A sets. Assuming normal recovery, Tuesday is the regular short run.",
-    "December 16 was your first qualifying session at 6:35/mi. Repeat that pace for three reps. No extra work for Sunday’s skipped run."
+    "You swapped Tuesday and Wednesday this week. Assuming normal recovery after Upper A, lift today and run tomorrow.",
+    "Skip calf raises today to keep direct calf work away from tomorrow’s intervals. Sunday’s calf work stays scheduled."
   ],
-  "intro": [],
-  "lift": null,
-  "cardio": {
-    "workout": "3 × 4 min at 6:35/mi. Jog or walk easily for 3 min between reps only. Total 38 min before any extra warmup.",
-    "warmup": "10 min easy running. Add up to 5 min if needed.",
-    "cooldown": "10 min easy jog or walk.",
-    "targets": {
-      "pace": "6:35/mi. Watch alerts at 6:30–6:40/mi during work only.",
-      "rpe": "Final rep ≤8/10. Slow down as needed."
-    },
-    "flags": [
-      "Shorten or stop if Achilles symptoms worsen, pain changes your stride or unusual fatigue returns."
+  "intro": [
+    "10 sets. Rest 2 minutes between sets. For both curls and the reverse pec deck, take the smallest available increase. Keep the previous weight if the next step costs you the minimum reps or prescribed RIR."
+  ],
+  "lift": {
+    "table": [
+      {
+        "slotId": "WE1",
+        "exercise": "DB lateral raise",
+        "load": "35 lb",
+        "setsReps": "4×12–20",
+        "rir": "2–3",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "WE2",
+        "exercise": "Unilateral machine preacher curl",
+        "load": "Calibrate · next above 75 lb",
+        "setsReps": "2×8–12 per arm",
+        "rir": "≥3",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "WE3",
+        "exercise": "Reverse pec deck",
+        "load": "Calibrate · next above 145 lb",
+        "setsReps": "2×12–20",
+        "rir": "1–2",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "WE4",
+        "exercise": "Rope cable hammer curl",
+        "load": "Calibrate · next above 57.5 lb",
+        "setsReps": "2×10–15",
+        "rir": "3",
+        "rest": "2 min"
+      }
     ],
-    "workoutFile": "runs/2026-12-22.workout"
+    "lastWeek": {
+      "label": "Last delts/arms A — December 15",
+      "table": [
+        {
+          "slotId": "WE1",
+          "exercise": "DB lateral raise",
+          "load": "35 lb",
+          "reps": "20/17/15/15",
+          "rir": "3/3/3/2"
+        },
+        {
+          "slotId": "WE2",
+          "exercise": "Unilateral machine preacher curl",
+          "load": "75 lb",
+          "reps": "12/12",
+          "rir": "3/3"
+        },
+        {
+          "slotId": "WE3",
+          "exercise": "Reverse pec deck",
+          "load": "145 lb",
+          "reps": "20/20",
+          "rir": "3/2"
+        },
+        {
+          "slotId": "WE4",
+          "exercise": "Rope cable hammer curl",
+          "load": "57.5 lb",
+          "reps": "15/15",
+          "rir": "3/3"
+        }
+      ]
+    }
+  },
+  "cardio": {
+    "workout": "After lifting, cycle easily for 30 minutes. Seat +4, handle +3, height 11.",
+    "targets": {
+      "rpe": "Aim for 3/10. Stay conversational within 2–4/10."
+    },
+    "warmup": "",
+    "cooldown": "",
+    "workoutFile": null
   },
   "adaptation": [
     {
-      "exercise": "Tuesday short intervals",
-      "previous": "Dec 16 · Three 4-minute reps at 6:35/mi after the GPS correction. RPE 8/8/8, both 3-minute recoveries complete.",
-      "decision": "Repeat 3 × 4 min at 6:35/mi.",
-      "reason": "The last rep reached the effort cap. Another qualifying session at this pace can earn 6:30/mi. Sunday’s skipped longer run leaves this result intact."
-    },
-    {
-      "exercise": "Incline barbell bench — heavy single",
-      "previous": "Dec 21 · 175 lb × 1, RIR 1.",
-      "decision": "Keep 160 lb for the next eligible regular top set.",
-      "reason": "Up 5 lb from the November 16 single at the same 1 RIR. No second single was due. The 155 × 6 at 2 RIR on December 14 earned the ordinary increase. Your 5 lb minimum makes it 160."
-    },
-    {
-      "exercise": "Incline barbell bench — back-offs",
-      "previous": "Dec 21 · 145 lb × 6/6, RIR 3/2.",
-      "decision": "Keep 145 lb for normal back-offs.",
-      "reason": "145 was the planned alternative with a 5 lb minimum. Both sets met the target. Build to 8/8 at 2–3 RIR before increasing."
-    },
-    {
-      "exercise": "Incline DB curl",
-      "previous": "Dec 21 · 30 lb × 12/12, RIR 2/1.",
-      "decision": "Take the smallest available dumbbell increase above 30 lb on the next eligible Monday.",
-      "reason": "Up from 12/10 at 1/0 RIR on December 14. Both sets reached 12 with enough reserve. Keep Friday curls separate."
-    },
-    {
       "exercise": "DB lateral raise",
-      "previous": "Dec 21 · 35 lb × 15/15/15/15, RIR 2/2/2/1.",
+      "previous": "Dec 15 · 35 lb × 20/17/15/15, RIR 3/3/3/2.",
       "decision": "Hold 35 lb.",
-      "reason": "Same 60 reps as December 14 with more reserve on sets 2–4. Reach 20 on all four sets on two qualifying Mondays before increasing."
+      "reason": "Only the first set reached 20. All four sets must reach 20 twice at the target RIR before increasing."
     },
     {
-      "exercise": "Cable pushdown",
-      "previous": "Dec 21 · 30 lb × 15/15/15, RIR 3/3/3.",
-      "decision": "Keep 30 lb at ≥3 RIR.",
-      "reason": "All three sets reached 15. Your November 30 hold remains active."
+      "exercise": "Unilateral machine preacher curl",
+      "previous": "Dec 15 · 75 lb × 12/12, RIR 3/3.",
+      "decision": "Use the smallest increase above 75 lb.",
+      "reason": "Both sets reached 12 at 3 RIR. Match the weaker arm. At 90 lb on Nov 11, eight reps left only 1 RIR. Stay at 75 if the next step costs you the target reserve."
     },
     {
-      "exercise": "Lat pulldown",
-      "previous": "Dec 21 · 160 lb × 12/9, RIR 2/2.",
-      "decision": "Hold 160 lb.",
-      "reason": "12/9 at 2 RIR matches December 14. Build the second set to 12 before increasing."
+      "exercise": "Reverse pec deck",
+      "previous": "Dec 15 · 145 lb × 20/20, RIR 3/2.",
+      "decision": "Use the smallest increase above 145 lb.",
+      "reason": "Both sets reached 20. Use 150 lb if that is the smallest step and you can get at least 12 at 1–2 RIR."
     },
     {
-      "exercise": "Decline crunch — bodyweight",
-      "previous": "Dec 21 · BW × 15/15, RIR 3/3.",
-      "decision": "Keep bodyweight only, at most two sets at ≥3 RIR.",
-      "reason": "Both sets reached 15. Added weight still needs a separate ab review."
+      "exercise": "Rope cable hammer curl",
+      "previous": "Dec 15 · 57.5 lb × 15/15, RIR 3/3.",
+      "decision": "Use the smallest increase above 57.5 lb.",
+      "reason": "Both sets reached 15 at 3 RIR. Keep two sets and at least 10 reps at 3 RIR."
     },
     {
-      "exercise": "Chest-supported row",
-      "previous": "Dec 21 · 90 lb × 10/10, RIR 2/2.",
-      "decision": "Use 90 lb as the new working weight.",
-      "reason": "Both sets at 90 met the rep and reserve targets after 80 × 12/12 on December 14. Build to 12/12 at 2 RIR."
+      "exercise": "Leg-press calf raise",
+      "previous": "Dec 2 · 380 lb × 10/12/10/10 at 1 RIR. Also omitted before the Dec 9 and 16 runs.",
+      "decision": "Skip all four sets today.",
+      "reason": "Direct calf work would fall the day before hard intervals. Sunday’s calf sets stay as scheduled."
+    },
+    {
+      "exercise": "Easy bike",
+      "previous": "Dec 8 · 25 min at 110 W in Zone 2. Dec 15 · 30 min of rowing in place of the bike.",
+      "decision": "Try 30 min at RPE 3 after lifting.",
+      "reason": "The 25-minute ride left you ready for intervals and Upper B. Check how Wednesday and Thursday go before adding more cycling."
+    },
+    {
+      "exercise": "Short intervals",
+      "previous": "Dec 16 · 3 × 4 min at 6:35/mi after the GPS correction. RPE 8/8/8.",
+      "decision": "Move the same workout to Wednesday, Dec 23.",
+      "reason": "That was your first qualifying run at 6:35/mi. Final effort reached the cap. Keep 12 minutes of work, with 3 minutes easy between reps. The swap preserves that first result."
     }
   ],
   "currentLoads": [
@@ -150,30 +204,30 @@
     {
       "slotId": "WE2",
       "exercise": "Unilateral machine preacher curl",
-      "load": "75 lb completed · smallest increase earned",
+      "load": "75 lb verified · increase today",
       "lastVerified": "2026-12-15",
-      "note": "Dec 15 · 75 lb × 12/12, RIR 3/3. Both sets reached 12 per arm at 3 RIR. Match the weaker arm and keep at least 3 RIR with comfortable elbows."
+      "note": "Dec 15 · 75 lb × 12/12, RIR 3/3. Use the smallest increase above 75 lb. Both sets reached 12 at 3 RIR. Match the weaker arm. At 90 lb on Nov 11, eight reps left only 1 RIR. Stay at 75 if the next step costs you the target reserve."
     },
     {
       "slotId": "WE3",
       "exercise": "Reverse pec deck",
-      "load": "145 lb completed · smallest increase earned",
+      "load": "145 lb verified · increase today",
       "lastVerified": "2026-12-15",
-      "note": "Dec 15 · 145 lb × 20/20, RIR 3/2. Both sets reached 20 with at least the prescribed reserve. Keep two sets of 12–20 at 1–2 RIR."
+      "note": "Dec 15 · 145 lb × 20/20, RIR 3/2. Use the smallest increase above 145 lb. Both sets reached 20. Use 150 lb if that is the smallest step and you can get at least 12 at 1–2 RIR."
     },
     {
       "slotId": "WE4",
       "exercise": "Rope cable hammer curl",
-      "load": "57.5 lb completed · smallest increase earned",
+      "load": "57.5 lb verified · increase today",
       "lastVerified": "2026-12-15",
-      "note": "Dec 15 · 57.5 lb × 15/15, RIR 3/3. Both sets reached 15 at 3 RIR. Keep two sets of 10–15 at 3 RIR with comfortable elbows."
+      "note": "Dec 15 · 57.5 lb × 15/15, RIR 3/3. Use the smallest increase above 57.5 lb. Both sets reached 15 at 3 RIR. Keep two sets and at least 10 reps at 3 RIR."
     },
     {
       "slotId": "WE5",
       "exercise": "Leg-press calf raise",
       "load": "380 lb",
       "lastVerified": "2026-12-02",
-      "note": "Dec 2 · 380 lb × 10/12/10/10, RIR 1/1/1/1. Calves were omitted as planned on December 15 before intervals. Keep four sets at 380 lb when next scheduled if the Achilles is comfortable. No makeup sets."
+      "note": "Dec 2 · 380 lb × 10/12/10/10 at 1 RIR. Omitted before intervals on Dec 8, 15 and 22. Keep the normal reference of four sets at 380 lb for review when next scheduled."
     },
     {
       "slotId": "T1",

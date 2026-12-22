@@ -2237,3 +2237,26 @@ The [December 20 skip](cardio-log.md#2026-12-20--hybrid-v11-w8-sunday-run-skippe
 **Tuesday, December 22 · [short intervals preview](cardio-log.md#2026-12-22--preview-w9-tuesday-intervals)** · `hybrid-2026-10-26-tue-intervals-558`. [Assume normal recovery](../program/readiness.md) for planning. [December 16](cardio-log.md#2026-12-16--hybrid-v11-w8-wednesday-intervals-moved-from-tuesday) was the first qualifying 3 × 4 at 6:35/mi. The corrected paces matched the target, and final RPE 8 met the cap. [Repeat pace and duration](../program/run-progression.md#choose-the-next-normal-prescription). A second qualifying run at this target can earn 6:30/mi. Sunday’s skipped longer run remains separate.
 
 Run 10 minutes easy, **3 × 4 minutes at 6:35/mi** with 3 minutes easy jogging or walking between reps, then 10 minutes easy. Final RPE ≤8. Total 38 minutes plus up to 5 optional warmup minutes. [Watch file](../runs/2026-12-22.workout) with work alerts from 6:30 to 6:40/mi. Including Saturday’s conditional 2 × 6, W9 projects to 9.14 miles, up to 10.36 with both longer warmups and faster alert edges. No W9 miles logged.
+
+## 2026-12-22 — swap Tuesday and Wednesday
+
+559. By request, move delts/arms A and cycling to **Tuesday, December 22** and the short intervals to **Wednesday, December 23**. Resume the regular schedule Thursday with Upper B. Assume [normal recovery](../program/readiness.md) after Monday’s 18 sets. Both moved sessions remain unperformed.
+
+**Tuesday · `hybrid-2026-10-26-tue-delts-arms-a-559` · 10 sets, 2 minutes of rest between sets.** Keep the [Stage D prescription](../program/wednesday.md) for all four upper-body exercises. Apply the three [increases earned on December 15](#2026-12-15--log-delts-arms-and-rowing-and-preview-wednesday) once, using the [smallest available increase](../program/lift-progression.md#ordinary-progression) on the same equipment.
+
+| Exercise | [December 15](lifting-log.md#2026-12-15--hybrid-v11-w8-tuesday-deltsarms-a-moved-from-wednesday) · reps and RIR | Today’s load | Sets × reps | RIR |
+|---|---|---|---|---|
+| DB lateral raise | 20/17/15/15 at 3/3/3/2 | 35 lb | 4 × 12–20 | 2–3 |
+| Unilateral machine preacher curl | 12/12 at 3/3 | Next setting above 75 lb | 2 × 8–12 per arm | ≥3 |
+| Reverse pec deck | 20/20 at 3/2 | Next setting above 145 lb | 2 × 12–20 | 1–2 |
+| Rope cable hammer curl | 15/15 at 3/3 | Next setting above 57.5 lb | 2 × 10–15 | 3 |
+
+Both curls and the reverse pec deck reached the top of the range on both sets. Exact machine increments are unknown. Use 150 lb on the pec deck if it is the smallest step. If a step prevents the minimum reps at the listed RIR, use a smaller step if available or keep the prior weight. Match the weaker arm on preacher curls. [November 11](lifting-log.md#2026-11-11--hybrid-v11-w3-wednesday-deltsarms-a) at 90 lb left only 1 RIR for eight. Reduce or stop curls if elbow symptoms recur. Laterals need all four sets at 20 twice. Only the first set reached 20.
+
+Omit the four WE5 calf sets under the [run spacing rule](../program/schedule.md#constraints-that-affect-selection). Keep Sunday’s regular calf work and the separate 380 lb WE5 reference. No makeup sets.
+
+**After lifting, cycle for 30 easy minutes at RPE 3** (2–4 acceptable). Seat +4, handle +3, height 11. The [December 8 ride](cardio-log.md#2026-12-08--hybrid-v11-w7-tuesday-bike-moved-from-wednesday) of 25 minutes left the following intervals and Upper B manageable. [December 15](cardio-log.md#2026-12-15--hybrid-v11-w8-tuesday-rowing-in-place-of-bike) was rowing. Try the planned five-minute [cycling increase](../program/endurance.md#cycling) and review the following run and lift before advancing.
+
+**Wednesday preview · `hybrid-2026-10-26-wed-intervals-559`.** Run 10 minutes easy, **3 × 4 minutes at 6:35/mi** with 3 minutes easy jogging or walking between reps only, then 10 minutes easy. Total 38 minutes plus up to 5 optional warmup minutes. [Watch alerts](../runs/2026-12-23.workout) cover 6:30–6:40/mi on work reps only. Keep final RPE ≤8. Shorten or stop if Achilles symptoms worsen, pain changes your stride or unusual fatigue returns.
+
+This replaces the [December 22 preview](#2026-12-21--log-w9-upper-a-and-preview-tuesday). [December 16](cardio-log.md#2026-12-16--hybrid-v11-w8-wednesday-intervals-moved-from-tuesday) remains the first qualifying session at 6:35/mi. All three corrected paces met target at RPE 8/8/8. [Keep pace and minutes](../program/run-progression.md#choose-the-next-normal-prescription) after seven days. The swap preserves that result. W9 still projects 9.14 miles, up to 10.36 of 15 including Saturday’s conditional reduced return. No new actuals or mileage logged.
