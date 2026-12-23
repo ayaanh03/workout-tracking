@@ -716,3 +716,15 @@ No pace miss, return attempt, shoe mileage or makeup run. [Decision #556](adjust
 [Decision #558](adjustments.md#2026-12-21--log-w9-upper-a-and-preview-tuesday) issues `hybrid-2026-10-26-tue-intervals-558` after [Monday Upper A](lifting-log.md#2026-12-21--hybrid-v11-w9-monday-upper-a-single). [December 16](#2026-12-16--hybrid-v11-w8-wednesday-intervals-moved-from-tuesday) remains the first qualifying result at 6:35/mi with RPE 8/8/8.
 
 Warm up for 10 easy minutes, run **3 × 4 minutes at 6:35/mi** with two 3-minute easy jog or walk recoveries between reps, then cool down for 10 easy minutes. Total 38 minutes plus up to five optional warmup minutes. [Apple Watch workout](../runs/2026-12-22.workout) uses 6:30–6:40/mi work alerts. Slow as needed to keep final RPE ≤8. Shorten or stop for worsening tendon symptoms, altered gait or unusual fatigue. No run completed or mileage added.
+
+## 2026-12-22 — Hybrid v11 W9 Tuesday bike moved from Wednesday
+
+Session `hybrid-2026-10-26-w9-tue-2026-12-22-bike` accompanied [eight lifting sets](lifting-log.md#2026-12-22--hybrid-v11-w9-tuesday-deltsarms-a-moved-from-wednesday). [Prescription #559](adjustments.md#2026-12-22--swap-tuesday-and-wednesday) called for 30 minutes of easy cycling at RPE 3 after lifting.
+
+Reported **10 minutes in Zone 2**. Cycling is inferred from the session title. RPE, power, reason for shortening and next-day recovery were unreported. Keep 25 minutes as the last tolerated regular bike duration. The 30-minute trial remains unconfirmed.
+
+## 2026-12-23 — preview W9 Wednesday intervals moved from Tuesday
+
+[Decision #560](adjustments.md#2026-12-22--log-delts-arms-and-bike-and-preview-wednesday) keeps the [swap](adjustments.md#2026-12-22--swap-tuesday-and-wednesday) and [Watch workout](../runs/2026-12-23.workout) for `hybrid-2026-10-26-wed-intervals-559`. This replaces the unperformed December 22 run preview.
+
+Run 10 easy minutes, **3 × 4 minutes at 6:35/mi** with 3 minutes of easy jogging or walking between reps only, then 10 easy minutes. Total 38 minutes plus up to five optional warmup minutes. Keep final RPE ≤8. Slow as needed. Shorten or stop if Achilles symptoms worsen, pain changes your stride or unusual fatigue returns. No run or shoe mileage logged.

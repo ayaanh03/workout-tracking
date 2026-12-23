@@ -2100,29 +2100,40 @@
     }
   ],
   "post_session": {
-    "date": "2026-12-21",
-    "session_id": "hybrid-2026-10-26-w9-mon-2026-12-21",
-    "decision_id": 558,
-    "reported_at": "2026-12-21T18:53:18-05:00",
+    "date": "2026-12-22",
+    "session_id": "hybrid-2026-10-26-w9-tue-2026-12-22",
+    "decision_id": 560,
+    "reported_at": "2026-12-22T19:05:14-05:00",
     "completion": "reported",
     "status": "ordinary-recovery-assumed-local-responses-unreported",
-    "working_sets": 18,
-    "prescribed_working_sets": 18,
+    "working_sets": 8,
+    "prescribed_working_sets": 10,
+    "skipped_slots": [
+      "WE3"
+    ],
+    "skipped_working_sets": 2,
+    "planned_omitted_slots": [
+      "WE5"
+    ],
+    "cycling_minutes": 10,
+    "prescribed_bike_minutes": 30,
+    "bike_reported_zone": "Z2",
+    "bike_rpe": null,
     "lower_ab_response": null,
     "achilles_response": null,
-    "shoulder_response": null,
     "elbow_response": null,
+    "shoulder_response": null,
     "triceps_pushdown_response": null,
     "next_day_recovery": null,
     "recovery_decision": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 558,
-      "recorded_at": "2026-12-21T18:53:18-05:00",
       "observed": false,
-      "reason": "Assume normal recovery for Tuesday planning. Monday’s good recovery was reported before lifting. Local symptoms and next-day recovery remain unreported."
+      "decision_id": 560,
+      "recorded_at": "2026-12-22T19:05:14-05:00",
+      "reason": "Assume normal recovery for Wednesday’s intervals. No new symptom or next-day recovery report accompanied Tuesday’s log."
     },
-    "note": "175 × 1 at 1 RIR, 30 lb pushdowns for 3 × 15 at 3 RIR and BW crunches for 2 × 15 at 3 RIR. No symptom clearance inferred."
+    "note": "The pec deck was unavailable. The preacher increase was deferred by request. The reason for shortening the bike was unreported. No new symptom or recovery findings."
   },
   "prior_pending_post_sessions": [
     {
@@ -3394,6 +3405,31 @@
         "source": "../history/injury-log.md#2026-12-21--good-recovery-before-upper-a",
         "reason": "The athlete reports good recovery today after Sunday’s tiredness. This supports normal Stage D Upper A. Separate injury limits and the longer-run return review remain in place."
       }
+    },
+    {
+      "date": "2026-12-21",
+      "session_id": "hybrid-2026-10-26-w9-mon-2026-12-21",
+      "decision_id": 558,
+      "reported_at": "2026-12-21T18:53:18-05:00",
+      "completion": "reported",
+      "status": "ordinary-recovery-assumed-local-responses-unreported",
+      "working_sets": 18,
+      "prescribed_working_sets": 18,
+      "lower_ab_response": null,
+      "achilles_response": null,
+      "shoulder_response": null,
+      "elbow_response": null,
+      "triceps_pushdown_response": null,
+      "next_day_recovery": null,
+      "recovery_decision": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 558,
+        "recorded_at": "2026-12-21T18:53:18-05:00",
+        "observed": false,
+        "reason": "Assume normal recovery for Tuesday planning. Monday’s good recovery was reported before lifting. Local symptoms and next-day recovery remain unreported."
+      },
+      "note": "175 × 1 at 1 RIR, 30 lb pushdowns for 3 × 15 at 3 RIR and BW crunches for 2 × 15 at 3 RIR. No symptom clearance inferred."
     }
   ],
   "resolved_post_sessions": [
@@ -3871,13 +3907,13 @@
   "planning_readiness": {
     "status": "assumed-good",
     "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-    "decision_id": 559,
-    "recorded_at": "2026-12-22T16:57:35-05:00",
     "observed": false,
-    "reason": "Assume normal recovery for the swap. Monday’s good recovery was reported before Upper A. No new symptom or recovery observations were reported.",
-    "for_date": "2026-12-22",
-    "preview": false,
-    "validation_scope": "Ordinary Tuesday lifting, cycling and Wednesday interval planning only. Preserve local limits and the separate longer-run return review."
+    "decision_id": 560,
+    "recorded_at": "2026-12-22T19:05:14-05:00",
+    "reason": "Assume normal recovery for Wednesday’s intervals. No new symptom or next-day recovery report accompanied Tuesday’s log.",
+    "for_date": "2026-12-23",
+    "preview": true,
+    "validation_scope": "Ordinary Wednesday intervals only. Keep the longer-run return review and local restrictions in place."
   },
   "general_readiness_history": [
     {
@@ -5218,6 +5254,17 @@
       "for_date": "2026-12-22",
       "preview": true,
       "validation_scope": "Ordinary short intervals only. Preserve all local limits and the independent longer-run return review."
+    },
+    {
+      "status": "assumed-good",
+      "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+      "decision_id": 559,
+      "recorded_at": "2026-12-22T16:57:35-05:00",
+      "observed": false,
+      "reason": "Assume normal recovery for the swap. Monday’s good recovery was reported before Upper A. No new symptom or recovery observations were reported.",
+      "for_date": "2026-12-22",
+      "preview": false,
+      "validation_scope": "Ordinary Tuesday lifting, cycling and Wednesday interval planning only. Preserve local limits and the separate longer-run return review."
     }
   ],
   "recovery_override_history": [

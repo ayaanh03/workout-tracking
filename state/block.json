@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 559,
+  "last_adjustment_id": 560,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -2086,6 +2086,57 @@
       },
       "next_day_recovery": null,
       "review_note": "One 175 lb incline single at 1 RIR. The 5 lb minimum made 145 lb the prescribed back-off alternative. Monday curls earned an increase. Rows reached 90 lb for 10/10 at 2 RIR."
+    },
+    "2026-12-22": {
+      "calendar_week": "W9",
+      "stage": "D",
+      "status": "completed-with-skipped-slots",
+      "session": "Delts/arms A + bike — moved from Wednesday",
+      "session_id": "hybrid-2026-10-26-w9-tue-2026-12-22",
+      "prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-559",
+      "decision_id": 560,
+      "reported_at": "2026-12-22T19:05:14-05:00",
+      "working_sets": 8,
+      "prescribed_working_sets": 10,
+      "extra_working_sets": 0,
+      "skipped_prescribed_sets": 2,
+      "unresolved_slots": [],
+      "planned_omitted_slots": [
+        "WE5"
+      ],
+      "actual_ref": "../history/lifting-log.md#2026-12-22--hybrid-v11-w9-tuesday-deltsarms-a-moved-from-wednesday",
+      "original_scheduled_date": "2026-12-23",
+      "schedule_override_id": "2026-12-22-swap-run-and-delts-arms-a",
+      "recovery_status": "ordinary-recovery-assumed-local-responses-unreported",
+      "recovery_decision": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "observed": false,
+        "decision_id": 560,
+        "recorded_at": "2026-12-22T19:05:14-05:00",
+        "reason": "Assume normal recovery for Wednesday’s intervals. No new symptom or next-day recovery report accompanied Tuesday’s log."
+      },
+      "next_day_recovery": null,
+      "review_note": "Deferred the preacher increase by request. The pec deck was unavailable. Hammer curls reached 62.5 lb for both sets of 10 at 3 RIR. Calves were omitted as planned.",
+      "reported_working_sets": 8,
+      "skipped_working_sets": 2,
+      "skipped_slots": [
+        "WE3"
+      ],
+      "skip_reasons": {
+        "WE3": "Reverse pec deck unavailable."
+      },
+      "prescribed_cardio_modality": "bike",
+      "performed_cardio_modality": "bike",
+      "prescribed_bike_minutes": 30,
+      "bike_performed": true,
+      "cycling_minutes": 10,
+      "cycling_duration_seconds": 600,
+      "bike_reported_zone": "Z2",
+      "bike_rpe": null,
+      "bike_average_power_watts": null,
+      "cardio_actual_ref": "../history/cardio-log.md#2026-12-22--hybrid-v11-w9-tuesday-bike-moved-from-wednesday",
+      "cardio_session_id": "hybrid-2026-10-26-w9-tue-2026-12-22-bike"
     }
   },
   "planned_start_date": "2026-10-26",
@@ -2390,19 +2441,19 @@
       "range_end": "2026-12-27",
       "stage": "D",
       "completion": "in-progress",
-      "completed_sessions": 1,
-      "known_lifting_sets": 18,
+      "completed_sessions": 2,
+      "known_lifting_sets": 26,
       "known_running_work_minutes": 0,
       "confirmed_running_miles": 0,
-      "known_cycling_minutes": 0,
-      "known_cycling_seconds": 0,
+      "known_cycling_minutes": 10,
+      "known_cycling_seconds": 600,
       "known_rowing_minutes": 0,
       "known_rowing_seconds": 0,
       "manageable": null,
       "status": "partial-week",
-      "decision_id": 559,
-      "source": "../history/adjustments.md#2026-12-22--swap-tuesday-and-wednesday",
-      "note": "Monday Upper A complete with 18 sets. Delts/arms A and cycling move to Tuesday, short intervals to Wednesday. Both are scheduled and unperformed."
+      "decision_id": 560,
+      "source": "../history/adjustments.md#2026-12-22--log-delts-arms-and-bike-and-preview-wednesday",
+      "note": "Monday’s 18 sets plus Tuesday’s eight sets and 10 minutes of Zone 2 cycling. Wednesday’s short intervals remain unperformed."
     }
   },
   "program_amendments": [
@@ -2522,14 +2573,14 @@
     "publish_next_workout": true,
     "default_recovery": "assumed-good-unless-reported-otherwise",
     "source": "../program/readiness.md",
-    "last_generated_date": "2026-12-22",
-    "last_generated_prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-559",
-    "last_generated_from_session_id": "hybrid-2026-10-26-w9-mon-2026-12-21",
+    "last_generated_date": "2026-12-23",
+    "last_generated_prescription_id": "hybrid-2026-10-26-wed-intervals-559",
+    "last_generated_from_session_id": "hybrid-2026-10-26-w9-tue-2026-12-22",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
-    "last_generation_trigger": "explicit-current-day-schedule-swap",
-    "last_generation_decision_id": 559,
-    "last_review_decision_id": 559,
-    "last_review_reason": "Move delts/arms A and cycling to today and the short run to Wednesday by request. Resume the normal schedule Thursday.",
+    "last_generation_trigger": "automatic-next-workout-after-log",
+    "last_generation_decision_id": 560,
+    "last_review_decision_id": 560,
+    "last_review_reason": "Log Tuesday’s eight working sets and 10 minutes of cycling and preview the same Wednesday intervals and Watch file issued in #559.",
     "last_activation_date": "2026-12-22",
     "last_activation_decision_id": 559
   },
@@ -3698,12 +3749,36 @@
           "omitted_slots": [
             "WE5"
           ],
-          "status": "prescribed-not-performed",
+          "status": "completed-with-skipped-slots",
           "preview": false,
           "prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-559",
           "working_sets": 10,
           "cycling_track": "wednesday",
-          "bike_minutes": 30
+          "bike_minutes": 30,
+          "actual_session": "Delts/arms A + bike — moved from Wednesday",
+          "completion_session_id": "hybrid-2026-10-26-w9-tue-2026-12-22",
+          "completion_decision_id": 560,
+          "actual_ref": "../history/lifting-log.md#2026-12-22--hybrid-v11-w9-tuesday-deltsarms-a-moved-from-wednesday",
+          "prescribed_working_sets": 10,
+          "reported_working_sets": 8,
+          "skipped_working_sets": 2,
+          "skipped_slots": [
+            "WE3"
+          ],
+          "skip_reasons": {
+            "WE3": "Reverse pec deck unavailable."
+          },
+          "prescribed_cardio_modality": "bike",
+          "performed_cardio_modality": "bike",
+          "prescribed_bike_minutes": 30,
+          "bike_performed": true,
+          "cycling_minutes": 10,
+          "cycling_duration_seconds": 600,
+          "bike_reported_zone": "Z2",
+          "bike_rpe": null,
+          "bike_average_power_watts": null,
+          "cardio_actual_ref": "../history/cardio-log.md#2026-12-22--hybrid-v11-w9-tuesday-bike-moved-from-wednesday",
+          "cardio_session_id": "hybrid-2026-10-26-w9-tue-2026-12-22-bike"
         },
         {
           "scheduled_date": "2026-12-23",
@@ -3726,12 +3801,15 @@
           "slot_id": "WE5",
           "sets": 4,
           "reason": "Omit all four calf sets before Wednesday’s intervals. Keep Sunday’s regular calf work without adding sets.",
-          "status": "prescribed-omission"
+          "status": "followed-in-completed-session",
+          "actual_session_id": "hybrid-2026-10-26-w9-tue-2026-12-22",
+          "review_decision_id": 560
         }
       ],
       "selection_rule": "Move Tuesday’s run to Wednesday at the same pace and duration. Resume Upper B on Thursday, December 24.",
       "compatibility_review": "Keep both curls at 3 RIR after Monday’s upper body work. Omit all four calf sets before Wednesday’s intervals. Keep Sunday’s regular calf work without adding sets.",
-      "source": "../history/adjustments.md#2026-12-22--swap-tuesday-and-wednesday"
+      "source": "../history/adjustments.md#2026-12-22--swap-tuesday-and-wednesday",
+      "last_review_decision_id": 560
     }
   ],
   "manageable_week_history": [
@@ -3903,30 +3981,36 @@
     "compatibility_review": "Friday delts/arms B has no direct leg/calf work before Saturday running, and its triceps are not the day before incline. Running remains separate from lifting/bike. Sunday legs and Monday/Thursday incline remain in place."
   },
   "next_session_adjustment": {
-    "date": "2026-12-22",
-    "decision_id": 559,
-    "status": "prescribed-today-not-performed",
-    "original_session": "Tuesday intervals",
-    "effective_session": "Delts/arms A + bike — moved from Wednesday",
-    "prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-559",
-    "source": "../history/adjustments.md#2026-12-22--swap-tuesday-and-wednesday",
-    "preview": false,
-    "stage": "D",
-    "working_sets": 10,
-    "omitted_slots": [
-      "WE5"
-    ],
-    "bike_minutes": 30,
-    "schedule_override_id": "2026-12-22-swap-run-and-delts-arms-a",
+    "date": "2026-12-23",
+    "decision_id": 560,
+    "original_decision_id": 559,
+    "status": "planned-next-session-not-performed",
+    "original_session": "Delts/arms A + bike",
+    "effective_session": "Short intervals — moved from Tuesday — preview",
+    "prescription_id": "hybrid-2026-10-26-wed-intervals-559",
+    "source": "../history/adjustments.md#2026-12-22--log-delts-arms-and-bike-and-preview-wednesday",
+    "preview": true,
+    "work_minutes": 12,
+    "format": "3x4",
+    "pace_seconds_per_mile": 395,
+    "rpe_cap": 8,
+    "recovery_seconds": 180,
+    "recovery_count": 2,
+    "warmup_seconds": 600,
+    "optional_extra_warmup_seconds": 300,
+    "cooldown_seconds": 600,
+    "total_planned_seconds": 2280,
+    "workout_file": "runs/2026-12-23.workout",
     "recovery_basis": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 559,
-      "recorded_at": "2026-12-22T16:57:35-05:00",
       "observed": false,
-      "reason": "Assume normal recovery for the swap. Monday’s good recovery was reported before Upper A. No new symptom or recovery observations were reported."
+      "decision_id": 560,
+      "recorded_at": "2026-12-22T19:05:14-05:00",
+      "reason": "Assume normal recovery for Wednesday’s intervals. No new symptom or next-day recovery report accompanied Tuesday’s log."
     },
-    "reason": "Swap Tuesday and Wednesday this week. Omit all four calf sets before Wednesday’s intervals. Keep Sunday’s regular calf work without adding sets."
+    "schedule_override_id": "2026-12-22-swap-run-and-delts-arms-a",
+    "reason": "Keep the short run moved to Wednesday in #559. December 16 was the first qualifying 3 × 4 at 6:35/mi with final RPE 8. No extra work for the shorter bike ride."
   },
   "next_session_adjustment_history": [
     {
@@ -5287,6 +5371,54 @@
       "superseded_by": "hybrid-2026-10-26-wed-intervals-559",
       "supersession_decision_id": 559,
       "supersession_reason": "Move the same short intervals to Wednesday by request. Keep the December 16 result and the same pace, duration and rest."
+    },
+    {
+      "date": "2026-12-22",
+      "decision_id": 559,
+      "status": "completed-with-skipped-slots",
+      "original_session": "Tuesday intervals",
+      "effective_session": "Delts/arms A + bike — moved from Wednesday",
+      "prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-559",
+      "source": "../history/adjustments.md#2026-12-22--swap-tuesday-and-wednesday",
+      "preview": false,
+      "stage": "D",
+      "working_sets": 10,
+      "omitted_slots": [
+        "WE5"
+      ],
+      "bike_minutes": 30,
+      "schedule_override_id": "2026-12-22-swap-run-and-delts-arms-a",
+      "recovery_basis": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 559,
+        "recorded_at": "2026-12-22T16:57:35-05:00",
+        "observed": false,
+        "reason": "Assume normal recovery for the swap. Monday’s good recovery was reported before Upper A. No new symptom or recovery observations were reported."
+      },
+      "reason": "Swap Tuesday and Wednesday this week. Omit all four calf sets before Wednesday’s intervals. Keep Sunday’s regular calf work without adding sets.",
+      "completion_decision_id": 560,
+      "completion_session_id": "hybrid-2026-10-26-w9-tue-2026-12-22",
+      "prescribed_working_sets": 10,
+      "reported_working_sets": 8,
+      "skipped_working_sets": 2,
+      "skipped_slots": [
+        "WE3"
+      ],
+      "skip_reasons": {
+        "WE3": "Reverse pec deck unavailable."
+      },
+      "prescribed_cardio_modality": "bike",
+      "performed_cardio_modality": "bike",
+      "prescribed_bike_minutes": 30,
+      "bike_performed": true,
+      "cycling_minutes": 10,
+      "cycling_duration_seconds": 600,
+      "bike_reported_zone": "Z2",
+      "bike_rpe": null,
+      "bike_average_power_watts": null,
+      "cardio_actual_ref": "../history/cardio-log.md#2026-12-22--hybrid-v11-w9-tuesday-bike-moved-from-wednesday",
+      "cardio_session_id": "hybrid-2026-10-26-w9-tue-2026-12-22-bike"
     }
   ],
   "assessment_boundary_review": {

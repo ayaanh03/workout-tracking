@@ -843,3 +843,16 @@ Completed **18 of 18 working sets** under [prescription #557](adjustments.md#202
 | M7 | Chest-supported row | 90 lb | 10 / 10 | 2 / 2 |
 
 The athlete confirmed “For incline bench 5 is the min increment”. The 145 lb back-offs match the prescribed alternative to 142.5 lb. Only one heavy single was reported. A second single required at least 3 RIR. See [decision #558](adjustments.md#2026-12-21--log-w9-upper-a-and-preview-tuesday).
+
+## 2026-12-22 — Hybrid v11 W9 Tuesday Delts/arms A moved from Wednesday
+
+Session `hybrid-2026-10-26-w9-tue-2026-12-22` completed **8 of 10 sets** from [prescription #559](adjustments.md#2026-12-22--swap-tuesday-and-wednesday) (`hybrid-2026-10-26-tue-delts-arms-a-559`). Rest was prescribed at 2 minutes throughout.
+
+| Slot | Exercise | Prescribed | Actual load | Reps in order | RIR in order |
+|---|---|---|---|---|---|
+| WE1 | DB lateral raise | 35 lb · 4 × 12–20 at 2–3 RIR | 35 lb | 20 / 17 / 16 / 15 | 3 / 3 / 2 / 2 |
+| WE2 | Unilateral machine preacher curl | Next step above 75 lb · 2 × 8–12 per arm at ≥3 RIR | 75 lb | 10 / 10 | 5 / 5 |
+| WE3 | Reverse pec deck | Next step above 145 lb · 2 × 12–20 at 1–2 RIR | Skipped, machine unavailable | — | — |
+| WE4 | Rope cable hammer curl | Next step above 57.5 lb · 2 × 10–15 at 3 RIR | 62.5 lb | 10 / 10 | 3 / 3 |
+
+The athlete chose to defer the preacher increase until next time. WE5 calf raises were omitted as planned before Wednesday’s intervals. [Zone 2 cycling](cardio-log.md#2026-12-22--hybrid-v11-w9-tuesday-bike-moved-from-wednesday) lasted 10 minutes. See [decision #560](adjustments.md#2026-12-22--log-delts-arms-and-bike-and-preview-wednesday).

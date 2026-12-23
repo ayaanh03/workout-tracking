@@ -2260,3 +2260,22 @@ Omit the four WE5 calf sets under the [run spacing rule](../program/schedule.md#
 **Wednesday preview · `hybrid-2026-10-26-wed-intervals-559`.** Run 10 minutes easy, **3 × 4 minutes at 6:35/mi** with 3 minutes easy jogging or walking between reps only, then 10 minutes easy. Total 38 minutes plus up to 5 optional warmup minutes. [Watch alerts](../runs/2026-12-23.workout) cover 6:30–6:40/mi on work reps only. Keep final RPE ≤8. Shorten or stop if Achilles symptoms worsen, pain changes your stride or unusual fatigue returns.
 
 This replaces the [December 22 preview](#2026-12-21--log-w9-upper-a-and-preview-tuesday). [December 16](cardio-log.md#2026-12-16--hybrid-v11-w8-wednesday-intervals-moved-from-tuesday) remains the first qualifying session at 6:35/mi. All three corrected paces met target at RPE 8/8/8. [Keep pace and minutes](../program/run-progression.md#choose-the-next-normal-prescription) after seven days. The swap preserves that result. W9 still projects 9.14 miles, up to 10.36 of 15 including Saturday’s conditional reduced return. No new actuals or mileage logged.
+
+## 2026-12-22 — log delts arms and bike and preview Wednesday
+
+560. [Tuesday’s lift](lifting-log.md#2026-12-22--hybrid-v11-w9-tuesday-deltsarms-a-moved-from-wednesday) completed eight of the ten sets in [#559](#2026-12-22--swap-tuesday-and-wednesday). Compare with [December 15](lifting-log.md#2026-12-15--hybrid-v11-w8-tuesday-deltsarms-a-moved-from-wednesday) under [ordinary progression](../program/lift-progression.md#ordinary-progression).
+
+| Exercise | December 15 | December 22 | Next normal delts/arms A |
+|---|---|---|---|
+| DB lateral raise | 35 lb × 20/17/15/15 | 35 lb × 20/17/16/15 | Hold 35 lb. Set three gained a rep at 2 RIR versus 3. Increasing requires four sets of 20 twice. |
+| Unilateral machine preacher curl | 75 lb × 12/12 at 3 RIR | 75 lb × 10/10 at 5 RIR | The athlete deferred the earned increase. Use the smallest step above 75 lb at ≥3 RIR per arm. The higher reserve changes the comparison. |
+| Reverse pec deck | 145 lb × 20/20 at 3/2 RIR | Both sets skipped, no machine | Keep the earned step above 145 lb for the next eligible session with the machine. |
+| Rope cable hammer curl | 57.5 lb × 15/15 at 3 RIR | 62.5 lb × 10/10 at 3 RIR | Both sets met the minimum after a 5 lb increase. Keep 62.5 lb and build to 15/15. |
+
+Keep the [December 15 increases](#2026-12-15--log-delts-arms-and-rowing-and-preview-wednesday) for WE2 and WE3 available once each. [Week 10 reduced lifting](../program/ramp-and-return.md#reduced-lifting--w10-or-option-c) takes precedence. Thursday preacher curls and Friday rear delts keep their separate records. WE5 calves were omitted as planned. No makeup sets.
+
+[Zone 2 cycling](cardio-log.md#2026-12-22--hybrid-v11-w9-tuesday-bike-moved-from-wednesday) lasted 10 of 30 minutes. Retain the previous [25-minute ride](cardio-log.md#2026-12-08--hybrid-v11-w7-tuesday-bike-moved-from-wednesday) as the normal reference. The [W10 bike ceiling](../program/endurance.md#calendar-ceilings) is 15 minutes. W9 totals are 26 lifting sets and 10 cycling minutes.
+
+**[Wednesday, December 23 preview](cardio-log.md#2026-12-23--preview-w9-wednesday-intervals-moved-from-tuesday)** · Assume [normal recovery](../program/readiness.md). [December 16](cardio-log.md#2026-12-16--hybrid-v11-w8-wednesday-intervals-moved-from-tuesday) was the first qualifying run at 6:35/mi. The corrected reps met the target at RPE 8/8/8. The final rep reached the cap, so [repeat the pace and work duration](../program/run-progression.md#choose-the-next-normal-prescription). Another qualifying run can earn 6:30/mi for the next eligible normal session.
+
+Keep `hybrid-2026-10-26-wed-intervals-559` and its [Watch file](../runs/2026-12-23.workout). Warm up for 10 minutes, run **3 × 4 minutes at 6:35/mi** with two 3-minute easy jog or walk recoveries, then cool down for 10 minutes. Final RPE ≤8. Total 38 minutes plus up to 5 optional warmup minutes. W9 still projects 9.14 miles, up to 10.36 of 15 including Saturday’s conditional reduced return. Upper B stays on Thursday.
