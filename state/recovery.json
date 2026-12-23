@@ -1627,7 +1627,7 @@
       "reviewed_on": "2026-12-21"
     },
     {
-      "id": "friday-track-gap-return-2026-12-24",
+      "id": "friday-track-gap-return-2026-12-25",
       "track_key": "friday",
       "required_reduced_dose": {
         "reps": 2,
@@ -1646,23 +1646,35 @@
       "pause_placement": null,
       "extra_interval_rest": null,
       "recovery_evidence": null,
-      "review_history": [],
+      "review_history": [
+        {
+          "id": "friday-track-gap-return-2026-12-24",
+          "decision_id": 561,
+          "reviewed_on": "2026-12-23",
+          "for_date": "2026-12-24",
+          "prescription_id": "hybrid-2026-10-26-thu-combined-intervals-561",
+          "status": "conditional-reduced-return-prescribed",
+          "source": "../history/adjustments.md#2026-12-23--move-upper-b-and-combine-runs",
+          "gap_days": 18,
+          "reason": "December 24 is 18 days after the last longer run on December 6. Following the December 13 and 20 skips, reduce the November 21 normal 3 × 6 to 2 × 6 at 7:10/mi or slower. The December 6 response cannot validate this new return."
+        }
+      ],
       "prescription_outcome_history": [],
       "next_generation_review": {
-        "decision_id": 561,
+        "decision_id": 562,
         "reviewed_on": "2026-12-23",
         "status": "conditional-reduced-return-prescribed",
-        "next_regular_date": "2026-12-24",
+        "next_regular_date": "2026-12-25",
         "last_completed_longer_run": "2026-12-06",
-        "gap_days_at_next_regular_date": 18,
-        "reason": "December 24 is 18 days after the last longer run on December 6. Following the December 13 and 20 skips, reduce the November 21 normal 3 × 6 to 2 × 6 at 7:10/mi or slower. The December 6 response cannot validate this new return.",
+        "gap_days_at_next_regular_date": 19,
+        "reason": "Friday is 19 days after the December 6 longer run. Keep the reduced 2 × 6 at 7:10/mi or slower after the December 13 and 20 skips. The November 21 normal 3 × 6 remains the reference.",
         "rule": "../program/run-return.md#missed-work-illness-and-return",
-        "prescription_id": "hybrid-2026-10-26-thu-combined-intervals-561",
-        "workout_file": "runs/2026-12-24.workout",
+        "prescription_id": "hybrid-2026-10-26-fri-combined-intervals-562",
+        "workout_file": "runs/2026-12-25.workout",
         "normal_dose_validated": false,
         "ordinary_progression_eligible": false,
         "source": "../history/cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run",
-        "decision_source": "../history/adjustments.md#2026-12-23--move-upper-b-and-combine-runs",
+        "decision_source": "../history/adjustments.md#2026-12-23--rain-swap-for-thursday-and-friday",
         "required_evidence": "Review both 6-minute reps under control at RPE ≤7, with 2 minutes easy between, and reported normal next-day recovery after the whole run, including legs and Achilles. No automatic clearance. If tolerated, restore at most one level when eligible. Validate the full normal 3 × 6 and reported normal next-day recovery before later ordinary longer work can count.",
         "candidate_reduced": {
           "format": "2x6",
@@ -1693,13 +1705,13 @@
         }
       },
       "status": "conditional-reduced-return-prescribed",
-      "decision_id": 561,
+      "decision_id": 562,
       "reviewed_on": "2026-12-23",
-      "for_date": "2026-12-24",
-      "prescription_id": "hybrid-2026-10-26-thu-combined-intervals-561",
-      "source": "../history/adjustments.md#2026-12-23--move-upper-b-and-combine-runs",
+      "for_date": "2026-12-25",
+      "prescription_id": "hybrid-2026-10-26-fri-combined-intervals-562",
+      "source": "../history/adjustments.md#2026-12-23--rain-swap-for-thursday-and-friday",
       "last_completed_longer_run": "2026-12-06",
-      "gap_days": 18,
+      "gap_days": 19,
       "intended_normal": {
         "pace_seconds_per_mile": 430,
         "work_minutes": 18,
@@ -1708,18 +1720,18 @@
       "on_tolerated_reduced_dose": "If tolerated, restore at most one level when eligible. Validate the full normal 3 × 6 and reported normal next-day recovery before later ordinary longer work can count.",
       "normal_validation_requirement": "Validate the full 3 × 6 at controlled effort and reported normal next-day recovery before subsequent longer runs can earn progression.",
       "pace_note": "Run no faster than 7:10/mi. Slow further as needed for RPE ≤7. The 7:10–7:20/mi alert is a guide.",
-      "reason": "December 24 is 18 days after the last longer run on December 6. Following the December 13 and 20 skips, reduce the November 21 normal 3 × 6 to 2 × 6 at 7:10/mi or slower. The December 6 response cannot validate this new return.",
-      "review_decision_id": 561,
+      "reason": "Friday is 19 days after the December 6 longer run. Keep the reduced 2 × 6 at 7:10/mi or slower after the December 13 and 20 skips. The November 21 normal 3 × 6 remains the reference.",
+      "review_decision_id": 562,
       "next_day_recovery": null,
       "next_prescription": {
-        "decision_id": 561,
-        "for_date": "2026-12-24",
-        "scheduled_day": "Thursday",
+        "decision_id": 562,
+        "for_date": "2026-12-25",
+        "scheduled_day": "Friday",
         "preview": true,
-        "prescription_id": "hybrid-2026-10-26-thu-combined-intervals-561",
-        "workout_file": "runs/2026-12-24.workout",
-        "schedule_override_id": "2026-12-23-move-upper-b-and-combine-runs",
-        "source": "../history/adjustments.md#2026-12-23--move-upper-b-and-combine-runs",
+        "prescription_id": "hybrid-2026-10-26-fri-combined-intervals-562",
+        "workout_file": "runs/2026-12-25.workout",
+        "schedule_override_id": "2026-12-24-rain-swap-delts-arms-b-and-combined-run",
+        "source": "../history/adjustments.md#2026-12-23--rain-swap-for-thursday-and-friday",
         "format": "2x6",
         "work_minutes": 12,
         "pace_seconds_per_mile": 430,
@@ -1734,7 +1746,7 @@
         "block": 2,
         "conditional": true,
         "ordinary_progression_eligible": false,
-        "rescheduled_from": "2026-12-26",
+        "rescheduled_from": "2026-12-24",
         "transition_seconds": 180,
         "entry_gate": {
           "max_final_short_rep_rpe": 7,
@@ -1746,11 +1758,13 @@
           "if_fail": "Go directly to the 10-minute cooldown. The reduced return remains unvalidated. No additional run on Saturday."
         },
         "pace_instruction": "Run no faster than 7:10/mi. Slow further as needed for RPE ≤7. The 7:10–7:20/mi alert is a guide.",
-        "reason": "December 24 is 18 days after the last longer run on December 6. Following the December 13 and 20 skips, reduce the November 21 normal 3 × 6 to 2 × 6 at 7:10/mi or slower. The December 6 response cannot validate this new return."
+        "reason": "Friday is 19 days after the December 6 longer run. Keep the reduced 2 × 6 at 7:10/mi or slower after the December 13 and 20 skips. The November 21 normal 3 × 6 remains the reference.",
+        "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-thu-combined-intervals-561"
       },
       "well_recovered_reduced_exposures": 0,
       "normal_dose_validated": false,
-      "ordinary_progression_eligible": false
+      "ordinary_progression_eligible": false,
+      "rescheduled_from": "2026-12-24"
     }
   ],
   "global_fatigue": null,
