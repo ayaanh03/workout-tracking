@@ -163,6 +163,17 @@ class DashboardTests(unittest.TestCase):
         self.assertEqual([reps.nth(i).input_value() for i in range(2)], ['12', '8'])
         self.assertTrue(page.evaluate('document.documentElement.scrollWidth <= innerWidth'))
 
+    def test_per_set_load_targets_keep_unknown_weights_blank(self):
+        data = brief()
+        rows = data['lift']['table']
+        rows[1].update(load='27.5 / 35 lb', loadTargets=['27.5 lb', '35 lb'])
+        rows[2].update(load='30 / 35 lb', loadTargets=[None, 'Calibrate'])
+        rows[3].update(load='25 / 30 lb', loadTargets=['25 lb'])
+        page = self.page(data)
+        loads = page.locator('.log-ex input[placeholder="load"]')
+        self.assertEqual(loads.evaluate_all('inputs => inputs.map(i => i.value)'),
+                         ['135 lb', '135 lb', '27.5 lb', '35 lb', '', '', '25 lb', '', 'BW', 'BW'])
+
     def test_saved_draft_survives_changed_prescription_without_new_references(self):
         data = brief()
         page = self.page(data)

@@ -16,6 +16,7 @@
 | `intro` | String array: current constraints, normally empty or one line |
 | `lift` | `null` or `{table, actual?, lastWeek?}` |
 | `lift.table` | Rows `{exercise, setsReps, load, rir, rest}`; all strings. Optional `slotId` for identity; `exerciseKey` for an explicitly matched exercise identity; `repTargets` for exact per-set rep targets |
+| `lift.table[].loadTargets` | Optional array of weights in set order, e.g. `["27.5 lb", "35 lb"]`. When present, the form prefills each set from this array and leaves unknown or missing weights blank. The table still displays `load`. |
 | `lift.actual` | Optional `{label, table}` for this dated session's reported results; rows `{exercise, load, reps, rir}` as strings, optional `slotId`. Separate set values with `/` in their reported order |
 | `lift.lastWeek` | Optional `{label, table}` with dated same-slot actual rows `{exercise, load, reps, rir}` |
 | `cardio` | `null` or `{workout, warmup, cooldown, flags?, targets?, workoutFile, actual?}` |

@@ -341,6 +341,10 @@ const prescriptionKey = d => JSON.stringify(d.lift && d.lift.table || []);
 
 const prescribed = d => (d.lift && d.lift.table || []).map(r => {
   const sr = parseSetsReps(r.setsReps);
+  const setLoad = i => {
+    if (r.loadTargets === undefined) return logLoad(r.load);
+    return Array.isArray(r.loadTargets) ? logLoad(r.loadTargets[i]) : '';
+  };
   return {
     exercise: r.exercise || '',
     slotId: r.slotId || null,
@@ -348,7 +352,7 @@ const prescribed = d => (d.lift && d.lift.table || []).map(r => {
     rest: r.rest || '',
     rx: [r.setsReps, loadLabel(r.load), r.rir != null ? 'RIR ' + r.rir : ''].filter(Boolean).join(' · '),
     skipped: false,
-    sets: Array.from({ length: sr.sets }, () => ({ load: logLoad(r.load), reps: '', rir: '' })),
+    sets: Array.from({ length: sr.sets }, (_, i) => ({ load: setLoad(i), reps: '', rir: '' })),
     targetReps: sr.reps,
     targetRepValues: Array.isArray(r.repTargets) && r.repTargets.length === sr.sets ? r.repTargets.map(v => String(v ?? '')) : null,
     targetRir: String(r.rir ?? ''),

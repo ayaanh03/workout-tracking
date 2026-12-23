@@ -856,3 +856,20 @@ Session `hybrid-2026-10-26-w9-tue-2026-12-22` completed **8 of 10 sets** from [p
 | WE4 | Rope cable hammer curl | Next step above 57.5 lb · 2 × 10–15 at 3 RIR | 62.5 lb | 10 / 10 | 3 / 3 |
 
 The athlete chose to defer the preacher increase until next time. WE5 calf raises were omitted as planned before Wednesday’s intervals. [Zone 2 cycling](cardio-log.md#2026-12-22--hybrid-v11-w9-tuesday-bike-moved-from-wednesday) lasted 10 minutes. See [decision #560](adjustments.md#2026-12-22--log-delts-arms-and-bike-and-preview-wednesday).
+
+## 2026-12-23 — Hybrid v11 W9 Wednesday Upper B moved from Thursday
+
+Session `hybrid-2026-10-26-w9-wed-2026-12-23` completed all **20 working sets** of [Upper B #561](adjustments.md#2026-12-23--move-upper-b-and-combine-runs), prescription `hybrid-2026-10-26-wed-upper-b-561`. The rain swap left this lift unchanged.
+
+| Slot | Exercise | Prescribed load | Actual load | Reps in order | RIR in order |
+|---|---|---|---|---|---|
+| T1 | Incline barbell bench | 145 lb | 145 lb | 8 / 8 / 6 | 3 / 3 / 2 |
+| T2 | Unilateral machine preacher curl | Next step above 75 lb if appropriate, 75 lb fallback | 75 lb | 10 / 11 | 3 / 3 |
+| T3 | DB lateral raise | 35 lb | 35 lb | 15 / 16 / 18 / 17 | 2 / 2 / 2 / 0 |
+| T4 | Pull-up | BW + 10 lb | BW + 10 lb | 12 / 10 | 2 / 2 |
+| T5 | Cable pushdown | 30 lb | 30 lb | 15 / 15 / 15 | 3 / 3 / 3 |
+| T6 | Seated cable row | 140 lb | 145 lb | 8 / 8 | 2 / 2 |
+| T7 | Decline crunch | BW | BW | 15 / 15 | 3 / 3 |
+| T8 | Straight-arm cable pulldown | 50 lb | 50 lb | 15 / 15 | 3 / 2 |
+
+Both preacher sets used 75 lb. The athlete gave no reason for staying at that weight. The seated row was 5 lb above the prescription on both sets. [Decision #563](adjustments.md#2026-12-23--log-upper-b-and-preview-thursday) records the progression review.

@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 562,
+  "last_adjustment_id": 563,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -2137,6 +2137,54 @@
       "bike_average_power_watts": null,
       "cardio_actual_ref": "../history/cardio-log.md#2026-12-22--hybrid-v11-w9-tuesday-bike-moved-from-wednesday",
       "cardio_session_id": "hybrid-2026-10-26-w9-tue-2026-12-22-bike"
+    },
+    "2026-12-23": {
+      "calendar_week": "W9",
+      "stage": "D",
+      "session": "Upper B — moved from Thursday",
+      "session_id": "hybrid-2026-10-26-w9-wed-2026-12-23",
+      "status": "completed",
+      "prescription_id": "hybrid-2026-10-26-wed-upper-b-561",
+      "activation_decision_id": 561,
+      "decision_id": 563,
+      "reported_at": "2026-12-23T17:54:15-05:00",
+      "working_sets": 20,
+      "reported_working_sets": 20,
+      "prescribed_working_sets": 20,
+      "extra_working_sets": 0,
+      "skipped_working_sets": 0,
+      "unresolved_slots": [],
+      "actual_ref": "../history/lifting-log.md#2026-12-23--hybrid-v11-w9-wednesday-upper-b-moved-from-thursday",
+      "original_scheduled_date": "2026-12-24",
+      "schedule_override_id": "2026-12-23-move-upper-b-and-combine-runs",
+      "recovery_status": "ordinary-recovery-assumed-local-responses-unreported",
+      "recovery_decision": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "observed": false,
+        "decision_id": 563,
+        "recorded_at": "2026-12-23T17:54:15-05:00",
+        "reason": "Assume normal recovery after Wednesday’s 20 sets for Thursday planning. No new symptom or next-day recovery observations were reported."
+      },
+      "next_day_recovery": null,
+      "load_deviations": {
+        "T2": {
+          "prescribed": "Smallest step above 75 lb if appropriate, with 75 lb fallback.",
+          "actual_lb": [
+            75,
+            75
+          ],
+          "reason": null
+        },
+        "T6": {
+          "prescribed_lb": 140,
+          "actual_lb": [
+            145,
+            145
+          ]
+        }
+      },
+      "review_note": "Hold incline at 145 lb after 8/8/6 and preacher curls at 75 lb after 10/11. Rows established 145 lb. Straight-arm pulldowns earned the smallest step above 50 lb for the next eligible normal Upper B. Pushdowns and crunches stay limited."
     }
   },
   "planned_start_date": "2026-10-26",
@@ -2441,8 +2489,8 @@
       "range_end": "2026-12-27",
       "stage": "D",
       "completion": "in-progress",
-      "completed_sessions": 2,
-      "known_lifting_sets": 26,
+      "completed_sessions": 3,
+      "known_lifting_sets": 46,
       "known_running_work_minutes": 0,
       "confirmed_running_miles": 0,
       "known_cycling_minutes": 10,
@@ -2451,9 +2499,9 @@
       "known_rowing_seconds": 0,
       "manageable": null,
       "status": "partial-week",
-      "decision_id": 562,
-      "source": "../history/adjustments.md#2026-12-23--rain-swap-for-thursday-and-friday",
-      "note": "Monday and Tuesday are complete with 26 sets and 10 minutes of cycling. Wednesday Upper B remains unreported. Thursday is delts/arms B and bike, Friday is one combined run, Saturday is rest and Sunday is legs."
+      "decision_id": 563,
+      "source": "../history/adjustments.md#2026-12-23--log-upper-b-and-preview-thursday",
+      "note": "Three lifts complete with 46 working sets and 10 minutes of Zone 2 cycling. Thursday delts/arms B plus bike and Friday’s combined run are upcoming. Saturday stays rest and Sunday stays legs."
     }
   },
   "program_amendments": [
@@ -2573,14 +2621,14 @@
     "publish_next_workout": true,
     "default_recovery": "assumed-good-unless-reported-otherwise",
     "source": "../program/readiness.md",
-    "last_generated_date": "2026-12-23",
-    "last_generated_prescription_id": "hybrid-2026-10-26-wed-upper-b-561",
-    "last_generated_from_session_id": "hybrid-2026-10-26-w9-tue-2026-12-22",
+    "last_generated_date": "2026-12-24",
+    "last_generated_prescription_id": "hybrid-2026-10-26-thu-delts-arms-b-562",
+    "last_generated_from_session_id": "hybrid-2026-10-26-w9-wed-2026-12-23",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
-    "last_generation_trigger": "explicit-current-day-schedule-swap",
-    "last_generation_decision_id": 561,
-    "last_review_decision_id": 562,
-    "last_review_reason": "Rain swap for this week only. Upper B stays on Wednesday. Move delts/arms B and cycling to Thursday and the entire combined run to Friday. Rest Saturday and keep Sunday legs.",
+    "last_generation_trigger": "automatic-next-workout-after-log",
+    "last_generation_decision_id": 563,
+    "last_review_decision_id": 563,
+    "last_review_reason": "Record the 20 Upper B sets and publish Thursday’s delts/arms B and bike preview from #562.",
     "last_activation_date": "2026-12-23",
     "last_activation_decision_id": 561
   },
@@ -3821,7 +3869,7 @@
     {
       "id": "2026-12-23-move-upper-b-and-combine-runs",
       "type": "one-time-session-swap-and-combined-run",
-      "status": "active",
+      "status": "completed",
       "decision_id": 561,
       "requested_on": "2026-12-23",
       "recorded_at": "2026-12-23T01:40:06-05:00",
@@ -3852,16 +3900,20 @@
             "T8"
           ],
           "omitted_slots": [],
-          "status": "prescribed-not-performed",
+          "status": "completed",
           "preview": false,
           "prescription_id": "hybrid-2026-10-26-wed-upper-b-561",
-          "working_sets": 20
+          "working_sets": 20,
+          "completion_session_id": "hybrid-2026-10-26-w9-wed-2026-12-23",
+          "completion_decision_id": 563,
+          "actual_ref": "../history/lifting-log.md#2026-12-23--hybrid-v11-w9-wednesday-upper-b-moved-from-thursday",
+          "reported_working_sets": 20
         }
       ],
       "selection_rule": "Keep Upper B on Wednesday. Apply the rain swap in #562 from Thursday through Saturday, including Saturday rest.",
       "compatibility_review": "No direct triceps Tuesday. Wednesday’s upper-body prescription stays unchanged. The combined run moves to Friday in #562.",
       "source": "../history/adjustments.md#2026-12-23--move-upper-b-and-combine-runs",
-      "last_review_decision_id": 562,
+      "last_review_decision_id": 563,
       "superseded_sessions": [
         {
           "scheduled_date": "2026-12-24",
@@ -3923,7 +3975,9 @@
           "supersession_reason": "Friday replaces the unperformed Thursday run because of rain. Keep the original export for history."
         }
       ],
-      "updated_schedule_override_id": "2026-12-24-rain-swap-delts-arms-b-and-combined-run"
+      "updated_schedule_override_id": "2026-12-24-rain-swap-delts-arms-b-and-combined-run",
+      "closed_on": "2026-12-23",
+      "outcome_note": "All 20 Upper B sets completed Wednesday. Thursday through Saturday remain governed by the rain swap in #562."
     },
     {
       "id": "2026-12-24-rain-swap-delts-arms-b-and-combined-run",
@@ -4035,7 +4089,8 @@
       ],
       "selection_rule": "Rain swap for this week only. Upper B stays on Wednesday. Move delts/arms B and cycling to Thursday and the entire combined run to Friday. Rest Saturday and keep Sunday legs. After Friday, the next scheduled session is Sunday. Use one run file and count distance once.",
       "compatibility_review": "Thursday has no leg or calf sets. Keep cycling easy after lifting. Check elbow comfort and use the 30 lb pushdown hold. Continue only if the third short rep is RPE 7 or less, you needed no extra rest, your legs feel normal and your Achilles feels comfortable. Otherwise go straight to the 10-minute cooldown.",
-      "source": "../history/adjustments.md#2026-12-23--rain-swap-for-thursday-and-friday"
+      "source": "../history/adjustments.md#2026-12-23--rain-swap-for-thursday-and-friday",
+      "last_review_decision_id": 563
     }
   ],
   "manageable_week_history": [
@@ -4207,31 +4262,29 @@
     "compatibility_review": "Friday delts/arms B has no direct leg/calf work before Saturday running, and its triceps are not the day before incline. Running remains separate from lifting/bike. Sunday legs and Monday/Thursday incline remain in place."
   },
   "next_session_adjustment": {
-    "date": "2026-12-23",
-    "decision_id": 561,
-    "status": "prescribed-today-not-performed",
-    "original_session": "Short intervals — moved from Tuesday",
-    "effective_session": "Upper B — moved from Thursday",
-    "prescription_id": "hybrid-2026-10-26-wed-upper-b-561",
-    "source": "../history/adjustments.md#2026-12-23--move-upper-b-and-combine-runs",
-    "preview": false,
+    "date": "2026-12-24",
+    "decision_id": 563,
+    "original_decision_id": 562,
+    "status": "planned-next-session-not-performed",
+    "original_session": "Combined intervals",
+    "effective_session": "Delts/arms B + bike — moved from Friday — preview",
+    "prescription_id": "hybrid-2026-10-26-thu-delts-arms-b-562",
+    "source": "../history/adjustments.md#2026-12-23--log-upper-b-and-preview-thursday",
+    "preview": true,
     "stage": "D",
-    "working_sets": 20,
+    "working_sets": 15,
     "omitted_slots": [],
-    "schedule_override_id": "2026-12-23-move-upper-b-and-combine-runs",
+    "bike_minutes": 25,
+    "schedule_override_id": "2026-12-24-rain-swap-delts-arms-b-and-combined-run",
     "recovery_basis": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 561,
-      "recorded_at": "2026-12-23T01:40:06-05:00",
       "observed": false,
-      "for_date": "2026-12-23",
-      "preview": false,
-      "reason": "Assume normal recovery for Upper B after Tuesday’s delts and arms. Keep the local elbow, pushdown and ab limits. No new symptom report was supplied."
+      "decision_id": 563,
+      "recorded_at": "2026-12-23T17:54:15-05:00",
+      "reason": "Assume normal recovery after Wednesday’s 20 sets for Thursday planning. No new symptom or next-day recovery observations were reported."
     },
-    "reason": "Keep Wednesday Upper B after Tuesday’s delts and arms. No direct triceps yesterday. Thursday is now delts/arms B with cycling and Friday is the combined run.",
-    "review_decision_id": 562,
-    "review_source": "../history/adjustments.md#2026-12-23--rain-swap-for-thursday-and-friday"
+    "reason": "Keep the December 24 delts/arms B and easy bike preview from the rain swap. Check elbow comfort, keep 30 lb pushdowns and leave Friday’s combined run in place."
   },
   "next_session_adjustment_history": [
     {
@@ -5676,6 +5729,37 @@
       "superseded_by": "hybrid-2026-10-26-thu-combined-intervals-561",
       "supersession_decision_id": 561,
       "supersession_reason": "Move the same 3 × 4 to Thursday as the first block of the combined session. Keep Wednesday’s file for history only."
+    },
+    {
+      "date": "2026-12-23",
+      "decision_id": 561,
+      "status": "completed",
+      "original_session": "Short intervals — moved from Tuesday",
+      "effective_session": "Upper B — moved from Thursday",
+      "prescription_id": "hybrid-2026-10-26-wed-upper-b-561",
+      "source": "../history/adjustments.md#2026-12-23--move-upper-b-and-combine-runs",
+      "preview": false,
+      "stage": "D",
+      "working_sets": 20,
+      "omitted_slots": [],
+      "schedule_override_id": "2026-12-23-move-upper-b-and-combine-runs",
+      "recovery_basis": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 561,
+        "recorded_at": "2026-12-23T01:40:06-05:00",
+        "observed": false,
+        "for_date": "2026-12-23",
+        "preview": false,
+        "reason": "Assume normal recovery for Upper B after Tuesday’s delts and arms. Keep the local elbow, pushdown and ab limits. No new symptom report was supplied."
+      },
+      "reason": "Keep Wednesday Upper B after Tuesday’s delts and arms. No direct triceps yesterday. Thursday is now delts/arms B with cycling and Friday is the combined run.",
+      "review_decision_id": 562,
+      "review_source": "../history/adjustments.md#2026-12-23--rain-swap-for-thursday-and-friday",
+      "completion_session_id": "hybrid-2026-10-26-w9-wed-2026-12-23",
+      "completion_decision_id": 563,
+      "actual_ref": "../history/lifting-log.md#2026-12-23--hybrid-v11-w9-wednesday-upper-b-moved-from-thursday",
+      "reported_working_sets": 20
     }
   ],
   "assessment_boundary_review": {

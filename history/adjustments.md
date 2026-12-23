@@ -2338,3 +2338,27 @@ Aim for 1 RIR on the last lateral raise and incline curl sets after consecutive 
 3. If continuing, take 3 minutes easy, run 2 × 6 minutes at 7:10/mi or slower and RPE ≤7 with 2 minutes easy between, then cool down 10 minutes for 55 minutes total. Both totals allow up to 5 additional warmup minutes. Shorten or stop if symptoms worsen, gait changes or unusual fatigue develops.
 
 Count mileage once. The full session still projects 7.14 miles, up to 7.76 of 15. Keep the December 16 result for review after the run. The longer block earns no pace credit and still requires controlled completion and reported next-day recovery before any restoration.
+
+## 2026-12-23 — log Upper B and preview Thursday
+
+563. [Wednesday’s Upper B](lifting-log.md#2026-12-23--hybrid-v11-w9-wednesday-upper-b-moved-from-thursday) completed all 20 sets under [#561](#2026-12-23--move-upper-b-and-combine-runs). W9 now has 46 lifting sets across three sessions and 10 minutes of cycling. Apply [ordinary progression](../program/lift-progression.md#ordinary-progression) against [December 17](lifting-log.md#2026-12-17--hybrid-v11-w8-thursday-upper-b).
+
+- Incline bench at 145 lb rose from 6/6/6 to 8/8/6 at 3/3/2 RIR. Keep 145 until all three sets reach eight at the required reserve. The next [5 lb step](../program/lift-progression.md#incline-slots) would be 150 lb.
+- Upper B preacher curls used 75 lb × 10/11 at 3 RIR. The prior increase was prescribed, but the higher setting remains untested. Keep 75 lb and build to 12/12. The [delts/arms A deferral](#2026-12-22--log-delts-arms-and-bike-and-preview-wednesday) remains separate.
+- Lateral raises at 35 lb rose from 58 to 66 reps with final RIR 1 then 0. Hold until all four sets reach 20 twice. Pull-ups repeated BW + 10 lb × 12/10 at 2 RIR. Hold until 12/12.
+- Pushdowns reached 30 lb × 15/15/15 and crunches BW × 15/15, all at 3 RIR. Keep the [30 lb hold](../program/lift-progression.md#pushdown-rebuild-from-november-27) and two-set bodyweight limit. No new local symptom response was reported.
+- Seated cable rows moved from 140 lb × 10/8 to 145 lb × 8/8 at 2 RIR. Both sets met the rep floor. Use 145 lb as the new reference and build toward 12/12.
+- Straight-arm pulldowns rose from 50 lb × 13/13 at 2/1 RIR to 15/15 at 3/2 RIR. Both sets qualified for the smallest available increase above 50 lb at the next eligible normal Upper B. [W10 reduced lifting](../program/ramp-and-return.md#reduced-lifting--w10-or-option-c) takes precedence.
+
+**Thursday, December 24 preview** · Keep the [rain swap and full prescription #562](#2026-12-23--rain-swap-for-thursday-and-friday), `hybrid-2026-10-26-thu-delts-arms-b-562`. [Assume ordinary recovery](../program/readiness.md). Use [December 18 delts/arms B results](lifting-log.md#2026-12-18--hybrid-v11-w8-friday-deltsarms-b) for these independent slots. Rest 2 minutes between all 15 sets.
+
+| Exercise | Load | Sets × reps | RIR |
+|---|---|---|---|
+| DB lateral raise | 35 lb | 4 × 12–20 | 1–2, aim for 1 on the last set |
+| Incline DB curl | 30 lb | 2 × 8–12 | 1–2, aim for 1 on the last set |
+| Cable pushdown | 30 lb | 3 × 10–15 | ≥3 |
+| Reverse pec deck | 145 lb if available | 2 × 12–20 | 1–2 |
+| Cable reverse curl | 27.5 lb then 35 lb | 2 × 15 | ≥4 |
+| Cable wrist curl | 35 lb | 2 × 15 | ≥4 |
+
+Do forearm work only if elbows are comfortable. After lifting, ride 25 easy minutes at RPE 3 (2–4 acceptable), seat +4, handle +3, height 11. The [December 11 bike](cardio-log.md#2026-12-11--hybrid-v11-w7-friday-bike) remains the last full ride for this slot. Keep [Friday’s combined run](../runs/2026-12-25.workout) and its conditional second block unchanged. Saturday stays rest and Sunday stays legs. No future session or mileage logged.
