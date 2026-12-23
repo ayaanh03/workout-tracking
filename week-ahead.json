@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-22T19:05:14-05:00",
+  "generatedAt": "2026-12-23T01:40:06-05:00",
   "blockId": "hybrid-2026-10-26",
-  "preview": true,
+  "preview": false,
   "week": "W9",
   "phase": "Hybrid v11 — Stage D / normal build",
   "rangeStart": "2026-12-21",
   "rangeEnd": "2026-12-27",
-  "normalScheduleResumes": "2026-12-24",
-  "summary": "Two sessions complete with 26 lifting sets and 10 minutes of Zone 2 cycling. Wednesday is the short run. The regular schedule resumes Thursday with Upper B.",
+  "normalScheduleResumes": "2026-12-27",
+  "summary": "Upper B today. Thursday combines the short intervals and a conditional longer block in one run. Friday and Sunday stay on schedule. Saturday is rest.",
   "days": [
     {
       "date": "2026-12-21",
@@ -28,18 +28,19 @@
     {
       "date": "2026-12-23",
       "day": "Wed",
-      "session": "Short intervals — moved from Tuesday — preview",
-      "status": "upcoming",
-      "prescriptionId": "hybrid-2026-10-26-wed-intervals-559",
-      "workoutFile": "runs/2026-12-23.workout",
-      "note": "10 min easy, 3 × 4 min at 6:35/mi with 3 min easy between reps, then 10 min easy. Final RPE ≤8. Total 38 min."
+      "session": "Upper B — moved from Thursday",
+      "status": "today",
+      "prescriptionId": "hybrid-2026-10-26-wed-upper-b-561",
+      "note": "20 sets. Incline 145 lb, pushdowns 30 lb, bodyweight crunches. No cardio today."
     },
     {
       "date": "2026-12-24",
       "day": "Thu",
-      "session": "Upper B",
+      "session": "Combined intervals — preview",
       "status": "upcoming",
-      "note": "Keep pushdowns at 30 lb and crunches at bodyweight."
+      "prescriptionId": "hybrid-2026-10-26-thu-combined-intervals-561",
+      "workoutFile": "runs/2026-12-24.workout",
+      "note": "10 min easy. Run 3 × 4 min at 6:35/mi, final RPE ≤8, with 3 min easy between. Continue only if the third short rep is RPE 7 or less, you needed no extra rest, your legs feel normal and your Achilles feels comfortable. Otherwise go straight to the 10-minute cooldown. If continuing, take 3 min easy, then 2 × 6 min at 7:10/mi or slower at RPE ≤7 with 2 min easy between. Cool down 10 min. Total 55 min, or 38 min with the first block only."
     },
     {
       "date": "2026-12-25",
@@ -51,9 +52,9 @@
     {
       "date": "2026-12-26",
       "day": "Sat",
-      "session": "Longer intervals",
-      "status": "upcoming",
-      "note": "If recovered, return with two 6-minute reps after the 20-day gap. No catch-up mileage."
+      "session": "Rest",
+      "status": "rest",
+      "note": "Longer intervals moved to Thursday. No additional run even if you skip the second block."
     },
     {
       "date": "2026-12-27",
@@ -64,82 +65,92 @@
     }
   ],
   "runningMileageCheck": {
-    "decision_id": 559,
     "week": "W9",
+    "estimated_complete_week_miles": 7.1442622383071575,
+    "upper_complete_week_miles": 7.755866568452068,
+    "limit_miles": 15,
+    "decision_id": 561,
+    "status": "one-combined-thursday-preview",
     "range_start": "2026-12-21",
     "range_end": "2026-12-27",
     "confirmed_running_miles": 0,
     "confirmed_running_work_minutes": 0,
-    "estimated_complete_week_miles": 9.144262238307157,
-    "upper_complete_week_miles": 10.363800904977374,
-    "limit_miles": 15,
-    "status": "moved-short-intervals-plus-conditional-saturday-budget",
-    "source": "history/adjustments.md#2026-12-22--swap-tuesday-and-wednesday",
-    "assumptions": "Wednesday is prescribed at 6:35/mi for 3 × 4 minutes with two 3-minute recoveries. Saturday’s conditional 2 × 6 at 7:10/mi includes one 2-minute recovery. Budget 10 easy minutes at each end of both runs and 8:30/mi for easy running. The upper estimate adds five warmup minutes per run and uses 6:30 and 7:05/mi for work. Recheck actual mileage and return rules before prescribing Saturday.",
-    "tuesday": {
-      "date": "2026-12-23",
-      "scheduled_day": "Wednesday",
-      "template_day": "Tuesday",
-      "prescription_id": "hybrid-2026-10-26-wed-intervals-559",
-      "workout_file": "runs/2026-12-23.workout",
+    "source": "history/adjustments.md#2026-12-23--move-upper-b-and-combine-runs",
+    "decision_source": "history/adjustments.md#2026-12-23--move-upper-b-and-combine-runs",
+    "assumptions": "One Thursday run with a single warmup and cooldown, two 3-minute recoveries between short reps and, only if continuing, a 3-minute transition and one 2-minute recovery. Full route uses 31 easy minutes at 8:30/mi plus 12 minutes each at 6:35/mi and 7:10/mi. Upper estimate allows 5 more warmup minutes and 6:30/mi on the first block while keeping the 7:10/mi return limit. Log actual mileage once.",
+    "thursday": {
+      "date": "2026-12-24",
+      "scheduled_day": "Thursday",
+      "prescription_id": "hybrid-2026-10-26-thu-combined-intervals-561",
+      "workout_file": "runs/2026-12-24.workout",
       "status": "prescribed-preview",
-      "format": "3x4",
-      "work_minutes": 12,
-      "pace_seconds_per_mile": 395,
-      "rpe_cap": 8,
-      "recovery_seconds": 180,
-      "recovery_count": 2,
+      "preview": true,
+      "decision_id": 561,
+      "schedule_override_id": "2026-12-23-move-upper-b-and-combine-runs",
       "warmup_seconds": 600,
       "optional_extra_warmup_seconds": 300,
       "cooldown_seconds": 600,
-      "estimated_session_miles": 4.881608339538347,
-      "upper_session_miles": 5.493212669683258,
-      "source": "history/adjustments.md#2026-12-22--swap-tuesday-and-wednesday",
-      "preview": true,
-      "decision_id": 559,
-      "source_actual": "history/cardio-log.md#2026-12-16--hybrid-v11-w8-wednesday-intervals-moved-from-tuesday",
-      "source_session_id": "hybrid-2026-10-26-w8-wed-2026-12-16",
-      "current_normal_pace_seconds_per_mile": 395,
-      "applied": false,
-      "source_consumed": false,
-      "total_planned_seconds": 2280,
-      "work_pace_alert_seconds_per_mile": [
-        390,
-        400
-      ],
-      "rescheduled_from": "2026-12-22",
-      "schedule_override_id": "2026-12-22-swap-run-and-delts-arms-a"
+      "transition_seconds": 180,
+      "total_planned_seconds": 3300,
+      "short_only_total_seconds": 2280,
+      "work_minutes": 24,
+      "short_only_work_minutes": 12,
+      "estimated_session_miles": 7.1442622383071575,
+      "upper_session_miles": 7.755866568452068,
+      "short_only_estimated_session_miles": 4.881608339538347,
+      "short_only_upper_session_miles": 5.493212669683258,
+      "source": "history/adjustments.md#2026-12-23--move-upper-b-and-combine-runs",
+      "short_block": {
+        "format": "3x4",
+        "work_minutes": 12,
+        "pace_seconds_per_mile": 395,
+        "rpe_cap": 8,
+        "recovery_seconds": 180,
+        "recovery_count": 2,
+        "work_pace_alert_seconds_per_mile": [
+          390,
+          400
+        ],
+        "track": "tuesday",
+        "source_actual": "history/cardio-log.md#2026-12-16--hybrid-v11-w8-wednesday-intervals-moved-from-tuesday",
+        "gap_days": 8,
+        "progression_review": "At logging, assess only a comparable full first block at the prescribed rests, with final short RPE ≤8 for a hit and acceptable ordinary recovery after the entire session. Keep the December 16 result until review. Never count the second block toward short progression."
+      },
+      "longer_block": {
+        "format": "2x6",
+        "work_minutes": 12,
+        "pace_seconds_per_mile": 430,
+        "rpe_cap": 7,
+        "recovery_seconds": 120,
+        "recovery_count": 1,
+        "work_pace_alert_seconds_per_mile": [
+          430,
+          440
+        ],
+        "track": "friday",
+        "source_actual": "history/cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run",
+        "gap_days": 18,
+        "conditional": true,
+        "ordinary_progression_eligible": false,
+        "entry_gate": {
+          "max_final_short_rep_rpe": 7,
+          "full_short_block_required": true,
+          "no_extra_rest_required": true,
+          "normal_legs_required": true,
+          "comfortable_achilles_required": true,
+          "if_pass": "Jog or walk easily for 3 minutes, then start the two 6-minute reps.",
+          "if_fail": "Go directly to the 10-minute cooldown. The reduced return remains unvalidated. No additional run on Saturday."
+        },
+        "pace_instruction": "Run no faster than 7:10/mi. Slow further as needed for RPE ≤7. The 7:10–7:20/mi alert is a guide."
+      }
     },
     "saturday": {
       "date": "2026-12-26",
-      "scheduled_day": "Saturday",
-      "template_day": "Saturday",
+      "status": "rest",
+      "moved_to": "2026-12-24",
+      "work_minutes": 0,
       "prescription_id": null,
-      "workout_file": null,
-      "status": "recommendation-for-next-generation-not-prescribed",
-      "format": "2x6",
-      "work_minutes": 12,
-      "pace_seconds_per_mile": 430,
-      "rpe_cap": 7,
-      "recovery_seconds": 120,
-      "recovery_count": 1,
-      "warmup_seconds": 600,
-      "optional_extra_warmup_seconds": 300,
-      "cooldown_seconds": 600,
-      "estimated_session_miles": 4.26265389876881,
-      "upper_session_miles": 4.870588235294117,
-      "source": "history/cardio-log.md#2026-12-20--hybrid-v11-w8-sunday-run-skipped",
-      "legacy_track": "friday",
-      "last_completed_longer_run": "2026-12-06",
-      "gap_days": 20,
-      "normal_dose_validated": false,
-      "ordinary_progression_eligible": false,
-      "pending": [
-        "Recheck readiness, leg and Achilles response, actual date, gap and complete-week mileage before prescribing.",
-        "Complete the new 2 × 6 under control at final RPE ≤7 with reported normal next-day recovery before restoring at most one level.",
-        "Validate the restored 3 × 6 and reported normal next-day recovery before subsequent longer runs can earn progression."
-      ]
-    },
-    "decision_source": "history/adjustments.md#2026-12-22--swap-tuesday-and-wednesday"
+      "workout_file": null
+    }
   }
 }

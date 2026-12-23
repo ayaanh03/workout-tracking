@@ -2279,3 +2279,35 @@ Keep the [December 15 increases](#2026-12-15--log-delts-arms-and-rowing-and-prev
 **[Wednesday, December 23 preview](cardio-log.md#2026-12-23--preview-w9-wednesday-intervals-moved-from-tuesday)** · Assume [normal recovery](../program/readiness.md). [December 16](cardio-log.md#2026-12-16--hybrid-v11-w8-wednesday-intervals-moved-from-tuesday) was the first qualifying run at 6:35/mi. The corrected reps met the target at RPE 8/8/8. The final rep reached the cap, so [repeat the pace and work duration](../program/run-progression.md#choose-the-next-normal-prescription). Another qualifying run can earn 6:30/mi for the next eligible normal session.
 
 Keep `hybrid-2026-10-26-wed-intervals-559` and its [Watch file](../runs/2026-12-23.workout). Warm up for 10 minutes, run **3 × 4 minutes at 6:35/mi** with two 3-minute easy jog or walk recoveries, then cool down for 10 minutes. Final RPE ≤8. Total 38 minutes plus up to 5 optional warmup minutes. W9 still projects 9.14 miles, up to 10.36 of 15 including Saturday’s conditional reduced return. Upper B stays on Thursday.
+
+## 2026-12-23 — move Upper B and combine runs
+
+561. This week only, move [Upper B](../program/thursday.md) to **Wednesday, December 23** and combine the two scheduled runs on **Thursday, December 24**. Friday stays delts/arms B plus bike, Saturday is rest and Sunday stays legs. The [December 22 lift and bike](#2026-12-22--log-delts-arms-and-bike-and-preview-wednesday) stand. The unperformed December 23 run from [#559](#2026-12-22--swap-tuesday-and-wednesday) is superseded. Keep its export for history. No added work for prior missed runs.
+
+**Wednesday · `hybrid-2026-10-26-wed-upper-b-561` · 20 working sets.** [Assume normal recovery](../program/readiness.md). [Tuesday](lifting-log.md#2026-12-22--hybrid-v11-w9-tuesday-deltsarms-a-moved-from-wednesday) had no direct triceps. Today has no direct leg or calf work before Thursday’s run. Keep the independent [Upper B progression](../program/lift-progression.md#ordinary-progression) from [December 17](lifting-log.md#2026-12-17--hybrid-v11-w8-thursday-upper-b).
+
+| Exercise | Load | Sets × reps | RIR | Rest | December 17 and decision |
+|---|---|---|---|---|---|
+| Incline barbell bench | 145 lb | 3 × 6–8 | 2–3 | 3 min | 6/6/6 at 3/2/2. Build to 8/8/8 before adding 5 lb |
+| Unilateral machine preacher curl | Smallest step above 75 lb | 2 × 8–12 per arm | ≥3 | 2 min | 12/12 at 3/3 earned this increase |
+| DB lateral raise | 35 lb | 4 × 12–20 | 1–2 then 0–1 on set four | 2 min | 15/15/14/14 at 2/2/2/1. Need four sets of 20 twice. Aim for 1 RIR on the last set after Tuesday’s four sets |
+| Pull-up | BW + 10 lb | 2 × 6–12 | 2 | 2–3 min | 12/10 at 2/2. Build to 12/12 |
+| Cable pushdown | 30 lb | 3 × 10–15 | ≥3 | 2 min | 15/15/15 at 3. Keep the [tendon rebuild hold](../program/lift-progression.md#pushdown-rebuild-from-november-27) |
+| Seated cable row | 140 lb | 2 × 8–12 | 2 | 2–3 min | 10/8 at 2/2. Build to 12/12 |
+| Decline crunch | BW | 2 × 10–15 | ≥3 | 2 min | 15/15 at 3/3. Keep the bodyweight restriction |
+| Straight-arm cable pulldown | 50 lb | 2 × 10–15 | 1–2 | 2 min | 13/13 at 2/1. Build to 15/15 |
+
+Apply the [Upper B preacher increase](#2026-12-17--log-upper-b-and-preview-friday) once. Tuesday’s 75 lb × 10/10 at 5 RIR and deferred increase stay with delts/arms A. Match the weaker arm. If the smallest step prevents eight reps with ≥3 RIR, stay at 75 lb. Reduce or omit aggravating work for elbow symptoms. The actual increment remains unknown.
+
+**Thursday preview · `hybrid-2026-10-26-thu-combined-intervals-561` · [one Watch workout](../runs/2026-12-24.workout).** The full version doubles the 12 work minutes in recent sessions. Use the following effort check for this combination only.
+
+1. Run 10 minutes easy, with up to 5 extra warmup minutes if needed.
+2. Run **3 × 4 minutes at 6:35/mi**, with 3 minutes easy jogging or walking between reps. Keep final RPE ≤8. The Watch guides 6:30–6:40/mi.
+3. Continue **only** after all three reps with final RPE ≤7, no extra rest, normal legs and comfortable Achilles. Otherwise skip directly to a 10-minute cooldown for **38 minutes** total. The Watch cannot make that decision.
+4. If continuing, take 3 minutes easy, then **2 × 6 minutes at 7:10/mi or slower**, with 2 minutes easy between. Keep RPE ≤7 even if that means going slower than the 7:10–7:20/mi alert. Cool down for 10 minutes, **55 minutes** total before any optional warmup. Shorten or stop for worsening tendon symptoms, altered gait or unusual fatigue.
+
+[December 16](cardio-log.md#2026-12-16--hybrid-v11-w8-wednesday-intervals-moved-from-tuesday) was the first qualifying 3 × 4 at 6:35/mi with RPE 8/8/8. Keep that result. [Assess the first block](../program/run-progression.md#classification) only after logging, with full work, comparable conditions, prescribed rests and acceptable recovery after the whole session. The second block earns no pace credit.
+
+Thursday is 18 days after [December 6](cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run), the last longer session. The [return rule](../program/run-return.md#missed-work-illness-and-return) reduces the [last normal 3 × 6](cardio-log.md#2026-11-21--hybrid-v11-w4-saturday-longer-intervals) to 2 × 6. Review full controlled completion and reported next-day recovery, including legs and Achilles, before restoring any longer work. A skipped second block leaves that review open. Saturday stays free either way.
+
+Count one distance. The 55-minute session projects **7.14 miles**, up to **7.76** with five additional warmup minutes, easy running at 8:30/mi, faster reps at 6:30/mi and longer reps at 7:10/mi. This fits the [15-mile ceiling](../program/endurance.md#running-mileage-ceiling). No new completion or mileage recorded.

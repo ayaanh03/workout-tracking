@@ -6,7 +6,7 @@
   "start_date": "2026-10-25",
   "end_date": "2027-01-03",
   "timezone": "America/New_York",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "activation_status": "active",
   "calendar_week": "W9",
   "calendar_phase": "Build",
@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 560,
+  "last_adjustment_id": 561,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -2451,9 +2451,9 @@
       "known_rowing_seconds": 0,
       "manageable": null,
       "status": "partial-week",
-      "decision_id": 560,
-      "source": "../history/adjustments.md#2026-12-22--log-delts-arms-and-bike-and-preview-wednesday",
-      "note": "Monday’s 18 sets plus Tuesday’s eight sets and 10 minutes of Zone 2 cycling. Wednesday’s short intervals remain unperformed."
+      "decision_id": 561,
+      "source": "../history/adjustments.md#2026-12-23--move-upper-b-and-combine-runs",
+      "note": "Monday and Tuesday are complete with 26 sets and 10 minutes of cycling. Upper B moves to Wednesday, both run components to Thursday, and Saturday is rest. No run or additional lift logged."
     }
   },
   "program_amendments": [
@@ -2574,15 +2574,15 @@
     "default_recovery": "assumed-good-unless-reported-otherwise",
     "source": "../program/readiness.md",
     "last_generated_date": "2026-12-23",
-    "last_generated_prescription_id": "hybrid-2026-10-26-wed-intervals-559",
+    "last_generated_prescription_id": "hybrid-2026-10-26-wed-upper-b-561",
     "last_generated_from_session_id": "hybrid-2026-10-26-w9-tue-2026-12-22",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
-    "last_generation_trigger": "automatic-next-workout-after-log",
-    "last_generation_decision_id": 560,
-    "last_review_decision_id": 560,
-    "last_review_reason": "Log Tuesday’s eight working sets and 10 minutes of cycling and preview the same Wednesday intervals and Watch file issued in #559.",
-    "last_activation_date": "2026-12-22",
-    "last_activation_decision_id": 559
+    "last_generation_trigger": "explicit-current-day-schedule-swap",
+    "last_generation_decision_id": 561,
+    "last_review_decision_id": 561,
+    "last_review_reason": "The athlete moved Upper B to Wednesday and requested one Thursday run combining this week’s short and longer intervals. No run on Saturday. Keep Friday and Sunday unchanged.",
+    "last_activation_date": "2026-12-23",
+    "last_activation_decision_id": 561
   },
   "session_freeze_history": [
     {
@@ -3722,7 +3722,7 @@
     {
       "id": "2026-12-22-swap-run-and-delts-arms-a",
       "type": "one-time-session-swap",
-      "status": "active",
+      "status": "superseded-after-partial-completion",
       "decision_id": 559,
       "requested_on": "2026-12-22",
       "recorded_at": "2026-12-22T16:57:35-05:00",
@@ -3786,14 +3786,18 @@
           "template_day": "Tuesday",
           "session": "Short intervals — moved from Tuesday",
           "running_track": "tuesday",
-          "status": "prescribed-not-performed",
+          "status": "superseded-unperformed",
           "preview": true,
           "prescription_id": "hybrid-2026-10-26-wed-intervals-559",
           "work_minutes": 12,
           "format": "3x4",
           "pace_seconds_per_mile": 395,
           "rpe_cap": 8,
-          "workout_file": "runs/2026-12-23.workout"
+          "workout_file": "runs/2026-12-23.workout",
+          "superseded_on": "2026-12-23",
+          "superseded_by": "hybrid-2026-10-26-thu-combined-intervals-561",
+          "supersession_decision_id": 561,
+          "supersession_reason": "Move the same 3 × 4 to Thursday as the first block of the combined session. Keep Wednesday’s file for history only."
         }
       ],
       "one_time_omissions": [
@@ -3809,7 +3813,120 @@
       "selection_rule": "Move Tuesday’s run to Wednesday at the same pace and duration. Resume Upper B on Thursday, December 24.",
       "compatibility_review": "Keep both curls at 3 RIR after Monday’s upper body work. Omit all four calf sets before Wednesday’s intervals. Keep Sunday’s regular calf work without adding sets.",
       "source": "../history/adjustments.md#2026-12-22--swap-tuesday-and-wednesday",
-      "last_review_decision_id": 560
+      "last_review_decision_id": 561,
+      "superseded_on": "2026-12-23",
+      "superseded_by": "2026-12-23-move-upper-b-and-combine-runs",
+      "outcome_note": "Tuesday’s lift and bike stand. Only the unperformed Wednesday run is superseded by the new schedule."
+    },
+    {
+      "id": "2026-12-23-move-upper-b-and-combine-runs",
+      "type": "one-time-session-swap-and-combined-run",
+      "status": "active",
+      "decision_id": 561,
+      "requested_on": "2026-12-23",
+      "recorded_at": "2026-12-23T01:40:06-05:00",
+      "instruction": "Swap Wednesday and Thursday and combine both of this week’s runs on Thursday.",
+      "dates": [
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-26"
+      ],
+      "range_start": "2026-12-23",
+      "range_end": "2026-12-26",
+      "normal_schedule_resumes": "2026-12-27",
+      "unchanged_dates": [
+        "2026-12-25",
+        "2026-12-27"
+      ],
+      "sessions": [
+        {
+          "scheduled_date": "2026-12-23",
+          "original_date": "2026-12-24",
+          "template_day": "Thursday",
+          "session": "Upper B — moved from Thursday",
+          "lifting_slots": [
+            "T1",
+            "T2",
+            "T3",
+            "T4",
+            "T5",
+            "T6",
+            "T7",
+            "T8"
+          ],
+          "omitted_slots": [],
+          "status": "prescribed-not-performed",
+          "preview": false,
+          "prescription_id": "hybrid-2026-10-26-wed-upper-b-561",
+          "working_sets": 20
+        },
+        {
+          "scheduled_date": "2026-12-24",
+          "original_dates": [
+            "2026-12-23",
+            "2026-12-26"
+          ],
+          "template_days": [
+            "Tuesday",
+            "Saturday"
+          ],
+          "session": "Combined intervals — short reps and conditional longer reps",
+          "running_tracks": [
+            "tuesday",
+            "friday"
+          ],
+          "status": "prescribed-not-performed",
+          "preview": true,
+          "prescription_id": "hybrid-2026-10-26-thu-combined-intervals-561",
+          "workout_file": "runs/2026-12-24.workout",
+          "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-wed-intervals-559",
+          "work_minutes": 24,
+          "short_only_work_minutes": 12,
+          "warmup_seconds": 600,
+          "optional_extra_warmup_seconds": 300,
+          "cooldown_seconds": 600,
+          "total_planned_seconds": 3300,
+          "short_only_total_seconds": 2280,
+          "transition_seconds": 180,
+          "transition_condition": "Continue only if the third short rep is RPE 7 or less, you needed no extra rest, your legs feel normal and your Achilles feels comfortable. Otherwise go straight to the 10-minute cooldown.",
+          "blocks": [
+            {
+              "track": "tuesday",
+              "format": "3x4",
+              "pace_seconds_per_mile": 395,
+              "rpe_cap": 8,
+              "recovery_seconds": 180,
+              "recovery_count": 2,
+              "work_minutes": 12
+            },
+            {
+              "track": "friday",
+              "format": "2x6",
+              "pace_seconds_per_mile": 430,
+              "pace_instruction": "7:10/mi or slower",
+              "rpe_cap": 7,
+              "recovery_seconds": 120,
+              "recovery_count": 1,
+              "work_minutes": 12,
+              "conditional": true,
+              "role": "reduced-return",
+              "ordinary_progression_eligible": false,
+              "gap_days": 18
+            }
+          ]
+        },
+        {
+          "scheduled_date": "2026-12-26",
+          "template_day": "Saturday",
+          "session": "Rest",
+          "status": "rest",
+          "prescription_id": null,
+          "reason": "The longer intervals moved to Thursday. No extra run even if the second block is omitted."
+        }
+      ],
+      "selection_rule": "The athlete moved Upper B to Wednesday and requested one Thursday run combining this week’s short and longer intervals. No run on Saturday. Keep Friday and Sunday unchanged. Use one Thursday preview, workout file and distance. After Friday’s session the next scheduled workout is Sunday legs.",
+      "compatibility_review": "No direct triceps on Tuesday or leg or calf lifting on Wednesday. No prior missed work added. The combined session doubles recent work minutes if both blocks are completed. Continue only if the third short rep is RPE 7 or less, you needed no extra rest, your legs feel normal and your Achilles feels comfortable. Otherwise go straight to the 10-minute cooldown.",
+      "source": "../history/adjustments.md#2026-12-23--move-upper-b-and-combine-runs"
     }
   ],
   "manageable_week_history": [
@@ -3982,35 +4099,28 @@
   },
   "next_session_adjustment": {
     "date": "2026-12-23",
-    "decision_id": 560,
-    "original_decision_id": 559,
-    "status": "planned-next-session-not-performed",
-    "original_session": "Delts/arms A + bike",
-    "effective_session": "Short intervals — moved from Tuesday — preview",
-    "prescription_id": "hybrid-2026-10-26-wed-intervals-559",
-    "source": "../history/adjustments.md#2026-12-22--log-delts-arms-and-bike-and-preview-wednesday",
-    "preview": true,
-    "work_minutes": 12,
-    "format": "3x4",
-    "pace_seconds_per_mile": 395,
-    "rpe_cap": 8,
-    "recovery_seconds": 180,
-    "recovery_count": 2,
-    "warmup_seconds": 600,
-    "optional_extra_warmup_seconds": 300,
-    "cooldown_seconds": 600,
-    "total_planned_seconds": 2280,
-    "workout_file": "runs/2026-12-23.workout",
+    "decision_id": 561,
+    "status": "prescribed-today-not-performed",
+    "original_session": "Short intervals — moved from Tuesday",
+    "effective_session": "Upper B — moved from Thursday",
+    "prescription_id": "hybrid-2026-10-26-wed-upper-b-561",
+    "source": "../history/adjustments.md#2026-12-23--move-upper-b-and-combine-runs",
+    "preview": false,
+    "stage": "D",
+    "working_sets": 20,
+    "omitted_slots": [],
+    "schedule_override_id": "2026-12-23-move-upper-b-and-combine-runs",
     "recovery_basis": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+      "decision_id": 561,
+      "recorded_at": "2026-12-23T01:40:06-05:00",
       "observed": false,
-      "decision_id": 560,
-      "recorded_at": "2026-12-22T19:05:14-05:00",
-      "reason": "Assume normal recovery for Wednesday’s intervals. No new symptom or next-day recovery report accompanied Tuesday’s log."
+      "for_date": "2026-12-23",
+      "preview": false,
+      "reason": "Assume normal recovery for Upper B after Tuesday’s delts and arms. Keep the local elbow, pushdown and ab limits. No new symptom report was supplied."
     },
-    "schedule_override_id": "2026-12-22-swap-run-and-delts-arms-a",
-    "reason": "Keep the short run moved to Wednesday in #559. December 16 was the first qualifying 3 × 4 at 6:35/mi with final RPE 8. No extra work for the shorter bike ride."
+    "reason": "Use Thursday’s Upper B after Tuesday’s delts and arms. No direct triceps yesterday. Keep the pushdown, preacher and bodyweight crunch limits. Thursday’s run follows this upper-body day."
   },
   "next_session_adjustment_history": [
     {
@@ -5419,6 +5529,42 @@
       "bike_average_power_watts": null,
       "cardio_actual_ref": "../history/cardio-log.md#2026-12-22--hybrid-v11-w9-tuesday-bike-moved-from-wednesday",
       "cardio_session_id": "hybrid-2026-10-26-w9-tue-2026-12-22-bike"
+    },
+    {
+      "date": "2026-12-23",
+      "decision_id": 560,
+      "original_decision_id": 559,
+      "status": "superseded-unperformed",
+      "original_session": "Delts/arms A + bike",
+      "effective_session": "Short intervals — moved from Tuesday — preview",
+      "prescription_id": "hybrid-2026-10-26-wed-intervals-559",
+      "source": "../history/adjustments.md#2026-12-22--log-delts-arms-and-bike-and-preview-wednesday",
+      "preview": true,
+      "work_minutes": 12,
+      "format": "3x4",
+      "pace_seconds_per_mile": 395,
+      "rpe_cap": 8,
+      "recovery_seconds": 180,
+      "recovery_count": 2,
+      "warmup_seconds": 600,
+      "optional_extra_warmup_seconds": 300,
+      "cooldown_seconds": 600,
+      "total_planned_seconds": 2280,
+      "workout_file": "runs/2026-12-23.workout",
+      "recovery_basis": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "observed": false,
+        "decision_id": 560,
+        "recorded_at": "2026-12-22T19:05:14-05:00",
+        "reason": "Assume normal recovery for Wednesday’s intervals. No new symptom or next-day recovery report accompanied Tuesday’s log."
+      },
+      "schedule_override_id": "2026-12-22-swap-run-and-delts-arms-a",
+      "reason": "Keep the short run moved to Wednesday in #559. December 16 was the first qualifying 3 × 4 at 6:35/mi with final RPE 8. No extra work for the shorter bike ride.",
+      "superseded_on": "2026-12-23",
+      "superseded_by": "hybrid-2026-10-26-thu-combined-intervals-561",
+      "supersession_decision_id": 561,
+      "supersession_reason": "Move the same 3 × 4 to Thursday as the first block of the combined session. Keep Wednesday’s file for history only."
     }
   ],
   "assessment_boundary_review": {
