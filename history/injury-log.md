@@ -433,3 +433,9 @@ The athlete reported “Skipping the run today I’m tired.” Record general ti
 The athlete reported “Recovery is good. Generate today”. This resolves [Sunday’s tiredness](#2026-12-20--tiredness-and-skipped-run) for Monday training. Keep the skipped run, the calf review, the separate longer-run return, the 30 lb pushdown hold and the bodyweight ab restriction.
 
 The joint response to the November 16 single remains unknown. Skip the single if pressing aggravates a joint or tendon, or if any joint issue from the November 16 single is still unresolved. See [decision #557](adjustments.md#2026-12-21--w9-monday-upper-a).
+
+## 2026-12-24 — recovery day after Upper B
+
+The athlete said “I need to recover” after [Wednesday’s Upper B](lifting-log.md#2026-12-23--hybrid-v11-w9-wednesday-upper-b-moved-from-thursday) and requested moving the next lift to Saturday. No new site-specific symptoms or recovery measurements were reported. This request overrides the Thursday readiness assumption. It does not establish persistent global fatigue.
+
+[Decision #564](adjustments.md#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday) makes Thursday a full rest day. Run Friday only if recovered. Keep the existing longer-interval return check and local restrictions.

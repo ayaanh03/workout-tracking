@@ -499,13 +499,14 @@
       "recorded_at": "2026-12-23T13:45:55-05:00",
       "decision_source": "../history/adjustments.md#2026-12-23--rain-swap-for-thursday-and-friday",
       "recovery_basis": {
-        "status": "assumed-good",
+        "status": "conditional-on-recovery",
         "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
         "observed": false,
-        "decision_id": 562,
-        "recorded_at": "2026-12-23T13:45:55-05:00",
+        "decision_id": 564,
+        "recorded_at": "2026-12-24T02:54:19-05:00",
         "for_date": "2026-12-25",
-        "reason": "Assume normal recovery for Friday planning. Recheck legs, Achilles and effort before the second block. The longer return requires a separate next-day report."
+        "preview": true,
+        "reason": "Run Friday only if you feel recovered, your legs feel normal and your Achilles is comfortable. If fatigue persists, rest and skip the run."
       },
       "mileage_check": {
         "week": "W9",
@@ -561,7 +562,9 @@
         "if_fail": "Go directly to the 10-minute cooldown. The reduced return remains unvalidated. No additional run on Saturday."
       },
       "if_continuing": "Run no faster than 7:10/mi. Slow further as needed for RPE ≤7. The 7:10–7:20/mi alert is a guide.",
-      "entry_instruction": "Continue only after all three short reps with the last at RPE ≤7, no extra rest, normal legs and a comfortable Achilles. Otherwise go straight to the 10-minute cooldown. No Saturday makeup."
+      "entry_instruction": "Continue only after all three short reps with the last at RPE ≤7, no extra rest, normal legs and a comfortable Achilles. Otherwise go straight to the 10-minute cooldown. No Saturday makeup.",
+      "review_decision_id": 564,
+      "review_source": "../history/adjustments.md#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday"
     },
     "pace_adjustment_history": [
       {
@@ -5543,9 +5546,11 @@
       "status": "active",
       "source": "../history/adjustments.md#2026-12-23--rain-swap-for-thursday-and-friday",
       "prescription_id": "hybrid-2026-10-26-fri-combined-intervals-562",
-      "note": "One combined run on Friday following Thursday’s delts/arms B and easy bike. Saturday remains rest even if the second block is omitted.",
+      "note": "Rest on Thursday. Run once on Friday if recovered. Saturday is delts/arms B and easy cycling. No additional run.",
       "original_day": "Tuesday",
-      "rescheduled_from": "2026-12-24"
+      "rescheduled_from": "2026-12-24",
+      "review_decision_id": 564,
+      "review_source": "../history/adjustments.md#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday"
     },
     "assessment_boundary_reviews": [
       {
@@ -7098,13 +7103,14 @@
       "recorded_at": "2026-12-23T13:45:55-05:00",
       "decision_source": "../history/adjustments.md#2026-12-23--rain-swap-for-thursday-and-friday",
       "recovery_basis": {
-        "status": "assumed-good",
+        "status": "conditional-on-recovery",
         "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
         "observed": false,
-        "decision_id": 562,
-        "recorded_at": "2026-12-23T13:45:55-05:00",
+        "decision_id": 564,
+        "recorded_at": "2026-12-24T02:54:19-05:00",
         "for_date": "2026-12-25",
-        "reason": "Assume normal recovery for Friday planning. Recheck legs, Achilles and effort before the second block. The longer return requires a separate next-day report."
+        "preview": true,
+        "reason": "Run Friday only if you feel recovered, your legs feel normal and your Achilles is comfortable. If fatigue persists, rest and skip the run."
       },
       "mileage_check": {
         "week": "W9",
@@ -7205,7 +7211,9 @@
       },
       "conditional": true,
       "dose_role": "reduced-return",
-      "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-thu-combined-intervals-561"
+      "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-thu-combined-intervals-561",
+      "review_decision_id": 564,
+      "review_source": "../history/adjustments.md#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday"
     },
     "pace_adjustment_history": [
       {
@@ -14965,12 +14973,14 @@
       "status": "active",
       "source": "../history/adjustments.md#2026-12-23--rain-swap-for-thursday-and-friday",
       "prescription_id": "hybrid-2026-10-26-fri-combined-intervals-562",
-      "note": "One combined run on Friday following Thursday’s delts/arms B and easy bike. Saturday remains rest even if the second block is omitted.",
+      "note": "Rest on Thursday. Run once on Friday if recovered. Saturday is delts/arms B and easy cycling. No additional run.",
       "original_day": "Saturday",
       "for_date": "2026-12-25",
       "scheduled_day": "Friday",
       "rescheduled_from": "2026-12-24",
-      "normal_schedule_resumes": "2026-12-27"
+      "normal_schedule_resumes": "2026-12-27",
+      "review_decision_id": 564,
+      "review_source": "../history/adjustments.md#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday"
     },
     "latest_nonperformance": {
       "date": "2026-12-20",
@@ -18901,11 +18911,11 @@
       },
       "pending_validation": null,
       "next_action": {
-        "decision_id": 562,
+        "decision_id": 564,
         "action": "hold-last-tolerated-duration",
         "status": "prescribed-preview",
-        "for_date": "2026-12-24",
-        "scheduled_day": "Thursday",
+        "for_date": "2026-12-26",
+        "scheduled_day": "Saturday",
         "legacy_track": "saturday",
         "minutes": 25,
         "minutes_role": "prescribed",
@@ -18944,26 +18954,29 @@
           },
           "note": "Seat height 11 is reported in the completed December 8 bike log, replacing 10.5. Seat position +4 and handle +3 remain the last reported values from November 20; they were not reconfirmed by this log. Seat position and height are separate labels. No units or machine identity supplied."
         },
-        "source": "../history/adjustments.md#2026-12-23--rain-swap-for-thursday-and-friday",
-        "decision_source": "../history/adjustments.md#2026-12-23--rain-swap-for-thursday-and-friday",
+        "source": "../history/adjustments.md#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday",
+        "decision_source": "../history/adjustments.md#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday",
         "source_actual": "../history/cardio-log.md#2026-12-11--hybrid-v11-w7-friday-bike",
         "source_session_id": "hybrid-2026-10-26-w7-fri-2026-12-11-bike",
-        "reason": "Move Friday’s bike with delts/arms B. The December 11 ride established 25 minutes. The 30-minute trial on December 18 was skipped for time. Keep 25 easy minutes before Friday’s combined run, with no added time for missed cycling.",
+        "reason": "The ride follows delts/arms B to Saturday. Keep the 25 minutes tolerated December 11 at easy effort before Sunday legs. The December 18 trial was skipped.",
         "regular_scheduled_day": "Friday",
-        "rescheduled_from": "2026-12-25",
+        "rescheduled_from": "2026-12-24",
         "preview": true,
-        "prescription_id": "hybrid-2026-10-26-thu-delts-arms-b-562",
+        "prescription_id": "hybrid-2026-10-26-sat-delts-arms-b-564",
         "schedule_override_id": "2026-12-24-rain-swap-delts-arms-b-and-combined-run",
-        "recorded_at": "2026-12-23T13:45:55-05:00",
+        "recorded_at": "2026-12-24T02:54:19-05:00",
         "recovery_basis": {
-          "status": "assumed-good",
+          "status": "conditional-on-recovery",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
           "observed": false,
-          "decision_id": 562,
-          "recorded_at": "2026-12-23T13:45:55-05:00",
-          "for_date": "2026-12-24",
-          "reason": "Assume normal recovery for Thursday’s easy ride. Reassess after Upper B if fatigue or symptoms are reported."
-        }
+          "decision_id": 564,
+          "recorded_at": "2026-12-24T02:54:19-05:00",
+          "for_date": "2026-12-26",
+          "preview": true,
+          "reason": "Resume Saturday if recovered. Check how your legs and Achilles feel after Friday before cycling. Keep the ride easy ahead of Sunday legs."
+        },
+        "original_scheduled_date": "2026-12-25",
+        "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-thu-delts-arms-b-562"
       },
       "validation_review": {
         "decision_id": 551,
@@ -20898,6 +20911,75 @@
           "source_actual": "../history/cardio-log.md#2026-12-11--hybrid-v11-w7-friday-bike",
           "source_session_id": "hybrid-2026-10-26-w7-fri-2026-12-11-bike",
           "reason": "December 18 bike skipped for time. December 11 remains the last completed ride at 25 minutes. Review another 30-minute trial at the next Friday workout if appropriate. No automatic increase or makeup."
+        },
+        {
+          "decision_id": 562,
+          "action": "hold-last-tolerated-duration",
+          "status": "superseded-unperformed",
+          "for_date": "2026-12-24",
+          "scheduled_day": "Thursday",
+          "legacy_track": "saturday",
+          "minutes": 25,
+          "minutes_role": "prescribed",
+          "last_tolerated_minutes": 25,
+          "calendar_ceiling_minutes": 40,
+          "rpe_target": 3,
+          "rpe_acceptable_range": [
+            2,
+            4
+          ],
+          "after_lifting": true,
+          "equipment_settings": {
+            "recorded_on": "2026-12-08",
+            "recorded_at": "2026-12-08T20:51:53-05:00",
+            "decision_id": 537,
+            "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08-bike",
+            "equipment": null,
+            "raw_report": "Seat height 11",
+            "seat": {
+              "value": 4,
+              "confirmed": true,
+              "status": "reported-used"
+            },
+            "handle": {
+              "value": 3,
+              "confirmed": true,
+              "status": "reported-used"
+            },
+            "height": {
+              "value": 11,
+              "approximate": false,
+              "confirmed": true,
+              "status": "reported-used",
+              "reported_on": "2026-12-08",
+              "source_session_id": "hybrid-2026-10-26-w7-tue-2026-12-08-bike"
+            },
+            "note": "Seat height 11 is reported in the completed December 8 bike log, replacing 10.5. Seat position +4 and handle +3 remain the last reported values from November 20; they were not reconfirmed by this log. Seat position and height are separate labels. No units or machine identity supplied."
+          },
+          "source": "../history/adjustments.md#2026-12-23--rain-swap-for-thursday-and-friday",
+          "decision_source": "../history/adjustments.md#2026-12-23--rain-swap-for-thursday-and-friday",
+          "source_actual": "../history/cardio-log.md#2026-12-11--hybrid-v11-w7-friday-bike",
+          "source_session_id": "hybrid-2026-10-26-w7-fri-2026-12-11-bike",
+          "reason": "Move Friday’s bike with delts/arms B. The December 11 ride established 25 minutes. The 30-minute trial on December 18 was skipped for time. Keep 25 easy minutes before Friday’s combined run, with no added time for missed cycling.",
+          "regular_scheduled_day": "Friday",
+          "rescheduled_from": "2026-12-25",
+          "preview": true,
+          "prescription_id": "hybrid-2026-10-26-thu-delts-arms-b-562",
+          "schedule_override_id": "2026-12-24-rain-swap-delts-arms-b-and-combined-run",
+          "recorded_at": "2026-12-23T13:45:55-05:00",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "observed": false,
+            "decision_id": 562,
+            "recorded_at": "2026-12-23T13:45:55-05:00",
+            "for_date": "2026-12-24",
+            "reason": "Assume normal recovery for Thursday’s easy ride. Reassess after Upper B if fatigue or symptoms are reported."
+          },
+          "superseded_on": "2026-12-24",
+          "superseded_by": "hybrid-2026-10-26-sat-delts-arms-b-564",
+          "supersession_decision_id": 564,
+          "supersession_reason": "The athlete moved Thursday’s lift and bike to Saturday for recovery."
         }
       ],
       "latest_endurance_substitution": {
@@ -22120,11 +22202,13 @@
     },
     "saturday": {
       "date": "2026-12-26",
-      "status": "rest",
+      "status": "no-run",
       "moved_to": "2026-12-25",
       "work_minutes": 0,
       "prescription_id": null,
-      "workout_file": null
+      "workout_file": null,
+      "session": "Delts/arms B + bike — moved from Thursday",
+      "decision_id": 564
     }
   },
   "current_week_mileage_review_history": [

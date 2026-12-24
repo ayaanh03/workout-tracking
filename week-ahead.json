@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:54:15-05:00",
+  "generatedAt": "2026-12-24T02:54:19-05:00",
   "blockId": "hybrid-2026-10-26",
   "preview": true,
   "week": "W9",
@@ -7,7 +7,7 @@
   "rangeStart": "2026-12-21",
   "rangeEnd": "2026-12-27",
   "normalScheduleResumes": "2026-12-27",
-  "summary": "Three lifts complete with 46 working sets and 10 minutes of cycling. Thursday is delts/arms B and bike. Friday is the combined run. Saturday stays free before Sunday legs.",
+  "summary": "46 sets and 10 minutes of cycling complete. Rest Thursday. Run Friday if recovered. Delts/arms B and bike move to Saturday. Sunday stays legs.",
   "days": [
     {
       "date": "2026-12-21",
@@ -36,10 +36,9 @@
     {
       "date": "2026-12-24",
       "day": "Thu",
-      "session": "Delts/arms B + bike — moved from Friday — preview",
-      "status": "upcoming",
-      "prescriptionId": "hybrid-2026-10-26-thu-delts-arms-b-562",
-      "note": "15 sets with 2 min rest, then 25 min of easy cycling at RPE 3. Keep pushdowns at 30 lb. Check elbow comfort before forearm work."
+      "session": "Rest",
+      "status": "rest",
+      "note": "Full day off for recovery. The lift and bike move to Saturday."
     },
     {
       "date": "2026-12-25",
@@ -48,14 +47,15 @@
       "status": "upcoming",
       "prescriptionId": "hybrid-2026-10-26-fri-combined-intervals-562",
       "workoutFile": "runs/2026-12-25.workout",
-      "note": "10 min easy. Run 3 × 4 min at 6:35/mi, final RPE ≤8, with 3 min easy between. Continue only if the third short rep is RPE 7 or less, you needed no extra rest, your legs feel normal and your Achilles feels comfortable. Otherwise go straight to the 10-minute cooldown. If continuing, take 3 min easy, then 2 × 6 min at 7:10/mi or slower at RPE ≤7 with 2 min easy between. Cool down 10 min. Total 55 min, or 38 min with the first block only."
+      "note": "Only if recovered. 10 min easy. Run 3 × 4 min at 6:35/mi, final RPE ≤8, with 3 min easy between. Continue only if the third short rep is RPE 7 or less, you needed no extra rest, your legs feel normal and your Achilles feels comfortable. Otherwise go straight to the 10-minute cooldown. If continuing, take 3 min easy, then 2 × 6 min at 7:10/mi or slower at RPE ≤7 with 2 min easy between. Cool down 10 min. Total 55 min, or 38 min with the first block only."
     },
     {
       "date": "2026-12-26",
       "day": "Sat",
-      "session": "Rest",
-      "status": "rest",
-      "note": "Both run blocks moved to Friday. Saturday stays free even if you skip the second block."
+      "session": "Delts/arms B + bike — moved from Thursday — preview",
+      "status": "upcoming",
+      "note": "15 sets with 2 min rest, then 25 min easy cycling at RPE 3 if recovered. Keep pushdowns at 30 lb and forearm work comfortable. No run.",
+      "prescriptionId": "hybrid-2026-10-26-sat-delts-arms-b-564"
     },
     {
       "date": "2026-12-27",
@@ -147,11 +147,13 @@
     },
     "saturday": {
       "date": "2026-12-26",
-      "status": "rest",
+      "status": "no-run",
       "moved_to": "2026-12-25",
       "work_minutes": 0,
       "prescription_id": null,
-      "workout_file": null
+      "workout_file": null,
+      "session": "Delts/arms B + bike — moved from Thursday",
+      "decision_id": 564
     }
   }
 }

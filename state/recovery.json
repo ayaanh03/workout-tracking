@@ -1822,15 +1822,15 @@
   "observation": null,
   "reduced_snapshot": null,
   "general_readiness": {
-    "status": "observed-good",
-    "decision_id": 557,
-    "reported_on": "2026-12-21",
-    "recorded_at": "2026-12-21T10:34:24-05:00",
+    "status": "recovery-day-requested",
+    "decision_id": 564,
+    "reported_on": "2026-12-24",
+    "recorded_at": "2026-12-24T02:54:19-05:00",
+    "report": "Move tomorrow’s lift to Saturday. I need to recover",
+    "source": "../history/injury-log.md#2026-12-24--recovery-day-after-upper-b",
     "observed": true,
     "observation_type": "athlete-self-report",
-    "report": "Recovery is good. Generate today",
-    "source": "../history/injury-log.md#2026-12-21--good-recovery-before-upper-a",
-    "reason": "The athlete reports good recovery today after Sunday’s tiredness. This supports normal Stage D Upper A. Separate injury limits and the longer-run return review remain in place.",
+    "reason": "The athlete needs recovery after Wednesday’s Upper B. Rest Thursday. No specific symptoms, cause or duration reported.",
     "numeric_metrics": null
   },
   "resolved_gates": [
@@ -1990,7 +1990,7 @@
     "decision_id": 563,
     "reported_at": "2026-12-23T17:54:15-05:00",
     "completion": "reported",
-    "status": "ordinary-recovery-assumed-local-responses-unreported",
+    "status": "recovery-day-requested-after-upper-b",
     "working_sets": 20,
     "prescribed_working_sets": 20,
     "lower_ab_response": null,
@@ -1998,7 +1998,18 @@
     "elbow_response": null,
     "shoulder_response": null,
     "triceps_pushdown_response": null,
-    "next_day_recovery": null,
+    "next_day_recovery": {
+      "status": "recovery-day-requested",
+      "decision_id": 564,
+      "reported_on": "2026-12-24",
+      "recorded_at": "2026-12-24T02:54:19-05:00",
+      "report": "Move tomorrow’s lift to Saturday. I need to recover",
+      "source": "../history/injury-log.md#2026-12-24--recovery-day-after-upper-b",
+      "observed": true,
+      "observation_type": "athlete-self-report",
+      "reason": "The athlete needs recovery after Wednesday’s Upper B. Rest Thursday. No specific symptoms, cause or duration reported.",
+      "numeric_metrics": null
+    },
     "recovery_decision": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
@@ -2007,7 +2018,8 @@
       "recorded_at": "2026-12-23T17:54:15-05:00",
       "reason": "Assume normal recovery after Wednesday’s 20 sets for Thursday planning. No new symptom or next-day recovery observations were reported."
     },
-    "note": "All 20 sets reported. Preacher curls stayed at 75 lb for an unspecified reason. The pushdown hold, bodyweight crunch limit and forearm cautions remain in place."
+    "note": "All 20 sets reported. Preacher curls stayed at 75 lb for an unspecified reason. The pushdown hold, bodyweight crunch limit and forearm cautions remain in place.",
+    "review_decision_id": 564
   },
   "prior_pending_post_sessions": [
     {
@@ -3815,15 +3827,15 @@
     "source": "../program/readiness.md"
   },
   "planning_readiness": {
-    "status": "assumed-good",
+    "status": "conditional-on-recovery",
     "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
     "observed": false,
-    "decision_id": 563,
-    "recorded_at": "2026-12-23T17:54:15-05:00",
-    "reason": "Assume normal recovery after Wednesday’s 20 sets for Thursday planning. No new symptom or next-day recovery observations were reported.",
-    "for_date": "2026-12-24",
+    "decision_id": 564,
+    "recorded_at": "2026-12-24T02:54:19-05:00",
+    "for_date": "2026-12-25",
     "preview": true,
-    "validation_scope": "Ordinary Thursday lifting and easy cycling only. Keep local restrictions and Friday’s separate return and next-day review."
+    "reason": "Run Friday only if you feel recovered, your legs feel normal and your Achilles is comfortable. If fatigue persists, rest and skip the run.",
+    "validation_scope": "Thursday is rest. Friday readiness is unknown. Retain the separate entry check and next-day recovery requirement for longer intervals."
   },
   "general_readiness_history": [
     {
@@ -4146,6 +4158,18 @@
       "observation_type": "athlete-self-report",
       "reason": "Sunday tiredness overrides the default for now. Cause, duration and local symptoms are unknown. One tired day alone does not establish persistent global fatigue.",
       "numeric_metrics": null
+    },
+    {
+      "status": "observed-good",
+      "decision_id": 557,
+      "reported_on": "2026-12-21",
+      "recorded_at": "2026-12-21T10:34:24-05:00",
+      "observed": true,
+      "observation_type": "athlete-self-report",
+      "report": "Recovery is good. Generate today",
+      "source": "../history/injury-log.md#2026-12-21--good-recovery-before-upper-a",
+      "reason": "The athlete reports good recovery today after Sunday’s tiredness. This supports normal Stage D Upper A. Separate injury limits and the longer-run return review remain in place.",
+      "numeric_metrics": null
     }
   ],
   "exercise_caution_reports": [
@@ -4465,7 +4489,26 @@
       "resolution_decision_id": 542
     }
   ],
-  "active_recovery_override": null,
+  "active_recovery_override": {
+    "id": "2026-12-24-recovery-day",
+    "status": "active",
+    "decision_id": 564,
+    "reported_on": "2026-12-24",
+    "recorded_at": "2026-12-24T02:54:19-05:00",
+    "report": "Move tomorrow’s lift to Saturday. I need to recover",
+    "source": "../history/injury-log.md#2026-12-24--recovery-day-after-upper-b",
+    "standing_default_overridden": true,
+    "scope": "One requested rest day after Upper B. No evidence of sustained global fatigue or a new injury.",
+    "today_action": "rest-and-move-lift-and-bike-to-saturday",
+    "next_scheduled_date": "2026-12-25",
+    "original_next_session": "Combined intervals",
+    "next_prescription_id": "hybrid-2026-10-26-fri-combined-intervals-562",
+    "next_action": "run-only-if-recovered",
+    "review": "Run Friday only if you feel recovered, your legs feel normal and your Achilles is comfortable. If fatigue persists, rest and skip the run.",
+    "normal_stage_changed": false,
+    "global_fatigue_protocol_started": false,
+    "progression": "Preserve performance evidence and existing local restrictions. Reassess if fatigue continues. Keep the longer run return review separate."
+  },
   "planning_readiness_history": [
     {
       "status": "hold-based-on-reported-poor-recovery",
@@ -5197,6 +5240,17 @@
       "preview": false,
       "reason": "Assume normal recovery for Upper B after Tuesday’s delts and arms. Keep the local elbow, pushdown and ab limits. No new symptom report was supplied.",
       "validation_scope": "Ordinary Upper B and planning only. Keep elbow, pushdown and ab limits in place. The conditional longer block needs a separate tolerance review."
+    },
+    {
+      "status": "assumed-good",
+      "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+      "observed": false,
+      "decision_id": 563,
+      "recorded_at": "2026-12-23T17:54:15-05:00",
+      "reason": "Assume normal recovery after Wednesday’s 20 sets for Thursday planning. No new symptom or next-day recovery observations were reported.",
+      "for_date": "2026-12-24",
+      "preview": true,
+      "validation_scope": "Ordinary Thursday lifting and easy cycling only. Keep local restrictions and Friday’s separate return and next-day review."
     }
   ],
   "recovery_override_history": [
