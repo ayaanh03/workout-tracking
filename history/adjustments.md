@@ -2371,3 +2371,32 @@ Do forearm work only if elbows are comfortable. After lifting, ride 25 easy minu
 - **Friday, Dec 25** — Keep the [#562 combined run](#2026-12-23--rain-swap-for-thursday-and-friday) and [Watch file](../runs/2026-12-25.workout) only if recovered, with normal legs and a comfortable Achilles. If still fatigued, rest. After 10 easy minutes, run 3 × 4 minutes at 6:35/mi with 3 minutes easy between and final RPE ≤8. Go directly to the 10-minute cooldown unless all three reps are complete, the third is RPE ≤7, no extra rest was needed, legs feel normal and Achilles is comfortable. If continuing, take 3 minutes easy, run 2 × 6 minutes at 7:10/mi or slower at RPE ≤7 with 2 minutes easy between, then cool down 10 minutes. The [19-day return](../program/run-return.md#missed-work-illness-and-return) still requires reported next-day recovery before restoration. No Saturday run.
 - **Saturday, Dec 26** — If recovered, use `hybrid-2026-10-26-sat-delts-arms-b-564` with the [same 15 sets, loads, effort limits and rests](#2026-12-23--log-upper-b-and-preview-thursday). Hold pushdowns at 30 lb, keep forearm work conditional on elbow comfort and check leg and Achilles response before the 25-minute easy bike at RPE 3. Seat +4, handle +3, height 11.
 - **Sunday, Dec 27** — Legs, bodyweight abs and calves as scheduled. The recurring schedule remains unchanged.
+
+## 2026-12-25 — indoor treadmill intervals
+
+565. At the athlete’s request, use `hybrid-2026-10-26-fri-treadmill-565` today. This replaces the unperformed [outdoor preview](#2026-12-23--rain-swap-for-thursday-and-friday). Preserve [Thursday’s recovery check](#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday). Run only if recovered, with normal legs and comfortable Achilles. Otherwise rest. No new recovery or symptom report. Saturday stays delts/arms B plus bike, Sunday stays legs.
+
+Use manual mode and the [program’s fixed 1% grade](../program/endurance.md). Assume 0.1 mph controls. The following times use a 10-minute warmup. Shift subsequent times by any extra warmup, up to 5 minutes.
+
+| Elapsed | Segment | mph |
+|---|---|---:|
+| 00:00–10:00 | Warmup | 6.5 |
+| 10:00–14:00 | Rep 1 | 9.1 |
+| 14:00–17:00 | Recovery | 5.0 |
+| 17:00–21:00 | Rep 2 | 9.1 |
+| 21:00–24:00 | Recovery | 5.0 |
+| 24:00–28:00 | Rep 3 | 9.1 |
+
+Keep these reps at RPE ≤8. Continue only if rep 3 was RPE ≤7, all three reps were completed without extra rest, legs feel normal and Achilles is comfortable. Otherwise cool down at 5.0 mph from 28:00 to 38:00 and finish.
+
+| Elapsed if continuing | Segment | mph |
+|---|---|---:|
+| 28:00–31:00 | Transition | 5.0 |
+| 31:00–37:00 | Long rep 1 | 8.3 |
+| 37:00–39:00 | Recovery | 5.0 |
+| 39:00–45:00 | Long rep 2 | 8.3 |
+| 45:00–55:00 | Cooldown | 5.0 |
+
+- [December 16](cardio-log.md#2026-12-16--hybrid-v11-w8-wednesday-intervals-moved-from-tuesday) was one qualifying 3 × 4 at 6:35/mi at RPE 8/8/8. Keep 395 s/mi as the target. The nearest setting is 9.1 mph (395.60 s/mi). Check actual speeds, incline, rests, effort and recovery for [comparability](../program/run-progression.md#classification). Uncertain measurements or materially different conditions earn no progression.
+- The [19-day gap](../program/run-return.md#missed-work-illness-and-return) since [December 6](cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run) keeps the longer block at a reduced 2 × 6. Use at most 8.3 mph (433.73 s/mi). At 8.4 mph the pace exceeds the 7:10/mi limit. Slow as needed to stay at RPE ≤7. Retain the separate next-day recovery, legs and Achilles check before restoration.
+- Estimated [weekly mileage](../program/endurance.md#running-mileage-ceiling) at fixed speeds is 4.24 mi or 6.31 mi, up to 4.78 mi or 6.855 mi with five extra warmup minutes. Both fit 15 miles. Count only the confirmed distance once after logging. No outdoor download for treadmill work.

@@ -19,7 +19,8 @@
 | `lift.table[].loadTargets` | Optional array of weights in set order, e.g. `["27.5 lb", "35 lb"]`. When present, the form prefills each set from this array and leaves unknown or missing weights blank. The table still displays `load`. |
 | `lift.actual` | Optional `{label, table}` for this dated session's reported results; rows `{exercise, load, reps, rir}` as strings, optional `slotId`. Separate set values with `/` in their reported order |
 | `lift.lastWeek` | Optional `{label, table}` with dated same-slot actual rows `{exercise, load, reps, rir}` |
-| `cardio` | `null` or `{workout, warmup, cooldown, flags?, targets?, workoutFile, actual?}` |
+| `cardio` | `null` or `{workout, warmup, cooldown, flags?, targets?, workoutFile, treadmill?, actual?}` |
+| `cardio.treadmill` | Optional `{inclinePercent, intervals}`. Repeat the fixed incline in `workout` and set `workoutFile` to null. Each interval has an elapsed `time` range, a `segment` name and numeric `mph`. An optional `checkpoint` displays instructions directly after that interval. |
 | `cardio.actual` | Optional `{label, summary?, table}` for this dated session's reported results; rows `{segment, time, distance, pace}` as strings. Preserve reported segment order and mark missing values `n/r` |
 | `cardio.targets` | Optional `{pace, rpe}` strings; no mandatory HR/cadence/power targets |
 | `adaptation` | Rows `{exercise, previous, decision, reason}`: dated actual evidence, hold/increase/reduce/omit/calibrate decision, and applicable rule |

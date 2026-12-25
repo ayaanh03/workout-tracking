@@ -1712,20 +1712,20 @@
       ],
       "prescription_outcome_history": [],
       "next_generation_review": {
-        "decision_id": 562,
-        "reviewed_on": "2026-12-23",
+        "decision_id": 565,
+        "reviewed_on": "2026-12-25",
         "status": "conditional-reduced-return-prescribed",
         "next_regular_date": "2026-12-25",
         "last_completed_longer_run": "2026-12-06",
         "gap_days_at_next_regular_date": 19,
         "reason": "Friday is 19 days after the December 6 longer run. Keep the reduced 2 × 6 at 7:10/mi or slower after the December 13 and 20 skips. The November 21 normal 3 × 6 remains the reference.",
         "rule": "../program/run-return.md#missed-work-illness-and-return",
-        "prescription_id": "hybrid-2026-10-26-fri-combined-intervals-562",
-        "workout_file": "runs/2026-12-25.workout",
+        "prescription_id": "hybrid-2026-10-26-fri-treadmill-565",
+        "workout_file": null,
         "normal_dose_validated": false,
         "ordinary_progression_eligible": false,
         "source": "../history/cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run",
-        "decision_source": "../history/adjustments.md#2026-12-23--rain-swap-for-thursday-and-friday",
+        "decision_source": "../history/adjustments.md#2026-12-25--indoor-treadmill-intervals",
         "required_evidence": "Review both 6-minute reps under control at RPE ≤7, with 2 minutes easy between, and reported normal next-day recovery after the whole run, including legs and Achilles. No automatic clearance. If tolerated, restore at most one level when eligible. Validate the full normal 3 × 6 and reported normal next-day recovery before later ordinary longer work can count.",
         "candidate_reduced": {
           "format": "2x6",
@@ -1734,10 +1734,9 @@
           "rpe_cap": 7,
           "recovery_seconds": 120,
           "recovery_count": 1,
-          "work_pace_alert_seconds_per_mile": [
-            430,
-            440
-          ]
+          "speed_mph": 8.3,
+          "incline_percent": 1.0,
+          "recovery_mph": 5.0
         },
         "intended_normal": {
           "pace_seconds_per_mile": 430,
@@ -1753,14 +1752,15 @@
           "comfortable_achilles_required": true,
           "if_pass": "Jog or walk easily for 3 minutes, then start the two 6-minute reps.",
           "if_fail": "Go directly to the 10-minute cooldown. The reduced return remains unvalidated. No additional run on Saturday."
-        }
+        },
+        "modality": "indoor-treadmill"
       },
       "status": "conditional-reduced-return-prescribed",
-      "decision_id": 562,
-      "reviewed_on": "2026-12-23",
+      "decision_id": 565,
+      "reviewed_on": "2026-12-25",
       "for_date": "2026-12-25",
-      "prescription_id": "hybrid-2026-10-26-fri-combined-intervals-562",
-      "source": "../history/adjustments.md#2026-12-23--rain-swap-for-thursday-and-friday",
+      "prescription_id": "hybrid-2026-10-26-fri-treadmill-565",
+      "source": "../history/adjustments.md#2026-12-25--indoor-treadmill-intervals",
       "last_completed_longer_run": "2026-12-06",
       "gap_days": 19,
       "intended_normal": {
@@ -1770,30 +1770,26 @@
       },
       "on_tolerated_reduced_dose": "If tolerated, restore at most one level when eligible. Validate the full normal 3 × 6 and reported normal next-day recovery before later ordinary longer work can count.",
       "normal_validation_requirement": "Validate the full 3 × 6 at controlled effort and reported normal next-day recovery before subsequent longer runs can earn progression.",
-      "pace_note": "Run no faster than 7:10/mi. Slow further as needed for RPE ≤7. The 7:10–7:20/mi alert is a guide.",
+      "pace_note": "8.3 mph or slower at 1% incline. Keep RPE ≤7 and stay at or slower than 7:10/mi.",
       "reason": "Friday is 19 days after the December 6 longer run. Keep the reduced 2 × 6 at 7:10/mi or slower after the December 13 and 20 skips. The November 21 normal 3 × 6 remains the reference.",
-      "review_decision_id": 562,
+      "review_decision_id": 565,
       "next_day_recovery": null,
       "next_prescription": {
-        "decision_id": 562,
+        "decision_id": 565,
         "for_date": "2026-12-25",
         "scheduled_day": "Friday",
-        "preview": true,
-        "prescription_id": "hybrid-2026-10-26-fri-combined-intervals-562",
-        "workout_file": "runs/2026-12-25.workout",
+        "preview": false,
+        "prescription_id": "hybrid-2026-10-26-fri-treadmill-565",
+        "workout_file": null,
         "schedule_override_id": "2026-12-24-rain-swap-delts-arms-b-and-combined-run",
-        "source": "../history/adjustments.md#2026-12-23--rain-swap-for-thursday-and-friday",
+        "source": "../history/adjustments.md#2026-12-25--indoor-treadmill-intervals",
         "format": "2x6",
         "work_minutes": 12,
         "pace_seconds_per_mile": 430,
         "rpe_cap": 7,
         "recovery_seconds": 120,
         "recovery_count": 1,
-        "work_pace_alert_seconds_per_mile": [
-          430,
-          440
-        ],
-        "status": "preview-unperformed",
+        "status": "prescribed-not-performed",
         "block": 2,
         "conditional": true,
         "ordinary_progression_eligible": false,
@@ -1808,14 +1804,19 @@
           "if_pass": "Jog or walk easily for 3 minutes, then start the two 6-minute reps.",
           "if_fail": "Go directly to the 10-minute cooldown. The reduced return remains unvalidated. No additional run on Saturday."
         },
-        "pace_instruction": "Run no faster than 7:10/mi. Slow further as needed for RPE ≤7. The 7:10–7:20/mi alert is a guide.",
+        "pace_instruction": "8.3 mph or slower at 1% incline. Keep RPE ≤7 and stay at or slower than 7:10/mi.",
         "reason": "Friday is 19 days after the December 6 longer run. Keep the reduced 2 × 6 at 7:10/mi or slower after the December 13 and 20 skips. The November 21 normal 3 × 6 remains the reference.",
-        "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-thu-combined-intervals-561"
+        "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-fri-combined-intervals-562",
+        "modality": "indoor-treadmill",
+        "speed_mph": 8.3,
+        "incline_percent": 1.0,
+        "recovery_mph": 5.0
       },
       "well_recovered_reduced_exposures": 0,
       "normal_dose_validated": false,
       "ordinary_progression_eligible": false,
-      "rescheduled_from": "2026-12-24"
+      "rescheduled_from": "2026-12-24",
+      "modality": "indoor-treadmill"
     }
   ],
   "global_fatigue": null,
@@ -3830,12 +3831,12 @@
     "status": "conditional-on-recovery",
     "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
     "observed": false,
-    "decision_id": 564,
-    "recorded_at": "2026-12-24T02:54:19-05:00",
+    "decision_id": 565,
+    "recorded_at": "2026-12-25T14:49:50-05:00",
     "for_date": "2026-12-25",
-    "preview": true,
-    "reason": "Run Friday only if you feel recovered, your legs feel normal and your Achilles is comfortable. If fatigue persists, rest and skip the run.",
-    "validation_scope": "Thursday is rest. Friday readiness is unknown. Retain the separate entry check and next-day recovery requirement for longer intervals."
+    "preview": false,
+    "reason": "Run only if you feel recovered after Thursday’s rest, your legs feel normal and your Achilles is comfortable. If you still feel fatigued, rest.",
+    "validation_scope": "Thursday’s request for rest still applies to readiness. No recovery or symptom update. Keep the longer return and its next-day recovery check separate."
   },
   "general_readiness_history": [
     {
@@ -4502,12 +4503,14 @@
     "today_action": "rest-and-move-lift-and-bike-to-saturday",
     "next_scheduled_date": "2026-12-25",
     "original_next_session": "Combined intervals",
-    "next_prescription_id": "hybrid-2026-10-26-fri-combined-intervals-562",
+    "next_prescription_id": "hybrid-2026-10-26-fri-treadmill-565",
     "next_action": "run-only-if-recovered",
-    "review": "Run Friday only if you feel recovered, your legs feel normal and your Achilles is comfortable. If fatigue persists, rest and skip the run.",
+    "review": "Run only if you feel recovered after Thursday’s rest, your legs feel normal and your Achilles is comfortable. If you still feel fatigued, rest.",
     "normal_stage_changed": false,
     "global_fatigue_protocol_started": false,
-    "progression": "Preserve performance evidence and existing local restrictions. Reassess if fatigue continues. Keep the longer run return review separate."
+    "progression": "Preserve performance evidence and existing local restrictions. Reassess if fatigue continues. Keep the longer run return review separate.",
+    "review_decision_id": 565,
+    "review_source": "../history/adjustments.md#2026-12-25--indoor-treadmill-intervals"
   },
   "planning_readiness_history": [
     {
@@ -5251,6 +5254,17 @@
       "for_date": "2026-12-24",
       "preview": true,
       "validation_scope": "Ordinary Thursday lifting and easy cycling only. Keep local restrictions and Friday’s separate return and next-day review."
+    },
+    {
+      "status": "conditional-on-recovery",
+      "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+      "observed": false,
+      "decision_id": 564,
+      "recorded_at": "2026-12-24T02:54:19-05:00",
+      "for_date": "2026-12-25",
+      "preview": true,
+      "reason": "Run Friday only if you feel recovered, your legs feel normal and your Achilles is comfortable. If fatigue persists, rest and skip the run.",
+      "validation_scope": "Thursday is rest. Friday readiness is unknown. Retain the separate entry check and next-day recovery requirement for longer intervals."
     }
   ],
   "recovery_override_history": [

@@ -80,6 +80,11 @@
     font-size: 14px;
   }
   .targets .k { color: var(--muted); }
+  .treadmill { margin-top: 8px; font-variant-numeric: tabular-nums; }
+  .treadmill th, .treadmill td { padding: 5px 4px; vertical-align: middle; }
+  .treadmill th:last-child, .treadmill .speed { text-align: right; }
+  .treadmill .speed { font-size: 17px; font-weight: 700; }
+  .treadmill .checkpoint { border-left: 3px solid var(--accent); background: var(--bg); padding: 9px; }
   details summary {
     cursor: pointer;
     color: var(--muted);
@@ -618,7 +623,22 @@ const render = d => {
       c.appendChild(ul);
     }
     block('Workout', d.cardio.workout).forEach(n => c.appendChild(n));
-    if (d.cardio.workoutFile) {
+    const treadmill = d.cardio.treadmill;
+    if (Array.isArray(treadmill?.intervals) && treadmill.intervals.length) {
+      const head = $('tr');
+      for (const title of ['Elapsed', 'Segment', 'mph']) head.appendChild($('th', { scope: 'col' }, title));
+      const body = $('tbody');
+      for (const row of treadmill.intervals) {
+        const speed = Number.isFinite(row.mph) ? row.mph.toFixed(1) : 'n/r';
+        body.appendChild($('tr', null, $('td', { class: 'load' }, row.time),
+          $('td', null, row.segment), $('td', { class: 'speed' }, speed)));
+        if (row.checkpoint) {
+          body.appendChild($('tr', null, $('td', { class: 'checkpoint', colspan: 3 }, row.checkpoint)));
+        }
+      }
+      c.appendChild($('table', { class: 'treadmill', 'aria-label': 'Treadmill intervals' }, $('thead', null, head), body));
+    }
+    if (d.cardio.workoutFile && !treadmill) {
       const row = $('div', { class: 'btn-row' });
       row.appendChild($('a', { class: 'btn', href: d.cardio.workoutFile, download: d.cardio.workoutFile.split('/').pop() }, 'Add to Apple Watch'));
       c.appendChild(row);

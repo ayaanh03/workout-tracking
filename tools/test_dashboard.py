@@ -134,6 +134,29 @@ class DashboardTests(unittest.TestCase):
             self.assertTrue(page.evaluate('(s)=>!!(document.querySelector(s).compareDocumentPosition(document.querySelector(".week")) & Node.DOCUMENT_POSITION_FOLLOWING)', selector))
         self.assertTrue(page.evaluate('document.documentElement.scrollWidth <= innerWidth'))
 
+    def test_treadmill_checkpoint_and_watch_link(self):
+        data = brief()
+        data.update(lift=None, sessionName='Indoor intervals', cardio={
+            'workout': 'Manual mode, 1% incline.', 'workoutFile': 'runs/outdoor.workout',
+            'treadmill': {'inclinePercent': 1, 'intervals': [
+                {'time': '24:00–28:00', 'segment': 'Rep 3', 'mph': 9.1,
+                 'checkpoint': 'Continue only if recovered.'},
+                {'time': '28:00–31:00', 'segment': 'Easy jog', 'mph': 5},
+                {'time': '31:00–37:00', 'segment': 'Long rep 1', 'mph': 8.3}]}})
+        page = self.page(data)
+        rows = page.locator('.treadmill tbody tr')
+        self.assertEqual(rows.nth(0).locator('td').all_inner_texts(), ['24:00–28:00', 'Rep 3', '9.1'])
+        checkpoint = rows.nth(1).locator('td')
+        self.assertEqual(checkpoint.get_attribute('colspan'), '3')
+        self.assertEqual(checkpoint.inner_text(), 'Continue only if recovered.')
+        self.assertEqual(rows.nth(2).locator('.speed').inner_text(), '5.0')
+        self.assertEqual(rows.nth(3).locator('.speed').inner_text(), '8.3')
+        self.assertEqual(page.locator('a[download]').count(), 0)
+        self.assertTrue(page.evaluate('document.documentElement.scrollWidth <= innerWidth'))
+        del data['cardio']['treadmill']
+        data['cardio']['workout'] = 'Outdoor intervals'
+        self.assertEqual(self.page(data).locator('a[download]').get_attribute('href'), 'runs/outdoor.workout')
+
     def test_unknown_circuit_and_mixed_loads_are_not_invented(self):
         page = self.page(brief())
         circuit = page.locator('[data-session-id="test-2026-10-29"]')

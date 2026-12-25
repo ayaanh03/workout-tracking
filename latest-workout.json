@@ -1,49 +1,109 @@
 {
-  "generatedAt": "2026-12-24T02:54:19-05:00",
+  "generatedAt": "2026-12-25T14:49:50-05:00",
   "blockId": "hybrid-2026-10-26",
-  "prescriptionId": "hybrid-2026-10-26-fri-combined-intervals-562",
+  "prescriptionId": "hybrid-2026-10-26-fri-treadmill-565",
   "date": "2026-12-25",
   "day": "Fri",
   "week": "W9",
   "phase": "Hybrid v11 — Stage D / normal build",
-  "preview": true,
-  "sessionName": "Combined intervals — preview",
+  "preview": false,
+  "sessionName": "Indoor treadmill intervals",
   "why": [
-    "Thursday, Dec 24 is a full rest day after three consecutive lifts. Delts/arms B and the bike move to Saturday. Sunday stays legs.",
-    "Run Friday only if you feel recovered, your legs feel normal and your Achilles is comfortable. If fatigue persists, rest and skip the run."
+    "Run only if you feel recovered after Thursday’s rest, your legs feel normal and your Achilles is comfortable. If you still feel fatigued, rest."
   ],
   "intro": [
-    "38 minutes for the first block with cooldown, or 55 minutes with both blocks. The Watch includes both. Decide after the third rep whether to continue."
+    "Cap the first three reps at RPE 8. Decide at 28:00 whether to finish at 38:00 or continue to 55:00."
   ],
   "lift": null,
   "cardio": {
-    "workout": "Run 3 × 4 min at 6:35/mi with 3 min easy between reps. Finish at RPE 8 or less.\n\nContinue only if the third short rep is RPE 7 or less, you needed no extra rest, your legs feel normal and your Achilles feels comfortable. Otherwise go straight to the 10-minute cooldown.\n\nIf continuing, take 3 min easy, then run 2 × 6 min at 7:10/mi or slower with 2 min easy between reps. Slow down as needed to stay at RPE 7 or less.",
-    "warmup": "10 min easy. Add up to 5 min if needed.",
-    "cooldown": "10 min easy jog or walk after your last work rep.",
-    "targets": {
-      "pace": "6:35/mi for the short reps. 7:10/mi or slower for the longer reps.",
-      "rpe": "8 for the short reps. 7 to continue and for the longer reps."
+    "workout": "Manual mode · 1% incline throughout · speeds in mph",
+    "workoutFile": null,
+    "treadmill": {
+      "inclinePercent": 1,
+      "intervals": [
+        {
+          "time": "00:00–10:00",
+          "segment": "Warmup",
+          "mph": 6.5
+        },
+        {
+          "time": "10:00–14:00",
+          "segment": "Rep 1",
+          "mph": 9.1
+        },
+        {
+          "time": "14:00–17:00",
+          "segment": "Recovery",
+          "mph": 5.0
+        },
+        {
+          "time": "17:00–21:00",
+          "segment": "Rep 2",
+          "mph": 9.1
+        },
+        {
+          "time": "21:00–24:00",
+          "segment": "Recovery",
+          "mph": 5.0
+        },
+        {
+          "time": "24:00–28:00",
+          "segment": "Rep 3",
+          "mph": 9.1,
+          "checkpoint": "Continue only if rep 3 was RPE 7 or less, you needed no extra rest, legs feel normal and Achilles is comfortable. Otherwise cool down at 5.0 mph from 28:00 to 38:00 and finish."
+        },
+        {
+          "time": "28:00–31:00",
+          "segment": "Transition",
+          "mph": 5.0
+        },
+        {
+          "time": "31:00–37:00",
+          "segment": "Long rep 1",
+          "mph": 8.3
+        },
+        {
+          "time": "37:00–39:00",
+          "segment": "Recovery",
+          "mph": 5.0
+        },
+        {
+          "time": "39:00–45:00",
+          "segment": "Long rep 2",
+          "mph": 8.3
+        },
+        {
+          "time": "45:00–55:00",
+          "segment": "Cooldown",
+          "mph": 5.0
+        }
+      ]
     },
-    "workoutFile": "runs/2026-12-25.workout"
+    "targets": {
+      "pace": "9.1 mph ≈ 6:36/mi. Keep the longer reps at 8.3 mph (7:14/mi) or slower.",
+      "rpe": "8 for the 4-minute reps. 7 to continue and for both 6-minute reps. Lower the speed as needed."
+    },
+    "warmup": "10 min at 6.5 mph. If you need up to 5 extra minutes, shift all later times by that amount.",
+    "cooldown": "10 min at 5.0 mph after your final rep. Slow to a walk if needed."
   },
   "adaptation": [
     {
-      "exercise": "Recovery",
-      "previous": "Dec 21–23 · 18, 8 and 20 lifting sets. You requested a recovery day.",
-      "decision": "Rest Thursday",
-      "reason": "Move all 15 sets and the 25-minute easy ride together. Resume Saturday if recovered."
-    },
-    {
-      "exercise": "4-minute intervals",
+      "exercise": "4-minute reps",
       "previous": "Dec 16 · 3 × 4 min at 6:35/mi, RPE 8/8/8.",
-      "decision": "Hold 6:35/mi",
-      "reason": "One qualifying session at this pace. Keep the same 12 minutes of work after nine days."
+      "decision": "Hold at 9.1 mph",
+      "reason": "One qualifying session. This is the nearest 0.1 mph setting to 6:35/mi. Check belt speed, grade and rests before comparing with outdoor results."
     },
     {
-      "exercise": "6-minute intervals",
+      "exercise": "6-minute reps",
       "previous": "Dec 6 · 6:45 and 6:44/mi, RPE 7/7. Dec 13 and 20 skipped.",
-      "decision": "Conditional 2 × 6 min",
-      "reason": "The 19-day gap calls for a reduced return. Check next-day recovery, legs and Achilles before restoring volume. No extra run Saturday."
+      "decision": "Optional 2 × 6 min at 8.3 mph",
+      "reason": "After 19 days, 8.3 mph stays within the 7:10/mi return limit. 8.4 mph is too fast. Check legs, Achilles and recovery tomorrow before restoring volume."
+    },
+    {
+      "exercise": "Recovery",
+      "previous": "Dec 24 · Recovery day requested after three lifts.",
+      "decision": "Run only if recovered",
+      "reason": "Readiness remains unconfirmed. Keep Saturday’s lift and easy bike separate. No extra run this weekend."
     }
   ],
   "currentLoads": [

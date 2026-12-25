@@ -6,7 +6,7 @@
   "start_date": "2026-10-25",
   "end_date": "2027-01-03",
   "timezone": "America/New_York",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "activation_status": "active",
   "calendar_week": "W9",
   "calendar_phase": "Build",
@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 564,
+  "last_adjustment_id": 565,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -2499,9 +2499,9 @@
       "known_rowing_seconds": 0,
       "manageable": null,
       "status": "partial-week",
-      "decision_id": 564,
-      "source": "../history/adjustments.md#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday",
-      "note": "46 sets and 10 minutes of cycling complete. Rest Thursday. Run Friday if recovered. Delts/arms B and bike move to Saturday. Sunday stays legs."
+      "decision_id": 565,
+      "source": "../history/adjustments.md#2026-12-25--indoor-treadmill-intervals",
+      "note": "46 lifting sets and 10 minutes of cycling completed. Thursday was scheduled rest. Friday is one treadmill run if recovered. Saturday is delts/arms B plus bike. Sunday is legs."
     }
   },
   "program_amendments": [
@@ -2622,15 +2622,15 @@
     "default_recovery": "assumed-good-unless-reported-otherwise",
     "source": "../program/readiness.md",
     "last_generated_date": "2026-12-25",
-    "last_generated_prescription_id": "hybrid-2026-10-26-fri-combined-intervals-562",
+    "last_generated_prescription_id": "hybrid-2026-10-26-fri-treadmill-565",
     "last_generated_from_session_id": "hybrid-2026-10-26-w9-wed-2026-12-23",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
-    "last_generation_trigger": "athlete-recovery-schedule-change",
-    "last_generation_decision_id": 564,
-    "last_review_decision_id": 564,
-    "last_review_reason": "Take Thursday off to recover after 46 sets across three consecutive lifting days. Move delts/arms B and the easy bike to Saturday. Keep Friday’s run conditional on recovery.",
-    "last_activation_date": "2026-12-23",
-    "last_activation_decision_id": 561
+    "last_generation_trigger": "athlete-requested-treadmill",
+    "last_generation_decision_id": 565,
+    "last_review_decision_id": 565,
+    "last_review_reason": "Move today’s combined run to a treadmill at the athlete’s request. Keep the work, rests, recovery check and return limits unchanged.",
+    "last_activation_date": "2026-12-25",
+    "last_activation_decision_id": 565
   },
   "session_freeze_history": [
     {
@@ -4018,12 +4018,156 @@
             "Tuesday",
             "Saturday"
           ],
-          "session": "Combined intervals — short reps and conditional longer reps",
+          "session": "Indoor treadmill intervals",
           "running_tracks": [
             "tuesday",
             "friday"
           ],
           "status": "prescribed-not-performed",
+          "preview": false,
+          "prescription_id": "hybrid-2026-10-26-fri-treadmill-565",
+          "workout_file": null,
+          "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-fri-combined-intervals-562",
+          "work_minutes": 24,
+          "short_only_work_minutes": 12,
+          "warmup_seconds": 600,
+          "optional_extra_warmup_seconds": 300,
+          "cooldown_seconds": 600,
+          "total_planned_seconds": 3300,
+          "short_only_total_seconds": 2280,
+          "transition_seconds": 180,
+          "transition_condition": "Continue only if rep 3 was RPE 7 or less, you needed no extra rest, legs feel normal and Achilles is comfortable. Otherwise cool down at 5.0 mph from 28:00 to 38:00 and finish.",
+          "blocks": [
+            {
+              "track": "tuesday",
+              "format": "3x4",
+              "pace_seconds_per_mile": 395,
+              "rpe_cap": 8,
+              "recovery_seconds": 180,
+              "recovery_count": 2,
+              "work_minutes": 12,
+              "gap_days": 9,
+              "speed_mph": 9.1,
+              "recovery_mph": 5.0
+            },
+            {
+              "track": "friday",
+              "format": "2x6",
+              "pace_seconds_per_mile": 430,
+              "pace_instruction": "8.3 mph or slower at 1% incline. Keep RPE ≤7 and stay at or slower than 7:10/mi.",
+              "rpe_cap": 7,
+              "recovery_seconds": 120,
+              "recovery_count": 1,
+              "work_minutes": 12,
+              "conditional": true,
+              "role": "reduced-return",
+              "ordinary_progression_eligible": false,
+              "gap_days": 19,
+              "speed_mph": 8.3,
+              "recovery_mph": 5.0
+            }
+          ],
+          "rescheduled_from": "2026-12-24",
+          "readiness_condition": "Run only if you feel recovered after Thursday’s rest, your legs feel normal and your Achilles is comfortable. If you still feel fatigued, rest.",
+          "decision_id": 565,
+          "modality": "indoor-treadmill",
+          "treadmill": {
+            "mode": "manual",
+            "incline_percent": 1.0,
+            "speed_units": "mph",
+            "speed_increment_mph": 0.1,
+            "warmup_mph": 6.5,
+            "short_rep_mph": 9.1,
+            "recovery_mph": 5.0,
+            "transition_mph": 5.0,
+            "longer_rep_max_mph": 8.3,
+            "cooldown_mph": 5.0
+          },
+          "source": "../history/adjustments.md#2026-12-25--indoor-treadmill-intervals"
+        },
+        {
+          "scheduled_date": "2026-12-26",
+          "original_date": "2026-12-25",
+          "template_day": "Saturday",
+          "session": "Delts/arms B + bike — moved from Thursday",
+          "lifting_slots": [
+            "S1",
+            "S2",
+            "S3",
+            "S4",
+            "S5",
+            "S6"
+          ],
+          "omitted_slots": [],
+          "status": "prescribed-not-performed",
+          "preview": true,
+          "prescription_id": "hybrid-2026-10-26-sat-delts-arms-b-564",
+          "working_sets": 15,
+          "cycling_track": "saturday",
+          "bike_minutes": 25,
+          "rescheduled_from": "2026-12-24",
+          "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-thu-delts-arms-b-562",
+          "decision_id": 564,
+          "readiness_condition": "Resume Saturday if recovered. Check how your legs and Achilles feel after Friday before cycling. Keep the ride easy ahead of Sunday legs."
+        }
+      ],
+      "selection_rule": "This week only, rest Thursday, run Friday if recovered, lift and cycle Saturday, then train legs Sunday. No additional weekend run, even if Friday is shortened or omitted.",
+      "compatibility_review": "Thursday is completely free. Friday’s combined run stays separate from Saturday’s upper-body lift and easy ride. No Saturday leg or calf work. Sunday legs separate Saturday pushdowns from Monday incline.",
+      "source": "../history/adjustments.md#2026-12-23--rain-swap-for-thursday-and-friday",
+      "last_review_decision_id": 565,
+      "superseded_sessions": [
+        {
+          "scheduled_date": "2026-12-24",
+          "original_date": "2026-12-25",
+          "template_day": "Saturday",
+          "session": "Delts/arms B + bike — moved from Friday",
+          "lifting_slots": [
+            "S1",
+            "S2",
+            "S3",
+            "S4",
+            "S5",
+            "S6"
+          ],
+          "omitted_slots": [],
+          "status": "superseded-unperformed",
+          "preview": true,
+          "prescription_id": "hybrid-2026-10-26-thu-delts-arms-b-562",
+          "working_sets": 15,
+          "cycling_track": "saturday",
+          "bike_minutes": 25,
+          "superseded_on": "2026-12-24",
+          "superseded_by": "hybrid-2026-10-26-sat-delts-arms-b-564",
+          "supersession_decision_id": 564,
+          "supersession_reason": "The athlete moved Thursday’s lift and bike to Saturday for recovery."
+        },
+        {
+          "scheduled_date": "2026-12-26",
+          "template_day": "Saturday",
+          "session": "Rest",
+          "status": "superseded",
+          "prescription_id": null,
+          "reason": "The combined run moved to Friday. Saturday remains free even if the second block is omitted.",
+          "superseded_on": "2026-12-24",
+          "superseded_by": "hybrid-2026-10-26-sat-delts-arms-b-564",
+          "supersession_decision_id": 564
+        },
+        {
+          "scheduled_date": "2026-12-25",
+          "original_dates": [
+            "2026-12-23",
+            "2026-12-26"
+          ],
+          "template_days": [
+            "Tuesday",
+            "Saturday"
+          ],
+          "session": "Combined intervals — short reps and conditional longer reps",
+          "running_tracks": [
+            "tuesday",
+            "friday"
+          ],
+          "status": "superseded-unperformed",
           "preview": true,
           "prescription_id": "hybrid-2026-10-26-fri-combined-intervals-562",
           "workout_file": "runs/2026-12-25.workout",
@@ -4064,77 +4208,14 @@
             }
           ],
           "rescheduled_from": "2026-12-24",
-          "readiness_condition": "Run Friday only if you feel recovered, your legs feel normal and your Achilles is comfortable. If fatigue persists, rest and skip the run."
-        },
-        {
-          "scheduled_date": "2026-12-26",
-          "original_date": "2026-12-25",
-          "template_day": "Saturday",
-          "session": "Delts/arms B + bike — moved from Thursday",
-          "lifting_slots": [
-            "S1",
-            "S2",
-            "S3",
-            "S4",
-            "S5",
-            "S6"
-          ],
-          "omitted_slots": [],
-          "status": "prescribed-not-performed",
-          "preview": true,
-          "prescription_id": "hybrid-2026-10-26-sat-delts-arms-b-564",
-          "working_sets": 15,
-          "cycling_track": "saturday",
-          "bike_minutes": 25,
-          "rescheduled_from": "2026-12-24",
-          "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-thu-delts-arms-b-562",
-          "decision_id": 564,
-          "readiness_condition": "Resume Saturday if recovered. Check how your legs and Achilles feel after Friday before cycling. Keep the ride easy ahead of Sunday legs."
+          "readiness_condition": "Run Friday only if you feel recovered, your legs feel normal and your Achilles is comfortable. If fatigue persists, rest and skip the run.",
+          "superseded_by": "hybrid-2026-10-26-fri-treadmill-565",
+          "superseded_on": "2026-12-25",
+          "supersession_decision_id": 565,
+          "supersession_reason": "Move today’s combined run to a treadmill at the athlete’s request. Keep the work, rests, recovery check and return limits unchanged."
         }
       ],
-      "selection_rule": "This week only, rest Thursday, run Friday if recovered, lift and cycle Saturday, then train legs Sunday. No additional weekend run, even if Friday is shortened or omitted.",
-      "compatibility_review": "Thursday is completely free. Friday’s combined run stays separate from Saturday’s upper-body lift and easy ride. No Saturday leg or calf work. Sunday legs separate Saturday pushdowns from Monday incline.",
-      "source": "../history/adjustments.md#2026-12-23--rain-swap-for-thursday-and-friday",
-      "last_review_decision_id": 564,
-      "superseded_sessions": [
-        {
-          "scheduled_date": "2026-12-24",
-          "original_date": "2026-12-25",
-          "template_day": "Saturday",
-          "session": "Delts/arms B + bike — moved from Friday",
-          "lifting_slots": [
-            "S1",
-            "S2",
-            "S3",
-            "S4",
-            "S5",
-            "S6"
-          ],
-          "omitted_slots": [],
-          "status": "superseded-unperformed",
-          "preview": true,
-          "prescription_id": "hybrid-2026-10-26-thu-delts-arms-b-562",
-          "working_sets": 15,
-          "cycling_track": "saturday",
-          "bike_minutes": 25,
-          "superseded_on": "2026-12-24",
-          "superseded_by": "hybrid-2026-10-26-sat-delts-arms-b-564",
-          "supersession_decision_id": 564,
-          "supersession_reason": "The athlete moved Thursday’s lift and bike to Saturday for recovery."
-        },
-        {
-          "scheduled_date": "2026-12-26",
-          "template_day": "Saturday",
-          "session": "Rest",
-          "status": "superseded",
-          "prescription_id": null,
-          "reason": "The combined run moved to Friday. Saturday remains free even if the second block is omitted.",
-          "superseded_on": "2026-12-24",
-          "superseded_by": "hybrid-2026-10-26-sat-delts-arms-b-564",
-          "supersession_decision_id": 564
-        }
-      ],
-      "review_source": "../history/adjustments.md#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday",
+      "review_source": "../history/adjustments.md#2026-12-25--indoor-treadmill-intervals",
       "amendment": {
         "decision_id": 564,
         "requested_on": "2026-12-24",
@@ -4315,27 +4396,28 @@
   },
   "next_session_adjustment": {
     "date": "2026-12-25",
-    "decision_id": 564,
+    "decision_id": 565,
     "original_decision_id": 562,
-    "status": "planned-next-session-not-performed",
+    "status": "prescribed-not-performed",
     "original_session": "Combined intervals",
-    "effective_session": "Combined intervals — preview",
-    "prescription_id": "hybrid-2026-10-26-fri-combined-intervals-562",
-    "source": "../history/adjustments.md#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday",
-    "preview": true,
+    "effective_session": "Indoor treadmill intervals",
+    "prescription_id": "hybrid-2026-10-26-fri-treadmill-565",
+    "source": "../history/adjustments.md#2026-12-25--indoor-treadmill-intervals",
+    "preview": false,
     "schedule_override_id": "2026-12-24-rain-swap-delts-arms-b-and-combined-run",
     "recovery_basis": {
       "status": "conditional-on-recovery",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
       "observed": false,
-      "decision_id": 564,
-      "recorded_at": "2026-12-24T02:54:19-05:00",
+      "decision_id": 565,
+      "recorded_at": "2026-12-25T14:49:50-05:00",
       "for_date": "2026-12-25",
-      "preview": true,
-      "reason": "Run Friday only if you feel recovered, your legs feel normal and your Achilles is comfortable. If fatigue persists, rest and skip the run."
+      "preview": false,
+      "reason": "Run only if you feel recovered after Thursday’s rest, your legs feel normal and your Achilles is comfortable. If you still feel fatigued, rest.",
+      "validation_scope": "Thursday’s request for rest still applies to readiness. No recovery or symptom update. Keep the longer return and its next-day recovery check separate."
     },
-    "reason": "Take Thursday off to recover after 46 sets across three consecutive lifting days. Move delts/arms B and the easy bike to Saturday. Keep Friday’s run conditional on recovery.",
-    "workout_file": "runs/2026-12-25.workout",
+    "reason": "Move today’s combined run to a treadmill at the athlete’s request. Keep the work, rests, recovery check and return limits unchanged.",
+    "workout_file": null,
     "work_minutes": 24,
     "short_only_work_minutes": 12,
     "warmup_seconds": 600,
@@ -4344,7 +4426,7 @@
     "total_planned_seconds": 3300,
     "short_only_total_seconds": 2280,
     "transition_seconds": 180,
-    "transition_condition": "Continue only if the third short rep is RPE 7 or less, you needed no extra rest, your legs feel normal and your Achilles feels comfortable. Otherwise go straight to the 10-minute cooldown.",
+    "transition_condition": "Continue only if rep 3 was RPE 7 or less, you needed no extra rest, legs feel normal and Achilles is comfortable. Otherwise cool down at 5.0 mph from 28:00 to 38:00 and finish.",
     "blocks": [
       {
         "track": "tuesday",
@@ -4354,13 +4436,15 @@
         "recovery_seconds": 180,
         "recovery_count": 2,
         "work_minutes": 12,
-        "gap_days": 9
+        "gap_days": 9,
+        "speed_mph": 9.1,
+        "recovery_mph": 5.0
       },
       {
         "track": "friday",
         "format": "2x6",
         "pace_seconds_per_mile": 430,
-        "pace_instruction": "7:10/mi or slower",
+        "pace_instruction": "8.3 mph or slower at 1% incline. Keep RPE ≤7 and stay at or slower than 7:10/mi.",
         "rpe_cap": 7,
         "recovery_seconds": 120,
         "recovery_count": 1,
@@ -4368,9 +4452,25 @@
         "conditional": true,
         "role": "reduced-return",
         "ordinary_progression_eligible": false,
-        "gap_days": 19
+        "gap_days": 19,
+        "speed_mph": 8.3,
+        "recovery_mph": 5.0
       }
-    ]
+    ],
+    "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-fri-combined-intervals-562",
+    "modality": "indoor-treadmill",
+    "treadmill": {
+      "mode": "manual",
+      "incline_percent": 1.0,
+      "speed_units": "mph",
+      "speed_increment_mph": 0.1,
+      "warmup_mph": 6.5,
+      "short_rep_mph": 9.1,
+      "recovery_mph": 5.0,
+      "transition_mph": 5.0,
+      "longer_rep_max_mph": 8.3,
+      "cooldown_mph": 5.0
+    }
   },
   "next_session_adjustment_history": [
     {
@@ -5875,6 +5975,69 @@
       "superseded_by": "hybrid-2026-10-26-sat-delts-arms-b-564",
       "supersession_decision_id": 564,
       "supersession_reason": "The athlete moved Thursday’s lift and bike to Saturday for recovery."
+    },
+    {
+      "date": "2026-12-25",
+      "decision_id": 564,
+      "original_decision_id": 562,
+      "status": "superseded-unperformed",
+      "original_session": "Combined intervals",
+      "effective_session": "Combined intervals — preview",
+      "prescription_id": "hybrid-2026-10-26-fri-combined-intervals-562",
+      "source": "../history/adjustments.md#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday",
+      "preview": true,
+      "schedule_override_id": "2026-12-24-rain-swap-delts-arms-b-and-combined-run",
+      "recovery_basis": {
+        "status": "conditional-on-recovery",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "observed": false,
+        "decision_id": 564,
+        "recorded_at": "2026-12-24T02:54:19-05:00",
+        "for_date": "2026-12-25",
+        "preview": true,
+        "reason": "Run Friday only if you feel recovered, your legs feel normal and your Achilles is comfortable. If fatigue persists, rest and skip the run."
+      },
+      "reason": "Take Thursday off to recover after 46 sets across three consecutive lifting days. Move delts/arms B and the easy bike to Saturday. Keep Friday’s run conditional on recovery.",
+      "workout_file": "runs/2026-12-25.workout",
+      "work_minutes": 24,
+      "short_only_work_minutes": 12,
+      "warmup_seconds": 600,
+      "optional_extra_warmup_seconds": 300,
+      "cooldown_seconds": 600,
+      "total_planned_seconds": 3300,
+      "short_only_total_seconds": 2280,
+      "transition_seconds": 180,
+      "transition_condition": "Continue only if the third short rep is RPE 7 or less, you needed no extra rest, your legs feel normal and your Achilles feels comfortable. Otherwise go straight to the 10-minute cooldown.",
+      "blocks": [
+        {
+          "track": "tuesday",
+          "format": "3x4",
+          "pace_seconds_per_mile": 395,
+          "rpe_cap": 8,
+          "recovery_seconds": 180,
+          "recovery_count": 2,
+          "work_minutes": 12,
+          "gap_days": 9
+        },
+        {
+          "track": "friday",
+          "format": "2x6",
+          "pace_seconds_per_mile": 430,
+          "pace_instruction": "7:10/mi or slower",
+          "rpe_cap": 7,
+          "recovery_seconds": 120,
+          "recovery_count": 1,
+          "work_minutes": 12,
+          "conditional": true,
+          "role": "reduced-return",
+          "ordinary_progression_eligible": false,
+          "gap_days": 19
+        }
+      ],
+      "superseded_by": "hybrid-2026-10-26-fri-treadmill-565",
+      "superseded_on": "2026-12-25",
+      "supersession_decision_id": 565,
+      "supersession_reason": "Move today’s combined run to a treadmill at the athlete’s request. Keep the work, rests, recovery check and return limits unchanged."
     }
   ],
   "assessment_boundary_review": {
