@@ -728,3 +728,11 @@ Reported **10 minutes in Zone 2**. Cycling is inferred from the session title. R
 [Decision #560](adjustments.md#2026-12-22--log-delts-arms-and-bike-and-preview-wednesday) keeps the [swap](adjustments.md#2026-12-22--swap-tuesday-and-wednesday) and [Watch workout](../runs/2026-12-23.workout) for `hybrid-2026-10-26-wed-intervals-559`. This replaces the unperformed December 22 run preview.
 
 Run 10 easy minutes, **3 × 4 minutes at 6:35/mi** with 3 minutes of easy jogging or walking between reps only, then 10 easy minutes. Total 38 minutes plus up to five optional warmup minutes. Keep final RPE ≤8. Slow as needed. Shorten or stop if Achilles symptoms worsen, pain changes your stride or unusual fatigue returns. No run or shoe mileage logged.
+
+## 2026-12-25 — Hybrid v11 W9 Friday treadmill intervals
+
+Session `hybrid-2026-10-26-w9-fri-2026-12-25` · [prescription #565](adjustments.md#2026-12-25--indoor-treadmill-intervals) · [review #566](adjustments.md#2026-12-25--log-treadmill-intervals-and-preview-saturday).
+
+The athlete confirmed the short block and cooldown as prescribed, then clarified that the second block was omitted. The standard sequence at 1% incline was 10 minutes at 6.5 mph, **3 × 4 minutes at 9.1 mph, RPE 8/8/8**, two 3-minute recoveries at 5.0 mph, then 10 minutes of cooldown at 5.0 mph. Rep 3 exceeded the RPE 7 limit for continuing. No transition or six-minute reps.
+
+Reported **around 5 miles**. The 38-minute sequence implies 4.24 mi at constant belt speeds. Extra warmup, measured elapsed time and exact distance are unknown. Keep the athlete estimate separate from the calculated distance. Evo SL is the sole current pair on file. Exact mileage remains pending. No next-day or site-specific recovery report.

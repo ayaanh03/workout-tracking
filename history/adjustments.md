@@ -2400,3 +2400,23 @@ Keep these reps at RPE ≤8. Continue only if rep 3 was RPE ≤7, all three reps
 - [December 16](cardio-log.md#2026-12-16--hybrid-v11-w8-wednesday-intervals-moved-from-tuesday) was one qualifying 3 × 4 at 6:35/mi at RPE 8/8/8. Keep 395 s/mi as the target. The nearest setting is 9.1 mph (395.60 s/mi). Check actual speeds, incline, rests, effort and recovery for [comparability](../program/run-progression.md#classification). Uncertain measurements or materially different conditions earn no progression.
 - The [19-day gap](../program/run-return.md#missed-work-illness-and-return) since [December 6](cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run) keeps the longer block at a reduced 2 × 6. Use at most 8.3 mph (433.73 s/mi). At 8.4 mph the pace exceeds the 7:10/mi limit. Slow as needed to stay at RPE ≤7. Retain the separate next-day recovery, legs and Achilles check before restoration.
 - Estimated [weekly mileage](../program/endurance.md#running-mileage-ceiling) at fixed speeds is 4.24 mi or 6.31 mi, up to 4.78 mi or 6.855 mi with five extra warmup minutes. Both fit 15 miles. Count only the confirmed distance once after logging. No outdoor download for treadmill work.
+
+## 2026-12-25 — log treadmill intervals and preview Saturday
+
+566. [Friday’s treadmill run](cardio-log.md#2026-12-25--hybrid-v11-w9-friday-treadmill-intervals) completed the [short option](#2026-12-25--indoor-treadmill-intervals) with 12 work minutes. The athlete clarified that no six-minute reps were done. The third short rep at RPE 8 met the short cap and correctly ended the work. Keep the approximate 5 mi report pending for exact shoe mileage. Apply the [ordinary recovery default](../program/readiness.md#ordinary-recovery) for planning without inferring observed recovery or symptom clearance.
+
+- **Short intervals** — At 1% grade, the confirmed 9.1 mph belt setting implies 395.60 s/mi, within the 400 s/mi [cutoff](../program/run-progression.md#classification). Accept the same work and rests with final RPE 8 as comparable for this target. No faster measured pace credit. Together with [December 16](cardio-log.md#2026-12-16--hybrid-v11-w8-wednesday-intervals-moved-from-tuesday), this is the second qualifying 3 × 4 at 6:35/mi. The [two-hit rule](../program/run-progression.md#choose-the-next-normal-prescription) supports 6:30/mi at the next eligible normal session, holding work at 12 minutes. [W10 pauses progression](../program/run-credit.md#assessment-counters-and-carried-award). Keep 6:35/mi for 2 × 4 if recovered, with no separate carried award. Review resets and block eligibility before using the pair.
+- **Longer intervals** — No attempt, miss, progression or makeup. The [December 6 return](cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run) is still the latest longer session. January 2 would be a 27-day [gap](../program/run-return.md#missed-work-illness-and-return). The active return rules out a W10 5K. Review [Option B](../program/assessments.md#options) if recovered, otherwise C. The reduced 2 × 6 and next-day recovery check remain outstanding.
+
+**Saturday, December 26 preview** · `hybrid-2026-10-26-sat-delts-arms-b-564`. Keep the [recovery swap](#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday) and [December 18 loading decisions](#2026-12-23--rain-swap-for-thursday-and-friday). All 15 sets use 2 minutes of rest.
+
+| Exercise | Load | Sets × reps | RIR |
+|---|---|---|---|
+| DB lateral raise | 35 lb | 4 × 12–20 | 1–2, aim for 1 on the last |
+| Incline DB curl | 30 lb | 2 × 8–12 | 1–2, aim for 1 on the last |
+| Cable pushdown | 30 lb | 3 × 10–15 | ≥3 |
+| Reverse pec deck | 145 lb if available | 2 × 12–20 | 1–2 |
+| Cable reverse curl | 27.5 then 35 lb | 2 × 15 | ≥4 |
+| Cable wrist curl | 35 lb | 2 × 15 | ≥4 |
+
+Keep both forearm exercises conditional on elbow comfort. If legs and Achilles are comfortable, ride 25 easy minutes after lifting at RPE 3 (2–4 acceptable), matching the [last full ride](cardio-log.md#2026-12-11--hybrid-v11-w7-friday-bike). Seat +4, handle +3, height 11. Sunday stays legs.

@@ -1,109 +1,186 @@
 {
-  "generatedAt": "2026-12-25T14:49:50-05:00",
+  "generatedAt": "2026-12-25T18:40:02-05:00",
   "blockId": "hybrid-2026-10-26",
-  "prescriptionId": "hybrid-2026-10-26-fri-treadmill-565",
-  "date": "2026-12-25",
-  "day": "Fri",
+  "prescriptionId": "hybrid-2026-10-26-sat-delts-arms-b-564",
+  "date": "2026-12-26",
+  "day": "Sat",
   "week": "W9",
   "phase": "Hybrid v11 — Stage D / normal build",
-  "preview": false,
-  "sessionName": "Indoor treadmill intervals",
+  "preview": true,
+  "sessionName": "Delts/arms B + bike — moved from Thursday — preview",
   "why": [
-    "Run only if you feel recovered after Thursday’s rest, your legs feel normal and your Achilles is comfortable. If you still feel fatigued, rest."
+    "Thursday’s recovery day moved delts/arms B and the bike to Saturday. Assuming normal recovery, keep the 15 planned sets and the easy ride.",
+    "Friday’s last 4-minute rep was RPE 8. Going straight to the cooldown was correct. No running today."
   ],
   "intro": [
-    "Cap the first three reps at RPE 8. Decide at 28:00 whether to finish at 38:00 or continue to 55:00."
+    "Rest 2 minutes between sets. Aim for 1 RIR on the last lateral raise and incline curl sets. Keep pushdowns at 30 lb and do forearm work only if elbows feel comfortable."
   ],
-  "lift": null,
-  "cardio": {
-    "workout": "Manual mode · 1% incline throughout · speeds in mph",
-    "workoutFile": null,
-    "treadmill": {
-      "inclinePercent": 1,
-      "intervals": [
+  "lift": {
+    "table": [
+      {
+        "slotId": "S1",
+        "exercise": "DB lateral raise",
+        "setsReps": "4×12–20",
+        "load": "35 lb",
+        "rir": "1–2, last 0–1",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "S2",
+        "exercise": "Incline DB curl",
+        "setsReps": "2×8–12",
+        "load": "30 lb",
+        "rir": "1–2, last 0–1",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "S3",
+        "exercise": "Cable pushdown",
+        "setsReps": "3×10–15",
+        "load": "30 lb",
+        "rir": "≥3",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "S4",
+        "exercise": "Reverse pec deck",
+        "setsReps": "2×12–20",
+        "load": "145 lb",
+        "rir": "1–2",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "S5",
+        "exercise": "Cable reverse curl",
+        "setsReps": "2×15",
+        "load": "27.5 then 35 lb",
+        "rir": "≥4",
+        "rest": "2 min",
+        "loadTargets": [
+          "27.5 lb",
+          "35 lb"
+        ]
+      },
+      {
+        "slotId": "S6",
+        "exercise": "Cable wrist curl",
+        "setsReps": "2×15",
+        "load": "35 lb",
+        "rir": "≥4",
+        "rest": "2 min"
+      }
+    ],
+    "lastWeek": {
+      "label": "Delts/arms B · December 18",
+      "table": [
         {
-          "time": "00:00–10:00",
-          "segment": "Warmup",
-          "mph": 6.5
+          "slotId": "S1",
+          "exercise": "DB lateral raise",
+          "load": "35 lb",
+          "reps": "16/16/16/18",
+          "rir": "2/2/2/0"
         },
         {
-          "time": "10:00–14:00",
-          "segment": "Rep 1",
-          "mph": 9.1
+          "slotId": "S2",
+          "exercise": "Incline DB curl",
+          "load": "30 lb",
+          "reps": "10/11",
+          "rir": "1/0"
         },
         {
-          "time": "14:00–17:00",
-          "segment": "Recovery",
-          "mph": 5.0
+          "slotId": "S3",
+          "exercise": "Cable pushdown",
+          "load": "30 lb",
+          "reps": "15/15/15",
+          "rir": "3/3/3"
         },
         {
-          "time": "17:00–21:00",
-          "segment": "Rep 2",
-          "mph": 9.1
+          "slotId": "S4",
+          "exercise": "Reverse pec deck",
+          "load": "Skipped",
+          "reps": "—",
+          "rir": "—"
         },
         {
-          "time": "21:00–24:00",
-          "segment": "Recovery",
-          "mph": 5.0
+          "slotId": "S5",
+          "exercise": "Cable reverse curl",
+          "load": "27.5 / 35 lb",
+          "reps": "15/15",
+          "rir": "6/4"
         },
         {
-          "time": "24:00–28:00",
-          "segment": "Rep 3",
-          "mph": 9.1,
-          "checkpoint": "Continue only if rep 3 was RPE 7 or less, you needed no extra rest, legs feel normal and Achilles is comfortable. Otherwise cool down at 5.0 mph from 28:00 to 38:00 and finish."
-        },
-        {
-          "time": "28:00–31:00",
-          "segment": "Transition",
-          "mph": 5.0
-        },
-        {
-          "time": "31:00–37:00",
-          "segment": "Long rep 1",
-          "mph": 8.3
-        },
-        {
-          "time": "37:00–39:00",
-          "segment": "Recovery",
-          "mph": 5.0
-        },
-        {
-          "time": "39:00–45:00",
-          "segment": "Long rep 2",
-          "mph": 8.3
-        },
-        {
-          "time": "45:00–55:00",
-          "segment": "Cooldown",
-          "mph": 5.0
+          "slotId": "S6",
+          "exercise": "Cable wrist curl",
+          "load": "35 lb",
+          "reps": "15/15",
+          "rir": "4/4"
         }
       ]
-    },
+    }
+  },
+  "cardio": {
+    "workout": "If your legs and Achilles feel comfortable after Friday’s run, ride easily for 25 minutes after lifting. Seat +4, handle +3, height 11.",
+    "warmup": "",
+    "cooldown": "",
     "targets": {
-      "pace": "9.1 mph ≈ 6:36/mi. Keep the longer reps at 8.3 mph (7:14/mi) or slower.",
-      "rpe": "8 for the 4-minute reps. 7 to continue and for both 6-minute reps. Lower the speed as needed."
+      "rpe": "Aim for 3/10. Stay conversational within 2–4/10."
     },
-    "warmup": "10 min at 6.5 mph. If you need up to 5 extra minutes, shift all later times by that amount.",
-    "cooldown": "10 min at 5.0 mph after your final rep. Slow to a walk if needed."
+    "workoutFile": null
   },
   "adaptation": [
     {
-      "exercise": "4-minute reps",
-      "previous": "Dec 16 · 3 × 4 min at 6:35/mi, RPE 8/8/8.",
-      "decision": "Hold at 9.1 mph",
-      "reason": "One qualifying session. This is the nearest 0.1 mph setting to 6:35/mi. Check belt speed, grade and rests before comparing with outdoor results."
+      "exercise": "DB lateral raise",
+      "previous": "Dec 18 · 35 lb × 16/16/16/18, RIR 2/2/2/0.",
+      "decision": "Keep 35 lb.",
+      "reason": "Increase after four sets of 20 twice in delts/arms B. Aim for 1 RIR on the final set."
     },
     {
-      "exercise": "6-minute reps",
-      "previous": "Dec 6 · 6:45 and 6:44/mi, RPE 7/7. Dec 13 and 20 skipped.",
-      "decision": "Optional 2 × 6 min at 8.3 mph",
-      "reason": "After 19 days, 8.3 mph stays within the 7:10/mi return limit. 8.4 mph is too fast. Check legs, Achilles and recovery tomorrow before restoring volume."
+      "exercise": "Incline DB curl",
+      "previous": "Dec 18 · 30 lb × 10/11, RIR 1/0.",
+      "decision": "Keep 30 lb.",
+      "reason": "Both sets need 12 reps for an increase. Aim for 1 RIR on the last set."
     },
     {
-      "exercise": "Recovery",
-      "previous": "Dec 24 · Recovery day requested after three lifts.",
-      "decision": "Run only if recovered",
-      "reason": "Readiness remains unconfirmed. Keep Saturday’s lift and easy bike separate. No extra run this weekend."
+      "exercise": "Cable pushdown",
+      "previous": "Dec 18 · 30 lb × 15/15/15, RIR 3/3/3.",
+      "decision": "Keep 30 lb at ≥3 RIR.",
+      "reason": "The tendon rebuild hold stays in place even at 15 reps on all three sets."
+    },
+    {
+      "exercise": "Reverse pec deck",
+      "previous": "Dec 18 · Machine unavailable. Dec 11 · 150 lb × 12 then 145 lb × 14, both at 1 RIR.",
+      "decision": "Use 145 lb for both sets if available.",
+      "reason": "The drop to 145 lb on December 11 left two full sets at 150 unconfirmed. Keep the two planned sets."
+    },
+    {
+      "exercise": "Cable reverse curl",
+      "previous": "Dec 18 · 27.5 / 35 lb × 15/15, RIR 6/4.",
+      "decision": "Repeat 27.5 lb, then 35 lb.",
+      "reason": "Only the second set used 35 lb. Keep at least 4 RIR and skip if the elbow is irritated."
+    },
+    {
+      "exercise": "Cable wrist curl",
+      "previous": "Dec 18 · 35 lb × 15/15, RIR 4/4.",
+      "decision": "Repeat 35 lb for both sets.",
+      "reason": "Keep the cautious 15-rep target at ≥4 RIR while monitoring elbow comfort."
+    },
+    {
+      "exercise": "Bike after lifting",
+      "previous": "Dec 11 · 25 minutes in Zone 2 at 115 W. Dec 18 · Ride skipped for time.",
+      "decision": "Ride easily for 25 minutes.",
+      "reason": "Repeat the last tolerated ride duration if legs and Achilles feel comfortable after Friday. Keep it easy ahead of Sunday legs."
+    },
+    {
+      "exercise": "Short intervals",
+      "previous": "Dec 16 and 25 · 3 × 4 min at the 6:35/mi target, both at RPE 8 on rep 3.",
+      "decision": "Hold through W10",
+      "reason": "The second hit supports 6:30/mi at the next eligible normal session. W10 is reduced."
+    },
+    {
+      "exercise": "Longer intervals",
+      "previous": "Dec 25 · Third short rep at RPE 8.",
+      "decision": "No extra run",
+      "reason": "Continuing required RPE ≤7. The longer return is still pending, so the January 2 5K is ineligible."
     }
   ],
   "currentLoads": [
