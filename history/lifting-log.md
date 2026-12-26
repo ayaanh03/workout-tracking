@@ -873,3 +873,18 @@ Session `hybrid-2026-10-26-w9-wed-2026-12-23` completed all **20 working sets** 
 | T8 | Straight-arm cable pulldown | 50 lb | 50 lb | 15 / 15 | 3 / 2 |
 
 Both preacher sets used 75 lb. The athlete gave no reason for staying at that weight. The seated row was 5 lb above the prescription on both sets. [Decision #563](adjustments.md#2026-12-23--log-upper-b-and-preview-thursday) records the progression review.
+
+## 2026-12-26 — Hybrid v11 W9 Saturday Delts/arms B moved from Thursday
+
+Session `hybrid-2026-10-26-w9-sat-2026-12-26` · [prescription #564](adjustments.md#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday) · [Saturday preview #566](adjustments.md#2026-12-25--log-treadmill-intervals-and-preview-saturday). Stage D, 13 of 15 sets completed. Loads in lb.
+
+| Slot | Exercise | Prescribed | Actual | Reps | RIR |
+|---|---|---|---|---|---|
+| S1 | DB lateral raise | 35 | 35 | 16 / 16 / 16 / 17 | 2 / 2 / 2 / 0 |
+| S2 | Incline DB curl | 30 | 30 | 12 / 12 | 2 / 0 |
+| S3 | Cable pushdown | 30 | 30 | 15 / 15 / 15 | 3 / 3 / 3 |
+| S4 | Reverse pec deck | 145 | Skipped | — | — |
+| S5 | Cable reverse curl | 27.5 / 35 | 35 / 35 | 15 / 15 | 4 / 4 |
+| S6 | Cable wrist curl | 35 / 35 | 40 / 40 | 15 / 15 | 4 / 4 |
+
+Both pec deck sets skipped, reason unreported. [Bike completed](cardio-log.md#2026-12-26--hybrid-v11-w9-saturday-bike-moved-from-thursday). [Decision #567](adjustments.md#2026-12-26--log-delts-and-arms-and-preview-sunday).

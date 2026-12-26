@@ -736,3 +736,7 @@ Session `hybrid-2026-10-26-w9-fri-2026-12-25` · [prescription #565](adjustments
 The athlete confirmed the short block and cooldown as prescribed, then clarified that the second block was omitted. The standard sequence at 1% incline was 10 minutes at 6.5 mph, **3 × 4 minutes at 9.1 mph, RPE 8/8/8**, two 3-minute recoveries at 5.0 mph, then 10 minutes of cooldown at 5.0 mph. Rep 3 exceeded the RPE 7 limit for continuing. No transition or six-minute reps.
 
 Reported **around 5 miles**. The 38-minute sequence implies 4.24 mi at constant belt speeds. Extra warmup, measured elapsed time and exact distance are unknown. Keep the athlete estimate separate from the calculated distance. Evo SL is the sole current pair on file. Exact mileage remains pending. No next-day or site-specific recovery report.
+
+## 2026-12-26 — Hybrid v11 W9 Saturday bike moved from Thursday
+
+Session `hybrid-2026-10-26-w9-sat-2026-12-26-bike` followed [delts/arms B](lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday). The athlete completed the [prescribed 25 minutes](adjustments.md#2026-12-25--log-treadmill-intervals-and-preview-saturday) in Zone 2. RPE, watts and equipment settings used were unreported. [Decision #567](adjustments.md#2026-12-26--log-delts-and-arms-and-preview-sunday) brings W9 to 35 minutes of cycling.

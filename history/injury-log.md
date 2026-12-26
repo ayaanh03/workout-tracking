@@ -439,3 +439,7 @@ The joint response to the November 16 single remains unknown. Skip the single if
 The athlete said “I need to recover” after [Wednesday’s Upper B](lifting-log.md#2026-12-23--hybrid-v11-w9-wednesday-upper-b-moved-from-thursday) and requested moving the next lift to Saturday. No new site-specific symptoms or recovery measurements were reported. This request overrides the Thursday readiness assumption. It does not establish persistent global fatigue.
 
 [Decision #564](adjustments.md#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday) makes Thursday a full rest day. Run Friday only if recovered. Keep the existing longer-interval return check and local restrictions.
+
+## 2026-12-26 — pause routine Achilles tracking
+
+The athlete reported a symptom-free left Achilles since [Friday’s treadmill run](cardio-log.md#2026-12-25--hybrid-v11-w9-friday-treadmill-intervals) and during [Saturday’s bike](cardio-log.md#2026-12-26--hybrid-v11-w9-saturday-bike-moved-from-thursday). At the athlete’s request, pause routine tracking, prompts and site-specific restrictions until further notice. Preserve history. Reassess if symptoms recur or the athlete asks. The longer-run gap and calf performance review remain independent. [Decision #567](adjustments.md#2026-12-26--log-delts-and-arms-and-preview-sunday).

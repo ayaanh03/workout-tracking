@@ -2420,3 +2420,27 @@ Keep these reps at RPE ≤8. Continue only if rep 3 was RPE ≤7, all three reps
 | Cable wrist curl | 35 lb | 2 × 15 | ≥4 |
 
 Keep both forearm exercises conditional on elbow comfort. If legs and Achilles are comfortable, ride 25 easy minutes after lifting at RPE 3 (2–4 acceptable), matching the [last full ride](cardio-log.md#2026-12-11--hybrid-v11-w7-friday-bike). Seat +4, handle +3, height 11. Sunday stays legs.
+
+## 2026-12-26 — log delts and arms and preview Sunday
+
+567. [Saturday’s delts/arms B](lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday) completed 13 of 15 sets and the [25-minute Zone 2 ride](cardio-log.md#2026-12-26--hybrid-v11-w9-saturday-bike-moved-from-thursday). This closes the [one-week change](#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday). W9 so far has 59 working sets, 35 minutes of cycling and 12 minutes of running work.
+
+Apply [ordinary progression](../program/lift-progression.md#ordinary-progression) against [December 18](lifting-log.md#2026-12-18--hybrid-v11-w8-friday-deltsarms-b).
+
+- Lateral raises at 35 lb went from 66 to 65 total reps. Keep 35 until four sets of 20 qualify twice. Incline DB curls at 30 lb improved from 10/11 to 12/12 at 2/0 RIR. Use the smallest increase for this slot at the next eligible normal session after [W10 reduced lifting](../program/ramp-and-return.md#reduced-lifting--w10-or-option-c).
+- Three 15-rep pushdown sets at 3 RIR retain the [30 lb hold](injury-log.md#2026-11-30--pushdown-hold-at-30-lb). The pec deck skip leaves [December 11](lifting-log.md#2026-12-11--hybrid-v11-w7-friday-deltsarms-b) as the last performed result.
+- Both reverse curl sets used 35 lb and both wrist curl sets used 40 lb for 15 at 4 RIR. Keep these references for normal work if comfortable. Further increases need two qualifying exposures at the rep ceiling. Omit forearm work in W10. Keep 25 minutes as the normal bike reference, check subsequent tolerance and apply the [15-minute W10 ceiling](../program/endurance.md#calendar-ceilings).
+- [Pause routine Achilles tracking](injury-log.md#2026-12-26--pause-routine-achilles-tracking) as requested. Keep the run-gap return and calf performance review separate.
+
+**Sunday, December 27 preview** · `hybrid-2026-10-26-sun-legs-567`. Resume the [standing schedule](../program/schedule.md) with [normal recovery assumed](../program/readiness.md). Use the [December 19 results](lifting-log.md#2026-12-19--hybrid-v11-w8-saturday-legs-bodyweight-abs--calves-moved-from-sunday) for [Sunday’s Stage D workout](../program/sunday.md). Rest 2 minutes between sets, 2–3 minutes on hack squats.
+
+| Exercise | Load | Sets × reps | RIR | Decision |
+|---|---|---|---|---|
+| Decline crunch | BW | 2 × 10–15 | ≥3 | Keep the unweighted limit after 15/15 at 5 RIR |
+| Leg-press calf raise | 380 lb | 4 × 10–15 | 1–2 | First sets fell 12 → 12 → 10 at 2 RIR over three sessions. Hold while setup, range and rest comparability remain unclear |
+| Hack squat | 140 lb | 3 × 6–10 | 2 | 135 × 10/10/10 at 2 RIR earned the smaller of the reported 140/145 options |
+| Seated leg curl | 115 lb | 3 × 8–12 | 2 | Build 12/12/10 to three sets of 12 |
+| Leg extension | 145 lb | 3 × 10–15 | 1–2 | Build from 12/14/12 to three sets of 15 |
+| 45-degree back extension | 44 lb starting | 2 × 8–12 | 2 | One set of 12 at 44 with 4 RIR supports trying it for both sets |
+
+Use 145 lb for hack squats only if 140 is unavailable and six reps at 2 RIR are feasible. Return to 135 if the smallest step prevents the rep floor. All 17 sets are prospective.

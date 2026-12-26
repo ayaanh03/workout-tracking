@@ -9,6 +9,10 @@
 - Actual performance is still required: completed work, reps/RIR or pace/RPE, comparable conditions, progression limits and a completed week where applicable. The assumption cannot complete future sessions or advance stages on calendar rollover.
 - Reported poor recovery, illness, unusual fatigue, worsening symptoms or relevant performance decline overrides the default. Adjust the affected next workout promptly. Existing injury limits, unresolved return/fatigue restrictions and specific test or restoration requirements remain in force; assumed general recovery does not establish symptom resolution or clear them.
 
+## Paused symptom tracking
+
+From [December 26, 2026](../history/injury-log.md#2026-12-26--pause-routine-achilles-tracking), the athlete has paused routine left Achilles tracking. Preserve prior records and leave it out of routine logs, prompts, workout notes and return checks. Reassess if the athlete reports new symptoms or asks to resume. Ordinary performance and gap-return rules still apply.
+
 ## Generate after logging
 
 1. Reconcile the reported session and any corrections into state and history, retaining its exact original prescription and actuals.
