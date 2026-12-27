@@ -2444,3 +2444,26 @@ Apply [ordinary progression](../program/lift-progression.md#ordinary-progression
 | 45-degree back extension | 44 lb starting | 2 × 8–12 | 2 | One set of 12 at 44 with 4 RIR supports trying it for both sets |
 
 Use 145 lb for hack squats only if 140 is unavailable and six reps at 2 RIR are feasible. Return to 135 if the smallest step prevents the rep floor. All 17 sets are prospective.
+
+## 2026-12-27 — log legs, switch to seated calves and preview W10
+
+568. Record [Sunday’s 17 sets](lifting-log.md#2026-12-27--hybrid-v11-w9-sunday-legs-bodyweight-abs--calves) against #567. Close [W9](weekly-summary.md#2026-12-27--w9-outcomes) with 76 of 80 sets. Apply [ordinary progression](../program/lift-progression.md#ordinary-progression) with [ordinary recovery assumed](../program/readiness.md).
+
+- The athlete performed seated calf raises today and requests them for every calf slot. Replace leg-press raises in [L2](../program/sunday.md) and [WE5](../program/wednesday.md) now. Keep the set, rep, rest and effort rules. Retain the old records separately, including the unresolved leg-press comparison from December 19. Start fresh comparisons in each slot.
+- L2 went 395 × 10 then 385 × 12/10/11 at 1 RIR. Equipment changed and load dropped. Use 385 lb as a reference on this machine, with no increase or plateau credit. WE5 has no seated exposure yet. Calibrate it separately. Both slots get 2 × 10–15 at about 4 RIR with 2 min rest in W10.
+- Hack squats at 145 × 7/6/7 and leg extensions at 150 × 14/14/14 met the rep floors at 5 lb above plan. Build toward three sets of 10 and 15 respectively at those loads in normal work. Seated leg curls at 115 × 12/12/12 and back extensions at 44 × 12/12 reached their ceilings with reserve. Each earned the smallest available increase for eligible normal work. Keep crunches unweighted.
+
+**Monday, December 28 · W10 Upper A deload preview** · `hybrid-2026-10-26-mon-upper-a-reduced-568`. Apply the [W10 reduction](../program/ramp-and-return.md#reduced-lifting--w10-or-option-c) once to the effective Stage D dose. Monday, Wednesday, Thursday, Friday and Sunday go from 18/14/20/15/17 to 9/7/10/5/7 sets, 84 to 38 total. Keep about 4 RIR, reducing load if needed. Omit heavy singles, near-failure sets and forearms. Preserve normal progression separately. Use the [December 14 regular top set](lifting-log.md#2026-12-14--hybrid-v11-w8-monday-upper-a) and [December 21 Upper A](lifting-log.md#2026-12-21--hybrid-v11-w9-monday-upper-a-single) for [Monday](../program/monday.md).
+
+| Slot | Exercise | Load | Sets × reps | Rest | Basis |
+|---|---|---|---|---|---|
+| M1a | Incline bench, top | 150 lb | 1 × 5 | 3–4 min | 155 × 6 at 2 RIR earned 160 for normal work. The 175 single was separate |
+| M1b | Incline bench, back-off | 140 lb | 1 × 6 | 3–4 min | From 145 × 6/6. Use 6.7% below today’s top set in 5 lb steps |
+| M2 | Incline DB curl | 30 lb | 1 × 10 | 2 min | 12/12 earned an increase for normal work |
+| M3 | DB lateral raise | 35 lb | 2 × 13 | 2 min | From four sets of 15 at 2/2/2/1 RIR |
+| M4 | Cable pushdown | 30 lb | 1 × 14 | 2 min | Hold at 30 after 15/15/15 at 3 RIR |
+| M5 | Lat pulldown | 160 lb | 1 × 10 | 2–3 min | From 12/9 at 2 RIR |
+| M6 | Decline crunch | BW | 1 × 14 | 2 min | From 15/15 at 3 RIR. Ab loading review stays open |
+| M7 | Chest-supported row | 90 lb | 1 × 8 | 2–3 min | From 10/10 at 2 RIR |
+
+Use [Option B](../program/assessments.md#options) if recovered. January 2 is 27 days after the last longer run on December 6, so the return rule excludes the 5K and Wednesday retains calves. Preview Tuesday 2 × 4 at 6:35/mi and Saturday 2 × 6 no faster than 7:10/mi, 20 work minutes and about 8.18 miles (upper estimate 9.38). Each post-lift bike is capped at 15 minutes. Use C if recovery is inadequate. Recheck before each run. [W10 pauses run advancement](../program/run-credit.md). Review before prescribing beyond January 3.

@@ -111,3 +111,12 @@ December 14–20 closed with six completed sessions and [Sunday’s longer run s
 - **30 minutes rowing** in Zone 2 on Tuesday at a 2:27 average split. Zero cycling minutes. Friday’s bike was skipped for time.
 
 [Decision #556](adjustments.md#2026-12-20--skip-longer-intervals-and-preview-w9-upper-a) keeps Stage D and leaves week tolerance unconfirmed. Both one-time swaps have ended. The regular schedule resumes December 21 with Upper A pending recovery.
+
+## 2026-12-27 — W9 outcomes
+
+December 21–27 closed with six sessions and Thursday off. Five lifting days totaled **76 of 80 sets**. Monday 18, Tuesday 8, Wednesday 20, Saturday 13 and [Sunday 17](lifting-log.md#2026-12-27--hybrid-v11-w9-sunday-legs-bodyweight-abs--calves). Both reverse pec deck slots were skipped. Tuesday calves were omitted in the plan. Sunday began seated calf raises.
+
+- [Friday treadmill](cardio-log.md#2026-12-25--hybrid-v11-w9-friday-treadmill-intervals) · 3 × 4 minutes at 9.1 mph and 1% incline, RPE 8/8/8. Only the short block and its warmup, recoveries and cooldown were performed. About 5 miles reported, exact distance and shoe use unconfirmed. No shoe mileage added.
+- Zone 2 cycling totaled **35 minutes** across [Tuesday](cardio-log.md#2026-12-22--hybrid-v11-w9-tuesday-bike-moved-from-wednesday) and [Saturday](cardio-log.md#2026-12-26--hybrid-v11-w9-saturday-bike-moved-from-thursday). Sunday’s lift was complete after Saturday’s 25 minutes. The next run is still pending.
+
+[Decision #568](adjustments.md#2026-12-27--log-legs-switch-to-seated-calves-and-preview-w10) assumes ordinary recovery. Week tolerance was not explicitly reported. Keep Stage D, reduce for W10, retain the longer-run return and leave the ab and pushdown limits in place. No makeup work.

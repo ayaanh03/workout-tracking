@@ -888,3 +888,18 @@ Session `hybrid-2026-10-26-w9-sat-2026-12-26` · [prescription #564](adjustments
 | S6 | Cable wrist curl | 35 / 35 | 40 / 40 | 15 / 15 | 4 / 4 |
 
 Both pec deck sets skipped, reason unreported. [Bike completed](cardio-log.md#2026-12-26--hybrid-v11-w9-saturday-bike-moved-from-thursday). [Decision #567](adjustments.md#2026-12-26--log-delts-and-arms-and-preview-sunday).
+
+## 2026-12-27 — Hybrid v11 W9 Sunday Legs, bodyweight abs + calves
+
+Session `hybrid-2026-10-26-w9-sun-2026-12-27` · [prescription #567](adjustments.md#2026-12-26--log-delts-and-arms-and-preview-sunday) · Stage D, 17 of 17 sets completed. Loads in lb.
+
+| Slot | Exercise performed | Prescribed | Actual | Reps | RIR |
+|---|---|---|---|---|---|
+| L1 | Decline crunch | BW | BW | 15 / 15 | 5 / 5 |
+| L2 | Seated calf raise | Leg-press calf raise at 380 | 395 / 385 / 385 / 385 | 10 / 12 / 10 / 11 | 1 / 1 / 1 / 1 |
+| L3 | Hack squat | 140 | 145 | 7 / 6 / 7 | 2 / 2 / 2 |
+| L4 | Seated leg curl | 115 | 115 | 12 / 12 / 12 | 3 / 3 / 2 |
+| L5 | Leg extension | 145 | 150 | 14 / 14 / 14 | 1 / 1 / 1 |
+| L6 | 45-degree back extension | 44 | 44 | 12 / 12 | 5 / 5 |
+
+The athlete confirmed all four sets were seated despite the old label on the logging form. [Decision #568](adjustments.md#2026-12-27--log-legs-switch-to-seated-calves-and-preview-w10) applies the change to both weekly slots starting today.
