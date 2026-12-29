@@ -2068,7 +2068,7 @@
       "WE2": 1,
       "WE3": 1,
       "WE4": 1,
-      "WE5": 2,
+      "WE5": 0,
       "T1": 2,
       "T2": 1,
       "T3": 2,
@@ -2090,7 +2090,7 @@
       "L5": 1,
       "L6": 1
     },
-    "reduced_total_sets": 38,
+    "reduced_total_sets": 36,
     "source": "../history/adjustments.md#2026-12-27--log-legs-switch-to-seated-calves-and-preview-w10",
     "normal_actions": {
       "M1a": {
@@ -2429,6 +2429,204 @@
         "prescription_id": null,
         "decision_source": "../history/adjustments.md#2026-12-21--log-w9-upper-a-and-preview-tuesday",
         "scope": "Normal reference only. Apply the W10 reduction separately before selecting the next dose."
+      },
+      "WE1": {
+        "stage": "D",
+        "sets": 4,
+        "rep_range": [
+          12,
+          20
+        ],
+        "target_rir_range": [
+          2,
+          3
+        ],
+        "minimum_rir": 2,
+        "rest_seconds": 120,
+        "load_lb": 35,
+        "decision_id": 560,
+        "action": "hold-load-build-reps",
+        "status": "recommendation-for-next-matching-exposure",
+        "for_date": null,
+        "scheduled_day": "Wednesday",
+        "template_day": "Wednesday",
+        "source": "../history/lifting-log.md#2026-12-22--hybrid-v11-w9-tuesday-deltsarms-a-moved-from-wednesday",
+        "source_session_id": "hybrid-2026-10-26-w9-tue-2026-12-22",
+        "decision_source": "../history/adjustments.md#2026-12-22--log-delts-arms-and-bike-and-preview-wednesday",
+        "reason": "December 22 · 35 lb × 20/17/16/15, RIR 3/3/2/2. Total reps rose from 67 to 68 since December 15 with one less rep in reserve on set three. Hold 35 lb until all four sets reach 20 at the target reserve twice.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "observed": false,
+          "decision_id": 560,
+          "recorded_at": "2026-12-22T19:05:14-05:00",
+          "reason": "Assume normal recovery for planning. No new symptom or next-day response was reported."
+        },
+        "prescription_id": null,
+        "scope": "Normal delts/arms A reference only. Apply the W10 reduction before the next workout. Review the next block separately."
+      },
+      "WE2": {
+        "stage": "D",
+        "sets": 2,
+        "rep_range": [
+          8,
+          12
+        ],
+        "target_rir_range": [
+          3,
+          3
+        ],
+        "minimum_rir": 3,
+        "rest_seconds": 120,
+        "load_lb": null,
+        "symptom_action": "Adjust or omit aggravating work if elbow symptoms return.",
+        "per_arm": true,
+        "decision_id": 560,
+        "action": "increase-by-smallest-available-increment",
+        "status": "deferred-for-next-eligible-normal-exposure",
+        "for_date": null,
+        "scheduled_day": "Wednesday",
+        "template_day": "Wednesday",
+        "source": "../history/lifting-log.md#2026-12-22--hybrid-v11-w9-tuesday-deltsarms-a-moved-from-wednesday",
+        "source_session_id": "hybrid-2026-10-26-w9-tue-2026-12-22",
+        "decision_source": "../history/adjustments.md#2026-12-22--log-delts-arms-and-bike-and-preview-wednesday",
+        "reason": "December 22 · 75 lb × 10/10 per arm at 5 RIR. The athlete deferred the increase earned December 15 at 75 × 12/12, RIR 3/3. Keep the smallest step above 75 lb for the next eligible normal delts/arms A session. Match the weaker arm at ≥3 RIR. No new increase earned today.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "observed": false,
+          "decision_id": 560,
+          "recorded_at": "2026-12-22T19:05:14-05:00",
+          "reason": "Assume normal recovery for planning. No new symptom or next-day response was reported."
+        },
+        "prescription_id": null,
+        "scope": "Normal delts/arms A reference only. Apply the W10 reduction before the next workout. Review the next block separately.",
+        "reference_load_lb": 75,
+        "increment_lb": null,
+        "increment_availability": "unreported",
+        "qualification_source_session_id": "hybrid-2026-10-26-w8-tue-2026-12-15",
+        "full_dose_at_reference_load_validated": true,
+        "load_selection": "Use the smallest available increment above 75 lb on the same equipment. Match the weaker arm.",
+        "calibration": "If the increment prevents 8 reps per arm at ≥3 RIR, try a smaller step if available. Otherwise hold 75 lb and review.",
+        "application_status": "deferred-unconsumed",
+        "qualification_source_consumed": false,
+        "qualification_source": "../history/lifting-log.md#2026-12-15--hybrid-v11-w8-tuesday-deltsarms-a-moved-from-wednesday",
+        "qualification_decision_id": 547,
+        "deferred_from_prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-559",
+        "deferral_reason": "athlete-request",
+        "new_progression_award": false
+      },
+      "WE3": {
+        "stage": "D",
+        "sets": 2,
+        "rep_range": [
+          12,
+          20
+        ],
+        "target_rir_range": [
+          1,
+          2
+        ],
+        "minimum_rir": 1,
+        "rest_seconds": 120,
+        "load_lb": null,
+        "decision_id": 560,
+        "action": "increase-by-smallest-available-increment",
+        "status": "deferred-for-next-eligible-normal-exposure",
+        "for_date": null,
+        "scheduled_day": "Wednesday",
+        "template_day": "Wednesday",
+        "source": "../history/lifting-log.md#2026-12-22--hybrid-v11-w9-tuesday-deltsarms-a-moved-from-wednesday",
+        "source_session_id": "hybrid-2026-10-26-w9-tue-2026-12-22",
+        "decision_source": "../history/adjustments.md#2026-12-22--log-delts-arms-and-bike-and-preview-wednesday",
+        "reason": "December 22 · Skipped because no reverse pec deck was available. December 15 at 145 lb × 20/20, RIR 3/2 earned the smallest increase above 145 lb. Keep that step for the next eligible normal delts/arms A session on matching equipment. No makeup sets.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "observed": false,
+          "decision_id": 560,
+          "recorded_at": "2026-12-22T19:05:14-05:00",
+          "reason": "Assume normal recovery for planning. No new symptom or next-day response was reported."
+        },
+        "prescription_id": null,
+        "scope": "Normal delts/arms A reference only. Apply the W10 reduction before the next workout. Review the next block separately.",
+        "reference_load_lb": 145,
+        "increment_lb": null,
+        "increment_availability": "unreported",
+        "qualification_source_session_id": "hybrid-2026-10-26-w8-tue-2026-12-15",
+        "full_dose_at_reference_load_validated": true,
+        "load_selection": "Use the smallest available increment above 145 lb on the same equipment.",
+        "calibration": "If the increment prevents 12 reps at 1–2 RIR, try a smaller step if available. Otherwise hold 145 lb and review.",
+        "application_status": "deferred-unconsumed",
+        "qualification_source_consumed": false,
+        "qualification_source": "../history/lifting-log.md#2026-12-15--hybrid-v11-w8-tuesday-deltsarms-a-moved-from-wednesday",
+        "qualification_decision_id": 547,
+        "deferred_from_prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-559",
+        "deferral_reason": "equipment-unavailable",
+        "new_progression_award": false,
+        "source_actual": "../history/lifting-log.md#2026-12-15--hybrid-v11-w8-tuesday-deltsarms-a-moved-from-wednesday",
+        "last_performed_session_id": "hybrid-2026-10-26-w8-tue-2026-12-15"
+      },
+      "WE4": {
+        "stage": "D",
+        "sets": 2,
+        "rep_range": [
+          10,
+          15
+        ],
+        "target_rir_range": [
+          3,
+          3
+        ],
+        "minimum_rir": 3,
+        "rest_seconds": 120,
+        "load_lb": 62.5,
+        "symptom_action": "Adjust or omit aggravating work if elbow symptoms return.",
+        "decision_id": 560,
+        "action": "hold-load-build-reps",
+        "status": "recommendation-for-next-matching-exposure",
+        "for_date": null,
+        "scheduled_day": "Wednesday",
+        "template_day": "Wednesday",
+        "source": "../history/lifting-log.md#2026-12-22--hybrid-v11-w9-tuesday-deltsarms-a-moved-from-wednesday",
+        "source_session_id": "hybrid-2026-10-26-w9-tue-2026-12-22",
+        "decision_source": "../history/adjustments.md#2026-12-22--log-delts-arms-and-bike-and-preview-wednesday",
+        "reason": "December 22 · 62.5 lb × 10/10 at 3 RIR after 57.5 × 15/15 at 3 RIR on December 15. Both sets reached the rep floor with the 5 lb increase. Hold 62.5 lb and build to 15/15 at 3 RIR.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "observed": false,
+          "decision_id": 560,
+          "recorded_at": "2026-12-22T19:05:14-05:00",
+          "reason": "Assume normal recovery for planning. No new symptom or next-day response was reported."
+        },
+        "prescription_id": null,
+        "scope": "Normal delts/arms A reference only. Apply the W10 reduction before the next workout. Review the next block separately."
+      },
+      "WE5": {
+        "stage": "D",
+        "sets": 4,
+        "rep_range": [
+          10,
+          15
+        ],
+        "target_rir_range": [
+          1,
+          2
+        ],
+        "minimum_rir": 1,
+        "rest_seconds": 120,
+        "scheduled_day": "Wednesday",
+        "template_day": "Wednesday",
+        "decision_id": 568,
+        "action": "calibrate-new-exercise",
+        "status": "recommendation-for-next-matching-exposure",
+        "source": "../history/adjustments.md#2026-12-27--log-legs-switch-to-seated-calves-and-preview-w10",
+        "reason": "First seated Wednesday session pending. Calibrate independently for 2 × 10–15 at about 4 RIR in W10.",
+        "decision_source": "../history/adjustments.md#2026-12-27--log-legs-switch-to-seated-calves-and-preview-w10",
+        "scope": "Normal reference only. W10 uses two sets at about 4 RIR. Choose load to match that effort.",
+        "load_increase_earned": false,
+        "reference_load_lb": null
       }
     },
     "last_completed_lift_date": "2026-12-27",
@@ -2440,7 +2638,21 @@
     "status": "active-w10-reduction",
     "activated_on": "2026-12-28",
     "activation_decision_id": 569,
-    "activation_source": "../history/adjustments.md#2026-12-28--log-upper-a-deload-and-preview-tuesday-intervals"
+    "activation_source": "../history/adjustments.md#2026-12-28--log-upper-a-deload-and-preview-tuesday-intervals",
+    "schedule_adjustments": [
+      {
+        "date": "2026-12-29",
+        "decision_id": 570,
+        "source": "../history/adjustments.md#2026-12-29--swap-tuesday-and-wednesday",
+        "schedule_override_id": "2026-12-29-swap-tuesday-and-wednesday",
+        "slot_id": "WE5",
+        "previous_sets": 2,
+        "effective_sets": 0,
+        "previous_total_sets": 38,
+        "effective_total_sets": 36,
+        "reason": "Omit both seated calf sets because Wednesday’s intervals follow this lift. Keep Sunday’s two seated sets without adding any work."
+      }
+    ]
   },
   "general_readiness": {
     "status": "recovery-day-requested",
@@ -4592,12 +4804,12 @@
   "planning_readiness": {
     "status": "assumed-good",
     "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-    "decision_id": 569,
-    "recorded_at": "2026-12-28T20:06:49-05:00",
+    "decision_id": 570,
+    "recorded_at": "2026-12-29T11:42:30-05:00",
     "observed": false,
-    "reason": "Use the standing recovery assumption after Monday’s deload and for Tuesday planning. No new recovery or symptom report.",
     "for_date": "2026-12-29",
-    "preview": true
+    "preview": false,
+    "reason": "Assume ordinary recovery after Monday’s nine sets at 4 RIR. The schedule request supplies no new symptoms or recovery data."
   },
   "general_readiness_history": [
     {
@@ -6075,6 +6287,16 @@
       "observed": false,
       "reason": "Assume ordinary recovery after Sunday’s lift for review and W10 planning. No new recovery or symptom observations supplied.",
       "for_date": "2026-12-28",
+      "preview": true
+    },
+    {
+      "status": "assumed-good",
+      "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+      "decision_id": 569,
+      "recorded_at": "2026-12-28T20:06:49-05:00",
+      "observed": false,
+      "reason": "Use the standing recovery assumption after Monday’s deload and for Tuesday planning. No new recovery or symptom report.",
+      "for_date": "2026-12-29",
       "preview": true
     }
   ],

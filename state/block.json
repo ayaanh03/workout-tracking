@@ -6,7 +6,7 @@
   "start_date": "2026-10-25",
   "end_date": "2027-01-03",
   "timezone": "America/New_York",
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "activation_status": "active",
   "calendar_week": "W10",
   "calendar_phase": "Reduce",
@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 569,
+  "last_adjustment_id": 570,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -86,14 +86,15 @@
       "reason": "Longer-run return still applies. January 2 is 27 days after December 6. No 5K. Use C if recovery is inadequate."
     },
     "W10": {
-      "as_of": "2026-12-28",
-      "decision_id": 569,
-      "source": "../history/adjustments.md#2026-12-28--log-upper-a-deload-and-preview-tuesday-intervals",
+      "as_of": "2026-12-29",
+      "decision_id": 570,
+      "source": "../history/adjustments.md#2026-12-29--swap-tuesday-and-wednesday",
       "option": "B",
       "status": "active",
       "test_planned": false,
-      "omit_wednesday_calves": false,
-      "reason": "The longer-run return rules out a 5K. Use the recovered deload schedule with assumed ordinary recovery."
+      "omit_wednesday_calves": true,
+      "reason": "No 5K under the longer-run return. Omit WE5 this week only because the lift now precedes the short intervals.",
+      "omission_reason": "run-spacing-after-swap"
     }
   },
   "completion": {
@@ -2772,7 +2773,7 @@
       "completion": "in-progress",
       "completed_sessions": 1,
       "known_lifting_sets": 9,
-      "planned_lifting_sets": 38,
+      "planned_lifting_sets": 36,
       "known_running_work_minutes": 0,
       "confirmed_running_miles": 0,
       "known_cycling_minutes": 0,
@@ -2781,9 +2782,9 @@
       "known_rowing_seconds": 0,
       "manageable": null,
       "status": "partial-week",
-      "decision_id": 569,
-      "source": "../history/adjustments.md#2026-12-28--log-upper-a-deload-and-preview-tuesday-intervals",
-      "note": "Monday Upper A complete. Nine reduced sets at 4 RIR. Tuesday intervals are a preview. Keep the W10 reduction and longer-run return in place."
+      "decision_id": 570,
+      "source": "../history/adjustments.md#2026-12-29--swap-tuesday-and-wednesday",
+      "note": "Monday’s nine sets are complete. Tuesday has five upper-body sets and a 15-minute bike ride planned. Wednesday has the short intervals. Omit WE5 for spacing. Sunday seated calves remain scheduled."
     }
   },
   "program_amendments": [
@@ -2916,15 +2917,15 @@
     "default_recovery": "assumed-good-unless-reported-otherwise",
     "source": "../program/readiness.md",
     "last_generated_date": "2026-12-29",
-    "last_generated_prescription_id": "hybrid-2026-10-26-tue-intervals-569",
+    "last_generated_prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-570",
     "last_generated_from_session_id": "hybrid-2026-10-26-w10-mon-2026-12-28",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
-    "last_generation_trigger": "automatic-next-workout-after-log",
-    "last_generation_decision_id": 569,
-    "last_review_decision_id": 569,
-    "last_review_reason": "Log all nine Upper A sets at 4 RIR and preview the W10 Tuesday outdoor intervals.",
-    "last_activation_date": "2026-12-25",
-    "last_activation_decision_id": 565
+    "last_generation_trigger": "explicit-current-day-schedule-swap",
+    "last_generation_decision_id": 570,
+    "last_review_decision_id": 570,
+    "last_review_reason": "Move the W10 delts/arms A deload and bike to today and the short run to Wednesday. Resume the regular schedule Thursday.",
+    "last_activation_date": "2026-12-29",
+    "last_activation_decision_id": 570
   },
   "session_freeze_history": [
     {
@@ -4550,6 +4551,73 @@
       },
       "outcome_note": "Thursday rest scheduled, Friday short intervals completed as prescribed and Saturday delts/arms B completed with S4 skipped and 25 minutes of cycling. Resume the standing schedule on Sunday. No extra work.",
       "closed_on": "2026-12-26"
+    },
+    {
+      "id": "2026-12-29-swap-tuesday-and-wednesday",
+      "type": "one-time-session-swap",
+      "status": "active",
+      "decision_id": 570,
+      "requested_on": "2026-12-29",
+      "recorded_at": "2026-12-29T11:42:30-05:00",
+      "instruction": "Swap today’s run with tomorrow’s lift",
+      "dates": [
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "range_start": "2026-12-29",
+      "range_end": "2026-12-30",
+      "normal_schedule_resumes": "2026-12-31",
+      "sessions": [
+        {
+          "scheduled_date": "2026-12-29",
+          "original_date": "2026-12-30",
+          "template_day": "Wednesday",
+          "session": "Delts/arms A + bike — deload, moved from Wednesday",
+          "lifting_slots": [
+            "WE1",
+            "WE2",
+            "WE3",
+            "WE4"
+          ],
+          "omitted_slots": [
+            "WE5"
+          ],
+          "status": "prescribed-not-performed",
+          "preview": false,
+          "prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-570",
+          "working_sets": 5,
+          "cycling_track": "wednesday",
+          "bike_minutes": 15
+        },
+        {
+          "scheduled_date": "2026-12-30",
+          "original_date": "2026-12-29",
+          "template_day": "Tuesday",
+          "session": "Short intervals — deload, moved from Tuesday",
+          "running_track": "tuesday",
+          "status": "prescribed-not-performed",
+          "preview": true,
+          "prescription_id": "hybrid-2026-10-26-wed-intervals-570",
+          "work_minutes": 8,
+          "format": "2x4",
+          "pace_seconds_per_mile": 395,
+          "rpe_cap": 8,
+          "recovery_seconds": 180,
+          "recovery_count": 1,
+          "workout_file": "runs/2026-12-30.workout"
+        }
+      ],
+      "one_time_omissions": [
+        {
+          "slot_id": "WE5",
+          "sets": 2,
+          "reason": "Omit both seated calf sets because Wednesday’s intervals follow this lift. Keep Sunday’s two seated sets without adding any work.",
+          "status": "prescribed-omission"
+        }
+      ],
+      "selection_rule": "Move the deload lift and bike to Tuesday and keep the same short run on Wednesday. Resume Upper B on Thursday.",
+      "compatibility_review": "Omit both seated calf sets because Wednesday’s intervals follow this lift. Keep Sunday’s two seated sets without adding any work.",
+      "source": "../history/adjustments.md#2026-12-29--swap-tuesday-and-wednesday"
     }
   ],
   "manageable_week_history": [
@@ -4722,36 +4790,33 @@
   },
   "next_session_adjustment": {
     "date": "2026-12-29",
-    "decision_id": 569,
-    "effective_session": "Short intervals — deload — preview",
-    "original_session": "Short intervals",
-    "prescription_id": "hybrid-2026-10-26-tue-intervals-569",
-    "preview": true,
-    "status": "planned-next-session-not-performed",
-    "format": "2x4",
-    "work_minutes": 8,
-    "pace_seconds_per_mile": 395,
-    "rpe_cap": 8,
-    "recovery_seconds": 180,
-    "recovery_count": 1,
-    "warmup_seconds": 600,
-    "cooldown_seconds": 600,
-    "total_planned_seconds": 1860,
-    "workout_file": "runs/2026-12-29.workout",
-    "ordinary_progression_eligible": false,
-    "assessment_option": "B",
+    "decision_id": 570,
+    "status": "prescribed-today-not-performed",
+    "original_session": "Tuesday intervals",
+    "effective_session": "Delts/arms A + bike — deload, moved from Wednesday",
+    "prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-570",
+    "source": "../history/adjustments.md#2026-12-29--swap-tuesday-and-wednesday",
+    "preview": false,
+    "stage": "D",
+    "dose_kind": "reduced",
+    "calendar_week": "W10",
+    "working_sets": 5,
+    "omitted_slots": [
+      "WE5"
+    ],
+    "bike_minutes": 15,
+    "schedule_override_id": "2026-12-29-swap-tuesday-and-wednesday",
     "recovery_basis": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 569,
-      "recorded_at": "2026-12-28T20:06:49-05:00",
+      "decision_id": 570,
+      "recorded_at": "2026-12-29T11:42:30-05:00",
       "observed": false,
-      "reason": "Use the standing recovery assumption after Monday’s deload and for Tuesday planning. No new recovery or symptom report.",
       "for_date": "2026-12-29",
-      "preview": true
+      "preview": false,
+      "reason": "Assume ordinary recovery after Monday’s nine sets at 4 RIR. The schedule request supplies no new symptoms or recovery data."
     },
-    "reason": "W10 reduces three four-minute reps to two. Hold 6:35/mi and pause the December 16 and 25 pace credit. Review 6:30/mi at the next eligible normal session.",
-    "source": "../history/adjustments.md#2026-12-28--log-upper-a-deload-and-preview-tuesday-intervals"
+    "reason": "Switch Tuesday and Wednesday for this week. Omit both seated calf sets because Wednesday’s intervals follow this lift. Keep Sunday’s two seated sets without adding any work."
   },
   "next_session_adjustment_history": [
     {
@@ -6517,29 +6582,69 @@
       "reported_working_sets": 9,
       "skipped_slots": [],
       "skipped_working_sets": 0
+    },
+    {
+      "date": "2026-12-29",
+      "decision_id": 569,
+      "effective_session": "Short intervals — deload — preview",
+      "original_session": "Short intervals",
+      "prescription_id": "hybrid-2026-10-26-tue-intervals-569",
+      "preview": true,
+      "status": "superseded-unperformed",
+      "format": "2x4",
+      "work_minutes": 8,
+      "pace_seconds_per_mile": 395,
+      "rpe_cap": 8,
+      "recovery_seconds": 180,
+      "recovery_count": 1,
+      "warmup_seconds": 600,
+      "cooldown_seconds": 600,
+      "total_planned_seconds": 1860,
+      "workout_file": "runs/2026-12-29.workout",
+      "ordinary_progression_eligible": false,
+      "assessment_option": "B",
+      "recovery_basis": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 569,
+        "recorded_at": "2026-12-28T20:06:49-05:00",
+        "observed": false,
+        "reason": "Use the standing recovery assumption after Monday’s deload and for Tuesday planning. No new recovery or symptom report.",
+        "for_date": "2026-12-29",
+        "preview": true
+      },
+      "reason": "W10 reduces three four-minute reps to two. Hold 6:35/mi and pause the December 16 and 25 pace credit. Review 6:30/mi at the next eligible normal session.",
+      "source": "../history/adjustments.md#2026-12-28--log-upper-a-deload-and-preview-tuesday-intervals",
+      "superseded_on": "2026-12-29",
+      "superseded_by": "hybrid-2026-10-26-wed-intervals-570",
+      "supersession_decision_id": 570,
+      "supersession_reason": "Move Tuesday’s unperformed run to Wednesday at the same dose and pace by request."
     }
   ],
   "assessment_boundary_review": {
-    "decision_id": 569,
+    "decision_id": 570,
     "assessment_week": 10,
-    "reviewed_on": "2026-12-28",
-    "source": "../history/adjustments.md#2026-12-28--log-upper-a-deload-and-preview-tuesday-intervals",
+    "reviewed_on": "2026-12-29",
+    "source": "../history/adjustments.md#2026-12-29--swap-tuesday-and-wednesday",
     "status": "active",
     "option_selected": "B",
     "test_attempted": false,
     "test_planned": false,
-    "omit_wednesday_calves": false,
+    "omit_wednesday_calves": true,
     "counts_cleared": false,
     "ordinary_progression_paused": true,
     "current_recovery_basis": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 569,
-      "recorded_at": "2026-12-28T20:06:49-05:00",
+      "decision_id": 570,
+      "recorded_at": "2026-12-29T11:42:30-05:00",
       "observed": false,
-      "reason": "Use the standing recovery assumption after Monday’s deload and for Tuesday planning. No new recovery or symptom report."
+      "for_date": "2026-12-29",
+      "preview": false,
+      "reason": "Assume ordinary recovery after Monday’s nine sets at 4 RIR. The schedule request supplies no new symptoms or recovery data."
     },
-    "note": "January 2 falls 27 days after the December 6 longer run. The return restriction rules out the optional 5K. Keep the reduced lifting schedule including Wednesday calves. Use Option C if recovery deteriorates. Pause the short-run pair through W10 without creating a carried award. The longer run still requires a separate reduced return."
+    "note": "Option B remains active. The January 2 longer-run return rules out the 5K. The schedule swap alone removes WE5 before Wednesday intervals. Preserve the two qualifying short runs and pause ordinary progression. Use C if recovery deteriorates.",
+    "omission_reason": "run-spacing-after-swap"
   },
   "assessment_boundary_review_history": [
     {
@@ -6576,6 +6681,28 @@
         "source": "../history/injury-log.md#2026-11-30--good-recovery-and-normal-training",
         "reason": "Explicit good current recovery resolves the isolated November 29 tiredness and supports normal achieved-Stage-D Upper A. No site-specific symptom clearance or numeric metrics are supplied."
       }
+    },
+    {
+      "decision_id": 569,
+      "assessment_week": 10,
+      "reviewed_on": "2026-12-28",
+      "source": "../history/adjustments.md#2026-12-28--log-upper-a-deload-and-preview-tuesday-intervals",
+      "status": "active",
+      "option_selected": "B",
+      "test_attempted": false,
+      "test_planned": false,
+      "omit_wednesday_calves": false,
+      "counts_cleared": false,
+      "ordinary_progression_paused": true,
+      "current_recovery_basis": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 569,
+        "recorded_at": "2026-12-28T20:06:49-05:00",
+        "observed": false,
+        "reason": "Use the standing recovery assumption after Monday’s deload and for Tuesday planning. No new recovery or symptom report."
+      },
+      "note": "January 2 falls 27 days after the December 6 longer run. The return restriction rules out the optional 5K. Keep the reduced lifting schedule including Wednesday calves. Use Option C if recovery deteriorates. Pause the short-run pair through W10 without creating a carried award. The longer run still requires a separate reduced return."
     }
   ]
 }

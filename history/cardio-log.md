@@ -746,3 +746,9 @@ Session `hybrid-2026-10-26-w9-sat-2026-12-26-bike` followed [delts/arms B](lifti
 [Decision #569](adjustments.md#2026-12-28--log-upper-a-deload-and-preview-tuesday-intervals) · `hybrid-2026-10-26-tue-intervals-569` · December 29 outdoor run · [Watch workout](../runs/2026-12-29.workout).
 
 Run 10 minutes easy, then **2 × 4 minutes at 6:35/mi** with 3 minutes of easy jogging or walking between reps. Finish with 10 minutes of easy jogging or walking. Total 31 minutes plus up to 5 optional warmup minutes. Slow as needed to keep final RPE ≤8. Work alerts span 6:30–6:40/mi. Skip hard running if under-recovered. No run or shoe mileage logged.
+
+## 2026-12-29 — move W10 short intervals to Wednesday
+
+[Decision #570](adjustments.md#2026-12-29--swap-tuesday-and-wednesday) moves the [December 29 preview](#2026-12-28--preview-w10-tuesday-intervals) to **Wednesday, December 30**. Use [Wednesday’s Watch workout](../runs/2026-12-30.workout) for `hybrid-2026-10-26-wed-intervals-570`.
+
+Run 10 minutes easy, **2 × 4 minutes at 6:35/mi** with one 3-minute easy jog or walk between reps, then 10 easy minutes jogging or walking. Total 31 minutes plus up to 5 optional warmup minutes. Work alerts span 6:30–6:40/mi. Slow as needed to finish at RPE ≤8. Skip hard running if under-recovered. No run, bike or shoe mileage recorded by this swap.

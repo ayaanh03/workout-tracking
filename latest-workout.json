@@ -1,56 +1,153 @@
 {
-  "generatedAt": "2026-12-28T20:06:49-05:00",
+  "generatedAt": "2026-12-29T11:42:30-05:00",
   "blockId": "hybrid-2026-10-26",
-  "prescriptionId": "hybrid-2026-10-26-tue-intervals-569",
+  "prescriptionId": "hybrid-2026-10-26-tue-delts-arms-a-570",
   "date": "2026-12-29",
   "day": "Tue",
   "week": "W10",
   "phase": "Hybrid v11 — Stage D / W10 deload",
-  "preview": true,
-  "sessionName": "Short intervals — deload — preview",
+  "preview": false,
+  "sessionName": "Delts/arms A + bike — deload, moved from Wednesday",
   "why": [
-    "You completed all nine Monday sets at 4 RIR. Assuming normal recovery, Tuesday is the short run in your scheduled deload.",
-    "The last two full sessions support 6:30/mi when normal training resumes. For W10 keep 6:35/mi and drop the third rep."
+    "You swapped Tuesday and Wednesday. Assuming normal recovery after Monday’s nine sets, do delts and arms today, then cycle.",
+    "Skip both seated calf sets before tomorrow’s intervals. Sunday’s two sets stay scheduled. Upper B stays on Thursday."
   ],
-  "intro": [],
-  "lift": null,
-  "cardio": {
-    "workout": "2 × 4 min at 6:35/mi. Jog or walk easily for 3 min between the two reps. Total time 31 min before any extra warmup.",
-    "warmup": "10 min easy running. Add up to 5 min if needed.",
-    "cooldown": "10 min easy jogging or walking.",
-    "targets": {
-      "pace": "6:35/mi. Watch alerts at 6:30–6:40/mi during work only.",
-      "rpe": "Finish at RPE 8/10 or below. Slow down as needed."
-    },
-    "flags": [
-      "If you wake up under-recovered, skip the hard intervals."
+  "intro": [
+    "Five sets at about 4 RIR. Rest 2 minutes between sets. Adjust the load down if needed."
+  ],
+  "lift": {
+    "table": [
+      {
+        "slotId": "WE1",
+        "exercise": "DB lateral raise",
+        "load": "35 lb",
+        "setsReps": "2×19/16",
+        "repTargets": [
+          19,
+          16
+        ],
+        "rir": "4",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "WE2",
+        "exercise": "Unilateral machine preacher curl",
+        "load": "75 lb",
+        "setsReps": "1×11 per arm",
+        "repTargets": [
+          11
+        ],
+        "rir": "4",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "WE3",
+        "exercise": "Reverse pec deck",
+        "load": "145 lb",
+        "setsReps": "1×19",
+        "repTargets": [
+          19
+        ],
+        "rir": "4",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "WE4",
+        "exercise": "Rope cable hammer curl",
+        "load": "57.5 lb",
+        "setsReps": "1×14",
+        "repTargets": [
+          14
+        ],
+        "rir": "4",
+        "rest": "2 min"
+      }
     ],
-    "workoutFile": "runs/2026-12-29.workout"
+    "lastWeek": {
+      "label": "Delts/arms A · Dec 22, reverse pec deck from Dec 15",
+      "table": [
+        {
+          "slotId": "WE1",
+          "exercise": "DB lateral raise",
+          "load": "35 lb",
+          "reps": "20/17/16/15",
+          "rir": "3/3/2/2"
+        },
+        {
+          "slotId": "WE2",
+          "exercise": "Unilateral machine preacher curl",
+          "load": "75 lb",
+          "reps": "10/10",
+          "rir": "5/5"
+        },
+        {
+          "slotId": "WE3",
+          "exercise": "Reverse pec deck",
+          "load": "145 lb",
+          "reps": "20/20",
+          "rir": "3/2"
+        },
+        {
+          "slotId": "WE4",
+          "exercise": "Rope cable hammer curl",
+          "load": "62.5 lb",
+          "reps": "10/10",
+          "rir": "3/3"
+        }
+      ]
+    }
+  },
+  "cardio": {
+    "workout": "After lifting, cycle easily for 15 minutes. Seat +4, handle +3, height 11.",
+    "targets": {
+      "rpe": "Aim for 3/10. Stay conversational within 2–4/10."
+    },
+    "warmup": "",
+    "cooldown": "",
+    "workoutFile": null
   },
   "adaptation": [
     {
+      "exercise": "DB lateral raise",
+      "previous": "Dec 22 · 35 lb × 20/17/16/15 at 3/3/2/2 RIR.",
+      "decision": "Keep 35 lb for two sets",
+      "reason": "Take one rep off each of the first two December 22 sets to leave about four in reserve."
+    },
+    {
+      "exercise": "Unilateral machine preacher curl",
+      "previous": "Dec 22 · 75 lb × 10/10 at 5/5 RIR.",
+      "decision": "Keep 75 lb for one set per arm",
+      "reason": "Ten reps left five in reserve. Aim for 11 on the weaker arm and match it. Save the increase for normal training."
+    },
+    {
+      "exercise": "Reverse pec deck",
+      "previous": "Dec 15 · 145 lb × 20/20 at 3/2 RIR.",
+      "decision": "Keep 145 lb if available",
+      "reason": "The machine was unavailable December 22. Use one fewer rep than the first December 15 set. Defer the increase."
+    },
+    {
+      "exercise": "Rope cable hammer curl",
+      "previous": "Dec 22 · 62.5 lb × 10/10 at 3/3 RIR.",
+      "decision": "Reduce to 57.5 lb",
+      "reason": "At 62.5 lb, ten reps left three in reserve. On December 15, 57.5 lb × 15 left three. Use 14 for about four in reserve."
+    },
+    {
+      "exercise": "Seated calf raise",
+      "previous": "Dec 27 · Sunday seated raises were a separate slot. Two sets were planned for this lift.",
+      "decision": "Omit today",
+      "reason": "Your schedule keeps calf work off the day before intervals. Sunday’s two seated sets stay on the plan."
+    },
+    {
+      "exercise": "Bike",
+      "previous": "Dec 22 · 10 min in Zone 2. Dec 26 · 25 min in Zone 2.",
+      "decision": "15 min easy after lifting",
+      "reason": "The W10 limit is 15 minutes. Keep the bike with the moved lift."
+    },
+    {
       "exercise": "Short intervals",
-      "previous": "Dec 25 · 3 × 4 min on the treadmill at 9.1 mph and 1% incline, RPE 8/8/8.",
-      "decision": "Reduce from 12 to 8 work minutes",
-      "reason": "W10 cuts one rep and one recovery. Keep the 3-minute break between reps."
-    },
-    {
-      "exercise": "Pace",
-      "previous": "Dec 16 and 25 · Both full sessions met the 6:35/mi target with a final RPE of 8.",
-      "decision": "Hold 6:35/mi",
-      "reason": "W10 pauses progression. The two qualifying runs support 6:30/mi for the next eligible normal 3 × 4."
-    },
-    {
-      "exercise": "Upper A",
-      "previous": "Dec 28 · All 9 reduced sets matched at 4 RIR.",
-      "decision": "Retain normal loads and earned increases",
-      "reason": "Deload sets earn no new progression. Keep the 160 lb incline target and the curl increase for normal training."
-    },
-    {
-      "exercise": "Longer run",
-      "previous": "Dec 6 · Last completed longer intervals. Dec 25 included only the short block.",
-      "decision": "No 5K this week",
-      "reason": "Saturday falls 27 days after the last longer run. Review a reduced 2 × 6 return separately. This week’s estimated upper distance is 9.38 mi, below the 15 mi cap."
+      "previous": "Dec 25 · 3 × 4 min at 9.1 mph on a 1% incline, RPE 8/8/8.",
+      "decision": "Move to Wednesday",
+      "reason": "Keep the deload run at 2 × 4 min at 6:35/mi with 3 min easy between reps. Progression stays paused."
     }
   ],
   "currentLoads": [
@@ -143,7 +240,7 @@
       "exercise": "Seated calf raise",
       "load": "Calibrate",
       "lastVerified": null,
-      "note": "First seated Wednesday session pending. Calibrate independently for 2 × 10–15 at about 4 RIR in W10."
+      "note": "No seated exposure in this slot yet. Calibrate independently at the next eligible session. Omit both seated calf sets because Wednesday’s intervals follow this lift. Keep Sunday’s two seated sets without adding any work."
     },
     {
       "slotId": "T1",

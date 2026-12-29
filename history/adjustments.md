@@ -2476,3 +2476,22 @@ Use [Option B](../program/assessments.md#options) if recovered. January 2 is 27 
 
 - [December 16](cardio-log.md#2026-12-16--hybrid-v11-w8-wednesday-intervals-moved-from-tuesday) and [December 25](cardio-log.md#2026-12-25--hybrid-v11-w9-friday-treadmill-intervals) both met the regular 3 × 4 target with final RPE 8. [Pause progression](../program/run-credit.md#assessment-counters-and-carried-award) at two hits. Reassess 6:30/mi for the next eligible normal 3 × 4. Keep the evidence unused and create no separate carried award.
 - Saturday falls 27 days after the [December 6 longer run](cardio-log.md#2026-12-06--hybrid-v11-w6-sunday-return-run). The [return rule](../program/run-return.md#missed-work-illness-and-return) rules out a 5K. Keep Wednesday calves. Review Saturday’s 2 × 6 at 7:10/mi or slower separately. The [weekly mileage check](../program/endurance.md#running-mileage-ceiling) gives 8.18 miles estimated and 9.38 upper including optional warmup time, below 15 miles.
+
+## 2026-12-29 — swap Tuesday and Wednesday
+
+570. By request, swap [delts/arms A and bike](../program/wednesday.md) with the [short run](#2026-12-28--log-upper-a-deload-and-preview-tuesday-intervals) this week only. [Assume ordinary recovery](../program/readiness.md) after [Monday’s nine sets at 4 RIR](lifting-log.md#2026-12-28--hybrid-v11-w10-monday-upper-a-deload). Upper B stays on Thursday. Neither moved session has been logged.
+
+**Tuesday, December 29 · `hybrid-2026-10-26-tue-delts-arms-a-570`**. Five [deload sets](../program/ramp-and-return.md#reduced-lifting--w10-or-option-c) at about 4 RIR, resting 2 minutes between sets. Adjust down if needed. Use [December 22](lifting-log.md#2026-12-22--hybrid-v11-w9-tuesday-deltsarms-a-moved-from-wednesday) and [December 15](lifting-log.md#2026-12-15--hybrid-v11-w8-tuesday-deltsarms-a-moved-from-wednesday) results. Keep normal loads and earned increases separate from [reduced work](../program/lift-progression.md#ordinary-progression).
+
+| Exercise | Load | Reps | Basis |
+|---|---|---|---|
+| DB lateral raise | 35 lb | 19 / 16 | First two sets were 20/17 at 3 RIR. Take one rep off each |
+| Unilateral machine preacher curl | 75 lb | 11 per arm | 10/10 at 5 RIR. Match the weaker arm and defer the earned increase |
+| Reverse pec deck | 145 lb | 19 | Unavailable December 22. December 15 gave 20/20 at 3/2 RIR. Save the increase for normal work |
+| Rope cable hammer curl | 57.5 lb | 14 | 62.5 × 10 at 3 RIR was at the rep floor. December 15 gave 57.5 × 15 at 3 RIR |
+
+[Run spacing](../program/schedule.md#constraints-that-affect-selection) removes the two WE5 seated calf sets before Wednesday’s intervals. W10 goes from 38 to 36 planned lifting sets. Keep two seated calf sets on Sunday. No makeup sets. WE5 remains uncalibrated.
+
+After lifting, [cycle for 15 easy minutes](../program/endurance.md#cycling) at RPE 3 (2–4 acceptable). Seat +4, handle +3, height 11. The [December 22 ride](cardio-log.md#2026-12-22--hybrid-v11-w9-tuesday-bike-moved-from-wednesday) was 10 minutes in Zone 2. W10 caps this ride at 15 minutes.
+
+**[Wednesday, December 30 preview](cardio-log.md#2026-12-29--move-w10-short-intervals-to-wednesday) · `hybrid-2026-10-26-wed-intervals-570`**. Keep [Option B](../program/assessments.md#options) five days after the [December 25 short run](cardio-log.md#2026-12-25--hybrid-v11-w9-friday-treadmill-intervals). Run 10 minutes easy, 2 × 4 minutes at 6:35/mi with 3 minutes easy between, then 10 minutes easy. Final RPE ≤8. Progression stays paused. Saturday’s conditional longer return stays in place. Projected weekly mileage stays at 8.18 miles, up to 9.38 of 15.
