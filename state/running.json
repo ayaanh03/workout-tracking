@@ -25999,5 +25999,71 @@
       "confirmed_running_miles": 0,
       "confirmed_running_work_minutes": 0
     }
-  ]
+  ],
+  "winter_maintenance": {
+    "schedule_override_id": "2027-01-05-winter-cardio-maintenance",
+    "decision_id": 571,
+    "source": "../history/adjustments.md#2026-12-29--schedule-winter-cardio-maintenance",
+    "rule": "../program/winter-cardio.md",
+    "goal": "Maintain aerobic capacity. Accept some loss of running pace and 5K endurance.",
+    "ordinary_progression_eligible": false,
+    "automatic_pace_or_volume_increases": false,
+    "run": {
+      "reps": 3,
+      "minutes_per_rep": 4,
+      "pace_seconds_per_mile": 395,
+      "target_rpe": [
+        7,
+        8
+      ],
+      "rpe_cap": 8,
+      "recovery_seconds": 180,
+      "recovery_between_reps_only": true,
+      "warmup_seconds": 600,
+      "cooldown_seconds": 600,
+      "treadmill": {
+        "starting_speed_mph": 9.1,
+        "incline_percent": 1
+      },
+      "work_pace_alert_seconds_per_mile": [
+        390,
+        400
+      ]
+    },
+    "bike": {
+      "minutes_per_ride": 20,
+      "zone": 2,
+      "rpe_target": 3,
+      "after_lifting": true
+    },
+    "saturday": {
+      "rest": true,
+      "count_as_missed": false,
+      "makeup": false,
+      "review_actual_gap_before_return": true
+    },
+    "normal_pace_reference": {
+      "review_decision_id": 566,
+      "source_session_ids": [
+        "hybrid-2026-10-26-w8-wed-2026-12-16",
+        "hybrid-2026-10-26-w9-fri-2026-12-25"
+      ],
+      "candidate_pace_seconds_per_mile": 390,
+      "action": "Preserve the evidence for reassessment. No use or new award during maintenance. Honor any intervening reset."
+    },
+    "review": {
+      "dates": [
+        "2027-01-26",
+        "2027-02-23",
+        "2027-03-23",
+        "2027-03-31"
+      ],
+      "required_declines_per_modality": 2,
+      "first_change_bike_minutes_per_ride": 25,
+      "follow_up_days": 14,
+      "second_change_run_reps": 4,
+      "follow_up_due": null,
+      "history": []
+    }
+  }
 }

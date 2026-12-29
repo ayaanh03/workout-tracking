@@ -46,7 +46,7 @@ Wednesday/Friday cardio says bike **after lifting**; `workoutFile` is null. Runs
 
 Statuses: `done` only for reported completion; `today` for unresolved current-day work; `upcoming` for future work; `skipped`, `rest` or `unreported` for supported past outcomes. October 25 is the athlete-authorized opening leg session, replacing the former rest plan. Logging generates the next workout under the standing directive; label future work as a preview rather than calling it today. Calendar rollover alone does not advance stages or clear restrictions.
 
-The athlete's standing post-log request authorizes future previews without asking again. Both caches may show the next workout's date/week with `preview: true`, a visible preview label, and actual generation time. All future days remain `upcoming`. Persist the exact prescription in the dated decision ledger; leave live calendar/activation and completed actuals unchanged. Apply earned prospective progression normally, with its sources and assumed/observed recovery basis recorded. A later current-day request or changed recovery updates the preview normally.
+The athlete's standing post-log request authorizes future previews without asking again. Both caches may show the next workout's date/week with `preview: true`, a visible preview label, and actual generation time. Future workouts remain `upcoming`. For [winter Saturdays](../program/winter-cardio.md), use `status: "rest"` and `session: "Full rest"` even in previews. Omit the run prescription, export and mileage. Keep completed actuals and live dates unchanged, and record the exact prescription, recovery basis and any permitted progression in the dated ledger.
 
 ## Lifting history cache
 

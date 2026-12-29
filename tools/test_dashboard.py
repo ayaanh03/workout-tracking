@@ -79,7 +79,7 @@ class DashboardTests(unittest.TestCase):
         cls.browser.close()
         cls.pw.stop()
 
-    def page(self, data=None, missing_history=False, mobile=True):
+    def page(self, data=None, missing_history=False, mobile=True, week=None):
         page = self.browser.new_page(viewport={'width': 390 if mobile else 1100, 'height': 844})
         page.set_default_timeout(5000)
         self.addCleanup(page.close)
@@ -90,6 +90,8 @@ class DashboardTests(unittest.TestCase):
             name = urlparse(request.request.url).path.lstrip('/')
             if data is not None and name == 'latest-workout.json':
                 request.fulfill(json=data)
+            elif week is not None and name == 'week-ahead.json':
+                request.fulfill(json=week)
             elif name == 'lifting-history.json' and missing_history:
                 request.fulfill(status=404, body='missing')
             elif data is not None and name == 'lifting-history.json':
@@ -133,6 +135,32 @@ class DashboardTests(unittest.TestCase):
         for selector in ['.history', '.load-reference']:
             self.assertTrue(page.evaluate('(s)=>!!(document.querySelector(s).compareDocumentPosition(document.querySelector(".week")) & Node.DOCUMENT_POSITION_FOLLOWING)', selector))
         self.assertTrue(page.evaluate('document.documentElement.scrollWidth <= innerWidth'))
+
+    def test_winter_run_preview_and_saturday_rest(self):
+        data = brief()
+        data.update(date='2027-01-05', day='Tue', week='Winter 1', preview=True,
+                    generatedAt='2027-01-04T17:00:00-05:00', sessionName='Intervals — preview',
+                    lift=None, cardio={'workout': '3 × 4 min at 6:35/mi, 3 min easy between reps.',
+                                       'warmup': '10 min easy', 'cooldown': '10 min easy',
+                                       'targets': {'rpe': '7–8'}, 'workoutFile': 'runs/2027-01-05.workout'})
+        bike = '20 min Zone 2 bike after lifting'
+        days = [('Mon', 'Upper A', 'done', ''), ('Tue', 'Intervals', 'upcoming', '38 min'),
+                ('Wed', 'Delts/arms A', 'upcoming', bike), ('Thu', 'Upper B', 'upcoming', ''),
+                ('Fri', 'Delts/arms B', 'upcoming', bike), ('Sat', 'Full rest', 'rest', ''),
+                ('Sun', 'Legs', 'upcoming', '')]
+        week = {'week': data['week'], 'generatedAt': data['generatedAt'], 'preview': True,
+                'days': [dict(day=day, date=f'2027-01-{i:02}', session=name, status=status, note=note)
+                         for i, (day, name, status, note) in enumerate(days, 4)]}
+        for mobile in (True, False):
+            with self.subTest(mobile=mobile):
+                page = self.page(data, mobile=mobile, week=week)
+                self.assertIn('Tue 2027-01-05 — Intervals — preview', page.inner_text('h1'))
+                self.assertIn('3 × 4 min at 6:35/mi', page.inner_text('body'))
+                self.assertEqual(page.locator('a[download]').get_attribute('href'), 'runs/2027-01-05.workout')
+                self.assertEqual(page.locator('.week tr.rest td').all_inner_texts(), ['Sat 01-09', 'Full rest', ''])
+                self.assertEqual(page.locator('.week tr', has_text=bike).locator('.day').all_inner_texts(),
+                                 ['Wed 01-06', 'Fri 01-08'])
+                self.assertTrue(page.evaluate('document.documentElement.scrollWidth <= innerWidth'))
 
     def test_treadmill_checkpoint_and_watch_link(self):
         data = brief()

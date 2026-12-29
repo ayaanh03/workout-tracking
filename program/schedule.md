@@ -12,7 +12,9 @@ Block `hybrid-2026-10-26`; program `hybrid-2026-10-26-v11` (11.0). Activated Oct
 | Saturday | [Longer intervals](endurance.md) |
 | Sunday | [Legs, abs, calves](sunday.md) |
 
-**Standing schedule from November 9, 2026 (#482):** Friday is delts/arms B plus bike; Saturday is the longer run, beginning November 13–14. Apply this preference to all future weeks and carry it into future blocks unless the athlete changes it.
+**[Winter override #571](winter-cardio.md) · January 5–March 31, 2027.** Keep lifting unchanged. One Tuesday run, easy rides after Wednesday and Friday lifting, Saturday full rest. Review before reintroducing longer runs.
+
+**Standing schedule from November 9, 2026 (#482).** Friday is delts/arms B plus bike. Saturday is normally the longer run. Carry this preference into future blocks subject to dated overrides.
 
 Apply explicit dated `schedule_overrides` in [block state](../state/block.json) before the standing weekly schedule. One-time overrides preserve the recurring template; automatic next-workout generation follows the resulting dates. Keep legacy identities for continuity: Friday lifting uses S1–S6 and `program/saturday.md`; its bike uses `cycling.saturday`; Saturday running uses the `friday` run-state key. These identifiers do not choose the calendar day or reset actuals, progression or credit.
 

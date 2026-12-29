@@ -1,5 +1,7 @@
 # Run progression
 
+Apply the normal build rules below outside [winter maintenance](winter-cardio.md). January 5–March 31, 2027 pauses ordinary classification and advancement on both tracks, including the unused 6:30/mi candidate.
+
 Read with [endurance](endurance.md), [assessments](assessments.md) and [credit/reset rules](run-credit.md). Keep Tuesday and Saturday independent in [running state](../state/running.json): normal target/dose, latest actuals/classification, hit/miss counts, pace-step evidence, last successful normal dose, recovery/return and carried award. Temporary work never overwrites normal dose.
 
 **Athlete directive, November 3, 2026 (#467):** adjust pace promptly when completed work shows the target is too slow; use smaller, evidence-based steps as headroom disappears. This replaces the W1/W2 speed lock, W3/W6 pace eligibility waits and automatic minutes-first priority. These step sizes are programming choices, not physiological thresholds.

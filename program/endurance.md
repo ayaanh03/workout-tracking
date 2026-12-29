@@ -1,5 +1,7 @@
 # Endurance prescriptions
 
+For January 5–March 31, 2027, use [winter maintenance](winter-cardio.md) for run and bike doses. Keep the safety, spacing and weekly mileage limits below.
+
 Use current targets in [running state](../state/running.json); these are initial values. Apply [run progression](run-progression.md), [assessment](assessments.md), injury and recovery limits before the calendar ceiling.
 
 | Run | Initial target | Final-rep RPE cap | Recovery between reps only |

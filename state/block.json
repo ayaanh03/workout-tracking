@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 570,
+  "last_adjustment_id": 571,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -4618,6 +4618,44 @@
       "selection_rule": "Move the deload lift and bike to Tuesday and keep the same short run on Wednesday. Resume Upper B on Thursday.",
       "compatibility_review": "Omit both seated calf sets because Wednesday’s intervals follow this lift. Keep Sunday’s two seated sets without adding any work.",
       "source": "../history/adjustments.md#2026-12-29--swap-tuesday-and-wednesday"
+    },
+    {
+      "id": "2027-01-05-winter-cardio-maintenance",
+      "type": "cardio-only",
+      "status": "scheduled",
+      "decision_id": 571,
+      "requested_on": "2026-12-29",
+      "recorded_at": "2026-12-29T14:31:16-05:00",
+      "range_start": "2027-01-05",
+      "range_end": "2027-03-31",
+      "persists_across_blocks": true,
+      "source": "../history/adjustments.md#2026-12-29--schedule-winter-cardio-maintenance",
+      "rule": "../program/winter-cardio.md",
+      "running_state_key": "winter_maintenance",
+      "selection_rule": "Use the scheduled local date, including for previews. Apply later explicit moves first. Replace only cardio from #482. Preserve the lifting plan and all stricter limits. Review before resuming build training.",
+      "days": [
+        {
+          "day": "Tuesday",
+          "session": "Maintenance intervals",
+          "running_track": "tuesday"
+        },
+        {
+          "day": "Wednesday",
+          "cycling_track": "wednesday",
+          "after_lifting": true
+        },
+        {
+          "day": "Friday",
+          "cycling_track": "saturday",
+          "after_lifting": true
+        },
+        {
+          "day": "Saturday",
+          "session": "Full rest",
+          "status": "rest",
+          "paused_running_track": "friday"
+        }
+      ]
     }
   ],
   "manageable_week_history": [
