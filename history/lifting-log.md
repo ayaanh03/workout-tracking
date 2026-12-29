@@ -903,3 +903,20 @@ Session `hybrid-2026-10-26-w9-sun-2026-12-27` · [prescription #567](adjustments
 | L6 | 45-degree back extension | 44 | 44 | 12 / 12 | 5 / 5 |
 
 The athlete confirmed all four sets were seated despite the old label on the logging form. [Decision #568](adjustments.md#2026-12-27--log-legs-switch-to-seated-calves-and-preview-w10) applies the change to both weekly slots starting today.
+
+## 2026-12-28 — Hybrid v11 W10 Monday Upper A deload
+
+Session `hybrid-2026-10-26-w10-mon-2026-12-28` · [prescription #568](adjustments.md#2026-12-27--log-legs-switch-to-seated-calves-and-preview-w10) · Stage D, scheduled reduction. All 9 sets matched the prescribed load, reps and 4 RIR.
+
+| Slot | Exercise | Load | Reps | RIR |
+|---|---|---|---|---|
+| M1a | Incline barbell bench, top set | 150 lb | 5 | 4 |
+| M1b | Incline barbell bench, back-off | 140 lb | 6 | 4 |
+| M2 | Incline DB curl | 30 lb | 10 | 4 |
+| M3 | DB lateral raise | 35 lb | 13 / 13 | 4 / 4 |
+| M4 | Cable pushdown | 30 lb | 14 | 4 |
+| M5 | Lat pulldown | 160 lb | 10 | 4 |
+| M6 | Decline crunch | BW | 14 | 4 |
+| M7 | Chest-supported row | 90 lb | 8 | 4 |
+
+[Decision #569](adjustments.md#2026-12-28--log-upper-a-deload-and-preview-tuesday-intervals) preserves the normal training loads and earned increases. No progression or plateau credit for reduced work.

@@ -6,10 +6,10 @@
   "start_date": "2026-10-25",
   "end_date": "2027-01-03",
   "timezone": "America/New_York",
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "activation_status": "active",
-  "calendar_week": "W9",
-  "calendar_phase": "Build",
+  "calendar_week": "W10",
+  "calendar_phase": "Reduce",
   "lifting_stage": "D",
   "last_tolerated_stage": "C",
   "latest_manageable_week": {
@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 568,
+  "last_adjustment_id": 569,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -84,6 +84,16 @@
       "test_planned": false,
       "omit_wednesday_calves": false,
       "reason": "Longer-run return still applies. January 2 is 27 days after December 6. No 5K. Use C if recovery is inadequate."
+    },
+    "W10": {
+      "as_of": "2026-12-28",
+      "decision_id": 569,
+      "source": "../history/adjustments.md#2026-12-28--log-upper-a-deload-and-preview-tuesday-intervals",
+      "option": "B",
+      "status": "active",
+      "test_planned": false,
+      "omit_wednesday_calves": false,
+      "reason": "The longer-run return rules out a 5K. Use the recovered deload schedule with assumed ordinary recovery."
     }
   },
   "completion": {
@@ -2400,6 +2410,39 @@
         }
       ],
       "review_note": "All four calf sets were seated. The athlete replaced leg-press calf raises on both days starting today. Hack squat and leg extension each exceeded the planned load by 5 lb. Leg curls and back extensions earned increases for eligible normal work after W10."
+    },
+    "2026-12-28": {
+      "calendar_week": "W10",
+      "session": "Upper A — deload",
+      "session_id": "hybrid-2026-10-26-w10-mon-2026-12-28",
+      "stage": "D",
+      "dose_kind": "reduced",
+      "prescription_id": "hybrid-2026-10-26-mon-upper-a-reduced-568",
+      "prescription_decision_id": 568,
+      "decision_id": 569,
+      "reported_at": "2026-12-28T20:06:49-05:00",
+      "status": "completed",
+      "working_sets": 9,
+      "prescribed_working_sets": 9,
+      "reported_working_sets": 9,
+      "skipped_slots": [],
+      "skipped_working_sets": 0,
+      "unresolved_slots": [],
+      "actual_ref": "../history/lifting-log.md#2026-12-28--hybrid-v11-w10-monday-upper-a-deload",
+      "load_deviations": [],
+      "incline_single": false,
+      "progression_eligible": false,
+      "recovery_status": "ordinary-recovery-assumed",
+      "recovery_decision": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 569,
+        "recorded_at": "2026-12-28T20:06:49-05:00",
+        "observed": false,
+        "reason": "Use the standing recovery assumption after Monday’s deload and for Tuesday planning. No new recovery or symptom report."
+      },
+      "next_day_recovery": null,
+      "review_note": "All nine sets matched the prescribed load and reps with 4 RIR. No normal progression or plateau credit. Preserve the 160 lb top set and curl increase for eligible normal training."
     }
   },
   "planned_start_date": "2026-10-26",
@@ -2721,6 +2764,26 @@
       "planned_lifting_sets": 80,
       "skipped_sessions": 0,
       "closed_on": "2026-12-27"
+    },
+    "W10": {
+      "range_start": "2026-12-28",
+      "range_end": "2027-01-03",
+      "stage": "D",
+      "completion": "in-progress",
+      "completed_sessions": 1,
+      "known_lifting_sets": 9,
+      "planned_lifting_sets": 38,
+      "known_running_work_minutes": 0,
+      "confirmed_running_miles": 0,
+      "known_cycling_minutes": 0,
+      "known_cycling_seconds": 0,
+      "known_rowing_minutes": 0,
+      "known_rowing_seconds": 0,
+      "manageable": null,
+      "status": "partial-week",
+      "decision_id": 569,
+      "source": "../history/adjustments.md#2026-12-28--log-upper-a-deload-and-preview-tuesday-intervals",
+      "note": "Monday Upper A complete. Nine reduced sets at 4 RIR. Tuesday intervals are a preview. Keep the W10 reduction and longer-run return in place."
     }
   },
   "program_amendments": [
@@ -2852,14 +2915,14 @@
     "publish_next_workout": true,
     "default_recovery": "assumed-good-unless-reported-otherwise",
     "source": "../program/readiness.md",
-    "last_generated_date": "2026-12-28",
-    "last_generated_prescription_id": "hybrid-2026-10-26-mon-upper-a-reduced-568",
-    "last_generated_from_session_id": "hybrid-2026-10-26-w9-sun-2026-12-27",
+    "last_generated_date": "2026-12-29",
+    "last_generated_prescription_id": "hybrid-2026-10-26-tue-intervals-569",
+    "last_generated_from_session_id": "hybrid-2026-10-26-w10-mon-2026-12-28",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
     "last_generation_trigger": "automatic-next-workout-after-log",
-    "last_generation_decision_id": 568,
-    "last_review_decision_id": 568,
-    "last_review_reason": "Log 17 sets, replace both calf slots with seated raises and preview the scheduled Upper A deload.",
+    "last_generation_decision_id": 569,
+    "last_review_decision_id": 569,
+    "last_review_reason": "Log all nine Upper A sets at 4 RIR and preview the W10 Tuesday outdoor intervals.",
     "last_activation_date": "2026-12-25",
     "last_activation_decision_id": 565
   },
@@ -4658,30 +4721,37 @@
     "compatibility_review": "Friday delts/arms B has no direct leg/calf work before Saturday running, and its triceps are not the day before incline. Running remains separate from lifting/bike. Sunday legs and Monday/Thursday incline remain in place."
   },
   "next_session_adjustment": {
-    "date": "2026-12-28",
-    "decision_id": 568,
-    "status": "planned-next-session-not-performed",
-    "original_session": "Upper A",
-    "effective_session": "Upper A — deload — preview",
-    "prescription_id": "hybrid-2026-10-26-mon-upper-a-reduced-568",
-    "source": "../history/adjustments.md#2026-12-27--log-legs-switch-to-seated-calves-and-preview-w10",
+    "date": "2026-12-29",
+    "decision_id": 569,
+    "effective_session": "Short intervals — deload — preview",
+    "original_session": "Short intervals",
+    "prescription_id": "hybrid-2026-10-26-tue-intervals-569",
     "preview": true,
-    "stage": "D",
-    "calendar_week": "W10",
-    "dose_kind": "reduced",
-    "working_sets": 9,
-    "omitted_slots": [],
+    "status": "planned-next-session-not-performed",
+    "format": "2x4",
+    "work_minutes": 8,
+    "pace_seconds_per_mile": 395,
+    "rpe_cap": 8,
+    "recovery_seconds": 180,
+    "recovery_count": 1,
+    "warmup_seconds": 600,
+    "cooldown_seconds": 600,
+    "total_planned_seconds": 1860,
+    "workout_file": "runs/2026-12-29.workout",
+    "ordinary_progression_eligible": false,
+    "assessment_option": "B",
     "recovery_basis": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 568,
-      "recorded_at": "2026-12-27T17:07:29-05:00",
+      "decision_id": 569,
+      "recorded_at": "2026-12-28T20:06:49-05:00",
       "observed": false,
-      "reason": "Assume ordinary recovery after Sunday’s lift for review and W10 planning. No new recovery or symptom observations supplied.",
-      "for_date": "2026-12-28",
+      "reason": "Use the standing recovery assumption after Monday’s deload and for Tuesday planning. No new recovery or symptom report.",
+      "for_date": "2026-12-29",
       "preview": true
     },
-    "reason": "Scheduled W10 deload. Reduce Monday from 18 to 9 sets at about 4 RIR. Save normal progression for review after W10."
+    "reason": "W10 reduces three four-minute reps to two. Hold 6:35/mi and pause the December 16 and 25 pace credit. Review 6:30/mi at the next eligible normal session.",
+    "source": "../history/adjustments.md#2026-12-28--log-upper-a-deload-and-preview-tuesday-intervals"
   },
   "next_session_adjustment_history": [
     {
@@ -6415,30 +6485,61 @@
           "source": "../history/lifting-log.md#2026-12-27--hybrid-v11-w9-sunday-legs-bodyweight-abs--calves"
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "decision_id": 568,
+      "status": "completed",
+      "original_session": "Upper A",
+      "effective_session": "Upper A — deload — preview",
+      "prescription_id": "hybrid-2026-10-26-mon-upper-a-reduced-568",
+      "source": "../history/adjustments.md#2026-12-27--log-legs-switch-to-seated-calves-and-preview-w10",
+      "preview": false,
+      "stage": "D",
+      "calendar_week": "W10",
+      "dose_kind": "reduced",
+      "working_sets": 9,
+      "omitted_slots": [],
+      "recovery_basis": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 568,
+        "recorded_at": "2026-12-27T17:07:29-05:00",
+        "observed": false,
+        "reason": "Assume ordinary recovery after Sunday’s lift for review and W10 planning. No new recovery or symptom observations supplied.",
+        "for_date": "2026-12-28",
+        "preview": true
+      },
+      "reason": "Scheduled W10 deload. Reduce Monday from 18 to 9 sets at about 4 RIR. Save normal progression for review after W10.",
+      "completion_session_id": "hybrid-2026-10-26-w10-mon-2026-12-28",
+      "completion_decision_id": 569,
+      "actual_ref": "../history/lifting-log.md#2026-12-28--hybrid-v11-w10-monday-upper-a-deload",
+      "reported_working_sets": 9,
+      "skipped_slots": [],
+      "skipped_working_sets": 0
     }
   ],
   "assessment_boundary_review": {
-    "decision_id": 518,
-    "assessment_week": 5,
-    "reviewed_on": "2026-11-29",
-    "status": "outcomes-closed-current-readiness-resolved",
-    "source": "../history/adjustments.md#2026-11-29--skip-run-for-tiredness",
-    "counts_cleared": true,
-    "tuesday_carried_award": "cancelled",
+    "decision_id": 569,
+    "assessment_week": 10,
+    "reviewed_on": "2026-12-28",
+    "source": "../history/adjustments.md#2026-12-28--log-upper-a-deload-and-preview-tuesday-intervals",
+    "status": "active",
+    "option_selected": "B",
     "test_attempted": false,
-    "note": "Current recovery is good November 30. W5 skipped work and counters remain historical; the Tuesday carry remains permanently cancelled. No normal-dose validation or stage advancement follows from this update.",
-    "readiness_review_decision_id": 520,
+    "test_planned": false,
+    "omit_wednesday_calves": false,
+    "counts_cleared": false,
+    "ordinary_progression_paused": true,
     "current_recovery_basis": {
-      "status": "observed-good",
-      "decision_id": 520,
-      "reported_on": "2026-11-30",
-      "recorded_at": "2026-11-30T18:51:58-05:00",
-      "observed": true,
-      "observation_type": "athlete-self-report",
-      "report": "Today’s recovery is good. Generate the full program",
-      "source": "../history/injury-log.md#2026-11-30--good-recovery-and-normal-training",
-      "reason": "Explicit good current recovery resolves the isolated November 29 tiredness and supports normal achieved-Stage-D Upper A. No site-specific symptom clearance or numeric metrics are supplied."
-    }
+      "status": "assumed-good",
+      "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+      "decision_id": 569,
+      "recorded_at": "2026-12-28T20:06:49-05:00",
+      "observed": false,
+      "reason": "Use the standing recovery assumption after Monday’s deload and for Tuesday planning. No new recovery or symptom report."
+    },
+    "note": "January 2 falls 27 days after the December 6 longer run. The return restriction rules out the optional 5K. Keep the reduced lifting schedule including Wednesday calves. Use Option C if recovery deteriorates. Pause the short-run pair through W10 without creating a carried award. The longer run still requires a separate reduced return."
   },
   "assessment_boundary_review_history": [
     {
@@ -6452,6 +6553,29 @@
       "note": "The optional first-test opportunity in W5 does not select a test. Current Monday legs and the moved Tuesday Upper A require no test choice.",
       "reviewed_on": "2026-11-23",
       "source": "../history/adjustments.md#2026-11-23--one-week-schedule-change"
+    },
+    {
+      "decision_id": 518,
+      "assessment_week": 5,
+      "reviewed_on": "2026-11-29",
+      "status": "outcomes-closed-current-readiness-resolved",
+      "source": "../history/adjustments.md#2026-11-29--skip-run-for-tiredness",
+      "counts_cleared": true,
+      "tuesday_carried_award": "cancelled",
+      "test_attempted": false,
+      "note": "Current recovery is good November 30. W5 skipped work and counters remain historical; the Tuesday carry remains permanently cancelled. No normal-dose validation or stage advancement follows from this update.",
+      "readiness_review_decision_id": 520,
+      "current_recovery_basis": {
+        "status": "observed-good",
+        "decision_id": 520,
+        "reported_on": "2026-11-30",
+        "recorded_at": "2026-11-30T18:51:58-05:00",
+        "observed": true,
+        "observation_type": "athlete-self-report",
+        "report": "Today’s recovery is good. Generate the full program",
+        "source": "../history/injury-log.md#2026-11-30--good-recovery-and-normal-training",
+        "reason": "Explicit good current recovery resolves the isolated November 29 tiredness and supports normal achieved-Stage-D Upper A. No site-specific symptom clearance or numeric metrics are supplied."
+      }
     }
   ]
 }

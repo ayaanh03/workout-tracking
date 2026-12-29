@@ -740,3 +740,9 @@ Reported **around 5 miles**. The 38-minute sequence implies 4.24 mi at constant 
 ## 2026-12-26 — Hybrid v11 W9 Saturday bike moved from Thursday
 
 Session `hybrid-2026-10-26-w9-sat-2026-12-26-bike` followed [delts/arms B](lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday). The athlete completed the [prescribed 25 minutes](adjustments.md#2026-12-25--log-treadmill-intervals-and-preview-saturday) in Zone 2. RPE, watts and equipment settings used were unreported. [Decision #567](adjustments.md#2026-12-26--log-delts-and-arms-and-preview-sunday) brings W9 to 35 minutes of cycling.
+
+## 2026-12-28 — preview W10 Tuesday intervals
+
+[Decision #569](adjustments.md#2026-12-28--log-upper-a-deload-and-preview-tuesday-intervals) · `hybrid-2026-10-26-tue-intervals-569` · December 29 outdoor run · [Watch workout](../runs/2026-12-29.workout).
+
+Run 10 minutes easy, then **2 × 4 minutes at 6:35/mi** with 3 minutes of easy jogging or walking between reps. Finish with 10 minutes of easy jogging or walking. Total 31 minutes plus up to 5 optional warmup minutes. Slow as needed to keep final RPE ≤8. Work alerts span 6:30–6:40/mi. Skip hard running if under-recovered. No run or shoe mileage logged.
