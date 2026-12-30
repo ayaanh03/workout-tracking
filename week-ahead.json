@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T19:37:30-05:00",
+  "generatedAt": "2026-12-30T15:02:02-05:00",
   "blockId": "hybrid-2026-10-26",
-  "preview": true,
+  "preview": false,
   "week": "W10",
   "phase": "Hybrid v11 — Stage D / W10 deload",
   "rangeStart": "2026-12-28",
   "rangeEnd": "2027-01-03",
-  "summary": "W10 deload · 14 of 36 lifting sets and 15 minutes of cycling complete. Wednesday’s short intervals are next. Upper B stays on Thursday.",
+  "summary": "W10 deload · 14 of 36 lifting sets and 15 minutes of cycling complete. Upper B today, short intervals Thursday. Friday’s light session separates the runs. Saturday depends on recovery.",
   "days": [
     {
       "date": "2026-12-28",
@@ -27,18 +27,19 @@
     {
       "date": "2026-12-30",
       "day": "Wed",
-      "session": "Short intervals — deload, moved from Tuesday — preview",
-      "status": "upcoming",
-      "prescriptionId": "hybrid-2026-10-26-wed-intervals-570",
-      "workoutFile": "runs/2026-12-30.workout",
-      "note": "31 min. Run 10 min easy, then 2 × 4 min at 6:35/mi with 3 min easy between. Finish with 10 min easy. RPE ≤8."
+      "session": "Upper B — deload, moved from Thursday",
+      "status": "today",
+      "prescriptionId": "hybrid-2026-10-26-wed-upper-b-reduced-573",
+      "note": "10 sets at about 4 RIR. Two incline sets, two lateral sets and one of each remaining exercise. No bike or calf work."
     },
     {
       "date": "2026-12-31",
       "day": "Thu",
-      "session": "Upper B",
+      "session": "Short intervals — deload, moved from Wednesday — preview",
       "status": "upcoming",
-      "note": "10 sets at about 4 RIR, including two incline bench sets and one unweighted ab set."
+      "prescriptionId": "hybrid-2026-10-26-thu-intervals-573",
+      "workoutFile": "runs/2026-12-31.workout",
+      "note": "31 min. Run 10 min easy, then 2 × 4 min at 6:35/mi with 3 min easy between. Finish with 10 min easy. Cap effort at RPE 8."
     },
     {
       "date": "2027-01-01",
@@ -63,20 +64,20 @@
     }
   ],
   "runningMileageCheck": {
-    "decision_id": 570,
+    "decision_id": 573,
     "week": "W10",
     "range_start": "2026-12-28",
     "range_end": "2027-01-03",
-    "status": "prescribed-wednesday-and-conditional-saturday-below-limit",
-    "source": "history/cardio-log.md#2026-12-29--move-w10-short-intervals-to-wednesday",
+    "status": "prescribed-thursday-and-conditional-saturday-below-limit",
+    "source": "history/cardio-log.md#2026-12-30--move-w10-short-intervals-to-thursday",
     "estimated_complete_week_miles": 8.18372612512771,
     "upper_complete_week_miles": 9.375776070714512,
     "limit_miles": 15,
-    "assumptions": "Option B if recovered. No 5K with the longer-run return pending. Option C omits hard running if recovery is inadequate. Estimate all easy sections at 8:30/mi, including 10-minute warmups and cooldowns. The upper estimate adds five warmup minutes per run and budgets 6:30/mi Wednesday while respecting the 7:10/mi Saturday return limit. Recheck the full week at generation. W10 pauses progression.",
+    "assumptions": "Option B if recovered. No 5K with the longer-run return pending. Option C omits hard running if recovery is inadequate. Estimate all easy sections at 8:30/mi, including 10-minute warmups and cooldowns. The upper estimate adds five warmup minutes per run and budgets 6:30/mi Thursday while respecting the 7:10/mi Saturday return limit. Recheck the full week at generation. W10 pauses progression.",
     "tuesday": {
-      "date": "2026-12-30",
-      "scheduled_day": "Wednesday",
-      "prescription_id": "hybrid-2026-10-26-wed-intervals-570",
+      "date": "2026-12-31",
+      "scheduled_day": "Thursday",
+      "prescription_id": "hybrid-2026-10-26-thu-intervals-573",
       "status": "prescribed-preview",
       "format": "2x4",
       "work_minutes": 8,
@@ -85,15 +86,15 @@
       "recovery_seconds": 180,
       "recovery_count": 1,
       "ordinary_progression_eligible": false,
-      "source": "history/cardio-log.md#2026-12-29--move-w10-short-intervals-to-wednesday",
-      "workout_file": "runs/2026-12-30.workout",
+      "source": "history/cardio-log.md#2026-12-30--move-w10-short-intervals-to-thursday",
+      "workout_file": "runs/2026-12-31.workout",
       "warmup_seconds": 600,
       "optional_extra_warmup_seconds": 300,
       "cooldown_seconds": 600,
       "estimated_session_miles": 3.9210722263588984,
       "upper_session_miles": 4.524886877828054,
       "template_day": "Tuesday",
-      "decision_id": 570,
+      "decision_id": 573,
       "preview": true,
       "source_actual": "history/cardio-log.md#2026-12-25--hybrid-v11-w9-friday-treadmill-intervals",
       "source_session_id": "hybrid-2026-10-26-w9-fri-2026-12-25",
@@ -105,8 +106,8 @@
         390,
         400
       ],
-      "rescheduled_from": "2026-12-29",
-      "schedule_override_id": "2026-12-29-swap-tuesday-and-wednesday"
+      "rescheduled_from": "2026-12-30",
+      "schedule_override_id": "2026-12-30-swap-wednesday-and-thursday"
     },
     "saturday": {
       "date": "2027-01-02",
@@ -138,9 +139,9 @@
         "Validate the restored 3 × 6 and reported normal next-day recovery before subsequent longer intervals can count for progression."
       ]
     },
-    "decision_source": "history/adjustments.md#2026-12-29--swap-tuesday-and-wednesday",
+    "decision_source": "history/adjustments.md#2026-12-30--swap-wednesday-and-thursday",
     "confirmed_running_miles": 0,
     "confirmed_running_work_minutes": 0
   },
-  "normalScheduleResumes": "2026-12-31"
+  "normalScheduleResumes": "2027-01-01"
 }

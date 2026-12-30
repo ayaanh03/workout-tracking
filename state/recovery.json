@@ -2627,6 +2627,346 @@
         "scope": "Normal reference only. W10 uses two sets at about 4 RIR. Choose load to match that effort.",
         "load_increase_earned": false,
         "reference_load_lb": null
+      },
+      "T1": {
+        "stage": "D",
+        "sets": 3,
+        "rep_range": [
+          6,
+          8
+        ],
+        "target_rir_range": [
+          2,
+          3
+        ],
+        "minimum_rir": 2,
+        "rest_seconds_range": [
+          180,
+          180
+        ],
+        "minimum_increment_lb": 5,
+        "load_lb": 145,
+        "decision_id": 563,
+        "action": "hold-load-build-reps",
+        "status": "recommendation-for-next-matching-exposure",
+        "for_date": null,
+        "scheduled_day": "Thursday",
+        "template_day": "Thursday",
+        "source": "../history/lifting-log.md#2026-12-23--hybrid-v11-w9-wednesday-upper-b-moved-from-thursday",
+        "source_session_id": "hybrid-2026-10-26-w9-wed-2026-12-23",
+        "decision_source": "../history/adjustments.md#2026-12-23--log-upper-b-and-preview-thursday",
+        "reason": "Dec 23 · 145 lb × 8/8/6, RIR 3/3/2. Up four reps from 6/6/6. Hold 145 lb until 8/8/8 at 2–3 RIR before adding 5 lb.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "observed": false,
+          "decision_id": 563,
+          "recorded_at": "2026-12-23T17:54:15-05:00",
+          "reason": "Assume ordinary recovery after Upper B. No local symptoms or next-day recovery were reported."
+        },
+        "prescription_id": null,
+        "scope": "Normal Upper B reference only. Apply W10 reduced lifting first and review the next block separately."
+      },
+      "T2": {
+        "stage": "D",
+        "sets": 2,
+        "rep_range": [
+          8,
+          12
+        ],
+        "target_rir_range": [
+          3,
+          3
+        ],
+        "minimum_rir": 3,
+        "rest_seconds_range": [
+          120,
+          120
+        ],
+        "target_rir": 3,
+        "per_arm": true,
+        "near_failure_suspended": true,
+        "symptom_action": "Reduce or omit aggravating work if elbow symptoms recur.",
+        "load_lb": 75,
+        "decision_id": 563,
+        "action": "hold-load-build-reps",
+        "status": "recommendation-for-next-matching-exposure",
+        "for_date": null,
+        "scheduled_day": "Thursday",
+        "template_day": "Thursday",
+        "source": "../history/lifting-log.md#2026-12-23--hybrid-v11-w9-wednesday-upper-b-moved-from-thursday",
+        "source_session_id": "hybrid-2026-10-26-w9-wed-2026-12-23",
+        "decision_source": "../history/adjustments.md#2026-12-23--log-upper-b-and-preview-thursday",
+        "reason": "Dec 23 · 75 lb × 10/11 per arm at 3 RIR. The prescribed increase was not taken. Hold 75 lb and build back to 12/12 at ≥3 RIR. The delts/arms A deferral is separate.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "observed": false,
+          "decision_id": 563,
+          "recorded_at": "2026-12-23T17:54:15-05:00",
+          "reason": "Assume ordinary recovery after Upper B. No local symptoms or next-day recovery were reported."
+        },
+        "prescription_id": null,
+        "scope": "Normal Upper B reference only. Apply W10 reduced lifting first and review the next block separately."
+      },
+      "T3": {
+        "stage": "D",
+        "sets": 4,
+        "rep_range": [
+          12,
+          20
+        ],
+        "target_rir_range": [
+          1,
+          2
+        ],
+        "minimum_rir": 0,
+        "rest_seconds_range": [
+          120,
+          120
+        ],
+        "nonfinal_minimum_rir": 1,
+        "final_set_rir_range": [
+          0,
+          1
+        ],
+        "load_lb": 35,
+        "decision_id": 563,
+        "action": "hold-load-build-reps",
+        "status": "recommendation-for-next-matching-exposure",
+        "for_date": null,
+        "scheduled_day": "Thursday",
+        "template_day": "Thursday",
+        "source": "../history/lifting-log.md#2026-12-23--hybrid-v11-w9-wednesday-upper-b-moved-from-thursday",
+        "source_session_id": "hybrid-2026-10-26-w9-wed-2026-12-23",
+        "decision_source": "../history/adjustments.md#2026-12-23--log-upper-b-and-preview-thursday",
+        "reason": "Dec 23 · 35 lb × 15/16/18/17, RIR 2/2/2/0. Up from 58 to 66 reps with less reserve on the last set. Hold until four sets of 20 twice in Upper B.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "observed": false,
+          "decision_id": 563,
+          "recorded_at": "2026-12-23T17:54:15-05:00",
+          "reason": "Assume ordinary recovery after Upper B. No local symptoms or next-day recovery were reported."
+        },
+        "prescription_id": null,
+        "scope": "Normal Upper B reference only. Apply W10 reduced lifting first and review the next block separately."
+      },
+      "T4": {
+        "stage": "D",
+        "sets": 2,
+        "rep_range": [
+          6,
+          12
+        ],
+        "target_rir_range": [
+          2,
+          2
+        ],
+        "minimum_rir": 2,
+        "rest_seconds_range": [
+          120,
+          180
+        ],
+        "load_convention": "Added external load",
+        "added_load_lb": 10,
+        "load_lb": 10,
+        "decision_id": 563,
+        "action": "hold-load-build-reps",
+        "status": "recommendation-for-next-matching-exposure",
+        "for_date": null,
+        "scheduled_day": "Thursday",
+        "template_day": "Thursday",
+        "source": "../history/lifting-log.md#2026-12-23--hybrid-v11-w9-wednesday-upper-b-moved-from-thursday",
+        "source_session_id": "hybrid-2026-10-26-w9-wed-2026-12-23",
+        "decision_source": "../history/adjustments.md#2026-12-23--log-upper-b-and-preview-thursday",
+        "reason": "Dec 23 · BW + 10 lb × 12/10 at 2 RIR. Matched December 17. Keep 10 lb added until 12/12.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "observed": false,
+          "decision_id": 563,
+          "recorded_at": "2026-12-23T17:54:15-05:00",
+          "reason": "Assume ordinary recovery after Upper B. No local symptoms or next-day recovery were reported."
+        },
+        "prescription_id": null,
+        "scope": "Normal Upper B reference only. Apply W10 reduced lifting first and review the next block separately."
+      },
+      "T5": {
+        "stage": "D",
+        "sets": 3,
+        "rep_range": [
+          10,
+          15
+        ],
+        "target_rir_range": [
+          3,
+          3
+        ],
+        "minimum_rir": 3,
+        "rest_seconds": 120,
+        "nonfinal_minimum_rir": 3,
+        "final_set_rir_range": [
+          3,
+          3
+        ],
+        "near_failure_suspended": true,
+        "rir_by_set": [
+          "≥3",
+          "≥3",
+          "≥3"
+        ],
+        "directive_id": "2026-11-27-pushdown-rebuild-30lb",
+        "restriction_id": "triceps-pushdown-rebuild",
+        "load_increases_allowed": false,
+        "load_hold_id": "2026-11-30-pushdown-hold-30lb",
+        "progression": "Record performance, but do not award a load increase while the explicit 30 lb hold remains active.",
+        "load_lb": 30,
+        "decision_id": 563,
+        "action": "hold-30lb-per-athlete",
+        "status": "recommendation-for-next-matching-exposure",
+        "for_date": null,
+        "scheduled_day": "Thursday",
+        "template_day": "Thursday",
+        "source": "../history/lifting-log.md#2026-12-23--hybrid-v11-w9-wednesday-upper-b-moved-from-thursday",
+        "source_session_id": "hybrid-2026-10-26-w9-wed-2026-12-23",
+        "decision_source": "../history/adjustments.md#2026-12-23--log-upper-b-and-preview-thursday",
+        "reason": "Dec 23 · 30 lb × 15/15/15 at 3 RIR. Keep the 30 lb tendon rebuild hold with ≥3 RIR. No automatic increase or banked credit.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "observed": false,
+          "decision_id": 563,
+          "recorded_at": "2026-12-23T17:54:15-05:00",
+          "reason": "Assume ordinary recovery after Upper B. No local symptoms or next-day recovery were reported."
+        },
+        "prescription_id": null,
+        "scope": "Normal Upper B reference only. Apply W10 reduced lifting first and review the next block separately."
+      },
+      "T6": {
+        "stage": "D",
+        "sets": 2,
+        "rep_range": [
+          8,
+          12
+        ],
+        "target_rir_range": [
+          2,
+          2
+        ],
+        "minimum_rir": 2,
+        "rest_seconds_range": [
+          120,
+          180
+        ],
+        "load_lb": 145,
+        "decision_id": 563,
+        "action": "hold-load-build-reps",
+        "status": "recommendation-for-next-matching-exposure",
+        "for_date": null,
+        "scheduled_day": "Thursday",
+        "template_day": "Thursday",
+        "source": "../history/lifting-log.md#2026-12-23--hybrid-v11-w9-wednesday-upper-b-moved-from-thursday",
+        "source_session_id": "hybrid-2026-10-26-w9-wed-2026-12-23",
+        "decision_source": "../history/adjustments.md#2026-12-23--log-upper-b-and-preview-thursday",
+        "reason": "Dec 23 · 145 lb × 8/8 at 2 RIR. Both sets met the rep floor 5 lb above the prescription. Keep 145 lb and build to 12/12.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "observed": false,
+          "decision_id": 563,
+          "recorded_at": "2026-12-23T17:54:15-05:00",
+          "reason": "Assume ordinary recovery after Upper B. No local symptoms or next-day recovery were reported."
+        },
+        "prescription_id": null,
+        "scope": "Normal Upper B reference only. Apply W10 reduced lifting first and review the next block separately."
+      },
+      "T7": {
+        "stage": "D",
+        "sets": 2,
+        "rep_range": [
+          10,
+          15
+        ],
+        "target_rir_range": [
+          3,
+          3
+        ],
+        "minimum_rir": 3,
+        "rest_seconds_range": [
+          120,
+          120
+        ],
+        "target_rir": 3,
+        "maximum_sets": 2,
+        "external_load_lb": 0,
+        "load": "BW",
+        "decision_id": 563,
+        "action": "hold-bodyweight-under-local-limit",
+        "status": "recommendation-for-next-matching-exposure",
+        "for_date": null,
+        "scheduled_day": "Thursday",
+        "template_day": "Thursday",
+        "source": "../history/lifting-log.md#2026-12-23--hybrid-v11-w9-wednesday-upper-b-moved-from-thursday",
+        "source_session_id": "hybrid-2026-10-26-w9-wed-2026-12-23",
+        "decision_source": "../history/adjustments.md#2026-12-23--log-upper-b-and-preview-thursday",
+        "reason": "Dec 23 · BW × 15/15 at 3 RIR. Keep decline crunches at bodyweight for at most two sets at ≥3 RIR until the strain site is reviewed.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "observed": false,
+          "decision_id": 563,
+          "recorded_at": "2026-12-23T17:54:15-05:00",
+          "reason": "Assume ordinary recovery after Upper B. No local symptoms or next-day recovery were reported."
+        },
+        "prescription_id": null,
+        "scope": "Normal Upper B reference only. Apply W10 reduced lifting first and review the next block separately."
+      },
+      "T8": {
+        "stage": "D",
+        "sets": 2,
+        "rep_range": [
+          10,
+          15
+        ],
+        "target_rir_range": [
+          1,
+          2
+        ],
+        "minimum_rir": 1,
+        "rest_seconds_range": [
+          120,
+          120
+        ],
+        "load_lb": null,
+        "decision_id": 563,
+        "action": "increase-by-smallest-available-increment",
+        "status": "earned-for-next-exposure",
+        "for_date": null,
+        "scheduled_day": "Thursday",
+        "template_day": "Thursday",
+        "source": "../history/lifting-log.md#2026-12-23--hybrid-v11-w9-wednesday-upper-b-moved-from-thursday",
+        "source_session_id": "hybrid-2026-10-26-w9-wed-2026-12-23",
+        "decision_source": "../history/adjustments.md#2026-12-23--log-upper-b-and-preview-thursday",
+        "reason": "Dec 23 · 50 lb × 15/15 at 3/2 RIR, up from 13/13 at 2/1. Both sets qualified. Take the smallest increase above 50 lb at the next eligible normal exposure after W10.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "observed": false,
+          "decision_id": 563,
+          "recorded_at": "2026-12-23T17:54:15-05:00",
+          "reason": "Assume ordinary recovery after Upper B. No local symptoms or next-day recovery were reported."
+        },
+        "prescription_id": null,
+        "scope": "Normal Upper B reference only. Apply W10 reduced lifting first and review the next block separately.",
+        "reference_load_lb": 50,
+        "increment_lb": null,
+        "increment_availability": "unreported",
+        "application_status": "earned-not-yet-prescribed-or-performed",
+        "qualification_source_session_id": "hybrid-2026-10-26-w9-wed-2026-12-23",
+        "qualification_source_consumed": false,
+        "full_dose_at_reference_load_validated": true,
+        "calibration": "Use the smallest available increase above 50 lb on matching equipment. If it prevents ten reps at 1–2 RIR, use a smaller step or retain 50 lb and review."
       }
     },
     "last_completed_lift_date": "2026-12-27",
@@ -4848,12 +5188,12 @@
   "planning_readiness": {
     "status": "assumed-good",
     "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-    "decision_id": 572,
-    "recorded_at": "2026-12-29T19:37:30-05:00",
+    "decision_id": 573,
+    "recorded_at": "2026-12-30T15:02:02-05:00",
     "observed": false,
-    "reason": "Assume ordinary recovery after Tuesday’s deload and bike. No next-day recovery or symptom report.",
     "for_date": "2026-12-30",
-    "preview": true
+    "preview": false,
+    "reason": "Assume ordinary recovery after Tuesday’s five reduced sets and 15-minute easy ride. No new recovery or symptom observations."
   },
   "general_readiness_history": [
     {
@@ -6352,6 +6692,16 @@
       "for_date": "2026-12-29",
       "preview": false,
       "reason": "Assume ordinary recovery after Monday’s nine sets at 4 RIR. The schedule request supplies no new symptoms or recovery data."
+    },
+    {
+      "status": "assumed-good",
+      "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+      "decision_id": 572,
+      "recorded_at": "2026-12-29T19:37:30-05:00",
+      "observed": false,
+      "reason": "Assume ordinary recovery after Tuesday’s deload and bike. No next-day recovery or symptom report.",
+      "for_date": "2026-12-30",
+      "preview": true
     }
   ],
   "recovery_override_history": [

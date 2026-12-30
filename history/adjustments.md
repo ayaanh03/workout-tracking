@@ -2511,3 +2511,24 @@ Pause ordinary progression. Preserve #566’s unused 6:30/mi evidence for reasse
 [Reduced work](../program/lift-progression.md#ordinary-progression) earns no progression or plateau credit. Preserve the [December 15](lifting-log.md#2026-12-15--hybrid-v11-w8-tuesday-deltsarms-a-moved-from-wednesday) increases above 75 lb on preacher curls and 145 lb on the reverse pec deck for normal work. Keep the [December 22](lifting-log.md#2026-12-22--hybrid-v11-w9-tuesday-deltsarms-a-moved-from-wednesday) references of 35 lb for laterals and 62.5 lb for hammer curls. The bike met the [W10 ceiling](../program/endurance.md#cycling). Retain the normal 25-minute reference.
 
 **Wednesday, December 30 preview** · [same run and Watch file](cardio-log.md#2026-12-29--move-w10-short-intervals-to-wednesday) · `hybrid-2026-10-26-wed-intervals-570`. With [normal recovery assumed](../program/readiness.md), keep [Option B](../program/assessments.md#options) five days after the [December 25 short run](cardio-log.md#2026-12-25--hybrid-v11-w9-friday-treadmill-intervals). Run 10 minutes easy, 2 × 4 minutes at 6:35/mi with a 3-minute easy jog or walk between, then 10 minutes easy. Total 31 minutes before any optional warmup. Final RPE ≤8. Hold the 6:30/mi candidate for reassessment. [Winter maintenance](../program/winter-cardio.md) starts January 5.
+
+## 2026-12-30 — swap Wednesday and Thursday
+
+573. The athlete wants to run Thursday. Swap the two pending sessions under the [dated schedule rule](../program/schedule.md). Keep [Tuesday’s five sets at 4 RIR](lifting-log.md#2026-12-29--hybrid-v11-w10-tuesday-deltsarms-a-deload-moved-from-wednesday), [15-minute ride](cardio-log.md#2026-12-29--hybrid-v11-w10-tuesday-bike-moved-from-wednesday) and planned calf omission under [#570](#2026-12-29--swap-tuesday-and-wednesday). With [ordinary recovery assumed](../program/readiness.md), Tuesday’s light work left a day between incline sessions. Today’s lift has no leg or calf work. Keep 14 of 36 W10 sets logged.
+
+**Wednesday, December 30 · [Upper B](../program/thursday.md)** · `hybrid-2026-10-26-wed-upper-b-reduced-573`. The [W10 reduction](../program/ramp-and-return.md#reduced-lifting--w10-or-option-c) takes the 20 effective sets to 10 once. Aim for **4 RIR on every set**. Lower the load as needed, especially on preacher curls and laterals after Tuesday. Use [December 23](lifting-log.md#2026-12-23--hybrid-v11-w9-wednesday-upper-b-moved-from-thursday) for all eight Thursday slots.
+
+| Slot | December 23 reps and RIR | December 30 target | Rest |
+|---|---|---|---|
+| T1 · Incline barbell bench | 145 lb × 8/8/6 at 3/3/2 | 145 lb · 2×7 | 3 min |
+| T2 · Unilateral machine preacher curl | 75 lb × 10/11 at 3/3 | 75 lb · 1×9 per arm | 2 min |
+| T3 · DB lateral raise | 35 lb × 15/16/18/17 at 2/2/2/0 | 35 lb · 2×13 | 2 min |
+| T4 · Pull-up | BW + 10 lb × 12/10 at 2/2 | BW + 10 lb · 1×10 | 2–3 min |
+| T5 · Cable pushdown | 30 lb × 15/15/15 at 3/3/3 | 30 lb · 1×14 | 2 min |
+| T6 · Seated cable row | 145 lb × 8/8 at 2/2 | 140 lb · 1×8 | 2–3 min |
+| T7 · Decline crunch — bodyweight | BW × 15/15 at 3/3 | BW · 1×14 | 2 min |
+| T8 · Straight-arm cable pulldown | 50 lb × 15/15 at 3/2 | 50 lb · 1×14 | 2 min |
+
+Trim reps for the extra reserve. Bench still needs 8/8/8 before adding 5 lb. Keep the 30 lb pushdown hold and bodyweight-only crunches. At 145 lb the row reached eight reps with two in reserve. [December 17](lifting-log.md#2026-12-17--hybrid-v11-w8-thursday-upper-b) supports 140 lb for eight at about 4 RIR after ten at 2 RIR. [Reduced sets](../program/lift-progression.md#ordinary-progression) earn no progression or plateau credit. Save T8’s earned increase above 50 lb for the next eligible normal exposure.
+
+**Thursday, December 31 preview** · [short intervals and Watch export](cardio-log.md#2026-12-30--move-w10-short-intervals-to-thursday) · `hybrid-2026-10-26-thu-intervals-573`. Keep [Option B](../program/assessments.md#options) at 2 × 4 minutes at 6:35/mi, RPE ≤8. Friday’s light lift and easy bike separate the runs. Recheck recovery before [Saturday’s return](../program/run-return.md#missed-work-illness-and-return) after 27 days since the last longer intervals. Keep 2 × 6 at 7:10/mi or slower, RPE ≤7, only if recovered. Skip hard work if under-recovered. [Winter maintenance](../program/winter-cardio.md) still begins January 5.
