@@ -920,3 +920,16 @@ Session `hybrid-2026-10-26-w10-mon-2026-12-28` · [prescription #568](adjustment
 | M7 | Chest-supported row | 90 lb | 8 | 4 |
 
 [Decision #569](adjustments.md#2026-12-28--log-upper-a-deload-and-preview-tuesday-intervals) preserves the normal training loads and earned increases. No progression or plateau credit for reduced work.
+
+## 2026-12-29 — Hybrid v11 W10 Tuesday Delts/arms A deload moved from Wednesday
+
+Session `hybrid-2026-10-26-w10-tue-2026-12-29` · [prescription #570](adjustments.md#2026-12-29--swap-tuesday-and-wednesday) · Stage D, reduced. All 5 sets matched the prescribed loads, reps and 4 RIR.
+
+| Slot | Exercise | Load | Reps | RIR |
+|---|---|---|---|---|
+| WE1 | DB lateral raise | 35 lb | 19 / 16 | 4 / 4 |
+| WE2 | Unilateral machine preacher curl | 75 lb | 11 per arm | 4 |
+| WE3 | Reverse pec deck | 145 lb | 19 | 4 |
+| WE4 | Rope cable hammer curl | 57.5 lb | 14 | 4 |
+
+WE5 was omitted as planned before Wednesday’s run. No seated calf exposure. [Bike completed](cardio-log.md#2026-12-29--hybrid-v11-w10-tuesday-bike-moved-from-wednesday). [Decision #572](adjustments.md#2026-12-29--log-delts-arms-and-bike-and-preview-wednesday-intervals).

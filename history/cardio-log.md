@@ -752,3 +752,7 @@ Run 10 minutes easy, then **2 × 4 minutes at 6:35/mi** with 3 minutes of easy j
 [Decision #570](adjustments.md#2026-12-29--swap-tuesday-and-wednesday) moves the [December 29 preview](#2026-12-28--preview-w10-tuesday-intervals) to **Wednesday, December 30**. Use [Wednesday’s Watch workout](../runs/2026-12-30.workout) for `hybrid-2026-10-26-wed-intervals-570`.
 
 Run 10 minutes easy, **2 × 4 minutes at 6:35/mi** with one 3-minute easy jog or walk between reps, then 10 easy minutes jogging or walking. Total 31 minutes plus up to 5 optional warmup minutes. Work alerts span 6:30–6:40/mi. Slow as needed to finish at RPE ≤8. Skip hard running if under-recovered. No run, bike or shoe mileage recorded by this swap.
+
+## 2026-12-29 — Hybrid v11 W10 Tuesday bike moved from Wednesday
+
+Session `hybrid-2026-10-26-w10-tue-2026-12-29-bike` followed [five reduced sets](lifting-log.md#2026-12-29--hybrid-v11-w10-tuesday-deltsarms-a-deload-moved-from-wednesday). The athlete confirmed the [prescribed 15 minutes of easy cycling](adjustments.md#2026-12-29--swap-tuesday-and-wednesday). Effort target 3/10, acceptable 2–4. Exact effort, heart rate and power were not reported separately. [Decision #572](adjustments.md#2026-12-29--log-delts-arms-and-bike-and-preview-wednesday-intervals) keeps the Wednesday run as scheduled.
