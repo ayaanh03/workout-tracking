@@ -16,6 +16,8 @@ from urllib.parse import urlparse
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
+PAGES = 'https://ayaanh03.github.io/workout-tracking/'
+RAW = 'https://raw.githubusercontent.com/ayaanh03/workout-tracking/main/'
 
 
 def actual(slot, exercise, sets, status='completed', note=None):
@@ -79,7 +81,8 @@ class DashboardTests(unittest.TestCase):
         cls.browser.close()
         cls.pw.stop()
 
-    def page(self, data=None, missing_history=False, mobile=True, week=None):
+    def page(self, data=None, missing_history=False, mobile=True, week=None, remote=None):
+        origin = PAGES if remote is not None else 'http://workout.test/'
         page = self.browser.new_page(viewport={'width': 390 if mobile else 1100, 'height': 844})
         page.set_default_timeout(5000)
         self.addCleanup(page.close)
@@ -87,7 +90,16 @@ class DashboardTests(unittest.TestCase):
         page.on('pageerror', lambda e: errors.append(str(e)))
 
         def route(request):
-            name = urlparse(request.request.url).path.lstrip('/')
+            url = request.request.url
+            if remote is not None and url.startswith(RAW):
+                name = urlparse(url[len(RAW):]).path
+                if name not in remote:
+                    return request.abort()
+                return request.fulfill(json=remote[name], headers={'Access-Control-Allow-Origin': '*'})
+            if not url.startswith(origin):
+                errors.append(f'Unexpected request: {url}')
+                return request.abort()
+            name = urlparse(url[len(origin):]).path
             if data is not None and name == 'latest-workout.json':
                 request.fulfill(json=data)
             elif week is not None and name == 'week-ahead.json':
@@ -102,11 +114,48 @@ class DashboardTests(unittest.TestCase):
                     path /= 'index.html'
                 request.fulfill(path=str(path)) if path.exists() else request.fulfill(status=404, body='missing')
 
-        page.route('http://workout.test/**', route)
-        page.goto('http://workout.test/', wait_until='networkidle')
+        page.route('**/*', route)
+        page.goto(origin, wait_until='networkidle')
         self.assertEqual(errors, [])
         self.addCleanup(lambda: self.assertEqual(errors, []))
         return page
+
+    def test_pages_selects_newer_complete_snapshot(self):
+        local = brief()
+        run = dict(local, generatedAt='2026-11-09T12:00:00-05:00', sessionName='Intervals',
+                   prescriptionId='new-run', lift=None,
+                   cardio={'workout': '2 × 4 min', 'workoutFile': 'runs/2026-11-09.workout'})
+
+        def week(plan):
+            return dict(blockId=plan['blockId'], week=plan['week'], generatedAt=plan['generatedAt'],
+                        days=[dict(day=plan['day'], date=plan['date'], status='today',
+                                   session=plan['sessionName'], prescriptionId=plan['prescriptionId'])] +
+                             [dict(day=day, date=f'2026-11-{i}', status='upcoming', session='Lift')
+                              for i, day in enumerate(('Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'), 10)])
+
+        history = dict(HISTORY, generatedAt=run['generatedAt'], sessions=HISTORY['sessions'][-1:])
+        remote = {'latest-workout.json': run, 'week-ahead.json': week(run), 'lifting-history.json': history}
+        page = self.page(local, week=week(local), remote=remote)
+        self.assertIn('Intervals', page.inner_text('h1'))
+        self.assertIn('Intervals', page.inner_text('.week tr.today'))
+        self.assertEqual(page.locator('.history-session').count(), 1)
+        self.assertEqual(page.locator('a[download]').get_attribute('href'), RAW + run['cardio']['workoutFile'])
+
+        for case, daily, weekly in [
+            ('older', dict(run, generatedAt='2026-11-09T08:00:00-05:00'), {}),
+            ('different times', run, {'generatedAt': local['generatedAt']}),
+            ('different blocks', run, {'blockId': 'other'}),
+            ('invalid week', run, {'days': None}),
+            ('request failed', run, None),
+        ]:
+            with self.subTest(case=case):
+                candidate = {'latest-workout.json': daily, 'lifting-history.json': history}
+                if weekly is not None:
+                    candidate['week-ahead.json'] = dict(week(daily), **weekly)
+                page = self.page(local, week=week(local), remote=candidate)
+                self.assertIn('Upper A', page.inner_text('h1'))
+                self.assertIn('Upper A', page.inner_text('.week tr.today'))
+                self.assertEqual(page.locator('.history-session').count(), len(HISTORY['sessions']))
 
     def test_real_history_order_and_current_actuals(self):
         history = json.loads((ROOT / 'lifting-history.json').read_text())

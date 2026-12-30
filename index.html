@@ -768,19 +768,58 @@ const empty = msg => {
 };
 
 (async () => {
-  const fetchJSON = async path => {
+  // Pages can stay on a previous workout while its build waits for a runner.
+  // Only the hosted tracker and its private mirror should check the public repo.
+  const sync = (location.origin === 'https://ayaanh03.github.io' &&
+    location.pathname.startsWith('/workout-tracking/')) ||
+    document.documentElement.hasAttribute('data-sync-main');
+  const main = 'https://raw.githubusercontent.com/ayaanh03/workout-tracking/main/';
+  const stamp = Date.now();
+  const fetchJSON = async (path, base = '') => {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), base ? 3500 : 6000);
     try {
-      const r = await fetch(path + '?t=' + Date.now(), { cache: 'no-store' });
+      const r = await fetch(base + path + '?t=' + stamp, {
+        cache: 'no-store', referrerPolicy: 'no-referrer', signal: controller.signal
+      });
       return r.ok ? await r.json() : null;
     } catch { return null; }
+    finally { clearTimeout(timeout); }
   };
-  const [brief, week, liftingHistory] = await Promise.all([
+  let [brief, week, liftingHistory, latest, schedule] = await Promise.all([
     fetchJSON('latest-workout.json'),
     fetchJSON('week-ahead.json'),
     fetchJSON('lifting-history.json'),
+    sync && fetchJSON('latest-workout.json', main),
+    sync && fetchJSON('week-ahead.json', main),
   ]);
+  // Switch daily and weekly prescriptions together, before creating any draft inputs.
+  const time = data => Date.parse(data?.generatedAt) || 0;
+  const matched = latest?.blockId && latest.blockId === schedule?.blockId &&
+    latest.generatedAt === schedule.generatedAt && time(latest) && latest.sessionName &&
+    Array.isArray(schedule.days) && schedule.days.some(day => day?.date === latest.date);
+  const localTime = Math.max(time(brief), time(week));
+  if (matched && (time(latest) > localTime ||
+      (time(latest) === localTime && time(brief) !== time(week)))) {
+    brief = latest;
+    week = schedule;
+    const history = await fetchJSON('lifting-history.json', main);
+    if (liftingHistory?.blockId !== brief.blockId) liftingHistory = null;
+    if (history?.blockId === brief.blockId && Array.isArray(history.sessions) &&
+        time(history) >= time(liftingHistory)) {
+      liftingHistory = history;
+    }
+    if (brief.cardio?.workoutFile) {
+      const file = brief.cardio.workoutFile;
+      brief.cardio.workoutFile = /^runs\/[\w-]+\.workout$/.test(file) ? main + file : null;
+    }
+  }
   if (!brief && !week) return empty();
   render({ ...(brief || {}), week_ahead: week, liftingHistory });
+  if (sync && !matched) {
+    document.getElementById('app').prepend($('div', { class: 'meta', role: 'status' },
+      'Couldn’t check for updates. Showing the saved schedule. Check the workout date before logging.'));
+  }
 })();
 </script>
 </body>

@@ -2,6 +2,12 @@
 
 `index.html` displays prepared JSON. The assistant applies the program rules and writes state, logs and caches together; the page does not calculate progression. Keep chat and dashboard aligned: **why this day, exact effective workout, adaptation check**. Omit technique, evidence essays and routine lifting warmup/cooldown text.
 
+## When publishing is delayed
+
+On load, the hosted dashboard checks the public `main` branch for a newer workout. It switches the daily and weekly files together when their block and generation time agree and the week includes the workout date. It also checks the lifting history and resolves any new Watch file from that branch. A failed update check leaves the hosted copy available with a warning. Refresh to check again. The page never replaces a form mid-session. Drafts remain in the browser on the origin where you entered them.
+
+Local copies and forks use their own JSON unless the HTML root opts in with `data-sync-main`. Only the original Pages address enables this automatically. A Git push updates the source. Verify the Pages deployment separately before reporting that a change to the site itself is live.
+
 ## Daily cache
 
 `latest-workout.json` uses plain text strings, never embedded Markdown/HTML:
