@@ -1,74 +1,153 @@
 {
-  "generatedAt": "2026-12-31T15:14:32-05:00",
+  "generatedAt": "2026-12-31T15:43:07-05:00",
   "blockId": "hybrid-2026-10-26",
-  "prescriptionId": "hybrid-2026-10-26-thu-treadmill-575",
-  "date": "2026-12-31",
-  "day": "Thu",
+  "prescriptionId": "hybrid-2026-10-26-fri-delts-arms-b-reduced-576",
+  "date": "2027-01-01",
+  "day": "Fri",
   "week": "W10",
   "phase": "Hybrid v11 — Stage D / W10 deload",
-  "preview": false,
-  "sessionName": "Treadmill intervals — W10 deload",
+  "preview": true,
+  "sessionName": "Delts/arms B + bike — deload — preview",
   "why": [
-    "Assuming normal recovery, today’s short run moves indoors. W10 cuts your usual three reps to two, keeping the same speed and recovery.",
-    "You ran all three reps at 9.1 mph and 1% incline on December 25 at RPE 8. Keep that setting today if effort stays at or below 8."
+    "The midweek swap is complete. Friday returns to delts and arms B, assuming normal recovery after Thursday’s treadmill run.",
+    "W10 cuts this session to five working sets and skips forearms. Finish with an easy 15-minute ride."
   ],
-  "intro": [],
-  "lift": null,
-  "cardio": {
-    "workout": "Manual mode · 1% incline throughout · 31 minutes · speeds in mph",
-    "workoutFile": null,
-    "treadmill": {
-      "inclinePercent": 1,
-      "intervals": [
+  "intro": [
+    "Leave 4 reps in reserve on every set. Lower the load if needed."
+  ],
+  "lift": {
+    "table": [
+      {
+        "slotId": "S1",
+        "exercise": "DB lateral raise",
+        "setsReps": "2×14",
+        "repTargets": [
+          14,
+          14
+        ],
+        "load": "35 lb",
+        "rir": "4",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "S2",
+        "exercise": "Incline DB curl",
+        "setsReps": "1×10",
+        "repTargets": [
+          10
+        ],
+        "load": "30 lb",
+        "rir": "4",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "S3",
+        "exercise": "Cable pushdown",
+        "setsReps": "1×14",
+        "repTargets": [
+          14
+        ],
+        "load": "30 lb",
+        "rir": "4",
+        "rest": "2 min"
+      },
+      {
+        "slotId": "S4",
+        "exercise": "Reverse pec deck",
+        "setsReps": "1×12",
+        "repTargets": [
+          12
+        ],
+        "load": "145 lb",
+        "rir": "4",
+        "rest": "2 min"
+      }
+    ],
+    "lastWeek": {
+      "label": "Delts/arms B · December 26",
+      "table": [
         {
-          "time": "00:00–10:00",
-          "segment": "Warmup",
-          "mph": 6.5
+          "slotId": "S1",
+          "exercise": "DB lateral raise",
+          "load": "35 lb",
+          "reps": "16/16/16/17",
+          "rir": "2/2/2/0"
         },
         {
-          "time": "10:00–14:00",
-          "segment": "Rep 1",
-          "mph": 9.1
+          "slotId": "S2",
+          "exercise": "Incline DB curl",
+          "load": "30 lb",
+          "reps": "12/12",
+          "rir": "2/0"
         },
         {
-          "time": "14:00–17:00",
-          "segment": "Recovery",
-          "mph": 5.0
+          "slotId": "S3",
+          "exercise": "Cable pushdown",
+          "load": "30 lb",
+          "reps": "15/15/15",
+          "rir": "3/3/3"
         },
         {
-          "time": "17:00–21:00",
-          "segment": "Rep 2",
-          "mph": 9.1
-        },
-        {
-          "time": "21:00–31:00",
-          "segment": "Cooldown",
-          "mph": 5.0
+          "slotId": "S4",
+          "exercise": "Reverse pec deck",
+          "load": "Skipped",
+          "reps": "—",
+          "rir": "—"
         }
       ]
-    },
-    "warmup": "10 min at 6.5 mph. If you need up to 5 extra minutes, shift all remaining times by that amount.",
-    "cooldown": "10 min at 5.0 mph after rep 2. Slow to a walk if needed.",
+    }
+  },
+  "cardio": {
+    "workout": "After lifting, cycle easily for 15 minutes. Seat +4, handle +3, height 11.",
+    "warmup": "",
+    "cooldown": "",
     "targets": {
-      "pace": "9.1 mph ≈ 6:36/mi. Jog at 5.0 mph for the 3 minutes between reps.",
-      "rpe": "8/10 maximum. Slow down as needed."
+      "rpe": "Aim for 3/10. Stay conversational within 2–4/10."
     },
-    "flags": [
-      "Skip the hard reps if under-recovered."
-    ]
+    "workoutFile": null
   },
   "adaptation": [
     {
-      "exercise": "Treadmill speed",
-      "previous": "Dec 25 · 3 × 4 min at 9.1 mph, 1% incline and RPE 8/8/8.",
-      "decision": "Repeat 9.1 mph at 1%",
-      "reason": "9.1 mph is the closest 0.1 mph setting to the 6:35/mi target. Keep the same warmup, recovery and cooldown speeds."
+      "exercise": "DB lateral raise",
+      "previous": "Dec 26 · 35 lb × 16/16/16/17 at 2/2/2/0 RIR.",
+      "decision": "35 lb · 2×14",
+      "reason": "Two fewer reps on each of the first two sets should leave 4 RIR. Drop the other sets for W10."
     },
     {
-      "exercise": "Deload",
-      "previous": "Dec 16 and 25 · Both short runs met the target with final RPE 8. Dec 30 · Upper B matched all 10 sets at 4 RIR.",
-      "decision": "8 work minutes today",
-      "reason": "W10 removes one rep. Progression stays paused through winter maintenance, so the 6:30/mi candidate remains available for reassessment."
+      "exercise": "Incline DB curl",
+      "previous": "Dec 26 · 30 lb × 12/12 at 2/0 RIR.",
+      "decision": "30 lb · 1×10",
+      "reason": "Both sets reached 12. Save the earned increase for the next normal session."
+    },
+    {
+      "exercise": "Cable pushdown",
+      "previous": "Dec 26 · 30 lb × 15/15/15 at 3 RIR.",
+      "decision": "30 lb · 1×14",
+      "reason": "Keep the tendon rebuild hold at 30 lb. Stop one rep earlier for 4 RIR."
+    },
+    {
+      "exercise": "Reverse pec deck",
+      "previous": "Dec 11 · 150 lb × 12 and 145 lb × 14, both at 1 RIR. Skipped Dec 18 and 26.",
+      "decision": "145 lb · 1×12 if available",
+      "reason": "Use the lighter of the two loads. Lower it further if needed for 4 RIR."
+    },
+    {
+      "exercise": "Reverse and wrist curls",
+      "previous": "Dec 26 · 35 lb and 40 lb respectively, both 2×15 at 4 RIR.",
+      "decision": "Omit both",
+      "reason": "W10 drops forearm work. Keep both loads on file for normal training."
+    },
+    {
+      "exercise": "Bike",
+      "previous": "Dec 26 · 25 min Zone 2. Dec 29 · 15 min as prescribed.",
+      "decision": "15 min easy after lifting",
+      "reason": "W10 caps the ride at 15 minutes. Aim for RPE 3."
+    },
+    {
+      "exercise": "Treadmill intervals",
+      "previous": "Dec 31 · 2 × 4 min at 9.1 mph and 1% incline, RPE 8/8.",
+      "decision": "Both reps met the cap",
+      "reason": "W10 pauses pace progression. Preserve the Dec 16 and 25 results. Friday assumes normal recovery."
     }
   ],
   "currentLoads": [

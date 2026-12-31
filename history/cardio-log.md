@@ -764,3 +764,21 @@ Session `hybrid-2026-10-26-w10-tue-2026-12-29-bike` followed [five reduced sets]
 Six days after [December 25](#2026-12-25--hybrid-v11-w9-friday-treadmill-intervals), keep the W10 dose. Run 10 minutes easy, **2 × 4 minutes at 6:35/mi** with one 3-minute easy jog or walk between, then 10 minutes easy jogging or walking. Total 31 minutes plus up to 5 optional warmup minutes. Work alerts span 6:30–6:40/mi. Slow as needed to cap effort at RPE 8. Skip hard running if under-recovered.
 
 Including Saturday’s conditional return, the week projects to 8.18 miles with an upper estimate of 9.38, below 15. Preserve the two qualifying runs and the unused 6:30/mi candidate. W10 pauses progression. This is a preview only. No run or shoe mileage logged.
+
+## 2026-12-31 — Hybrid v11 W10 Thursday treadmill intervals
+
+`hybrid-2026-10-26-w10-thu-2026-12-31` · [Prescription #575](adjustments.md#2026-12-31--indoor-treadmill-intervals) · `hybrid-2026-10-26-thu-treadmill-575`
+
+The athlete confirmed the full prescription and reported **RPE 8/8**. Manual mode at **1% incline** throughout.
+
+| Segment | Time | Speed | RPE |
+|---|---|---|---|
+| Warmup | 10 min | 6.5 mph | n/r |
+| Rep 1 | 4 min | 9.1 mph | 8 |
+| Easy recovery | 3 min | 5.0 mph | n/r |
+| Rep 2 | 4 min | 9.1 mph | 8 |
+| Cooldown | 10 min | 5.0 mph | n/r |
+
+31 minutes from the prescribed segments, including 8 minutes of work. Both reps convert to about 6:36/mi from belt speed. No extra rest reported. The standard settings imply 3.38 miles. The console total is pending, so no miles were added to the Evo SL.
+
+Both reps met the effort cap. [Decision #576](adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday) keeps the W10 pause in place. Friday planning assumes normal recovery. Next-day response is unreported.

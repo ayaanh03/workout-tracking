@@ -2558,3 +2558,21 @@ Trim reps for the extra reserve. Bench still needs 8/8/8 before adding 5 lb. Kee
 [December 25](cardio-log.md#2026-12-25--hybrid-v11-w9-friday-treadmill-intervals) was 3 × 4 at 9.1 mph and 1%, RPE 8/8/8. Repeat the same settings. On a treadmill with 0.1 mph steps, 9.1 mph (395.60 s/mi) is closest to 6:35/mi. [W10 Option B](../program/assessments.md#options) reduces work to two reps with one 3-minute recovery. Slow down to stay at or below RPE 8. [Pause progression](../program/run-credit.md#assessment-counters-and-carried-award) and preserve the December 16 and 25 results for reassessment.
 
 If needed, add up to 5 minutes at 6.5 mph to the warmup and shift the later times accordingly. Estimated distance is 3.38 mi, up to 3.92 mi with the extra warmup. With Saturday’s conditional return, the [weekly projection](../program/endurance.md#running-mileage-ceiling) is 7.64 mi, up to 8.77 of 15. No completed run or shoe mileage recorded.
+
+## 2026-12-31 — log treadmill intervals and preview Friday
+
+576. [Thursday’s treadmill run](cardio-log.md#2026-12-31--hybrid-v11-w10-thursday-treadmill-intervals) completes the midweek swap. Both 4-minute reps at 9.1 mph and 1% incline met RPE 8 with the prescribed 3-minute recovery. [Option B](../program/assessments.md#options) and the [W10 pause](../program/run-credit.md#assessment-counters-and-carried-award) leave the two qualifying runs from December 16 and 25 intact. Reassess the unused 6:30/mi target at the next eligible normal session. [Winter maintenance](../program/winter-cardio.md) starts January 5. The standard settings imply 3.38 miles. The console total is pending, so no miles were added to the Evo SL.
+
+Saturday’s longer run remains conditional. The 27-day gap since December 6 requires a separate [return check](../program/run-return.md) before 2 × 6 at 7:10/mi or slower and RPE ≤7. Recheck legs, recovery and total mileage. Thursday’s short intervals do not validate that longer dose.
+
+**Friday, January 1 preview** · `hybrid-2026-10-26-fri-delts-arms-b-reduced-576` · [Assume ordinary recovery](../program/readiness.md). Use the [W10 reduction](../program/ramp-and-return.md#reduced-lifting--w10-or-option-c) for [delts/arms B](../program/saturday.md). Five working sets at 4 RIR with 2 minutes of rest. Reduce weight as needed. Keep the normal prescriptions saved.
+
+| Slot | [December 26](lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday) | January 1 decision |
+|---|---|---|
+| S1 DB lateral raise | 35 lb × 16/16/16/17 at 2/2/2/0 RIR | 35 lb × 14/14. Take two reps off the first two sets for 4 RIR. |
+| S2 Incline DB curl | 30 lb × 12/12 at 2/0 RIR | 30 lb × 10. Defer the earned increase to the next normal session. |
+| S3 Cable pushdown | 30 lb × 15/15/15 at 3 RIR | 30 lb × 14. Keep the tendon hold and leave one more rep in reserve. |
+| S4 Reverse pec deck | Skipped. [December 11](lifting-log.md#2026-12-11--hybrid-v11-w7-friday-deltsarms-b) was 150 lb × 12 then 145 lb × 14, both at 1 RIR. | Try 145 lb × 12 if available. Use less for 4 RIR if needed. |
+| S5/S6 Reverse and wrist curls | 35 and 40 lb respectively, each 2 × 15 at 4 RIR | Omit both during the deload. |
+
+[December 26](cardio-log.md#2026-12-26--hybrid-v11-w9-saturday-bike-moved-from-thursday) was 25 minutes in Zone 2. [December 29](cardio-log.md#2026-12-29--hybrid-v11-w10-tuesday-bike-moved-from-wednesday) was 15 minutes as prescribed. Follow the [W10 cycling cap](../program/endurance.md#cycling) with 15 minutes after lifting, RPE 3 within 2–4. Seat +4, handle +3, height 11.
