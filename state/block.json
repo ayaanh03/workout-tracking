@@ -6,7 +6,7 @@
   "start_date": "2026-10-25",
   "end_date": "2027-01-03",
   "timezone": "America/New_York",
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "activation_status": "active",
   "calendar_week": "W10",
   "calendar_phase": "Reduce",
@@ -58,7 +58,7 @@
     ]
   },
   "baseline_result_id": "baseline-5k-reported-2026-10-24",
-  "last_adjustment_id": 574,
+  "last_adjustment_id": 575,
   "assessments": {
     "first_test_week": 5,
     "first_test_attempted": false,
@@ -2871,9 +2871,9 @@
       "known_rowing_seconds": 0,
       "manageable": null,
       "status": "partial-week",
-      "decision_id": 574,
-      "source": "../history/adjustments.md#2026-12-30--log-upper-b-deload-and-preview-thursday-intervals",
-      "note": "Monday through Wednesday complete. All 24 of 36 lifting sets so far matched 4 RIR, plus Tuesday’s 15-minute ride. Thursday’s short intervals are next."
+      "decision_id": 575,
+      "source": "../history/adjustments.md#2026-12-31--indoor-treadmill-intervals",
+      "note": "Monday through Wednesday complete with 24 of 36 lifting sets at 4 RIR and 15 minutes of cycling. Thursday’s two 4-minute reps are scheduled indoors at 9.1 mph and 1% incline. Saturday’s longer return remains conditional."
     }
   },
   "program_amendments": [
@@ -3006,15 +3006,15 @@
     "default_recovery": "assumed-good-unless-reported-otherwise",
     "source": "../program/readiness.md",
     "last_generated_date": "2026-12-31",
-    "last_generated_prescription_id": "hybrid-2026-10-26-thu-intervals-573",
+    "last_generated_prescription_id": "hybrid-2026-10-26-thu-treadmill-575",
     "last_generated_from_session_id": "hybrid-2026-10-26-w10-wed-2026-12-30",
     "date_handling": "Use the next scheduled uncompleted session. Future prescriptions are dated previews, never early completion or live-calendar advancement; corrections regenerate the appropriate next session without skipping.",
-    "last_generation_trigger": "automatic-next-workout-after-log",
-    "last_generation_decision_id": 574,
-    "last_review_decision_id": 574,
-    "last_review_reason": "Log Wednesday’s 10 reduced Upper B sets. Reuse Thursday’s scheduled short run and Watch file from #573.",
-    "last_activation_date": "2026-12-30",
-    "last_activation_decision_id": 573
+    "last_generation_trigger": "athlete-requested-treadmill",
+    "last_generation_decision_id": 575,
+    "last_review_decision_id": 575,
+    "last_review_reason": "Move Thursday’s short intervals indoors at the athlete’s request. Keep the two 4-minute reps, 3-minute recovery and RPE cap of 8. Match the December 25 treadmill settings.",
+    "last_activation_date": "2026-12-31",
+    "last_activation_decision_id": 575
   },
   "session_freeze_history": [
     {
@@ -4831,9 +4831,52 @@
           "original_date": "2026-12-29",
           "rescheduled_from": "2026-12-30",
           "template_day": "Tuesday",
-          "session": "Short intervals — deload, moved from Wednesday",
+          "session": "Treadmill intervals — W10 deload",
           "running_track": "tuesday",
           "status": "prescribed-not-performed",
+          "preview": false,
+          "prescription_id": "hybrid-2026-10-26-thu-treadmill-575",
+          "work_minutes": 8,
+          "format": "2x4",
+          "pace_seconds_per_mile": 395,
+          "rpe_cap": 8,
+          "recovery_seconds": 180,
+          "recovery_count": 1,
+          "workout_file": null,
+          "decision_id": 575,
+          "source": "../history/adjustments.md#2026-12-31--indoor-treadmill-intervals",
+          "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-thu-intervals-573",
+          "modality": "indoor-treadmill",
+          "treadmill": {
+            "mode": "manual",
+            "incline_percent": 1.0,
+            "speed_units": "mph",
+            "speed_increment_mph": 0.1,
+            "warmup_mph": 6.5,
+            "short_rep_mph": 9.1,
+            "recovery_mph": 5.0,
+            "cooldown_mph": 5.0
+          },
+          "warmup_seconds": 600,
+          "optional_extra_warmup_seconds": 300,
+          "cooldown_seconds": 600,
+          "total_planned_seconds": 1860
+        }
+      ],
+      "one_time_omissions": [],
+      "selection_rule": "Use Thursday’s Upper B template on Wednesday and Tuesday’s short run on Thursday. Resume the usual schedule Friday, January 1.",
+      "compatibility_review": "Keep ten reduced sets, including just one preacher set and two lateral sets after Tuesday. Leave out the two calf sets omitted Tuesday. Friday’s light lift and easy bike separate the runs. Recheck recovery before Saturday’s longer intervals.",
+      "source": "../history/adjustments.md#2026-12-30--swap-wednesday-and-thursday",
+      "last_review_decision_id": 575,
+      "superseded_sessions": [
+        {
+          "scheduled_date": "2026-12-31",
+          "original_date": "2026-12-29",
+          "rescheduled_from": "2026-12-30",
+          "template_day": "Tuesday",
+          "session": "Short intervals — deload, moved from Wednesday",
+          "running_track": "tuesday",
+          "status": "superseded-unperformed",
           "preview": true,
           "prescription_id": "hybrid-2026-10-26-thu-intervals-573",
           "work_minutes": 8,
@@ -4842,14 +4885,14 @@
           "rpe_cap": 8,
           "recovery_seconds": 180,
           "recovery_count": 1,
-          "workout_file": "runs/2026-12-31.workout"
+          "workout_file": "runs/2026-12-31.workout",
+          "superseded_by": "hybrid-2026-10-26-thu-treadmill-575",
+          "superseded_on": "2026-12-31",
+          "supersession_decision_id": 575,
+          "supersession_reason": "Move Thursday’s short intervals indoors at the athlete’s request. Keep the two 4-minute reps, 3-minute recovery and RPE cap of 8. Match the December 25 treadmill settings."
         }
       ],
-      "one_time_omissions": [],
-      "selection_rule": "Use Thursday’s Upper B template on Wednesday and Tuesday’s short run on Thursday. Resume the usual schedule Friday, January 1.",
-      "compatibility_review": "Keep ten reduced sets, including just one preacher set and two lateral sets after Tuesday. Leave out the two calf sets omitted Tuesday. Friday’s light lift and easy bike separate the runs. Recheck recovery before Saturday’s longer intervals.",
-      "source": "../history/adjustments.md#2026-12-30--swap-wednesday-and-thursday",
-      "last_review_decision_id": 574
+      "review_source": "../history/adjustments.md#2026-12-31--indoor-treadmill-intervals"
     }
   ],
   "manageable_week_history": [
@@ -5022,28 +5065,28 @@
   },
   "next_session_adjustment": {
     "date": "2026-12-31",
-    "decision_id": 574,
+    "decision_id": 575,
     "original_decision_id": 573,
-    "status": "planned-next-session-not-performed",
+    "status": "prescribed-not-performed",
     "original_session": "Upper B",
-    "effective_session": "Short intervals — deload, moved from Wednesday — preview",
-    "prescription_id": "hybrid-2026-10-26-thu-intervals-573",
-    "source": "../history/adjustments.md#2026-12-30--log-upper-b-deload-and-preview-thursday-intervals",
-    "prescription_source": "../history/cardio-log.md#2026-12-30--move-w10-short-intervals-to-thursday",
-    "preview": true,
+    "effective_session": "Treadmill intervals — W10 deload",
+    "prescription_id": "hybrid-2026-10-26-thu-treadmill-575",
+    "source": "../history/adjustments.md#2026-12-31--indoor-treadmill-intervals",
+    "prescription_source": "../history/adjustments.md#2026-12-31--indoor-treadmill-intervals",
+    "preview": false,
     "recovery_basis": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 574,
-      "recorded_at": "2026-12-30T19:32:30-05:00",
+      "decision_id": 575,
+      "recorded_at": "2026-12-31T15:14:32-05:00",
       "observed": false,
-      "reason": "Assume ordinary recovery after all ten Upper B sets at 4 RIR. No new symptom or next-day recovery report.",
       "for_date": "2026-12-31",
-      "preview": true
+      "preview": false,
+      "reason": "Assume ordinary recovery after December 30 Upper B. All 10 sets matched at 4 RIR. No new recovery or symptom report."
     },
     "schedule_override_id": "2026-12-30-swap-wednesday-and-thursday",
     "rescheduled_from": "2026-12-30",
-    "reason": "Wednesday’s reduced Upper B matched the plan. Keep Thursday’s 2 × 4 minutes at 6:35/mi with a 3-minute recovery and RPE cap of 8. W10 pauses progression.",
+    "reason": "Move Thursday’s short intervals indoors at the athlete’s request. Keep the two 4-minute reps, 3-minute recovery and RPE cap of 8. Match the December 25 treadmill settings.",
     "format": "2x4",
     "work_minutes": 8,
     "pace_seconds_per_mile": 395,
@@ -5054,9 +5097,21 @@
     "optional_extra_warmup_seconds": 300,
     "cooldown_seconds": 600,
     "total_planned_seconds": 1860,
-    "workout_file": "runs/2026-12-31.workout",
+    "workout_file": null,
     "ordinary_progression_eligible": false,
-    "assessment_option": "B"
+    "assessment_option": "B",
+    "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-thu-intervals-573",
+    "modality": "indoor-treadmill",
+    "treadmill": {
+      "mode": "manual",
+      "incline_percent": 1.0,
+      "speed_units": "mph",
+      "speed_increment_mph": 0.1,
+      "warmup_mph": 6.5,
+      "short_rep_mph": 9.1,
+      "recovery_mph": 5.0,
+      "cooldown_mph": 5.0
+    }
   },
   "next_session_adjustment_history": [
     {
@@ -6990,13 +7045,55 @@
       "skipped_working_sets": 0,
       "completion_session_id": "hybrid-2026-10-26-w10-wed-2026-12-30",
       "completion_decision_id": 574
+    },
+    {
+      "date": "2026-12-31",
+      "decision_id": 574,
+      "original_decision_id": 573,
+      "status": "superseded-unperformed",
+      "original_session": "Upper B",
+      "effective_session": "Short intervals — deload, moved from Wednesday — preview",
+      "prescription_id": "hybrid-2026-10-26-thu-intervals-573",
+      "source": "../history/adjustments.md#2026-12-30--log-upper-b-deload-and-preview-thursday-intervals",
+      "prescription_source": "../history/cardio-log.md#2026-12-30--move-w10-short-intervals-to-thursday",
+      "preview": true,
+      "recovery_basis": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 574,
+        "recorded_at": "2026-12-30T19:32:30-05:00",
+        "observed": false,
+        "reason": "Assume ordinary recovery after all ten Upper B sets at 4 RIR. No new symptom or next-day recovery report.",
+        "for_date": "2026-12-31",
+        "preview": true
+      },
+      "schedule_override_id": "2026-12-30-swap-wednesday-and-thursday",
+      "rescheduled_from": "2026-12-30",
+      "reason": "Wednesday’s reduced Upper B matched the plan. Keep Thursday’s 2 × 4 minutes at 6:35/mi with a 3-minute recovery and RPE cap of 8. W10 pauses progression.",
+      "format": "2x4",
+      "work_minutes": 8,
+      "pace_seconds_per_mile": 395,
+      "rpe_cap": 8,
+      "recovery_seconds": 180,
+      "recovery_count": 1,
+      "warmup_seconds": 600,
+      "optional_extra_warmup_seconds": 300,
+      "cooldown_seconds": 600,
+      "total_planned_seconds": 1860,
+      "workout_file": "runs/2026-12-31.workout",
+      "ordinary_progression_eligible": false,
+      "assessment_option": "B",
+      "superseded_by": "hybrid-2026-10-26-thu-treadmill-575",
+      "superseded_on": "2026-12-31",
+      "supersession_decision_id": 575,
+      "supersession_reason": "Move Thursday’s short intervals indoors at the athlete’s request. Keep the two 4-minute reps, 3-minute recovery and RPE cap of 8. Match the December 25 treadmill settings."
     }
   ],
   "assessment_boundary_review": {
-    "decision_id": 573,
+    "decision_id": 575,
     "assessment_week": 10,
-    "reviewed_on": "2026-12-30",
-    "source": "../history/adjustments.md#2026-12-30--swap-wednesday-and-thursday",
+    "reviewed_on": "2026-12-31",
+    "source": "../history/adjustments.md#2026-12-31--indoor-treadmill-intervals",
     "status": "active",
     "option_selected": "B",
     "test_attempted": false,
@@ -7007,14 +7104,14 @@
     "current_recovery_basis": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 573,
-      "recorded_at": "2026-12-30T15:02:02-05:00",
+      "decision_id": 575,
+      "recorded_at": "2026-12-31T15:14:32-05:00",
       "observed": false,
-      "for_date": "2026-12-30",
+      "for_date": "2026-12-31",
       "preview": false,
-      "reason": "Assume ordinary recovery after Tuesday’s five reduced sets and 15-minute easy ride. No new recovery or symptom observations."
+      "reason": "Assume ordinary recovery after December 30 Upper B. All 10 sets matched at 4 RIR. No new recovery or symptom report."
     },
-    "note": "Option B continues. Tuesday’s WE5 omission under #570 stands. Keep Thursday’s short run reduced. Recheck recovery before the January 2 longer-run return, which rules out a 5K. Preserve the two qualifying short runs and pause progression. Use C if under-recovered.",
+    "note": "Option B stays active. Thursday’s treadmill session keeps the reduced work and pauses progression. The two qualifying runs remain unused. Check recovery before Saturday’s return. Use Option C if under-recovered.",
     "omission_reason": "run-spacing-after-swap"
   },
   "assessment_boundary_review_history": [
@@ -7098,6 +7195,31 @@
         "reason": "Assume ordinary recovery after Monday’s nine sets at 4 RIR. The schedule request supplies no new symptoms or recovery data."
       },
       "note": "Option B remains active. The January 2 longer-run return rules out the 5K. The schedule swap alone removes WE5 before Wednesday intervals. Preserve the two qualifying short runs and pause ordinary progression. Use C if recovery deteriorates.",
+      "omission_reason": "run-spacing-after-swap"
+    },
+    {
+      "decision_id": 573,
+      "assessment_week": 10,
+      "reviewed_on": "2026-12-30",
+      "source": "../history/adjustments.md#2026-12-30--swap-wednesday-and-thursday",
+      "status": "active",
+      "option_selected": "B",
+      "test_attempted": false,
+      "test_planned": false,
+      "omit_wednesday_calves": true,
+      "counts_cleared": false,
+      "ordinary_progression_paused": true,
+      "current_recovery_basis": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 573,
+        "recorded_at": "2026-12-30T15:02:02-05:00",
+        "observed": false,
+        "for_date": "2026-12-30",
+        "preview": false,
+        "reason": "Assume ordinary recovery after Tuesday’s five reduced sets and 15-minute easy ride. No new recovery or symptom observations."
+      },
+      "note": "Option B continues. Tuesday’s WE5 omission under #570 stands. Keep Thursday’s short run reduced. Recheck recovery before the January 2 longer-run return, which rules out a 5K. Preserve the two qualifying short runs and pause progression. Use C if under-recovered.",
       "omission_reason": "run-spacing-after-swap"
     }
   ]

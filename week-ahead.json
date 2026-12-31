@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T19:32:30-05:00",
+  "generatedAt": "2026-12-31T15:14:32-05:00",
   "blockId": "hybrid-2026-10-26",
-  "preview": true,
+  "preview": false,
   "week": "W10",
   "phase": "Hybrid v11 — Stage D / W10 deload",
   "rangeStart": "2026-12-28",
   "rangeEnd": "2027-01-03",
-  "summary": "W10 deload · 24 of 36 lifting sets and 15 minutes of easy cycling complete. Thursday’s short intervals are next. Keep Saturday’s longer intervals conditional on recovery.",
+  "summary": "W10 deload · 24 of 36 lifting sets and 15 minutes of cycling complete. Treadmill intervals today. Friday’s light session separates the runs. Saturday depends on recovery.",
   "days": [
     {
       "date": "2026-12-28",
@@ -35,11 +35,10 @@
     {
       "date": "2026-12-31",
       "day": "Thu",
-      "session": "Short intervals — deload, moved from Wednesday — preview",
-      "status": "upcoming",
-      "prescriptionId": "hybrid-2026-10-26-thu-intervals-573",
-      "workoutFile": "runs/2026-12-31.workout",
-      "note": "31 min. Run 10 min easy, then 2 × 4 min at 6:35/mi with 3 min easy between. Finish with 10 min easy. Cap effort at RPE 8."
+      "session": "Treadmill intervals — W10 deload",
+      "status": "today",
+      "prescriptionId": "hybrid-2026-10-26-thu-treadmill-575",
+      "note": "31 min at 1% incline. Warm up 10 min at 6.5 mph. Run 2 × 4 min at 9.1 mph with 3 min at 5.0 mph between. Cool down 10 min at 5.0 mph. Cap effort at RPE 8."
     },
     {
       "date": "2027-01-01",
@@ -64,21 +63,21 @@
     }
   ],
   "runningMileageCheck": {
-    "decision_id": 573,
+    "decision_id": 575,
     "week": "W10",
     "range_start": "2026-12-28",
     "range_end": "2027-01-03",
-    "status": "prescribed-thursday-and-conditional-saturday-below-limit",
-    "source": "history/cardio-log.md#2026-12-30--move-w10-short-intervals-to-thursday",
-    "estimated_complete_week_miles": 8.18372612512771,
-    "upper_complete_week_miles": 9.375776070714512,
+    "status": "prescribed-thursday-treadmill-and-conditional-saturday-below-limit",
+    "source": "history/adjustments.md#2026-12-31--indoor-treadmill-intervals",
+    "estimated_complete_week_miles": 7.64265389876881,
+    "upper_complete_week_miles": 8.772555859553123,
     "limit_miles": 15,
-    "assumptions": "Option B if recovered. No 5K with the longer-run return pending. Option C omits hard running if recovery is inadequate. Estimate all easy sections at 8:30/mi, including 10-minute warmups and cooldowns. The upper estimate adds five warmup minutes per run and budgets 6:30/mi Thursday while respecting the 7:10/mi Saturday return limit. Recheck the full week at generation. W10 pauses progression.",
+    "assumptions": "W10 Option B assuming ordinary recovery. Thursday uses 10 minutes at 6.5 mph, 8 minutes at 9.1 mph and 13 minutes at 5.0 mph. Belt transitions may affect actual distance. Keep Saturday conditional at 7:10/mi or slower with 22 easy minutes estimated at 8:30/mi. Both upper estimates add 5 warmup minutes. Review actual mileage and recovery before Saturday. Option C omits hard running if under-recovered.",
     "tuesday": {
       "date": "2026-12-31",
       "scheduled_day": "Thursday",
-      "prescription_id": "hybrid-2026-10-26-thu-intervals-573",
-      "status": "prescribed-preview",
+      "prescription_id": "hybrid-2026-10-26-thu-treadmill-575",
+      "status": "prescribed-not-performed",
       "format": "2x4",
       "work_minutes": 8,
       "pace_seconds_per_mile": 395,
@@ -86,28 +85,38 @@
       "recovery_seconds": 180,
       "recovery_count": 1,
       "ordinary_progression_eligible": false,
-      "source": "history/cardio-log.md#2026-12-30--move-w10-short-intervals-to-thursday",
-      "workout_file": "runs/2026-12-31.workout",
+      "source": "history/adjustments.md#2026-12-31--indoor-treadmill-intervals",
+      "workout_file": null,
       "warmup_seconds": 600,
       "optional_extra_warmup_seconds": 300,
       "cooldown_seconds": 600,
-      "estimated_session_miles": 3.9210722263588984,
-      "upper_session_miles": 4.524886877828054,
+      "estimated_session_miles": 3.38,
+      "upper_session_miles": 3.921666666666667,
       "template_day": "Tuesday",
-      "decision_id": 573,
-      "preview": true,
+      "decision_id": 575,
+      "preview": false,
       "source_actual": "history/cardio-log.md#2026-12-25--hybrid-v11-w9-friday-treadmill-intervals",
       "source_session_id": "hybrid-2026-10-26-w9-fri-2026-12-25",
       "current_normal_pace_seconds_per_mile": 395,
       "applied": false,
       "source_consumed": false,
       "total_planned_seconds": 1860,
-      "work_pace_alert_seconds_per_mile": [
-        390,
-        400
-      ],
       "rescheduled_from": "2026-12-30",
-      "schedule_override_id": "2026-12-30-swap-wednesday-and-thursday"
+      "schedule_override_id": "2026-12-30-swap-wednesday-and-thursday",
+      "modality": "indoor-treadmill",
+      "speed_mph": 9.1,
+      "incline_percent": 1.0,
+      "recovery_mph": 5.0,
+      "treadmill": {
+        "mode": "manual",
+        "incline_percent": 1.0,
+        "speed_units": "mph",
+        "speed_increment_mph": 0.1,
+        "warmup_mph": 6.5,
+        "short_rep_mph": 9.1,
+        "recovery_mph": 5.0,
+        "cooldown_mph": 5.0
+      }
     },
     "saturday": {
       "date": "2027-01-02",
@@ -139,7 +148,7 @@
         "Validate the restored 3 × 6 and reported normal next-day recovery before subsequent longer intervals can count for progression."
       ]
     },
-    "decision_source": "history/adjustments.md#2026-12-30--swap-wednesday-and-thursday",
+    "decision_source": "history/adjustments.md#2026-12-31--indoor-treadmill-intervals",
     "confirmed_running_miles": 0,
     "confirmed_running_work_minutes": 0
   },

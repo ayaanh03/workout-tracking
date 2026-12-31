@@ -2540,3 +2540,21 @@ Trim reps for the extra reserve. Bench still needs 8/8/8 before adding 5 lb. Kee
 [Reduced work](../program/lift-progression.md#ordinary-progression) earns no progression or plateau credit. Keep the [December 23 normal references](lifting-log.md#2026-12-23--hybrid-v11-w9-wednesday-upper-b-moved-from-thursday). Incline at 145 lb still needs 8/8/8 at 2–3 RIR. The seated row drops to 140 lb for this deload only. Keep 145 lb for normal rows and the earned increase above 50 lb for the next eligible normal straight-arm pulldown session. The 30 lb pushdown hold and bodyweight ab limit remain active.
 
 **Thursday, December 31 preview** · [unchanged prescription and Watch file](cardio-log.md#2026-12-30--move-w10-short-intervals-to-thursday) · `hybrid-2026-10-26-thu-intervals-573`. With [ordinary recovery assumed](../program/readiness.md), use [Option B](../program/assessments.md#options) six days after [December 25’s three reps](cardio-log.md#2026-12-25--hybrid-v11-w9-friday-treadmill-intervals). Run 10 minutes easy, then 2 × 4 minutes at 6:35/mi with a 3-minute easy jog or walk between. Finish with 10 minutes easy. Total 31 minutes plus up to 5 optional warmup minutes. Cap final RPE at 8 and skip hard work if under-recovered. Preserve both qualifying runs for reassessment. Recheck recovery before [Saturday’s return](../program/run-return.md#missed-work-illness-and-return).
+
+## 2026-12-31 — indoor treadmill intervals
+
+575. At the athlete’s request, `hybrid-2026-10-26-thu-treadmill-575` replaces the [outdoor preview](cardio-log.md#2026-12-30--move-w10-short-intervals-to-thursday) reviewed [after Wednesday’s lift](#2026-12-30--log-upper-b-deload-and-preview-thursday-intervals). Keep the December 31 Watch file for history only. [Ordinary recovery is assumed](../program/readiness.md) after [10 sets at 4 RIR](lifting-log.md#2026-12-30--hybrid-v11-w10-wednesday-upper-b-deload-moved-from-thursday). Skip hard work if under-recovered.
+
+**Manual mode · 1% incline throughout · 31 minutes**
+
+| Elapsed | Segment | mph |
+|---|---|---:|
+| 00:00–10:00 | Warmup | 6.5 |
+| 10:00–14:00 | Rep 1 | 9.1 |
+| 14:00–17:00 | Recovery | 5.0 |
+| 17:00–21:00 | Rep 2 | 9.1 |
+| 21:00–31:00 | Cooldown | 5.0 |
+
+[December 25](cardio-log.md#2026-12-25--hybrid-v11-w9-friday-treadmill-intervals) was 3 × 4 at 9.1 mph and 1%, RPE 8/8/8. Repeat the same settings. On a treadmill with 0.1 mph steps, 9.1 mph (395.60 s/mi) is closest to 6:35/mi. [W10 Option B](../program/assessments.md#options) reduces work to two reps with one 3-minute recovery. Slow down to stay at or below RPE 8. [Pause progression](../program/run-credit.md#assessment-counters-and-carried-award) and preserve the December 16 and 25 results for reassessment.
+
+If needed, add up to 5 minutes at 6.5 mph to the warmup and shift the later times accordingly. Estimated distance is 3.38 mi, up to 3.92 mi with the extra warmup. With Saturday’s conditional return, the [weekly projection](../program/endurance.md#running-mileage-ceiling) is 7.64 mi, up to 8.77 of 15. No completed run or shoe mileage recorded.

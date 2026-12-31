@@ -1,50 +1,74 @@
 {
-  "generatedAt": "2026-12-30T19:32:30-05:00",
+  "generatedAt": "2026-12-31T15:14:32-05:00",
   "blockId": "hybrid-2026-10-26",
-  "prescriptionId": "hybrid-2026-10-26-thu-intervals-573",
+  "prescriptionId": "hybrid-2026-10-26-thu-treadmill-575",
   "date": "2026-12-31",
   "day": "Thu",
   "week": "W10",
   "phase": "Hybrid v11 — Stage D / W10 deload",
-  "preview": true,
-  "sessionName": "Short intervals — deload, moved from Wednesday — preview",
+  "preview": false,
+  "sessionName": "Treadmill intervals — W10 deload",
   "why": [
-    "You completed all 10 Upper B sets at 4 RIR on Wednesday. The swap puts your short run on Thursday, six days after your last short intervals.",
-    "Assuming normal recovery, keep the W10 deload at two reps. Friday’s light session separates this run from Saturday’s conditional return."
+    "Assuming normal recovery, today’s short run moves indoors. W10 cuts your usual three reps to two, keeping the same speed and recovery.",
+    "You ran all three reps at 9.1 mph and 1% incline on December 25 at RPE 8. Keep that setting today if effort stays at or below 8."
   ],
   "intro": [],
   "lift": null,
   "cardio": {
-    "workout": "2 × 4 min at 6:35/mi with one 3-minute easy jog or walk between reps. Total 31 min before any extra warmup.",
-    "warmup": "10 min easy running. Add up to 5 min if needed.",
-    "cooldown": "10 min easy jogging or walking.",
+    "workout": "Manual mode · 1% incline throughout · 31 minutes · speeds in mph",
+    "workoutFile": null,
+    "treadmill": {
+      "inclinePercent": 1,
+      "intervals": [
+        {
+          "time": "00:00–10:00",
+          "segment": "Warmup",
+          "mph": 6.5
+        },
+        {
+          "time": "10:00–14:00",
+          "segment": "Rep 1",
+          "mph": 9.1
+        },
+        {
+          "time": "14:00–17:00",
+          "segment": "Recovery",
+          "mph": 5.0
+        },
+        {
+          "time": "17:00–21:00",
+          "segment": "Rep 2",
+          "mph": 9.1
+        },
+        {
+          "time": "21:00–31:00",
+          "segment": "Cooldown",
+          "mph": 5.0
+        }
+      ]
+    },
+    "warmup": "10 min at 6.5 mph. If you need up to 5 extra minutes, shift all remaining times by that amount.",
+    "cooldown": "10 min at 5.0 mph after rep 2. Slow to a walk if needed.",
     "targets": {
-      "pace": "6:35/mi. Watch alerts at 6:30–6:40/mi during work only.",
-      "rpe": "Finish at or below 8/10. Slow down as needed."
+      "pace": "9.1 mph ≈ 6:36/mi. Jog at 5.0 mph for the 3 minutes between reps.",
+      "rpe": "8/10 maximum. Slow down as needed."
     },
     "flags": [
-      "Skip the hard intervals if you wake up under-recovered."
-    ],
-    "workoutFile": "runs/2026-12-31.workout"
+      "Skip the hard reps if under-recovered."
+    ]
   },
   "adaptation": [
     {
-      "exercise": "Short intervals",
-      "previous": "Dec 25 · 3 × 4 min on the treadmill at 9.1 mph and 1% incline, RPE 8/8/8.",
-      "decision": "Reduce from 12 to 8 work minutes",
-      "reason": "W10 removes one rep and keeps the full 3-minute recovery between the other two."
+      "exercise": "Treadmill speed",
+      "previous": "Dec 25 · 3 × 4 min at 9.1 mph, 1% incline and RPE 8/8/8.",
+      "decision": "Repeat 9.1 mph at 1%",
+      "reason": "9.1 mph is the closest 0.1 mph setting to the 6:35/mi target. Keep the same warmup, recovery and cooldown speeds."
     },
     {
-      "exercise": "Pace",
-      "previous": "Dec 16 and 25 · Both short runs qualified at the 6:35/mi target with final RPE 8.",
-      "decision": "Hold 6:35/mi",
-      "reason": "The deload and winter maintenance pause progression. Keep 6:30/mi for reassessment."
-    },
-    {
-      "exercise": "Upper B",
-      "previous": "Dec 30 · All 10 sets at 4 RIR, including 145 lb × 7/7 on incline and 140 lb × 8 on the seated row.",
-      "decision": "Keep normal working loads",
-      "reason": "The reduced session earns no progression or plateau credit. Keep the normal 145 lb row and the straight-arm pulldown increase earned December 23."
+      "exercise": "Deload",
+      "previous": "Dec 16 and 25 · Both short runs met the target with final RPE 8. Dec 30 · Upper B matched all 10 sets at 4 RIR.",
+      "decision": "8 work minutes today",
+      "reason": "W10 removes one rep. Progression stays paused through winter maintenance, so the 6:30/mi candidate remains available for reassessment."
     }
   ],
   "currentLoads": [
