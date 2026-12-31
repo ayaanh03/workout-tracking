@@ -933,3 +933,20 @@ Session `hybrid-2026-10-26-w10-tue-2026-12-29` · [prescription #570](adjustment
 | WE4 | Rope cable hammer curl | 57.5 lb | 14 | 4 |
 
 WE5 was omitted as planned before Wednesday’s run. No seated calf exposure. [Bike completed](cardio-log.md#2026-12-29--hybrid-v11-w10-tuesday-bike-moved-from-wednesday). [Decision #572](adjustments.md#2026-12-29--log-delts-arms-and-bike-and-preview-wednesday-intervals).
+
+## 2026-12-30 — Hybrid v11 W10 Wednesday Upper B deload moved from Thursday
+
+Session `hybrid-2026-10-26-w10-wed-2026-12-30` · [prescription #573](adjustments.md#2026-12-30--swap-wednesday-and-thursday) · Stage D, reduced. All 10 sets matched the prescribed loads, reps and 4 RIR.
+
+| Slot | Exercise | Load | Reps | RIR |
+|---|---|---|---|---|
+| T1 | Incline barbell bench | 145 lb | 7 / 7 | 4 / 4 |
+| T2 | Unilateral machine preacher curl | 75 lb | 9 per arm | 4 |
+| T3 | DB lateral raise | 35 lb | 13 / 13 | 4 / 4 |
+| T4 | Pull-up | BW + 10 lb | 10 | 4 |
+| T5 | Cable pushdown | 30 lb | 14 | 4 |
+| T6 | Seated cable row | 140 lb | 8 | 4 |
+| T7 | Decline crunch | BW | 14 | 4 |
+| T8 | Straight-arm cable pulldown | 50 lb | 14 | 4 |
+
+[Decision #574](adjustments.md#2026-12-30--log-upper-b-deload-and-preview-thursday-intervals) keeps the normal 145 lb seated row and the earned straight-arm pulldown increase.

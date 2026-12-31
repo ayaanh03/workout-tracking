@@ -487,8 +487,8 @@
         "status": "below-limit"
       },
       "decision_source": "../history/adjustments.md#2026-12-30--swap-wednesday-and-thursday",
-      "generated_from_session_id": "hybrid-2026-10-26-w10-tue-2026-12-29",
-      "generated_from_actual": "../history/lifting-log.md#2026-12-29--hybrid-v11-w10-tuesday-deltsarms-a-deload-moved-from-wednesday",
+      "generated_from_session_id": "hybrid-2026-10-26-w10-wed-2026-12-30",
+      "generated_from_actual": "../history/lifting-log.md#2026-12-30--hybrid-v11-w10-wednesday-upper-b-deload-moved-from-thursday",
       "source_prescription_id": "hybrid-2026-10-26-fri-treadmill-565",
       "gap_days": 6,
       "reason": "Thursday is six days after the December 25 short run. Wednesday Upper B has no leg or calf work. Keep W10 at 2 × 4 minutes at 6:35/mi with one 3-minute recovery and RPE ≤8. Skip hard work if under-recovered. Preserve both December 16 and 25 hits for review after winter maintenance.",
@@ -501,7 +501,21 @@
       "pace_step_seconds_per_mile": 0,
       "remaining_gates": [],
       "rescheduled_from": "2026-12-30",
-      "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-wed-intervals-570"
+      "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-wed-intervals-570",
+      "review_decision_id": 574,
+      "reviewed_on": "2026-12-30",
+      "review_source": "../history/adjustments.md#2026-12-30--log-upper-b-deload-and-preview-thursday-intervals",
+      "review_recovery_basis": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 574,
+        "recorded_at": "2026-12-30T19:32:30-05:00",
+        "observed": false,
+        "reason": "Assume ordinary recovery after all ten Upper B sets at 4 RIR. No new symptom or next-day recovery report.",
+        "for_date": "2026-12-31",
+        "preview": true
+      },
+      "review_note": "Wednesday’s ten sets at 4 RIR matched the deload. Keep the December 31 preview and Watch file from #573. Two 4-minute reps at 6:35/mi, one 3-minute easy recovery and final RPE ≤8. W10 progression stays paused. Review Saturday’s return separately."
     },
     "pace_adjustment_history": [
       {
@@ -17228,31 +17242,81 @@
           "recorded_at": "2026-12-29T19:37:30-05:00",
           "observed": false,
           "reason": "Use ordinary assumed recovery after the reduced lift and ride for Wednesday planning. No recovery or symptom response was reported."
+        },
+        "subsequent_lifting_running_tolerance": {
+          "decision_id": 572,
+          "reviewed_on": "2026-12-30",
+          "recorded_at": "2026-12-29T19:37:30-05:00",
+          "status": "lifting-recorded-awaiting-subsequent-running",
+          "source_session_id": "hybrid-2026-10-26-w10-tue-2026-12-29-bike",
+          "source": "../history/cardio-log.md#2026-12-29--hybrid-v11-w10-tuesday-bike-moved-from-wednesday",
+          "previous_validation_decision_id": 560,
+          "last_tolerated_minutes": 25,
+          "prescribed_minutes": 15,
+          "completed_minutes": 15,
+          "numeric_rpe": null,
+          "reported_zone": null,
+          "effort_in_prescribed_range": true,
+          "next_day_recovery": null,
+          "reason": "Wednesday’s completed lift supports tolerance of the reduced 15-minute ride. Await the run before concluding the follow-up. Keep the normal 25-minute reference and the W10 cycling cap.",
+          "review_decision_id": 574,
+          "review_source": "../history/adjustments.md#2026-12-30--log-upper-b-deload-and-preview-thursday-intervals",
+          "lifting": {
+            "date": "2026-12-30",
+            "scheduled_day": "Wednesday",
+            "status": "completed",
+            "performance": "All ten reduced Upper B sets matched the prescribed loads and reps at 4 RIR, including two sets of seven on incline bench at 145 lb.",
+            "prescription_id": "hybrid-2026-10-26-wed-upper-b-reduced-573",
+            "session_id": "hybrid-2026-10-26-w10-wed-2026-12-30",
+            "source": "../history/lifting-log.md#2026-12-30--hybrid-v11-w10-wednesday-upper-b-deload-moved-from-thursday",
+            "working_sets": 10,
+            "prescribed_working_sets": 10,
+            "skipped_slots": [],
+            "next_day_recovery": null
+          },
+          "running": {
+            "date": "2026-12-31",
+            "scheduled_day": "Thursday",
+            "status": "prescribed-preview",
+            "performance": null,
+            "prescription_id": "hybrid-2026-10-26-thu-intervals-573",
+            "source": "../history/cardio-log.md#2026-12-30--move-w10-short-intervals-to-thursday",
+            "decision_id": 573
+          },
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 574,
+            "recorded_at": "2026-12-30T19:32:30-05:00",
+            "observed": false,
+            "reason": "Assume ordinary recovery after all ten Upper B sets at 4 RIR. No new symptom or next-day recovery report.",
+            "source": "../history/adjustments.md#2026-12-30--log-upper-b-deload-and-preview-thursday-intervals"
+          }
         }
       },
       "pending_validation": {
         "decision_id": 572,
-        "reviewed_on": "2026-12-29",
+        "reviewed_on": "2026-12-30",
         "source_session_id": "hybrid-2026-10-26-w10-tue-2026-12-29-bike",
         "source": "../history/cardio-log.md#2026-12-29--hybrid-v11-w10-tuesday-bike-moved-from-wednesday",
         "kind": "assessment-dose-subsequent-tolerance",
         "minutes": 15,
         "completed_minutes": 15,
-        "status": "awaiting-subsequent-running-and-lifting",
+        "status": "awaiting-subsequent-running",
         "last_tolerated_normal_minutes": 25,
         "numeric_rpe": null,
         "effort_in_prescribed_range": true,
         "standing_recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 572,
-          "recorded_at": "2026-12-29T19:37:30-05:00",
+          "decision_id": 574,
+          "recorded_at": "2026-12-30T19:32:30-05:00",
           "observed": false,
-          "reason": "Use ordinary assumed recovery after the reduced lift and ride for Wednesday planning. No recovery or symptom response was reported."
+          "reason": "Assume ordinary recovery after all ten Upper B sets at 4 RIR. No new symptom or next-day recovery report.",
+          "source": "../history/adjustments.md#2026-12-30--log-upper-b-deload-and-preview-thursday-intervals"
         },
         "pending_evidence": [
-          "Next completed run and response.",
-          "Next completed lift and response."
+          "Next completed run and response."
         ],
         "planned_followup": {
           "running_date": "2026-12-31",
@@ -17263,7 +17327,22 @@
           "decision_id": 573,
           "source": "../history/adjustments.md#2026-12-30--swap-wednesday-and-thursday"
         },
-        "note": "Review subsequent performance for tolerance of this reduced dose. Retain the normal 25-minute reference separately."
+        "note": "Wednesday’s deload supports tolerance of Tuesday’s 15-minute ride. Review the next completed run. Retain the normal 25-minute reference.",
+        "review_decision_id": 574,
+        "review_source": "../history/adjustments.md#2026-12-30--log-upper-b-deload-and-preview-thursday-intervals",
+        "lifting_evidence": {
+          "date": "2026-12-30",
+          "scheduled_day": "Wednesday",
+          "status": "completed",
+          "performance": "All ten reduced Upper B sets matched the prescribed loads and reps at 4 RIR, including two sets of seven on incline bench at 145 lb.",
+          "prescription_id": "hybrid-2026-10-26-wed-upper-b-reduced-573",
+          "session_id": "hybrid-2026-10-26-w10-wed-2026-12-30",
+          "source": "../history/lifting-log.md#2026-12-30--hybrid-v11-w10-wednesday-upper-b-deload-moved-from-thursday",
+          "working_sets": 10,
+          "prescribed_working_sets": 10,
+          "skipped_slots": [],
+          "next_day_recovery": null
+        }
       },
       "next_action": {
         "decision_id": 572,
@@ -17295,9 +17374,9 @@
       },
       "validation_review": {
         "decision_id": 572,
-        "reviewed_on": "2026-12-29",
+        "reviewed_on": "2026-12-30",
         "recorded_at": "2026-12-29T19:37:30-05:00",
-        "status": "reduced-dose-completed-followup-pending",
+        "status": "lifting-recorded-awaiting-subsequent-running",
         "source_session_id": "hybrid-2026-10-26-w10-tue-2026-12-29-bike",
         "source": "../history/cardio-log.md#2026-12-29--hybrid-v11-w10-tuesday-bike-moved-from-wednesday",
         "previous_validation_decision_id": 560,
@@ -17308,7 +17387,40 @@
         "reported_zone": null,
         "effort_in_prescribed_range": true,
         "next_day_recovery": null,
-        "reason": "Fifteen easy minutes confirmed as prescribed. W10 limits cycling to 15 minutes. This does not validate a longer duration. Review subsequent running and lifting."
+        "reason": "Wednesday’s completed lift supports tolerance of the reduced 15-minute ride. Await the run before concluding the follow-up. Keep the normal 25-minute reference and the W10 cycling cap.",
+        "review_decision_id": 574,
+        "review_source": "../history/adjustments.md#2026-12-30--log-upper-b-deload-and-preview-thursday-intervals",
+        "lifting": {
+          "date": "2026-12-30",
+          "scheduled_day": "Wednesday",
+          "status": "completed",
+          "performance": "All ten reduced Upper B sets matched the prescribed loads and reps at 4 RIR, including two sets of seven on incline bench at 145 lb.",
+          "prescription_id": "hybrid-2026-10-26-wed-upper-b-reduced-573",
+          "session_id": "hybrid-2026-10-26-w10-wed-2026-12-30",
+          "source": "../history/lifting-log.md#2026-12-30--hybrid-v11-w10-wednesday-upper-b-deload-moved-from-thursday",
+          "working_sets": 10,
+          "prescribed_working_sets": 10,
+          "skipped_slots": [],
+          "next_day_recovery": null
+        },
+        "running": {
+          "date": "2026-12-31",
+          "scheduled_day": "Thursday",
+          "status": "prescribed-preview",
+          "performance": null,
+          "prescription_id": "hybrid-2026-10-26-thu-intervals-573",
+          "source": "../history/cardio-log.md#2026-12-30--move-w10-short-intervals-to-thursday",
+          "decision_id": 573
+        },
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 574,
+          "recorded_at": "2026-12-30T19:32:30-05:00",
+          "observed": false,
+          "reason": "Assume ordinary recovery after all ten Upper B sets at 4 RIR. No new symptom or next-day recovery report.",
+          "source": "../history/adjustments.md#2026-12-30--log-upper-b-deload-and-preview-thursday-intervals"
+        }
       },
       "actual_history": [
         {
@@ -18750,6 +18862,23 @@
           "effort_in_prescribed_range": null,
           "next_day_recovery": null,
           "reason": "Ten minutes of Zone 2 leaves the 30-minute trial incomplete. Retain the 25 minutes supported by the December 8 ride and subsequent run and lift. The reason for shortening is unknown."
+        },
+        {
+          "decision_id": 572,
+          "reviewed_on": "2026-12-29",
+          "recorded_at": "2026-12-29T19:37:30-05:00",
+          "status": "reduced-dose-completed-followup-pending",
+          "source_session_id": "hybrid-2026-10-26-w10-tue-2026-12-29-bike",
+          "source": "../history/cardio-log.md#2026-12-29--hybrid-v11-w10-tuesday-bike-moved-from-wednesday",
+          "previous_validation_decision_id": 560,
+          "last_tolerated_minutes": 25,
+          "prescribed_minutes": 15,
+          "completed_minutes": 15,
+          "numeric_rpe": null,
+          "reported_zone": null,
+          "effort_in_prescribed_range": true,
+          "next_day_recovery": null,
+          "reason": "Fifteen easy minutes confirmed as prescribed. W10 limits cycling to 15 minutes. This does not validate a longer duration. Review subsequent running and lifting."
         }
       ],
       "next_action_history": [
@@ -20401,6 +20530,41 @@
             "running_prescription_id": "hybrid-2026-10-26-wed-intervals-570",
             "lifting_date": "2026-12-31",
             "note": "Review subsequent running and lifting. Keep the normal 25-minute reference separate from the W10 reduction."
+          },
+          "note": "Review subsequent performance for tolerance of this reduced dose. Retain the normal 25-minute reference separately."
+        },
+        {
+          "decision_id": 572,
+          "reviewed_on": "2026-12-29",
+          "source_session_id": "hybrid-2026-10-26-w10-tue-2026-12-29-bike",
+          "source": "../history/cardio-log.md#2026-12-29--hybrid-v11-w10-tuesday-bike-moved-from-wednesday",
+          "kind": "assessment-dose-subsequent-tolerance",
+          "minutes": 15,
+          "completed_minutes": 15,
+          "status": "awaiting-subsequent-running-and-lifting",
+          "last_tolerated_normal_minutes": 25,
+          "numeric_rpe": null,
+          "effort_in_prescribed_range": true,
+          "standing_recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 572,
+            "recorded_at": "2026-12-29T19:37:30-05:00",
+            "observed": false,
+            "reason": "Use ordinary assumed recovery after the reduced lift and ride for Wednesday planning. No recovery or symptom response was reported."
+          },
+          "pending_evidence": [
+            "Next completed run and response.",
+            "Next completed lift and response."
+          ],
+          "planned_followup": {
+            "running_date": "2026-12-31",
+            "running_prescription_id": "hybrid-2026-10-26-thu-intervals-573",
+            "lifting_date": "2026-12-30",
+            "note": "Review subsequent running and lifting. Keep the normal 25-minute reference separate from the W10 reduction.",
+            "lifting_prescription_id": "hybrid-2026-10-26-wed-upper-b-reduced-573",
+            "decision_id": 573,
+            "source": "../history/adjustments.md#2026-12-30--swap-wednesday-and-thursday"
           },
           "note": "Review subsequent performance for tolerance of this reduced dose. Retain the normal 25-minute reference separately."
         }

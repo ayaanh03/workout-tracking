@@ -3158,48 +3158,30 @@
     }
   ],
   "post_session": {
-    "date": "2026-12-29",
-    "session_id": "hybrid-2026-10-26-w10-tue-2026-12-29",
-    "prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-570",
-    "decision_id": 572,
-    "reported_at": "2026-12-29T19:37:30-05:00",
+    "date": "2026-12-30",
+    "session_id": "hybrid-2026-10-26-w10-wed-2026-12-30",
+    "prescription_id": "hybrid-2026-10-26-wed-upper-b-reduced-573",
+    "decision_id": 574,
+    "reported_at": "2026-12-30T19:32:30-05:00",
     "completion": "reported",
     "status": "ordinary-recovery-assumed",
     "dose_kind": "reduced",
-    "working_sets": 5,
-    "prescribed_working_sets": 5,
+    "working_sets": 10,
+    "prescribed_working_sets": 10,
     "skipped_slots": [],
-    "planned_omitted_slots": [
-      "WE5"
-    ],
+    "lower_ab_response": null,
     "elbow_response": null,
+    "triceps_pushdown_response": null,
     "next_day_recovery": null,
     "recovery_decision": {
       "status": "assumed-good",
       "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-      "decision_id": 572,
-      "recorded_at": "2026-12-29T19:37:30-05:00",
+      "decision_id": 574,
+      "recorded_at": "2026-12-30T19:32:30-05:00",
       "observed": false,
-      "reason": "Assume ordinary recovery after Tuesday’s deload and bike. No next-day recovery or symptom report."
+      "reason": "Assume ordinary recovery for the deload log. No new symptom or next-day recovery report."
     },
-    "note": "The five reduced sets and 15-minute easy ride matched the plan. Exact bike effort was not rated separately.",
-    "prescribed_cardio_modality": "bike",
-    "performed_cardio_modality": "bike",
-    "prescribed_bike_minutes": 15,
-    "bike_performed": true,
-    "cycling_minutes": 15,
-    "cycling_duration_seconds": 900,
-    "bike_as_prescribed": true,
-    "bike_rpe_target": 3,
-    "bike_rpe_acceptable_range": [
-      2,
-      4
-    ],
-    "bike_rpe": null,
-    "bike_reported_zone": null,
-    "bike_average_power_watts": null,
-    "cardio_actual_ref": "../history/cardio-log.md#2026-12-29--hybrid-v11-w10-tuesday-bike-moved-from-wednesday",
-    "cardio_session_id": "hybrid-2026-10-26-w10-tue-2026-12-29-bike"
+    "note": "All 10 reduced sets at 4 RIR. Keep the 30 lb pushdown hold and bodyweight ab limit."
   },
   "prior_pending_post_sessions": [
     {
@@ -4702,6 +4684,50 @@
         "reason": "Use the standing recovery assumption after Monday’s deload and for Tuesday planning. No new recovery or symptom report."
       },
       "note": "The reduced session was completed exactly at 4 RIR. The bodyweight ab limit and 30 lb pushdown hold remain active."
+    },
+    {
+      "date": "2026-12-29",
+      "session_id": "hybrid-2026-10-26-w10-tue-2026-12-29",
+      "prescription_id": "hybrid-2026-10-26-tue-delts-arms-a-570",
+      "decision_id": 572,
+      "reported_at": "2026-12-29T19:37:30-05:00",
+      "completion": "reported",
+      "status": "ordinary-recovery-assumed",
+      "dose_kind": "reduced",
+      "working_sets": 5,
+      "prescribed_working_sets": 5,
+      "skipped_slots": [],
+      "planned_omitted_slots": [
+        "WE5"
+      ],
+      "elbow_response": null,
+      "next_day_recovery": null,
+      "recovery_decision": {
+        "status": "assumed-good",
+        "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+        "decision_id": 572,
+        "recorded_at": "2026-12-29T19:37:30-05:00",
+        "observed": false,
+        "reason": "Assume ordinary recovery after Tuesday’s deload and bike. No next-day recovery or symptom report."
+      },
+      "note": "The five reduced sets and 15-minute easy ride matched the plan. Exact bike effort was not rated separately.",
+      "prescribed_cardio_modality": "bike",
+      "performed_cardio_modality": "bike",
+      "prescribed_bike_minutes": 15,
+      "bike_performed": true,
+      "cycling_minutes": 15,
+      "cycling_duration_seconds": 900,
+      "bike_as_prescribed": true,
+      "bike_rpe_target": 3,
+      "bike_rpe_acceptable_range": [
+        2,
+        4
+      ],
+      "bike_rpe": null,
+      "bike_reported_zone": null,
+      "bike_average_power_watts": null,
+      "cardio_actual_ref": "../history/cardio-log.md#2026-12-29--hybrid-v11-w10-tuesday-bike-moved-from-wednesday",
+      "cardio_session_id": "hybrid-2026-10-26-w10-tue-2026-12-29-bike"
     }
   ],
   "resolved_post_sessions": [
@@ -5188,12 +5214,12 @@
   "planning_readiness": {
     "status": "assumed-good",
     "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-    "decision_id": 573,
-    "recorded_at": "2026-12-30T15:02:02-05:00",
+    "decision_id": 574,
+    "recorded_at": "2026-12-30T19:32:30-05:00",
     "observed": false,
-    "for_date": "2026-12-30",
-    "preview": false,
-    "reason": "Assume ordinary recovery after Tuesday’s five reduced sets and 15-minute easy ride. No new recovery or symptom observations."
+    "reason": "Assume ordinary recovery after all ten Upper B sets at 4 RIR. No new symptom or next-day recovery report.",
+    "for_date": "2026-12-31",
+    "preview": true
   },
   "general_readiness_history": [
     {
@@ -6702,6 +6728,16 @@
       "reason": "Assume ordinary recovery after Tuesday’s deload and bike. No next-day recovery or symptom report.",
       "for_date": "2026-12-30",
       "preview": true
+    },
+    {
+      "status": "assumed-good",
+      "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+      "decision_id": 573,
+      "recorded_at": "2026-12-30T15:02:02-05:00",
+      "observed": false,
+      "for_date": "2026-12-30",
+      "preview": false,
+      "reason": "Assume ordinary recovery after Tuesday’s five reduced sets and 15-minute easy ride. No new recovery or symptom observations."
     }
   ],
   "recovery_override_history": [
