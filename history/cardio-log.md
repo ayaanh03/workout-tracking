@@ -782,3 +782,15 @@ The athlete confirmed the full prescription and reported **RPE 8/8**. Manual mod
 31 minutes from the prescribed segments, including 8 minutes of work. Both reps convert to about 6:36/mi from belt speed. No extra rest reported. The standard settings imply 3.38 miles. The console total is pending, so no miles were added to the Evo SL.
 
 Both reps met the effort cap. [Decision #576](adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday) keeps the W10 pause in place. Friday planning assumes normal recovery. Next-day response is unreported.
+
+## 2027-01-01 — Hybrid v11 W10 Friday bike skipped
+
+[Friday’s lift](lifting-log.md#2027-01-01--hybrid-v11-w10-friday-deltsarms-b-deload) was completed as prescribed. The athlete skipped the [15-minute ride](adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday) and reported **75 minutes total of sauna and cold plunge at Othership**. The time split is unknown. Zero cycling minutes today. [December 26](#2026-12-26--hybrid-v11-w9-saturday-bike-moved-from-thursday) remains the last completed ride in this slot at 25 minutes. No makeup ride.
+
+## 2027-01-01 — Preview W10 Saturday return
+
+[Decision #577](adjustments.md#2027-01-01--log-friday-deload-and-preview-saturday-return) · `hybrid-2026-10-26-sat-return-577` · [January 2 Watch file](../runs/2027-01-02.workout)
+
+If recovered with legs feeling normal, run 10 minutes easy, **2 × 6 minutes at 7:10/mi or slower** with 2 minutes of easy jogging or walking between reps, then 10 minutes of easy jogging or walking. Total 34 minutes, plus up to 5 extra warmup minutes if needed. Cap effort at RPE 7, even if that means slowing beyond the 7:05–7:15/mi Watch alerts. Skip the intervals if under-recovered.
+
+[December 6](#2026-12-06--hybrid-v11-w6-sunday-return-run) was the last longer run. The 27-day gap requires a reduced return. Record each effort, the recovery interval and next-day leg response before considering restoration. No run or shoe mileage credited for this preview.

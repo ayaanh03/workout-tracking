@@ -950,3 +950,16 @@ Session `hybrid-2026-10-26-w10-wed-2026-12-30` · [prescription #573](adjustment
 | T8 | Straight-arm cable pulldown | 50 lb | 14 | 4 |
 
 [Decision #574](adjustments.md#2026-12-30--log-upper-b-deload-and-preview-thursday-intervals) keeps the normal 145 lb seated row and the earned straight-arm pulldown increase.
+
+## 2027-01-01 — Hybrid v11 W10 Friday Delts/arms B deload
+
+Session `hybrid-2026-10-26-w10-fri-2027-01-01` · [prescription #576](adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday) · Stage D, reduced. The athlete confirmed all five sets at the prescribed loads, reps and 4 RIR.
+
+| Slot | Exercise | Load | Reps | RIR |
+|---|---|---|---|---|
+| S1 | DB lateral raise | 35 lb | 14 / 14 | 4 / 4 |
+| S2 | Incline DB curl | 30 lb | 10 | 4 |
+| S3 | Cable pushdown | 30 lb | 14 | 4 |
+| S4 | Reverse pec deck | 145 lb | 12 | 4 |
+
+S5 and S6 omitted as planned. [Bike skipped](cardio-log.md#2027-01-01--hybrid-v11-w10-friday-bike-skipped) after 75 minutes of sauna and cold plunge combined at Othership. [Decision #577](adjustments.md#2027-01-01--log-friday-deload-and-preview-saturday-return) keeps the earned incline curl increase for normal work and holds pushdowns at 30 lb.

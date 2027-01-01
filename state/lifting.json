@@ -36952,120 +36952,106 @@
       "equipment": "Dumbbells",
       "setup": null,
       "load_convention": "Same athlete dumbbell notation; per-hand convention not explicitly supplied.",
-      "new_exposure_count": 9,
+      "new_exposure_count": 10,
       "last_actual": {
-        "date": "2026-12-26",
-        "session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
-        "prescription_id": "hybrid-2026-10-26-sat-delts-arms-b-564",
-        "source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
-        "decision_id": 567,
-        "reported_at": "2026-12-26T17:22:59-05:00",
+        "date": "2027-01-01",
+        "session_id": "hybrid-2026-10-26-w10-fri-2027-01-01",
+        "source": "../history/lifting-log.md#2027-01-01--hybrid-v11-w10-friday-deltsarms-b-deload",
         "stage": "D",
-        "scheduled_day": "Saturday",
+        "dose_kind": "reduced",
+        "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-reduced-576",
+        "decision_id": 577,
+        "reported_at": "2027-01-01T17:38:16-05:00",
+        "scheduled_day": "Friday",
+        "template_day": "Saturday",
         "sets": [
           {
             "load": 35,
-            "reps": 16,
-            "rir": 2
+            "reps": 14,
+            "rir": 4
           },
           {
             "load": 35,
-            "reps": 16,
-            "rir": 2
-          },
-          {
-            "load": 35,
-            "reps": 16,
-            "rir": 2
-          },
-          {
-            "load": 35,
-            "reps": 17,
-            "rir": 0
+            "reps": 14,
+            "rir": 4
           }
         ],
         "prescribed": {
           "slotId": "S1",
           "exercise": "DB lateral raise",
-          "setsReps": "4×12–20",
+          "setsReps": "2×14",
+          "repTargets": [
+            14,
+            14
+          ],
           "load": "35 lb",
-          "rir": "1–2, last 0–1",
+          "rir": "4",
           "rest": "2 min"
         },
-        "reported_sets": 4,
-        "prescribed_sets": 4,
+        "prescribed_sets": 2,
+        "reported_sets": 2,
         "full_prescribed_dose_completed": true,
         "prescribed_set_count_completed": true,
         "prescribed_load_matched": true,
-        "progression_eligible": true,
+        "progression_eligible": false,
+        "plateau_eligible": false,
         "qualifies_for_load_increase": false,
-        "ordinary_plateau_comparable": true,
-        "reason": "Dec 26 · 35 lb × 16/16/16/17, RIR 2/2/2/0. Hold 35 lb. The first set matched December 18, with one fewer total rep (65 vs 66). An increase requires four sets of 20 twice in this slot.",
+        "normal_dose_award_used": false,
+        "reason": "Athlete confirmed the prescribed deload sets at 4 RIR. Hold 35 lb. December 26 reached 16/16/16/17. Four sets of 20 twice in this slot earn the next increase.",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 567,
-          "recorded_at": "2026-12-26T17:22:59-05:00",
+          "decision_id": 577,
+          "recorded_at": "2027-01-01T17:38:16-05:00",
           "observed": false,
-          "reason": "Assume ordinary recovery for planning. No local symptom or next-day recovery observations were reported."
+          "reason": "Assume ordinary recovery for the deload log. No new symptom or next-day recovery report."
         },
         "actual_rest_seconds": null,
-        "next_day_recovery": null,
-        "template_day": "Saturday"
+        "symptom_response": null,
+        "next_day_recovery": null
       },
       "next_action": {
-        "decision_id": 576,
-        "stage": "D",
-        "dose_kind": "reduced",
-        "for_date": "2027-01-01",
-        "scheduled_day": "Friday",
-        "template_day": "Saturday",
-        "recorded_at": "2026-12-31T15:43:07-05:00",
-        "preview": true,
-        "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-reduced-576",
-        "decision_source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
-        "prescription_source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
-        "recovery_basis": {
-          "status": "assumed-good",
-          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 576,
-          "recorded_at": "2026-12-31T15:43:07-05:00",
-          "observed": false,
-          "for_date": "2027-01-01",
-          "preview": true,
-          "reason": "Assume ordinary recovery after Thursday’s two treadmill reps at RPE 8/8. No new recovery or symptom observations."
-        },
-        "progression_eligible": false,
-        "normal_dose_award_used": false,
-        "sets": 2,
-        "source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
-        "source_actual": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
-        "source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
-        "prior_recommendation_decision_id": 567,
-        "reason": "Dec 26 · 35 lb × 16/16/16/17 at 2/2/2/0 RIR. Drop two sets and take two reps off each of the first two for 4 RIR.",
-        "action": "scheduled-w10-reduction",
-        "status": "prescribed-preview",
+        "sets": 4,
         "rep_range": [
           12,
           20
         ],
-        "rep_targets": [
-          14,
-          14
-        ],
-        "rir_by_set": [
-          "4",
-          "4"
-        ],
         "target_rir_range": [
-          4,
-          4
+          1,
+          2
         ],
+        "minimum_rir": 0,
         "rest_seconds": 120,
-        "load": 35,
+        "final_set_rir_range": [
+          0,
+          1
+        ],
+        "nonfinal_minimum_rir": 1,
+        "stage": "D",
         "load_lb": 35,
-        "units": "lb",
-        "load_adjustment": "Lower the load as needed to keep about 4 RIR."
+        "decision_id": 577,
+        "action": "hold-load-and-build-reps",
+        "status": "recommendation-for-next-matching-exposure",
+        "next_eligible_scheduled_date": null,
+        "scheduled_day": "Friday",
+        "template_day": "Saturday",
+        "source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+        "source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+        "decision_source": "../history/adjustments.md#2027-01-01--log-friday-deload-and-preview-saturday-return",
+        "reason": "Hold 35 lb. December 26 reached 16/16/16/17. Four sets of 20 twice in this slot earn the next increase.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 577,
+          "recorded_at": "2027-01-01T17:38:16-05:00",
+          "observed": false,
+          "reason": "Assume ordinary recovery for the deload log. No new symptom or next-day recovery report."
+        },
+        "load_increase_earned": false,
+        "for_date": null,
+        "prescription_id": null,
+        "scope": "Normal reference only. Review the next block after W10 before issuing normal work.",
+        "prior_recommendation_decision_id": 567
       },
       "actual_history": [
         {
@@ -37422,6 +37408,66 @@
           },
           "actual_rest_seconds": null,
           "next_day_recovery": null
+        },
+        {
+          "date": "2026-12-26",
+          "session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+          "prescription_id": "hybrid-2026-10-26-sat-delts-arms-b-564",
+          "source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+          "decision_id": 567,
+          "reported_at": "2026-12-26T17:22:59-05:00",
+          "stage": "D",
+          "scheduled_day": "Saturday",
+          "sets": [
+            {
+              "load": 35,
+              "reps": 16,
+              "rir": 2
+            },
+            {
+              "load": 35,
+              "reps": 16,
+              "rir": 2
+            },
+            {
+              "load": 35,
+              "reps": 16,
+              "rir": 2
+            },
+            {
+              "load": 35,
+              "reps": 17,
+              "rir": 0
+            }
+          ],
+          "prescribed": {
+            "slotId": "S1",
+            "exercise": "DB lateral raise",
+            "setsReps": "4×12–20",
+            "load": "35 lb",
+            "rir": "1–2, last 0–1",
+            "rest": "2 min"
+          },
+          "reported_sets": 4,
+          "prescribed_sets": 4,
+          "full_prescribed_dose_completed": true,
+          "prescribed_set_count_completed": true,
+          "prescribed_load_matched": true,
+          "progression_eligible": true,
+          "qualifies_for_load_increase": false,
+          "ordinary_plateau_comparable": true,
+          "reason": "Dec 26 · 35 lb × 16/16/16/17, RIR 2/2/2/0. Hold 35 lb. The first set matched December 18, with one fewer total rep (65 vs 66). An increase requires four sets of 20 twice in this slot.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 567,
+            "recorded_at": "2026-12-26T17:22:59-05:00",
+            "observed": false,
+            "reason": "Assume ordinary recovery for planning. No local symptom or next-day recovery observations were reported."
+          },
+          "actual_rest_seconds": null,
+          "next_day_recovery": null,
+          "template_day": "Saturday"
         }
       ],
       "next_action_history": [
@@ -38130,22 +38176,26 @@
         }
       ],
       "qualifying_exposures": 0,
-      "note": "Dec 26 · 35 lb × 16/16/16/17, RIR 2/2/2/0. Hold 35 lb. The first set matched December 18, with one fewer total rep (65 vs 66). An increase requires four sets of 20 twice in this slot.",
+      "note": "January 1 · Deload 35 lb × 14/14 at 4 RIR. Hold 35 lb. December 26 reached 16/16/16/17. Four sets of 20 twice in this slot earn the next increase.",
       "progression_review": {
-        "decision_id": 567,
-        "date": "2026-12-26",
-        "source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
-        "source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+        "decision_id": 577,
+        "date": "2027-01-01",
+        "source": "../history/lifting-log.md#2027-01-01--hybrid-v11-w10-friday-deltsarms-b-deload",
+        "source_session_id": "hybrid-2026-10-26-w10-fri-2027-01-01",
+        "status": "reduced-dose-complete",
         "all_prescribed_sets_reported": true,
-        "prescribed_sets": 4,
-        "actual_sets": 4,
         "all_sets_at_rep_ceiling": false,
+        "all_sets_at_same_load": true,
         "intended_rir_or_more_reserve": true,
-        "progression_eligible": true,
+        "progression_eligible": false,
+        "plateau_eligible": false,
         "qualifying_exposures": 0,
         "required_qualifying_exposures": 2,
+        "qualifying_exposures_added": 0,
         "load_increase_earned": false,
-        "reason": "Dec 26 · 35 lb × 16/16/16/17, RIR 2/2/2/0. Hold 35 lb. The first set matched December 18, with one fewer total rep (65 vs 66). An increase requires four sets of 20 twice in this slot."
+        "normal_dose_award_used": false,
+        "normal_reference_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+        "reason": "W10 reduced dose excluded from ordinary comparisons. Hold 35 lb. December 26 reached 16/16/16/17. Four sets of 20 twice in this slot earn the next increase."
       },
       "first_set_anchor": {
         "date": "2026-11-20",
@@ -38454,63 +38504,65 @@
         }
       ],
       "completed_prescription": {
-        "sets": 4,
+        "decision_id": 576,
+        "stage": "D",
+        "dose_kind": "reduced",
+        "for_date": "2027-01-01",
+        "scheduled_day": "Friday",
+        "template_day": "Saturday",
+        "recorded_at": "2026-12-31T15:43:07-05:00",
+        "preview": true,
+        "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-reduced-576",
+        "decision_source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
+        "prescription_source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 576,
+          "recorded_at": "2026-12-31T15:43:07-05:00",
+          "observed": false,
+          "for_date": "2027-01-01",
+          "preview": true,
+          "reason": "Assume ordinary recovery after Thursday’s two treadmill reps at RPE 8/8. No new recovery or symptom observations."
+        },
+        "progression_eligible": false,
+        "normal_dose_award_used": false,
+        "sets": 2,
+        "source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
+        "source_actual": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+        "source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+        "prior_recommendation_decision_id": 567,
+        "reason": "Dec 26 · 35 lb × 16/16/16/17 at 2/2/2/0 RIR. Drop two sets and take two reps off each of the first two for 4 RIR.",
+        "action": "scheduled-w10-reduction",
+        "status": "completed",
         "rep_range": [
           12,
           20
         ],
+        "rep_targets": [
+          14,
+          14
+        ],
+        "rir_by_set": [
+          "4",
+          "4"
+        ],
         "target_rir_range": [
-          1,
-          2
+          4,
+          4
         ],
-        "minimum_rir": 0,
         "rest_seconds": 120,
-        "final_set_rir_range": [
-          0,
-          1
-        ],
-        "nonfinal_minimum_rir": 1,
-        "stage": "D",
+        "load": 35,
         "load_lb": 35,
-        "decision_id": 564,
-        "action": "hold-load-and-build-reps",
-        "status": "completed",
-        "next_eligible_scheduled_date": "2026-12-26",
-        "scheduled_day": "Saturday",
-        "template_day": "Saturday",
-        "source": "../history/lifting-log.md#2026-12-18--hybrid-v11-w8-friday-deltsarms-b",
-        "source_session_id": "hybrid-2026-10-26-w8-fri-2026-12-18",
-        "decision_source": "../history/adjustments.md#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday",
-        "reason": "Dec 18 · 35 lb × 16/16/16/18, RIR 2/2/2/0. Hold 35 lb for four sets. Total reps increased from 63 to 66 at the same RIR. The first set fell from 18 to 16, still above the fixed 15-rep reference. Increase after two delts/arms B sessions with all four sets at 20. Aim for 1 RIR on the final set on Saturday.",
-        "recovery_basis": {
-          "status": "conditional-on-recovery",
-          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "observed": false,
-          "decision_id": 564,
-          "recorded_at": "2026-12-24T02:54:19-05:00",
-          "for_date": "2026-12-26",
-          "preview": true,
-          "reason": "Resume Saturday if recovered. Check how your legs and Achilles feel after Friday before cycling. Keep the ride easy ahead of Sunday legs."
-        },
-        "load_increase_earned": false,
-        "recorded_at": "2026-12-24T02:54:19-05:00",
-        "for_date": "2026-12-26",
-        "original_scheduled_date": "2026-12-25",
-        "schedule_override_id": "2026-12-24-rain-swap-delts-arms-b-and-combined-run",
-        "preview": true,
-        "prescription_id": "hybrid-2026-10-26-sat-delts-arms-b-564",
-        "prior_recommendation_decision_id": 562,
-        "rescheduled_from": "2026-12-24",
-        "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-thu-delts-arms-b-562",
-        "completed_on": "2026-12-26",
-        "completion_decision_id": 567,
-        "actual_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
-        "actual_source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+        "units": "lb",
+        "load_adjustment": "Lower the load as needed to keep about 4 RIR.",
+        "completed_on": "2027-01-01",
+        "completion_decision_id": 577,
+        "actual_session_id": "hybrid-2026-10-26-w10-fri-2027-01-01",
+        "actual_source": "../history/lifting-log.md#2027-01-01--hybrid-v11-w10-friday-deltsarms-b-deload",
         "prescribed_set_count_completed": true,
-        "actual_sets": 4,
-        "performed_loads_lb": [
-          35,
-          35,
+        "actual_sets": 2,
+        "performed_loads": [
           35,
           35
         ]
@@ -38592,6 +38644,22 @@
           "required_qualifying_exposures": 2,
           "load_increase_earned": false,
           "reason": "Dec 18 · 35 lb × 16/16/16/18, RIR 2/2/2/0. Hold 35 lb for four sets. Total reps increased from 63 to 66 at the same RIR. The first set fell from 18 to 16, still above the fixed 15-rep reference. Increase after two Friday sessions with all four sets at 20."
+        },
+        {
+          "decision_id": 567,
+          "date": "2026-12-26",
+          "source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+          "source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+          "all_prescribed_sets_reported": true,
+          "prescribed_sets": 4,
+          "actual_sets": 4,
+          "all_sets_at_rep_ceiling": false,
+          "intended_rir_or_more_reserve": true,
+          "progression_eligible": true,
+          "qualifying_exposures": 0,
+          "required_qualifying_exposures": 2,
+          "load_increase_earned": false,
+          "reason": "Dec 26 · 35 lb × 16/16/16/17, RIR 2/2/2/0. Hold 35 lb. The first set matched December 18, with one fewer total rep (65 vs 66). An increase requires four sets of 20 twice in this slot."
         }
       ],
       "completed_prescription_history": [
@@ -38817,6 +38885,68 @@
           "actual_source": "../history/lifting-log.md#2026-12-18--hybrid-v11-w8-friday-deltsarms-b",
           "prescribed_set_count_completed": true,
           "actual_sets": 4
+        },
+        {
+          "sets": 4,
+          "rep_range": [
+            12,
+            20
+          ],
+          "target_rir_range": [
+            1,
+            2
+          ],
+          "minimum_rir": 0,
+          "rest_seconds": 120,
+          "final_set_rir_range": [
+            0,
+            1
+          ],
+          "nonfinal_minimum_rir": 1,
+          "stage": "D",
+          "load_lb": 35,
+          "decision_id": 564,
+          "action": "hold-load-and-build-reps",
+          "status": "completed",
+          "next_eligible_scheduled_date": "2026-12-26",
+          "scheduled_day": "Saturday",
+          "template_day": "Saturday",
+          "source": "../history/lifting-log.md#2026-12-18--hybrid-v11-w8-friday-deltsarms-b",
+          "source_session_id": "hybrid-2026-10-26-w8-fri-2026-12-18",
+          "decision_source": "../history/adjustments.md#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday",
+          "reason": "Dec 18 · 35 lb × 16/16/16/18, RIR 2/2/2/0. Hold 35 lb for four sets. Total reps increased from 63 to 66 at the same RIR. The first set fell from 18 to 16, still above the fixed 15-rep reference. Increase after two delts/arms B sessions with all four sets at 20. Aim for 1 RIR on the final set on Saturday.",
+          "recovery_basis": {
+            "status": "conditional-on-recovery",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "observed": false,
+            "decision_id": 564,
+            "recorded_at": "2026-12-24T02:54:19-05:00",
+            "for_date": "2026-12-26",
+            "preview": true,
+            "reason": "Resume Saturday if recovered. Check how your legs and Achilles feel after Friday before cycling. Keep the ride easy ahead of Sunday legs."
+          },
+          "load_increase_earned": false,
+          "recorded_at": "2026-12-24T02:54:19-05:00",
+          "for_date": "2026-12-26",
+          "original_scheduled_date": "2026-12-25",
+          "schedule_override_id": "2026-12-24-rain-swap-delts-arms-b-and-combined-run",
+          "preview": true,
+          "prescription_id": "hybrid-2026-10-26-sat-delts-arms-b-564",
+          "prior_recommendation_decision_id": 562,
+          "rescheduled_from": "2026-12-24",
+          "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-thu-delts-arms-b-562",
+          "completed_on": "2026-12-26",
+          "completion_decision_id": 567,
+          "actual_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+          "actual_source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+          "prescribed_set_count_completed": true,
+          "actual_sets": 4,
+          "performed_loads_lb": [
+            35,
+            35,
+            35,
+            35
+          ]
         }
       ]
     },
@@ -38829,111 +38959,111 @@
       "load_convention": "Athlete-reported dumbbell notation; per-hand convention and incline angle not explicitly supplied.",
       "load_status": "established",
       "load_source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
-      "new_exposure_count": 9,
+      "new_exposure_count": 10,
       "last_actual": {
-        "date": "2026-12-26",
-        "session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
-        "prescription_id": "hybrid-2026-10-26-sat-delts-arms-b-564",
-        "source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
-        "decision_id": 567,
-        "reported_at": "2026-12-26T17:22:59-05:00",
+        "date": "2027-01-01",
+        "session_id": "hybrid-2026-10-26-w10-fri-2027-01-01",
+        "source": "../history/lifting-log.md#2027-01-01--hybrid-v11-w10-friday-deltsarms-b-deload",
         "stage": "D",
-        "scheduled_day": "Saturday",
+        "dose_kind": "reduced",
+        "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-reduced-576",
+        "decision_id": 577,
+        "reported_at": "2027-01-01T17:38:16-05:00",
+        "scheduled_day": "Friday",
+        "template_day": "Saturday",
         "sets": [
           {
             "load": 30,
-            "reps": 12,
-            "rir": 2
-          },
-          {
-            "load": 30,
-            "reps": 12,
-            "rir": 0
+            "reps": 10,
+            "rir": 4
           }
         ],
         "prescribed": {
           "slotId": "S2",
           "exercise": "Incline DB curl",
-          "setsReps": "2×8–12",
+          "setsReps": "1×10",
+          "repTargets": [
+            10
+          ],
           "load": "30 lb",
-          "rir": "1–2, last 0–1",
+          "rir": "4",
           "rest": "2 min"
         },
-        "reported_sets": 2,
-        "prescribed_sets": 2,
+        "prescribed_sets": 1,
+        "reported_sets": 1,
         "full_prescribed_dose_completed": true,
         "prescribed_set_count_completed": true,
         "prescribed_load_matched": true,
-        "progression_eligible": true,
-        "qualifies_for_load_increase": true,
-        "ordinary_plateau_comparable": false,
-        "reason": "Dec 26 · 30 lb × 12/12, RIR 2/0, up from 10/11 on December 18. Both sets reached the ceiling at the prescribed effort. Use the smallest available dumbbell increase at the next eligible normal delts/arms B session after W10.",
+        "progression_eligible": false,
+        "plateau_eligible": false,
+        "qualifies_for_load_increase": false,
+        "normal_dose_award_used": false,
+        "reason": "Athlete confirmed the prescribed deload sets at 4 RIR. December 26’s 30 lb × 12/12 at 2/0 RIR earned the smallest available increase. Save it for the next eligible normal session.",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 567,
-          "recorded_at": "2026-12-26T17:22:59-05:00",
+          "decision_id": 577,
+          "recorded_at": "2027-01-01T17:38:16-05:00",
           "observed": false,
-          "reason": "Assume ordinary recovery for planning. No local symptom or next-day recovery observations were reported."
+          "reason": "Assume ordinary recovery for the deload log. No new symptom or next-day recovery report."
         },
         "actual_rest_seconds": null,
-        "next_day_recovery": null,
-        "template_day": "Saturday"
+        "symptom_response": null,
+        "next_day_recovery": null
       },
       "next_action": {
-        "decision_id": 576,
-        "stage": "D",
-        "dose_kind": "reduced",
-        "for_date": "2027-01-01",
-        "scheduled_day": "Friday",
-        "template_day": "Saturday",
-        "recorded_at": "2026-12-31T15:43:07-05:00",
-        "preview": true,
-        "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-reduced-576",
-        "decision_source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
-        "prescription_source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
-        "recovery_basis": {
-          "status": "assumed-good",
-          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 576,
-          "recorded_at": "2026-12-31T15:43:07-05:00",
-          "observed": false,
-          "for_date": "2027-01-01",
-          "preview": true,
-          "reason": "Assume ordinary recovery after Thursday’s two treadmill reps at RPE 8/8. No new recovery or symptom observations."
-        },
-        "progression_eligible": false,
-        "normal_dose_award_used": false,
-        "sets": 1,
-        "source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
-        "source_actual": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
-        "source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
-        "prior_recommendation_decision_id": 567,
-        "reason": "Dec 26 · 30 lb × 12/12 at 2/0 RIR earned the next dumbbell increase. Save it for the next normal session and keep 30 lb for one easier set of 10.",
-        "action": "scheduled-w10-reduction",
-        "status": "prescribed-preview",
+        "sets": 2,
         "rep_range": [
           8,
           12
         ],
-        "rep_targets": [
-          10
-        ],
-        "rir_by_set": [
-          "4"
-        ],
         "target_rir_range": [
-          4,
-          4
+          1,
+          2
         ],
+        "minimum_rir": 0,
         "rest_seconds": 120,
-        "load": 30,
-        "load_lb": 30,
-        "units": "lb",
-        "load_adjustment": "Lower the load as needed to keep about 4 RIR.",
+        "final_set_rir_range": [
+          0,
+          1
+        ],
+        "nonfinal_minimum_rir": 1,
+        "stage": "D",
+        "load_lb": null,
+        "decision_id": 577,
+        "action": "increase-by-smallest-available-increment",
+        "status": "deferred-for-next-eligible-normal-exposure",
+        "next_eligible_scheduled_date": null,
+        "scheduled_day": "Friday",
+        "template_day": "Saturday",
+        "source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+        "source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+        "decision_source": "../history/adjustments.md#2027-01-01--log-friday-deload-and-preview-saturday-return",
+        "reason": "December 26’s 30 lb × 12/12 at 2/0 RIR earned the smallest available increase. Save it for the next eligible normal session.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 577,
+          "recorded_at": "2027-01-01T17:38:16-05:00",
+          "observed": false,
+          "reason": "Assume ordinary recovery for the deload log. No new symptom or next-day recovery report."
+        },
+        "load_increase_earned": true,
+        "for_date": null,
+        "prescription_id": null,
+        "scope": "Normal reference only. Review the next block after W10 before issuing normal work.",
+        "reference_load_lb": 30,
+        "increment_lb": null,
+        "increment_availability": "unreported",
+        "application_status": "deferred-unconsumed",
         "qualification_source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
         "qualification_source_consumed": false,
-        "application_status": "deferred-during-w10-reduction"
+        "full_dose_at_reference_load_validated": true,
+        "calibration": "Use the smallest available increase above 30 lb. If eight reps at the intended reserve are unavailable, use a smaller step or hold 30 lb and review.",
+        "prior_recommendation_decision_id": 567,
+        "qualification_source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+        "qualification_decision_id": 567,
+        "new_progression_award": false
       },
       "actual_history": [
         {
@@ -39238,6 +39368,56 @@
           },
           "actual_rest_seconds": null,
           "next_day_recovery": null
+        },
+        {
+          "date": "2026-12-26",
+          "session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+          "prescription_id": "hybrid-2026-10-26-sat-delts-arms-b-564",
+          "source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+          "decision_id": 567,
+          "reported_at": "2026-12-26T17:22:59-05:00",
+          "stage": "D",
+          "scheduled_day": "Saturday",
+          "sets": [
+            {
+              "load": 30,
+              "reps": 12,
+              "rir": 2
+            },
+            {
+              "load": 30,
+              "reps": 12,
+              "rir": 0
+            }
+          ],
+          "prescribed": {
+            "slotId": "S2",
+            "exercise": "Incline DB curl",
+            "setsReps": "2×8–12",
+            "load": "30 lb",
+            "rir": "1–2, last 0–1",
+            "rest": "2 min"
+          },
+          "reported_sets": 2,
+          "prescribed_sets": 2,
+          "full_prescribed_dose_completed": true,
+          "prescribed_set_count_completed": true,
+          "prescribed_load_matched": true,
+          "progression_eligible": true,
+          "qualifies_for_load_increase": true,
+          "ordinary_plateau_comparable": false,
+          "reason": "Dec 26 · 30 lb × 12/12, RIR 2/0, up from 10/11 on December 18. Both sets reached the ceiling at the prescribed effort. Use the smallest available dumbbell increase at the next eligible normal delts/arms B session after W10.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 567,
+            "recorded_at": "2026-12-26T17:22:59-05:00",
+            "observed": false,
+            "reason": "Assume ordinary recovery for planning. No local symptom or next-day recovery observations were reported."
+          },
+          "actual_rest_seconds": null,
+          "next_day_recovery": null,
+          "template_day": "Saturday"
         }
       ],
       "next_action_history": [
@@ -39965,23 +40145,26 @@
         }
       ],
       "qualifying_exposures": 1,
-      "note": "Dec 26 · 30 lb × 12/12, RIR 2/0, up from 10/11 on December 18. Both sets reached the ceiling at the prescribed effort. Use the smallest available dumbbell increase at the next eligible normal delts/arms B session after W10.",
+      "note": "January 1 · Deload 30 lb × 10 at 4 RIR. December 26’s 30 lb × 12/12 at 2/0 RIR earned the smallest available increase. Save it for the next eligible normal session.",
       "progression_review": {
-        "decision_id": 567,
-        "date": "2026-12-26",
-        "source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
-        "source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+        "decision_id": 577,
+        "date": "2027-01-01",
+        "source": "../history/lifting-log.md#2027-01-01--hybrid-v11-w10-friday-deltsarms-b-deload",
+        "source_session_id": "hybrid-2026-10-26-w10-fri-2027-01-01",
+        "status": "reduced-dose-complete",
         "all_prescribed_sets_reported": true,
-        "prescribed_sets": 2,
-        "actual_sets": 2,
-        "all_sets_at_rep_ceiling": true,
+        "all_sets_at_rep_ceiling": false,
+        "all_sets_at_same_load": true,
         "intended_rir_or_more_reserve": true,
-        "progression_eligible": true,
+        "progression_eligible": false,
+        "plateau_eligible": false,
         "qualifying_exposures": 1,
         "required_qualifying_exposures": 1,
-        "load_increase_earned": true,
-        "reason": "Dec 26 · 30 lb × 12/12, RIR 2/0, up from 10/11 on December 18. Both sets reached the ceiling at the prescribed effort. Use the smallest available dumbbell increase at the next eligible normal delts/arms B session after W10.",
-        "all_sets_at_same_load": true,
+        "qualifying_exposures_added": 0,
+        "load_increase_earned": false,
+        "normal_dose_award_used": false,
+        "normal_reference_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+        "reason": "W10 reduced dose excluded from ordinary comparisons. December 26’s 30 lb × 12/12 at 2/0 RIR earned the smallest available increase. Save it for the next eligible normal session.",
         "qualification_source_consumed": false
       },
       "first_set_anchor": {
@@ -40048,62 +40231,66 @@
         }
       ],
       "completed_prescription": {
-        "sets": 2,
+        "decision_id": 576,
+        "stage": "D",
+        "dose_kind": "reduced",
+        "for_date": "2027-01-01",
+        "scheduled_day": "Friday",
+        "template_day": "Saturday",
+        "recorded_at": "2026-12-31T15:43:07-05:00",
+        "preview": true,
+        "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-reduced-576",
+        "decision_source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
+        "prescription_source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 576,
+          "recorded_at": "2026-12-31T15:43:07-05:00",
+          "observed": false,
+          "for_date": "2027-01-01",
+          "preview": true,
+          "reason": "Assume ordinary recovery after Thursday’s two treadmill reps at RPE 8/8. No new recovery or symptom observations."
+        },
+        "progression_eligible": false,
+        "normal_dose_award_used": false,
+        "sets": 1,
+        "source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
+        "source_actual": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+        "source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+        "prior_recommendation_decision_id": 567,
+        "reason": "Dec 26 · 30 lb × 12/12 at 2/0 RIR earned the next dumbbell increase. Save it for the next normal session and keep 30 lb for one easier set of 10.",
+        "action": "scheduled-w10-reduction",
+        "status": "completed",
         "rep_range": [
           8,
           12
         ],
+        "rep_targets": [
+          10
+        ],
+        "rir_by_set": [
+          "4"
+        ],
         "target_rir_range": [
-          1,
-          2
+          4,
+          4
         ],
-        "minimum_rir": 0,
         "rest_seconds": 120,
-        "final_set_rir_range": [
-          0,
-          1
-        ],
-        "nonfinal_minimum_rir": 1,
-        "stage": "D",
+        "load": 30,
         "load_lb": 30,
-        "decision_id": 564,
-        "action": "hold-load-and-build-reps",
-        "status": "completed",
-        "next_eligible_scheduled_date": "2026-12-26",
-        "scheduled_day": "Saturday",
-        "template_day": "Saturday",
-        "source": "../history/lifting-log.md#2026-12-18--hybrid-v11-w8-friday-deltsarms-b",
-        "source_session_id": "hybrid-2026-10-26-w8-fri-2026-12-18",
-        "decision_source": "../history/adjustments.md#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday",
-        "reason": "Dec 18 · 30 lb × 10/11, RIR 1/0. Hold 30 lb for two sets. The last set improved from 10 to 11 at the same RIR. Both sets must reach 12 before increasing. Aim for 1 RIR on the final set on Saturday.",
-        "recovery_basis": {
-          "status": "conditional-on-recovery",
-          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "observed": false,
-          "decision_id": 564,
-          "recorded_at": "2026-12-24T02:54:19-05:00",
-          "for_date": "2026-12-26",
-          "preview": true,
-          "reason": "Resume Saturday if recovered. Check how your legs and Achilles feel after Friday before cycling. Keep the ride easy ahead of Sunday legs."
-        },
-        "load_increase_earned": false,
-        "recorded_at": "2026-12-24T02:54:19-05:00",
-        "for_date": "2026-12-26",
-        "original_scheduled_date": "2026-12-25",
-        "schedule_override_id": "2026-12-24-rain-swap-delts-arms-b-and-combined-run",
-        "preview": true,
-        "prescription_id": "hybrid-2026-10-26-sat-delts-arms-b-564",
-        "prior_recommendation_decision_id": 562,
-        "rescheduled_from": "2026-12-24",
-        "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-thu-delts-arms-b-562",
-        "completed_on": "2026-12-26",
-        "completion_decision_id": 567,
-        "actual_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
-        "actual_source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+        "units": "lb",
+        "load_adjustment": "Lower the load as needed to keep about 4 RIR.",
+        "qualification_source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+        "qualification_source_consumed": false,
+        "application_status": "deferred-during-w10-reduction",
+        "completed_on": "2027-01-01",
+        "completion_decision_id": 577,
+        "actual_session_id": "hybrid-2026-10-26-w10-fri-2027-01-01",
+        "actual_source": "../history/lifting-log.md#2027-01-01--hybrid-v11-w10-friday-deltsarms-b-deload",
         "prescribed_set_count_completed": true,
-        "actual_sets": 2,
-        "performed_loads_lb": [
-          30,
+        "actual_sets": 1,
+        "performed_loads": [
           30
         ]
       },
@@ -40184,6 +40371,24 @@
           "required_qualifying_exposures": 1,
           "load_increase_earned": false,
           "reason": "Dec 18 · 30 lb × 10/11, RIR 1/0. Hold 30 lb for two sets. The last set improved from 10 to 11 at the same RIR. Both sets must reach 12 before increasing."
+        },
+        {
+          "decision_id": 567,
+          "date": "2026-12-26",
+          "source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+          "source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+          "all_prescribed_sets_reported": true,
+          "prescribed_sets": 2,
+          "actual_sets": 2,
+          "all_sets_at_rep_ceiling": true,
+          "intended_rir_or_more_reserve": true,
+          "progression_eligible": true,
+          "qualifying_exposures": 1,
+          "required_qualifying_exposures": 1,
+          "load_increase_earned": true,
+          "reason": "Dec 26 · 30 lb × 12/12, RIR 2/0, up from 10/11 on December 18. Both sets reached the ceiling at the prescribed effort. Use the smallest available dumbbell increase at the next eligible normal delts/arms B session after W10.",
+          "all_sets_at_same_load": true,
+          "qualification_source_consumed": false
         }
       ],
       "first_set_anchor_history": [
@@ -40651,6 +40856,66 @@
           "actual_source": "../history/lifting-log.md#2026-12-18--hybrid-v11-w8-friday-deltsarms-b",
           "prescribed_set_count_completed": true,
           "actual_sets": 2
+        },
+        {
+          "sets": 2,
+          "rep_range": [
+            8,
+            12
+          ],
+          "target_rir_range": [
+            1,
+            2
+          ],
+          "minimum_rir": 0,
+          "rest_seconds": 120,
+          "final_set_rir_range": [
+            0,
+            1
+          ],
+          "nonfinal_minimum_rir": 1,
+          "stage": "D",
+          "load_lb": 30,
+          "decision_id": 564,
+          "action": "hold-load-and-build-reps",
+          "status": "completed",
+          "next_eligible_scheduled_date": "2026-12-26",
+          "scheduled_day": "Saturday",
+          "template_day": "Saturday",
+          "source": "../history/lifting-log.md#2026-12-18--hybrid-v11-w8-friday-deltsarms-b",
+          "source_session_id": "hybrid-2026-10-26-w8-fri-2026-12-18",
+          "decision_source": "../history/adjustments.md#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday",
+          "reason": "Dec 18 · 30 lb × 10/11, RIR 1/0. Hold 30 lb for two sets. The last set improved from 10 to 11 at the same RIR. Both sets must reach 12 before increasing. Aim for 1 RIR on the final set on Saturday.",
+          "recovery_basis": {
+            "status": "conditional-on-recovery",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "observed": false,
+            "decision_id": 564,
+            "recorded_at": "2026-12-24T02:54:19-05:00",
+            "for_date": "2026-12-26",
+            "preview": true,
+            "reason": "Resume Saturday if recovered. Check how your legs and Achilles feel after Friday before cycling. Keep the ride easy ahead of Sunday legs."
+          },
+          "load_increase_earned": false,
+          "recorded_at": "2026-12-24T02:54:19-05:00",
+          "for_date": "2026-12-26",
+          "original_scheduled_date": "2026-12-25",
+          "schedule_override_id": "2026-12-24-rain-swap-delts-arms-b-and-combined-run",
+          "preview": true,
+          "prescription_id": "hybrid-2026-10-26-sat-delts-arms-b-564",
+          "prior_recommendation_decision_id": 562,
+          "rescheduled_from": "2026-12-24",
+          "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-thu-delts-arms-b-562",
+          "completed_on": "2026-12-26",
+          "completion_decision_id": 567,
+          "actual_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+          "actual_source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+          "prescribed_set_count_completed": true,
+          "actual_sets": 2,
+          "performed_loads_lb": [
+            30,
+            30
+          ]
         }
       ]
     },
@@ -40664,66 +40929,58 @@
       "load_status": "established",
       "load_source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
       "last_actual": {
-        "date": "2026-12-26",
-        "session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
-        "prescription_id": "hybrid-2026-10-26-sat-delts-arms-b-564",
-        "source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
-        "decision_id": 567,
-        "reported_at": "2026-12-26T17:22:59-05:00",
+        "date": "2027-01-01",
+        "session_id": "hybrid-2026-10-26-w10-fri-2027-01-01",
+        "source": "../history/lifting-log.md#2027-01-01--hybrid-v11-w10-friday-deltsarms-b-deload",
         "stage": "D",
-        "scheduled_day": "Saturday",
+        "dose_kind": "reduced",
+        "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-reduced-576",
+        "decision_id": 577,
+        "reported_at": "2027-01-01T17:38:16-05:00",
+        "scheduled_day": "Friday",
+        "template_day": "Saturday",
         "sets": [
           {
             "load": 30,
-            "reps": 15,
-            "rir": 3
-          },
-          {
-            "load": 30,
-            "reps": 15,
-            "rir": 3
-          },
-          {
-            "load": 30,
-            "reps": 15,
-            "rir": 3
+            "reps": 14,
+            "rir": 4
           }
         ],
         "prescribed": {
           "slotId": "S3",
           "exercise": "Cable pushdown",
-          "setsReps": "3×10–15",
+          "setsReps": "1×14",
+          "repTargets": [
+            14
+          ],
           "load": "30 lb",
-          "rir": "≥3",
+          "rir": "4",
           "rest": "2 min"
         },
-        "reported_sets": 3,
-        "prescribed_sets": 3,
+        "prescribed_sets": 1,
+        "reported_sets": 1,
         "full_prescribed_dose_completed": true,
         "prescribed_set_count_completed": true,
         "prescribed_load_matched": true,
         "progression_eligible": false,
+        "plateau_eligible": false,
         "qualifies_for_load_increase": false,
-        "ordinary_plateau_comparable": true,
-        "reason": "Dec 26 · 30 lb × 15/15/15, RIR 3/3/3. Repeat 30 lb at ≥3 RIR. The November 30 hold remains active even at the rep ceiling. No increase is banked.",
+        "normal_dose_award_used": false,
+        "reason": "Athlete confirmed the prescribed deload sets at 4 RIR. Keep the November 30 hold at 30 lb and ≥3 RIR. No increase is banked. Tendon response remains unreported.",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 567,
-          "recorded_at": "2026-12-26T17:22:59-05:00",
+          "decision_id": 577,
+          "recorded_at": "2027-01-01T17:38:16-05:00",
           "observed": false,
-          "reason": "Assume ordinary recovery for planning. No local symptom or next-day recovery observations were reported."
+          "reason": "Assume ordinary recovery for the deload log. No new symptom or next-day recovery report."
         },
         "actual_rest_seconds": null,
+        "symptom_response": null,
         "next_day_recovery": null,
-        "triceps_pushdown_response": null,
-        "load_hold_id": "2026-11-30-pushdown-hold-30lb",
-        "automatic_progression_authorized": false,
-        "triceps_response": null,
-        "next_morning_response": null,
-        "template_day": "Saturday"
+        "triceps_tendon_response": null
       },
-      "new_exposure_count": 8,
+      "new_exposure_count": 9,
       "qualifying_exposures": 0,
       "comparable_sessions": [
         {
@@ -40960,62 +41217,58 @@
         }
       ],
       "next_action": {
-        "decision_id": 576,
-        "stage": "D",
-        "dose_kind": "reduced",
-        "for_date": "2027-01-01",
-        "scheduled_day": "Friday",
-        "template_day": "Saturday",
-        "recorded_at": "2026-12-31T15:43:07-05:00",
-        "preview": true,
-        "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-reduced-576",
-        "decision_source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
-        "prescription_source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
-        "recovery_basis": {
-          "status": "assumed-good",
-          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 576,
-          "recorded_at": "2026-12-31T15:43:07-05:00",
-          "observed": false,
-          "for_date": "2027-01-01",
-          "preview": true,
-          "reason": "Assume ordinary recovery after Thursday’s two treadmill reps at RPE 8/8. No new recovery or symptom observations."
-        },
-        "progression_eligible": false,
-        "normal_dose_award_used": false,
-        "sets": 1,
-        "source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
-        "source_actual": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
-        "source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
-        "prior_recommendation_decision_id": 567,
-        "reason": "Dec 26 · 30 lb × 15/15/15 at 3 RIR. Keep the 30 lb tendon hold and stop at 14 for about 4 RIR.",
-        "action": "scheduled-w10-reduction",
-        "status": "prescribed-preview",
+        "sets": 3,
         "rep_range": [
           10,
           15
         ],
-        "rep_targets": [
-          14
-        ],
-        "rir_by_set": [
-          "4"
-        ],
         "target_rir_range": [
-          4,
-          4
+          3,
+          3
         ],
+        "minimum_rir": 3,
         "rest_seconds": 120,
-        "load": 30,
+        "final_set_rir_range": [
+          3,
+          3
+        ],
+        "nonfinal_minimum_rir": 3,
+        "stage": "D",
         "load_lb": 30,
-        "units": "lb",
-        "load_adjustment": "Lower the load as needed to keep about 4 RIR.",
         "directive_id": "2026-11-27-pushdown-rebuild-30lb",
-        "restriction_id": "triceps-pushdown-rebuild",
-        "load_hold_id": "2026-11-30-pushdown-hold-30lb",
-        "load_increases_allowed": false,
+        "rir_by_set": [
+          "≥3",
+          "≥3",
+          "≥3"
+        ],
+        "near_failure_suspended": true,
         "progression": "Record performance, but do not award a load increase while the explicit 30 lb hold remains active.",
-        "near_failure_suspended": true
+        "restriction_id": "triceps-pushdown-rebuild",
+        "load_increases_allowed": false,
+        "load_hold_id": "2026-11-30-pushdown-hold-30lb",
+        "decision_id": 577,
+        "action": "hold-30lb-per-athlete",
+        "status": "recommendation-for-next-matching-exposure",
+        "next_eligible_scheduled_date": null,
+        "scheduled_day": "Friday",
+        "template_day": "Saturday",
+        "source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+        "source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+        "decision_source": "../history/adjustments.md#2027-01-01--log-friday-deload-and-preview-saturday-return",
+        "reason": "Keep the November 30 hold at 30 lb and ≥3 RIR. No increase is banked. Tendon response remains unreported.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 577,
+          "recorded_at": "2027-01-01T17:38:16-05:00",
+          "observed": false,
+          "reason": "Assume ordinary recovery for the deload log. No new symptom or next-day recovery report."
+        },
+        "load_increase_earned": false,
+        "for_date": null,
+        "prescription_id": null,
+        "scope": "Normal reference only. Review the next block after W10 before issuing normal work.",
+        "prior_recommendation_decision_id": 567
       },
       "next_action_history": [
         {
@@ -42275,96 +42528,153 @@
           "automatic_progression_authorized": false,
           "triceps_response": null,
           "next_morning_response": null
+        },
+        {
+          "date": "2026-12-26",
+          "session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+          "prescription_id": "hybrid-2026-10-26-sat-delts-arms-b-564",
+          "source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+          "decision_id": 567,
+          "reported_at": "2026-12-26T17:22:59-05:00",
+          "stage": "D",
+          "scheduled_day": "Saturday",
+          "sets": [
+            {
+              "load": 30,
+              "reps": 15,
+              "rir": 3
+            },
+            {
+              "load": 30,
+              "reps": 15,
+              "rir": 3
+            },
+            {
+              "load": 30,
+              "reps": 15,
+              "rir": 3
+            }
+          ],
+          "prescribed": {
+            "slotId": "S3",
+            "exercise": "Cable pushdown",
+            "setsReps": "3×10–15",
+            "load": "30 lb",
+            "rir": "≥3",
+            "rest": "2 min"
+          },
+          "reported_sets": 3,
+          "prescribed_sets": 3,
+          "full_prescribed_dose_completed": true,
+          "prescribed_set_count_completed": true,
+          "prescribed_load_matched": true,
+          "progression_eligible": false,
+          "qualifies_for_load_increase": false,
+          "ordinary_plateau_comparable": true,
+          "reason": "Dec 26 · 30 lb × 15/15/15, RIR 3/3/3. Repeat 30 lb at ≥3 RIR. The November 30 hold remains active even at the rep ceiling. No increase is banked.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 567,
+            "recorded_at": "2026-12-26T17:22:59-05:00",
+            "observed": false,
+            "reason": "Assume ordinary recovery for planning. No local symptom or next-day recovery observations were reported."
+          },
+          "actual_rest_seconds": null,
+          "next_day_recovery": null,
+          "triceps_pushdown_response": null,
+          "load_hold_id": "2026-11-30-pushdown-hold-30lb",
+          "automatic_progression_authorized": false,
+          "triceps_response": null,
+          "next_morning_response": null,
+          "template_day": "Saturday"
         }
       ],
-      "note": "Dec 26 · 30 lb × 15/15/15, RIR 3/3/3. Repeat 30 lb at ≥3 RIR. The November 30 hold remains active even at the rep ceiling. No increase is banked.",
+      "note": "January 1 · Deload 30 lb × 14 at 4 RIR. Keep the November 30 hold at 30 lb and ≥3 RIR. No increase is banked. Tendon response remains unreported.",
       "progression_review": {
-        "decision_id": 567,
-        "date": "2026-12-26",
-        "source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
-        "source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+        "decision_id": 577,
+        "date": "2027-01-01",
+        "source": "../history/lifting-log.md#2027-01-01--hybrid-v11-w10-friday-deltsarms-b-deload",
+        "source_session_id": "hybrid-2026-10-26-w10-fri-2027-01-01",
+        "status": "reduced-dose-complete",
         "all_prescribed_sets_reported": true,
-        "prescribed_sets": 3,
-        "actual_sets": 3,
-        "all_sets_at_rep_ceiling": true,
+        "all_sets_at_rep_ceiling": false,
+        "all_sets_at_same_load": true,
         "intended_rir_or_more_reserve": true,
         "progression_eligible": false,
+        "plateau_eligible": false,
         "qualifying_exposures": 0,
         "required_qualifying_exposures": 1,
+        "qualifying_exposures_added": 0,
         "load_increase_earned": false,
-        "reason": "Dec 26 · 30 lb × 15/15/15, RIR 3/3/3. Repeat 30 lb at ≥3 RIR. The November 30 hold remains active even at the rep ceiling. No increase is banked.",
-        "load_hold_id": "2026-11-30-pushdown-hold-30lb",
-        "automatic_progression_authorized": false
+        "normal_dose_award_used": false,
+        "normal_reference_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+        "reason": "W10 reduced dose excluded from ordinary comparisons. Keep the November 30 hold at 30 lb and ≥3 RIR. No increase is banked. Tendon response remains unreported."
       },
       "completed_prescription": {
-        "sets": 3,
+        "decision_id": 576,
+        "stage": "D",
+        "dose_kind": "reduced",
+        "for_date": "2027-01-01",
+        "scheduled_day": "Friday",
+        "template_day": "Saturday",
+        "recorded_at": "2026-12-31T15:43:07-05:00",
+        "preview": true,
+        "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-reduced-576",
+        "decision_source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
+        "prescription_source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 576,
+          "recorded_at": "2026-12-31T15:43:07-05:00",
+          "observed": false,
+          "for_date": "2027-01-01",
+          "preview": true,
+          "reason": "Assume ordinary recovery after Thursday’s two treadmill reps at RPE 8/8. No new recovery or symptom observations."
+        },
+        "progression_eligible": false,
+        "normal_dose_award_used": false,
+        "sets": 1,
+        "source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
+        "source_actual": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+        "source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+        "prior_recommendation_decision_id": 567,
+        "reason": "Dec 26 · 30 lb × 15/15/15 at 3 RIR. Keep the 30 lb tendon hold and stop at 14 for about 4 RIR.",
+        "action": "scheduled-w10-reduction",
+        "status": "completed",
         "rep_range": [
           10,
           15
         ],
-        "target_rir_range": [
-          3,
-          3
+        "rep_targets": [
+          14
         ],
-        "minimum_rir": 3,
-        "rest_seconds": 120,
-        "final_set_rir_range": [
-          3,
-          3
-        ],
-        "nonfinal_minimum_rir": 3,
-        "stage": "D",
-        "load_lb": 30,
-        "directive_id": "2026-11-27-pushdown-rebuild-30lb",
         "rir_by_set": [
-          "≥3",
-          "≥3",
-          "≥3"
+          "4"
         ],
-        "near_failure_suspended": true,
-        "progression": "Record performance, but do not award a load increase while the explicit 30 lb hold remains active.",
+        "target_rir_range": [
+          4,
+          4
+        ],
+        "rest_seconds": 120,
+        "load": 30,
+        "load_lb": 30,
+        "units": "lb",
+        "load_adjustment": "Lower the load as needed to keep about 4 RIR.",
+        "directive_id": "2026-11-27-pushdown-rebuild-30lb",
         "restriction_id": "triceps-pushdown-rebuild",
-        "load_increases_allowed": false,
         "load_hold_id": "2026-11-30-pushdown-hold-30lb",
-        "decision_id": 564,
-        "action": "hold-30lb-per-athlete",
-        "status": "completed",
-        "next_eligible_scheduled_date": "2026-12-26",
-        "scheduled_day": "Saturday",
-        "template_day": "Saturday",
-        "source": "../history/lifting-log.md#2026-12-18--hybrid-v11-w8-friday-deltsarms-b",
-        "source_session_id": "hybrid-2026-10-26-w8-fri-2026-12-18",
-        "decision_source": "../history/adjustments.md#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday",
-        "reason": "Dec 18 · 30 lb × 15/15/15, RIR 3/3/3. Keep 30 lb at ≥3 RIR. All three sets reached 15 again. The November 30 hold remains active, so no increase is banked.",
-        "recovery_basis": {
-          "status": "conditional-on-recovery",
-          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "observed": false,
-          "decision_id": 564,
-          "recorded_at": "2026-12-24T02:54:19-05:00",
-          "for_date": "2026-12-26",
-          "preview": true,
-          "reason": "Resume Saturday if recovered. Check how your legs and Achilles feel after Friday before cycling. Keep the ride easy ahead of Sunday legs."
-        },
-        "load_increase_earned": false,
-        "recorded_at": "2026-12-24T02:54:19-05:00",
-        "for_date": "2026-12-26",
-        "original_scheduled_date": "2026-12-25",
-        "schedule_override_id": "2026-12-24-rain-swap-delts-arms-b-and-combined-run",
-        "preview": true,
-        "prescription_id": "hybrid-2026-10-26-sat-delts-arms-b-564",
-        "prior_recommendation_decision_id": 562,
-        "rescheduled_from": "2026-12-24",
-        "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-thu-delts-arms-b-562",
-        "completed_on": "2026-12-26",
-        "completion_decision_id": 567,
-        "actual_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
-        "actual_source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+        "load_increases_allowed": false,
+        "progression": "Record performance, but do not award a load increase while the explicit 30 lb hold remains active.",
+        "near_failure_suspended": true,
+        "completed_on": "2027-01-01",
+        "completion_decision_id": 577,
+        "actual_session_id": "hybrid-2026-10-26-w10-fri-2027-01-01",
+        "actual_source": "../history/lifting-log.md#2027-01-01--hybrid-v11-w10-friday-deltsarms-b-deload",
         "prescribed_set_count_completed": true,
-        "actual_sets": 3,
-        "performed_loads_lb": [
-          30,
-          30,
+        "actual_sets": 1,
+        "performed_loads": [
           30
         ]
       },
@@ -42447,6 +42757,24 @@
           "required_qualifying_exposures": 1,
           "load_increase_earned": false,
           "reason": "Dec 18 · 30 lb × 15/15/15, RIR 3/3/3. Keep 30 lb at ≥3 RIR. All three sets reached 15 again. The November 30 hold remains active, so no increase is banked.",
+          "load_hold_id": "2026-11-30-pushdown-hold-30lb",
+          "automatic_progression_authorized": false
+        },
+        {
+          "decision_id": 567,
+          "date": "2026-12-26",
+          "source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+          "source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+          "all_prescribed_sets_reported": true,
+          "prescribed_sets": 3,
+          "actual_sets": 3,
+          "all_sets_at_rep_ceiling": true,
+          "intended_rir_or_more_reserve": true,
+          "progression_eligible": false,
+          "qualifying_exposures": 0,
+          "required_qualifying_exposures": 1,
+          "load_increase_earned": false,
+          "reason": "Dec 26 · 30 lb × 15/15/15, RIR 3/3/3. Repeat 30 lb at ≥3 RIR. The November 30 hold remains active even at the rep ceiling. No increase is banked.",
           "load_hold_id": "2026-11-30-pushdown-hold-30lb",
           "automatic_progression_authorized": false
         }
@@ -42833,6 +43161,78 @@
           "actual_source": "../history/lifting-log.md#2026-12-18--hybrid-v11-w8-friday-deltsarms-b",
           "prescribed_set_count_completed": true,
           "actual_sets": 3
+        },
+        {
+          "sets": 3,
+          "rep_range": [
+            10,
+            15
+          ],
+          "target_rir_range": [
+            3,
+            3
+          ],
+          "minimum_rir": 3,
+          "rest_seconds": 120,
+          "final_set_rir_range": [
+            3,
+            3
+          ],
+          "nonfinal_minimum_rir": 3,
+          "stage": "D",
+          "load_lb": 30,
+          "directive_id": "2026-11-27-pushdown-rebuild-30lb",
+          "rir_by_set": [
+            "≥3",
+            "≥3",
+            "≥3"
+          ],
+          "near_failure_suspended": true,
+          "progression": "Record performance, but do not award a load increase while the explicit 30 lb hold remains active.",
+          "restriction_id": "triceps-pushdown-rebuild",
+          "load_increases_allowed": false,
+          "load_hold_id": "2026-11-30-pushdown-hold-30lb",
+          "decision_id": 564,
+          "action": "hold-30lb-per-athlete",
+          "status": "completed",
+          "next_eligible_scheduled_date": "2026-12-26",
+          "scheduled_day": "Saturday",
+          "template_day": "Saturday",
+          "source": "../history/lifting-log.md#2026-12-18--hybrid-v11-w8-friday-deltsarms-b",
+          "source_session_id": "hybrid-2026-10-26-w8-fri-2026-12-18",
+          "decision_source": "../history/adjustments.md#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday",
+          "reason": "Dec 18 · 30 lb × 15/15/15, RIR 3/3/3. Keep 30 lb at ≥3 RIR. All three sets reached 15 again. The November 30 hold remains active, so no increase is banked.",
+          "recovery_basis": {
+            "status": "conditional-on-recovery",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "observed": false,
+            "decision_id": 564,
+            "recorded_at": "2026-12-24T02:54:19-05:00",
+            "for_date": "2026-12-26",
+            "preview": true,
+            "reason": "Resume Saturday if recovered. Check how your legs and Achilles feel after Friday before cycling. Keep the ride easy ahead of Sunday legs."
+          },
+          "load_increase_earned": false,
+          "recorded_at": "2026-12-24T02:54:19-05:00",
+          "for_date": "2026-12-26",
+          "original_scheduled_date": "2026-12-25",
+          "schedule_override_id": "2026-12-24-rain-swap-delts-arms-b-and-combined-run",
+          "preview": true,
+          "prescription_id": "hybrid-2026-10-26-sat-delts-arms-b-564",
+          "prior_recommendation_decision_id": 562,
+          "rescheduled_from": "2026-12-24",
+          "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-thu-delts-arms-b-562",
+          "completed_on": "2026-12-26",
+          "completion_decision_id": 567,
+          "actual_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+          "actual_source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+          "prescribed_set_count_completed": true,
+          "actual_sets": 3,
+          "performed_loads_lb": [
+            30,
+            30,
+            30
+          ]
         }
       ],
       "rebuild_reference_history": [
@@ -42907,113 +43307,98 @@
       "load_convention": "Athlete-reported machine setting in lb; machine model/settings not supplied.",
       "load_status": "established",
       "load_source": "../history/lifting-log.md#2026-12-11--hybrid-v11-w7-friday-deltsarms-b",
-      "new_exposure_count": 7,
+      "new_exposure_count": 8,
       "last_actual": {
-        "date": "2026-12-11",
-        "session_id": "hybrid-2026-10-26-w7-fri-2026-12-11",
-        "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-540",
-        "source": "../history/lifting-log.md#2026-12-11--hybrid-v11-w7-friday-deltsarms-b",
+        "date": "2027-01-01",
+        "session_id": "hybrid-2026-10-26-w10-fri-2027-01-01",
+        "source": "../history/lifting-log.md#2027-01-01--hybrid-v11-w10-friday-deltsarms-b-deload",
         "stage": "D",
+        "dose_kind": "reduced",
+        "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-reduced-576",
+        "decision_id": 577,
+        "reported_at": "2027-01-01T17:38:16-05:00",
         "scheduled_day": "Friday",
+        "template_day": "Saturday",
         "sets": [
           {
-            "load": 150,
-            "reps": 12,
-            "rir": 1
-          },
-          {
             "load": 145,
-            "reps": 14,
-            "rir": 1
+            "reps": 12,
+            "rir": 4
           }
         ],
         "prescribed": {
           "slotId": "S4",
           "exercise": "Reverse pec deck",
+          "setsReps": "1×12",
+          "repTargets": [
+            12
+          ],
           "load": "145 lb",
-          "setsReps": "2×12–20",
-          "rir": "1–2",
+          "rir": "4",
           "rest": "2 min"
         },
-        "reported_sets": 2,
-        "prescribed_sets": 2,
-        "full_prescribed_dose_completed": false,
+        "prescribed_sets": 1,
+        "reported_sets": 1,
+        "full_prescribed_dose_completed": true,
+        "prescribed_set_count_completed": true,
+        "prescribed_load_matched": true,
         "progression_eligible": false,
+        "plateau_eligible": false,
         "qualifies_for_load_increase": false,
-        "reason": "December 11: 150×12 at RIR 1, then 145×14 at RIR 1. Preserve both actual loads. The reduction to 145 does not validate a full two-set 150 lb dose or earn an increase. Recommend 145 lb for both next matching sets, building toward 20. First-set load and effort differ from the previous 145×14 at RIR 2; archive that comparison window and await a new ordinary 145 lb first-set reference. Do not infer plateau or persistent decline from unmatched conditions.",
+        "normal_dose_award_used": false,
+        "reason": "Athlete confirmed the prescribed deload sets at 4 RIR. Keep 145 lb as the two-set reference. The single deload set leaves the normal dose at 150 lb unvalidated.",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 541,
-          "recorded_at": "2026-12-11T17:32:43-05:00",
+          "decision_id": 577,
+          "recorded_at": "2027-01-01T17:38:16-05:00",
           "observed": false,
-          "reason": "Standing directive supplies ordinary post-session recovery and next-workout planning. No adverse recovery or symptoms accompany this log; site-specific responses, numeric bike RPE and observed next-day recovery remain unknown. Existing return and local restrictions retain their evidence requirements."
+          "reason": "Assume ordinary recovery for the deload log. No new symptom or next-day recovery report."
         },
-        "prescribed_set_count_completed": true,
-        "prescription_deviation": {
-          "prescribed_load_lb": 145,
-          "actual_loads_lb": [
-            150,
-            145
-          ],
-          "same_load_full_dose_completed": false,
-          "full_dose_at_150lb_validated": false,
-          "reason": "First set used 150 lb; second returned to 145 lb. Both set results are retained without treating 150 as the next established two-set load."
-        }
+        "actual_rest_seconds": null,
+        "symptom_response": null,
+        "next_day_recovery": null
       },
       "next_action": {
-        "decision_id": 576,
-        "stage": "D",
-        "dose_kind": "reduced",
-        "for_date": "2027-01-01",
-        "scheduled_day": "Friday",
-        "template_day": "Saturday",
-        "recorded_at": "2026-12-31T15:43:07-05:00",
-        "preview": true,
-        "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-reduced-576",
-        "decision_source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
-        "prescription_source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
-        "recovery_basis": {
-          "status": "assumed-good",
-          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 576,
-          "recorded_at": "2026-12-31T15:43:07-05:00",
-          "observed": false,
-          "for_date": "2027-01-01",
-          "preview": true,
-          "reason": "Assume ordinary recovery after Thursday’s two treadmill reps at RPE 8/8. No new recovery or symptom observations."
-        },
-        "progression_eligible": false,
-        "normal_dose_award_used": false,
-        "sets": 1,
-        "source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
-        "source_actual": "../history/lifting-log.md#2026-12-11--hybrid-v11-w7-friday-deltsarms-b",
-        "source_session_id": "hybrid-2026-10-26-w7-fri-2026-12-11",
-        "prior_recommendation_decision_id": 567,
-        "reason": "Dec 11 · 150 lb × 12 then 145 lb × 14, both at 1 RIR. Skipped Dec 18 and 26. If the machine is available, try 145 lb for 12 and reduce the load if needed to leave 4 RIR.",
-        "action": "scheduled-w10-reduction",
-        "status": "prescribed-preview",
+        "sets": 2,
         "rep_range": [
           12,
           20
         ],
-        "rep_targets": [
-          12
-        ],
-        "rir_by_set": [
-          "4"
-        ],
         "target_rir_range": [
-          4,
-          4
+          1,
+          2
         ],
+        "minimum_rir": 1,
         "rest_seconds": 120,
-        "load": 145,
+        "stage": "D",
         "load_lb": 145,
-        "units": "lb",
-        "load_adjustment": "Lower the load as needed to keep about 4 RIR.",
-        "last_scheduled_source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
-        "last_performed_session_id": "hybrid-2026-10-26-w7-fri-2026-12-11"
+        "decision_id": 577,
+        "action": "hold-145lb-for-full-two-set-dose",
+        "status": "recommendation-for-next-matching-exposure",
+        "next_eligible_scheduled_date": null,
+        "scheduled_day": "Friday",
+        "template_day": "Saturday",
+        "source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+        "source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+        "decision_source": "../history/adjustments.md#2027-01-01--log-friday-deload-and-preview-saturday-return",
+        "reason": "Keep 145 lb as the two-set reference. The single deload set leaves the normal dose at 150 lb unvalidated.",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 577,
+          "recorded_at": "2027-01-01T17:38:16-05:00",
+          "observed": false,
+          "reason": "Assume ordinary recovery for the deload log. No new symptom or next-day recovery report."
+        },
+        "load_increase_earned": false,
+        "source_actual": "../history/lifting-log.md#2026-12-11--hybrid-v11-w7-friday-deltsarms-b",
+        "last_performed_session_id": "hybrid-2026-10-26-w10-fri-2027-01-01",
+        "full_dose_at_150lb_validated": false,
+        "for_date": null,
+        "prescription_id": null,
+        "scope": "Normal reference only. Review the next block after W10 before issuing normal work.",
+        "prior_recommendation_decision_id": 567
       },
       "actual_history": [
         {
@@ -43211,6 +43596,59 @@
             "recorded_at": "2026-12-04T19:34:41-05:00",
             "observed": false,
             "reason": "Standing athlete default supplies ordinary post-session recovery and Saturday readiness. Earlier December 4 good recovery was pre-session; this log supplies no new adverse recovery, observed next-day response or site-specific symptom clearance."
+          }
+        },
+        {
+          "date": "2026-12-11",
+          "session_id": "hybrid-2026-10-26-w7-fri-2026-12-11",
+          "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-540",
+          "source": "../history/lifting-log.md#2026-12-11--hybrid-v11-w7-friday-deltsarms-b",
+          "stage": "D",
+          "scheduled_day": "Friday",
+          "sets": [
+            {
+              "load": 150,
+              "reps": 12,
+              "rir": 1
+            },
+            {
+              "load": 145,
+              "reps": 14,
+              "rir": 1
+            }
+          ],
+          "prescribed": {
+            "slotId": "S4",
+            "exercise": "Reverse pec deck",
+            "load": "145 lb",
+            "setsReps": "2×12–20",
+            "rir": "1–2",
+            "rest": "2 min"
+          },
+          "reported_sets": 2,
+          "prescribed_sets": 2,
+          "full_prescribed_dose_completed": false,
+          "progression_eligible": false,
+          "qualifies_for_load_increase": false,
+          "reason": "December 11: 150×12 at RIR 1, then 145×14 at RIR 1. Preserve both actual loads. The reduction to 145 does not validate a full two-set 150 lb dose or earn an increase. Recommend 145 lb for both next matching sets, building toward 20. First-set load and effort differ from the previous 145×14 at RIR 2; archive that comparison window and await a new ordinary 145 lb first-set reference. Do not infer plateau or persistent decline from unmatched conditions.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 541,
+            "recorded_at": "2026-12-11T17:32:43-05:00",
+            "observed": false,
+            "reason": "Standing directive supplies ordinary post-session recovery and next-workout planning. No adverse recovery or symptoms accompany this log; site-specific responses, numeric bike RPE and observed next-day recovery remain unknown. Existing return and local restrictions retain their evidence requirements."
+          },
+          "prescribed_set_count_completed": true,
+          "prescription_deviation": {
+            "prescribed_load_lb": 145,
+            "actual_loads_lb": [
+              150,
+              145
+            ],
+            "same_load_full_dose_completed": false,
+            "full_dose_at_150lb_validated": false,
+            "reason": "First set used 150 lb; second returned to 145 lb. Both set results are retained without treating 150 as the next established two-set load."
           }
         }
       ],
@@ -43856,67 +44294,91 @@
         }
       ],
       "qualifying_exposures": 0,
-      "note": "Dec 26 · Skipped, reason unreported. December 11 remains the last delts/arms B result at 150 × 12 then 145 × 14, both at 1 RIR. Keep 145 lb as the normal two-set reference. No makeup sets.",
+      "note": "January 1 · Deload 145 lb × 12 at 4 RIR. Keep 145 lb as the two-set reference. The single deload set leaves the normal dose at 150 lb unvalidated.",
       "progression_review": {
-        "decision_id": 567,
-        "date": "2026-12-26",
-        "source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
-        "source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
-        "all_prescribed_sets_reported": false,
-        "prescribed_sets": 2,
-        "actual_sets": 0,
-        "all_sets_at_rep_ceiling": null,
-        "intended_rir_or_more_reserve": null,
+        "decision_id": 577,
+        "date": "2027-01-01",
+        "source": "../history/lifting-log.md#2027-01-01--hybrid-v11-w10-friday-deltsarms-b-deload",
+        "source_session_id": "hybrid-2026-10-26-w10-fri-2027-01-01",
+        "status": "reduced-dose-complete",
+        "all_prescribed_sets_reported": true,
+        "all_sets_at_rep_ceiling": false,
+        "all_sets_at_same_load": true,
+        "intended_rir_or_more_reserve": true,
         "progression_eligible": false,
+        "plateau_eligible": false,
         "qualifying_exposures": 0,
         "required_qualifying_exposures": 1,
+        "qualifying_exposures_added": 0,
         "load_increase_earned": false,
-        "reason": "Dec 26 · Skipped, reason unreported. December 11 remains the last delts/arms B result at 150 × 12 then 145 × 14, both at 1 RIR. Keep 145 lb as the normal two-set reference. No makeup sets.",
-        "status": "skipped-reason-unreported",
-        "comparison_eligible": false
+        "normal_dose_award_used": false,
+        "normal_reference_session_id": "hybrid-2026-10-26-w7-fri-2026-12-11",
+        "reason": "W10 reduced dose excluded from ordinary comparisons. Keep 145 lb as the two-set reference. The single deload set leaves the normal dose at 150 lb unvalidated."
       },
       "first_set_anchor": null,
       "comparable_sessions": [],
       "completed_prescription": {
-        "sets": 2,
+        "decision_id": 576,
+        "stage": "D",
+        "dose_kind": "reduced",
+        "for_date": "2027-01-01",
+        "scheduled_day": "Friday",
+        "template_day": "Saturday",
+        "recorded_at": "2026-12-31T15:43:07-05:00",
+        "preview": true,
+        "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-reduced-576",
+        "decision_source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
+        "prescription_source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
+        "recovery_basis": {
+          "status": "assumed-good",
+          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+          "decision_id": 576,
+          "recorded_at": "2026-12-31T15:43:07-05:00",
+          "observed": false,
+          "for_date": "2027-01-01",
+          "preview": true,
+          "reason": "Assume ordinary recovery after Thursday’s two treadmill reps at RPE 8/8. No new recovery or symptom observations."
+        },
+        "progression_eligible": false,
+        "normal_dose_award_used": false,
+        "sets": 1,
+        "source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
+        "source_actual": "../history/lifting-log.md#2026-12-11--hybrid-v11-w7-friday-deltsarms-b",
+        "source_session_id": "hybrid-2026-10-26-w7-fri-2026-12-11",
+        "prior_recommendation_decision_id": 567,
+        "reason": "Dec 11 · 150 lb × 12 then 145 lb × 14, both at 1 RIR. Skipped Dec 18 and 26. If the machine is available, try 145 lb for 12 and reduce the load if needed to leave 4 RIR.",
+        "action": "scheduled-w10-reduction",
+        "status": "completed",
         "rep_range": [
           12,
           20
         ],
-        "target_rir_range": [
-          1,
-          2
+        "rep_targets": [
+          12
         ],
-        "minimum_rir": 1,
+        "rir_by_set": [
+          "4"
+        ],
+        "target_rir_range": [
+          4,
+          4
+        ],
         "rest_seconds": 120,
-        "stage": "D",
-        "decision_id": 540,
-        "action": "hold-load-and-build-reps",
-        "status": "completed-with-load-deviation",
+        "load": 145,
         "load_lb": 145,
-        "source": "../history/adjustments.md#2026-12-10--log-upper-b-and-preview-friday",
-        "reason": "December4:145×14/14 at RIR2/1. Hold145 until both sets reach20 with appropriate reserve.",
-        "recovery_basis": {
-          "status": "assumed-good",
-          "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 540,
-          "recorded_at": "2026-12-10T19:48:54-05:00",
-          "observed": false,
-          "reason": "Standing default supplies ordinary post-Thursday recovery and Friday readiness. No adverse response is established by the log. Site-specific response to Thursday’s heavier pushdown set is a separate review; the explicit30lb hold remains in force."
-        },
-        "for_date": "2026-12-11",
-        "preview": true,
-        "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-540",
-        "scheduled_day": "Friday",
-        "template_day": "Saturday",
-        "source_actual": "../history/lifting-log.md#2026-12-04--hybrid-v11-w6-friday-deltsarms-b",
-        "source_session_id": "hybrid-2026-10-26-w6-fri-2026-12-04",
-        "completed_on": "2026-12-11",
-        "completion_decision_id": 541,
-        "actual_session_id": "hybrid-2026-10-26-w7-fri-2026-12-11",
-        "actual_source": "../history/lifting-log.md#2026-12-11--hybrid-v11-w7-friday-deltsarms-b",
+        "units": "lb",
+        "load_adjustment": "Lower the load as needed to keep about 4 RIR.",
+        "last_scheduled_source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+        "last_performed_session_id": "hybrid-2026-10-26-w7-fri-2026-12-11",
+        "completed_on": "2027-01-01",
+        "completion_decision_id": 577,
+        "actual_session_id": "hybrid-2026-10-26-w10-fri-2027-01-01",
+        "actual_source": "../history/lifting-log.md#2027-01-01--hybrid-v11-w10-friday-deltsarms-b-deload",
         "prescribed_set_count_completed": true,
-        "actual_sets": 2
+        "actual_sets": 1,
+        "performed_loads": [
+          145
+        ]
       },
       "progression_review_history": [
         {
@@ -44000,6 +44462,24 @@
           "load_increase_earned": false,
           "reason": "Dec 18 · Skipped because the machine was unavailable. Use 145 lb for two sets when available. The last Friday attempt used 150 × 12 and 145 × 14 at 1 RIR each on December 11. No makeup sets.",
           "status": "skipped-equipment-unavailable",
+          "comparison_eligible": false
+        },
+        {
+          "decision_id": 567,
+          "date": "2026-12-26",
+          "source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+          "source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+          "all_prescribed_sets_reported": false,
+          "prescribed_sets": 2,
+          "actual_sets": 0,
+          "all_sets_at_rep_ceiling": null,
+          "intended_rir_or_more_reserve": null,
+          "progression_eligible": false,
+          "qualifying_exposures": 0,
+          "required_qualifying_exposures": 1,
+          "load_increase_earned": false,
+          "reason": "Dec 26 · Skipped, reason unreported. December 11 remains the last delts/arms B result at 150 × 12 then 145 × 14, both at 1 RIR. Keep 145 lb as the normal two-set reference. No makeup sets.",
+          "status": "skipped-reason-unreported",
           "comparison_eligible": false
         }
       ],
@@ -44280,6 +44760,47 @@
           "completion_decision_id": 530,
           "actual_session_id": "hybrid-2026-10-26-w6-fri-2026-12-04",
           "actual_source": "../history/lifting-log.md#2026-12-04--hybrid-v11-w6-friday-deltsarms-b"
+        },
+        {
+          "sets": 2,
+          "rep_range": [
+            12,
+            20
+          ],
+          "target_rir_range": [
+            1,
+            2
+          ],
+          "minimum_rir": 1,
+          "rest_seconds": 120,
+          "stage": "D",
+          "decision_id": 540,
+          "action": "hold-load-and-build-reps",
+          "status": "completed-with-load-deviation",
+          "load_lb": 145,
+          "source": "../history/adjustments.md#2026-12-10--log-upper-b-and-preview-friday",
+          "reason": "December4:145×14/14 at RIR2/1. Hold145 until both sets reach20 with appropriate reserve.",
+          "recovery_basis": {
+            "status": "assumed-good",
+            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+            "decision_id": 540,
+            "recorded_at": "2026-12-10T19:48:54-05:00",
+            "observed": false,
+            "reason": "Standing default supplies ordinary post-Thursday recovery and Friday readiness. No adverse response is established by the log. Site-specific response to Thursday’s heavier pushdown set is a separate review; the explicit30lb hold remains in force."
+          },
+          "for_date": "2026-12-11",
+          "preview": true,
+          "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-540",
+          "scheduled_day": "Friday",
+          "template_day": "Saturday",
+          "source_actual": "../history/lifting-log.md#2026-12-04--hybrid-v11-w6-friday-deltsarms-b",
+          "source_session_id": "hybrid-2026-10-26-w6-fri-2026-12-04",
+          "completed_on": "2026-12-11",
+          "completion_decision_id": 541,
+          "actual_session_id": "hybrid-2026-10-26-w7-fri-2026-12-11",
+          "actual_source": "../history/lifting-log.md#2026-12-11--hybrid-v11-w7-friday-deltsarms-b",
+          "prescribed_set_count_completed": true,
+          "actual_sets": 2
         }
       ],
       "anchor_status": "pending-new-ordinary-145lb-first-set-reference",
@@ -44304,71 +44825,25 @@
         }
       ],
       "last_scheduled_outcome": {
-        "date": "2026-12-26",
-        "session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
-        "prescription_id": "hybrid-2026-10-26-sat-delts-arms-b-564",
-        "source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
-        "decision_id": 567,
-        "status": "skipped",
-        "report": "Reverse pec deck: skipped",
-        "actual_sets": 0,
-        "prescribed_sets": 2,
-        "full_prescribed_dose_completed": false,
-        "reason": null,
+        "date": "2027-01-01",
+        "session_id": "hybrid-2026-10-26-w10-fri-2027-01-01",
+        "source": "../history/lifting-log.md#2027-01-01--hybrid-v11-w10-friday-deltsarms-b-deload",
+        "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-reduced-576",
+        "decision_id": 577,
+        "status": "completed",
+        "dose_kind": "reduced",
+        "actual_sets": 1,
+        "prescribed_sets": 1,
+        "full_prescribed_dose_completed": true,
         "prescribed": {
-          "sets": 2,
-          "rep_range": [
-            12,
-            20
-          ],
-          "target_rir_range": [
-            1,
-            2
-          ],
-          "minimum_rir": 1,
-          "rest_seconds": 120,
-          "stage": "D",
-          "load_lb": 145,
-          "decision_id": 564,
-          "action": "hold-145lb-for-full-two-set-dose",
-          "status": "prescribed-preview",
-          "next_eligible_scheduled_date": "2026-12-26",
-          "scheduled_day": "Saturday",
-          "template_day": "Saturday",
-          "source": "../history/lifting-log.md#2026-12-18--hybrid-v11-w8-friday-deltsarms-b",
-          "source_session_id": "hybrid-2026-10-26-w8-fri-2026-12-18",
-          "decision_source": "../history/adjustments.md#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday",
-          "reason": "Dec 18 · Skipped because the machine was unavailable. Use 145 lb for two sets when available. The last Friday attempt used 150 × 12 and 145 × 14 at 1 RIR each on December 11. No makeup sets.",
-          "recovery_basis": {
-            "status": "conditional-on-recovery",
-            "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-            "observed": false,
-            "decision_id": 564,
-            "recorded_at": "2026-12-24T02:54:19-05:00",
-            "for_date": "2026-12-26",
-            "preview": true,
-            "reason": "Resume Saturday if recovered. Check how your legs and Achilles feel after Friday before cycling. Keep the ride easy ahead of Sunday legs."
-          },
-          "load_increase_earned": false,
-          "source_actual": "../history/lifting-log.md#2026-12-11--hybrid-v11-w7-friday-deltsarms-b",
-          "last_performed_session_id": "hybrid-2026-10-26-w7-fri-2026-12-11",
-          "full_dose_at_150lb_validated": false,
-          "recorded_at": "2026-12-24T02:54:19-05:00",
-          "for_date": "2026-12-26",
-          "original_scheduled_date": "2026-12-25",
-          "schedule_override_id": "2026-12-24-rain-swap-delts-arms-b-and-combined-run",
-          "preview": true,
-          "prescription_id": "hybrid-2026-10-26-sat-delts-arms-b-564",
-          "prior_recommendation_decision_id": 562,
-          "rescheduled_from": "2026-12-24",
-          "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-thu-delts-arms-b-562"
-        },
-        "prescribed_row": {
           "slotId": "S4",
           "exercise": "Reverse pec deck",
-          "setsReps": "2×12–20",
+          "setsReps": "1×12",
+          "repTargets": [
+            12
+          ],
           "load": "145 lb",
-          "rir": "1–2",
+          "rir": "4",
           "rest": "2 min"
         }
       },
@@ -44435,6 +44910,75 @@
             "activated_at": "2026-12-18T09:54:41-05:00",
             "activation_source": "../history/adjustments.md#2026-12-18--activate-friday-delts-and-arms-b"
           }
+        },
+        {
+          "date": "2026-12-26",
+          "session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+          "prescription_id": "hybrid-2026-10-26-sat-delts-arms-b-564",
+          "source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+          "decision_id": 567,
+          "status": "skipped",
+          "report": "Reverse pec deck: skipped",
+          "actual_sets": 0,
+          "prescribed_sets": 2,
+          "full_prescribed_dose_completed": false,
+          "reason": null,
+          "prescribed": {
+            "sets": 2,
+            "rep_range": [
+              12,
+              20
+            ],
+            "target_rir_range": [
+              1,
+              2
+            ],
+            "minimum_rir": 1,
+            "rest_seconds": 120,
+            "stage": "D",
+            "load_lb": 145,
+            "decision_id": 564,
+            "action": "hold-145lb-for-full-two-set-dose",
+            "status": "prescribed-preview",
+            "next_eligible_scheduled_date": "2026-12-26",
+            "scheduled_day": "Saturday",
+            "template_day": "Saturday",
+            "source": "../history/lifting-log.md#2026-12-18--hybrid-v11-w8-friday-deltsarms-b",
+            "source_session_id": "hybrid-2026-10-26-w8-fri-2026-12-18",
+            "decision_source": "../history/adjustments.md#2026-12-24--rest-thursday-and-move-delts-and-arms-to-saturday",
+            "reason": "Dec 18 · Skipped because the machine was unavailable. Use 145 lb for two sets when available. The last Friday attempt used 150 × 12 and 145 × 14 at 1 RIR each on December 11. No makeup sets.",
+            "recovery_basis": {
+              "status": "conditional-on-recovery",
+              "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
+              "observed": false,
+              "decision_id": 564,
+              "recorded_at": "2026-12-24T02:54:19-05:00",
+              "for_date": "2026-12-26",
+              "preview": true,
+              "reason": "Resume Saturday if recovered. Check how your legs and Achilles feel after Friday before cycling. Keep the ride easy ahead of Sunday legs."
+            },
+            "load_increase_earned": false,
+            "source_actual": "../history/lifting-log.md#2026-12-11--hybrid-v11-w7-friday-deltsarms-b",
+            "last_performed_session_id": "hybrid-2026-10-26-w7-fri-2026-12-11",
+            "full_dose_at_150lb_validated": false,
+            "recorded_at": "2026-12-24T02:54:19-05:00",
+            "for_date": "2026-12-26",
+            "original_scheduled_date": "2026-12-25",
+            "schedule_override_id": "2026-12-24-rain-swap-delts-arms-b-and-combined-run",
+            "preview": true,
+            "prescription_id": "hybrid-2026-10-26-sat-delts-arms-b-564",
+            "prior_recommendation_decision_id": 562,
+            "rescheduled_from": "2026-12-24",
+            "supersedes_unperformed_prescription_id": "hybrid-2026-10-26-thu-delts-arms-b-562"
+          },
+          "prescribed_row": {
+            "slotId": "S4",
+            "exercise": "Reverse pec deck",
+            "setsReps": "2×12–20",
+            "load": "145 lb",
+            "rir": "1–2",
+            "rest": "2 min"
+          }
         }
       ]
     },
@@ -44442,38 +44986,59 @@
       "exercise": "Cable reverse curl",
       "load": 35,
       "next_action": {
-        "decision_id": 576,
+        "sets": 2,
+        "rep_range": [
+          15,
+          15
+        ],
+        "target_rir_range": [
+          4,
+          4
+        ],
+        "minimum_rir": 4,
+        "rest_seconds": 120,
         "stage": "D",
-        "dose_kind": "reduced",
-        "for_date": "2027-01-01",
+        "load_lb": 35,
+        "reps_per_set": [
+          15,
+          15
+        ],
+        "symptom_action": "Reduce or omit aggravating work if symptoms occur.",
+        "required_qualifying_exposures": 2,
+        "decision_id": 577,
+        "action": "repeat-performed-loads-if-comfortable",
+        "status": "recommendation-for-next-matching-exposure",
+        "next_eligible_scheduled_date": null,
         "scheduled_day": "Friday",
         "template_day": "Saturday",
-        "recorded_at": "2026-12-31T15:43:07-05:00",
-        "preview": true,
-        "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-reduced-576",
-        "decision_source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
-        "prescription_source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
+        "source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+        "source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+        "decision_source": "../history/adjustments.md#2027-01-01--log-friday-deload-and-preview-saturday-return",
+        "reason": "Omitted during the deload. Retain December 26’s reverse curls at 35 lb × 15/15 and 4 RIR for normal sessions if comfortable.",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 576,
-          "recorded_at": "2026-12-31T15:43:07-05:00",
+          "decision_id": 577,
+          "recorded_at": "2027-01-01T17:38:16-05:00",
           "observed": false,
-          "for_date": "2027-01-01",
-          "preview": true,
-          "reason": "Assume ordinary recovery after Thursday’s two treadmill reps at RPE 8/8. No new recovery or symptom observations."
+          "reason": "Assume ordinary recovery for the deload log. No new symptom or next-day recovery report."
         },
-        "progression_eligible": false,
-        "normal_dose_award_used": false,
-        "sets": 0,
-        "source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
-        "source_actual": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
-        "source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
-        "prior_recommendation_decision_id": 567,
-        "reason": "Dec 26 · 35 lb × 15/15 at 4 RIR. Omit reverse curls for the W10 deload and retain the normal prescription.",
-        "action": "omit-forearms-during-w10-reduction",
-        "status": "prescribed-omission-not-performed",
-        "normal_prescription_preserved": true
+        "load_increase_earned": false,
+        "loads_lb_by_set": [
+          35,
+          35
+        ],
+        "ordinary_qualifying_exposures": 0,
+        "ordinary_rep_ceiling": 20,
+        "full_two_set_dose_validated": true,
+        "validation_scope": "Performance at the recorded loads only. Local elbow response unreported.",
+        "elbow_response": null,
+        "automatic_progression_authorized": false,
+        "for_date": null,
+        "prescription_id": null,
+        "scope": "Normal reference only. Review the next block after W10 before issuing normal work.",
+        "full_dose_at_35lb_validated": true,
+        "prior_recommendation_decision_id": 567
       },
       "units": "lb",
       "load_status": "established",
@@ -45628,7 +46193,7 @@
           "full_dose_at_35lb_validated": false
         }
       ],
-      "note": "Dec 26 · 35 lb × 15/15, RIR 4/4. Both sets used 35 lb, up from 27.5/35 lb on December 18. Repeat 35 lb at ≥4 RIR if comfortable on normal days. Both sets must reach 20 twice to earn an increase.",
+      "note": "January 1 · Omitted during the deload. Retain December 26’s reverse curls at 35 lb × 15/15 and 4 RIR for normal sessions if comfortable.",
       "progression_review": {
         "decision_id": 567,
         "date": "2026-12-26",
@@ -46497,44 +47062,80 @@
           "prescribed_set_count_completed": true,
           "actual_sets": 2
         }
+      ],
+      "schedule_omissions": [
+        {
+          "decision_id": 576,
+          "date": "2027-01-01",
+          "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-reduced-576",
+          "status": "omitted-as-prescribed-session-completed",
+          "sets_omitted": 2,
+          "reason": "Dec 26 · 35 lb × 15/15 at 4 RIR. Omit reverse curls for the W10 deload and retain the normal prescription.",
+          "source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
+          "review_decision_id": 577,
+          "completed_session_id": "hybrid-2026-10-26-w10-fri-2027-01-01",
+          "reviewed_on": "2027-01-01",
+          "actual_exposure_recorded": false
+        }
       ]
     },
     "S6": {
       "exercise": "Cable wrist curl",
       "load": 40,
       "next_action": {
-        "decision_id": 576,
+        "sets": 2,
+        "rep_range": [
+          15,
+          15
+        ],
+        "target_rir_range": [
+          4,
+          4
+        ],
+        "minimum_rir": 4,
+        "rest_seconds": 120,
         "stage": "D",
-        "dose_kind": "reduced",
-        "for_date": "2027-01-01",
+        "load_lb": 40,
+        "reps_per_set": [
+          15,
+          15
+        ],
+        "symptom_action": "Reduce or omit aggravating work if symptoms occur.",
+        "required_qualifying_exposures": 2,
+        "decision_id": 577,
+        "action": "repeat-performed-loads-if-comfortable",
+        "status": "recommendation-for-next-matching-exposure",
+        "next_eligible_scheduled_date": null,
         "scheduled_day": "Friday",
         "template_day": "Saturday",
-        "recorded_at": "2026-12-31T15:43:07-05:00",
-        "preview": true,
-        "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-reduced-576",
-        "decision_source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
-        "prescription_source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
+        "source": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
+        "source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
+        "decision_source": "../history/adjustments.md#2027-01-01--log-friday-deload-and-preview-saturday-return",
+        "reason": "Omitted during the deload. Retain December 26’s wrist curls at 40 lb × 15/15 and 4 RIR for normal sessions if comfortable.",
         "recovery_basis": {
           "status": "assumed-good",
           "policy_id": "2026-11-04-assume-good-recovery-and-auto-next",
-          "decision_id": 576,
-          "recorded_at": "2026-12-31T15:43:07-05:00",
+          "decision_id": 577,
+          "recorded_at": "2027-01-01T17:38:16-05:00",
           "observed": false,
-          "for_date": "2027-01-01",
-          "preview": true,
-          "reason": "Assume ordinary recovery after Thursday’s two treadmill reps at RPE 8/8. No new recovery or symptom observations."
+          "reason": "Assume ordinary recovery for the deload log. No new symptom or next-day recovery report."
         },
-        "progression_eligible": false,
-        "normal_dose_award_used": false,
-        "sets": 0,
-        "source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
-        "source_actual": "../history/lifting-log.md#2026-12-26--hybrid-v11-w9-saturday-deltsarms-b-moved-from-thursday",
-        "source_session_id": "hybrid-2026-10-26-w9-sat-2026-12-26",
-        "prior_recommendation_decision_id": 567,
-        "reason": "Dec 26 · 40 lb × 15/15 at 4 RIR. Omit wrist curls for the W10 deload and retain the normal prescription.",
-        "action": "omit-forearms-during-w10-reduction",
-        "status": "prescribed-omission-not-performed",
-        "normal_prescription_preserved": true
+        "load_increase_earned": false,
+        "loads_lb_by_set": [
+          40,
+          40
+        ],
+        "ordinary_qualifying_exposures": 0,
+        "ordinary_rep_ceiling": 20,
+        "full_two_set_dose_validated": true,
+        "validation_scope": "Performance at the recorded loads only. Local elbow response unreported.",
+        "elbow_response": null,
+        "automatic_progression_authorized": false,
+        "for_date": null,
+        "prescription_id": null,
+        "scope": "Normal reference only. Review the next block after W10 before issuing normal work.",
+        "full_dose_at_40lb_validated": true,
+        "prior_recommendation_decision_id": 567
       },
       "units": "lb",
       "load_status": "established",
@@ -47694,7 +48295,7 @@
           "full_dose_at_35lb_validated": true
         }
       ],
-      "note": "Dec 26 · 40 lb × 15/15, RIR 4/4. Both sets rose from 35 lb on December 18. Repeat 40 lb at ≥4 RIR if comfortable on normal days. Both sets must reach 20 twice to earn an increase.",
+      "note": "January 1 · Omitted during the deload. Retain December 26’s wrist curls at 40 lb × 15/15 and 4 RIR for normal sessions if comfortable.",
       "progression_review": {
         "decision_id": 567,
         "date": "2026-12-26",
@@ -48562,6 +49163,21 @@
           "actual_source": "../history/lifting-log.md#2026-12-18--hybrid-v11-w8-friday-deltsarms-b",
           "prescribed_set_count_completed": true,
           "actual_sets": 2
+        }
+      ],
+      "schedule_omissions": [
+        {
+          "decision_id": 576,
+          "date": "2027-01-01",
+          "prescription_id": "hybrid-2026-10-26-fri-delts-arms-b-reduced-576",
+          "status": "omitted-as-prescribed-session-completed",
+          "sets_omitted": 2,
+          "reason": "Dec 26 · 40 lb × 15/15 at 4 RIR. Omit wrist curls for the W10 deload and retain the normal prescription.",
+          "source": "../history/adjustments.md#2026-12-31--log-treadmill-intervals-and-preview-friday",
+          "review_decision_id": 577,
+          "completed_session_id": "hybrid-2026-10-26-w10-fri-2027-01-01",
+          "reviewed_on": "2027-01-01",
+          "actual_exposure_recorded": false
         }
       ]
     },
